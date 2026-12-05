@@ -1,0 +1,719 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maxforbang.dev/schemas/course-ocp-manifest/2.0.json",
+  "title": "Course manifest — the portable contract between the browser runtime and the local runtime",
+  "description": "Produced by Phase 1 in a logged-in browser session; consumed by every local phase. Carries METADATA ONLY — never session-scoped or short-lived URLs, which expire before the local pipeline can use them. A measured-durable URL (see `video.direct_url` / `assets[].url`) is the one narrow exception, permitted only once durability has been established by measurement, never assumed. Validated by _system/scripts/11_validate.py.",
+  "type": "object",
+  "required": [
+    "course",
+    "platform",
+    "source_url",
+    "extracted_at",
+    "lessons"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "course": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "instructor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "platform": {
+      "type": "string",
+      "description": "The hosting platform as a VALUE, not structure — no part of the pipeline branches on it. Example shapes: a hosted course platform, a membership plugin on a self-hosted site, or a bespoke site. A value here never licenses a platform-specific code path."
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "product_slug": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "extracted_at": {
+      "type": "string",
+      "description": "ISO8601 timestamp of extraction."
+    },
+    "video_host": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Dominant host. Per-lesson host lives on lessons[].video.host and wins."
+    },
+    "captions_available": {
+      "enum": [
+        "all",
+        "some",
+        "none",
+        null
+      ],
+      "description": "Course-level rollup only. Partial coverage is the common case, not an edge case — real courses have shown splits like 79%/21% with no clean pattern (e.g. newer uploads lagging older ones on caption ordering), so `\"some\"` is a normal, expected answer rather than something to special-case away. Nothing in the build keys off this field directly; it is a human-readable summary. The per-lesson `lessons[].video.captions.available` flags are what Phase 6 actually reads to decide, lesson by lesson, whether to fetch a host transcript or fall back to speech-to-text — and their sum is the free-for-the-taking STT worklist."
+    },
+    "extraction_notes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Free-form findings from the extraction: what was hard, what was inferred, what a later phase must re-resolve. A LIST is preferred over one string — a real extraction produces several distinct facts (a truncation trap, a URL-expiry window, a shared media id) and flattening them into one paragraph loses the ability to cite one. Phase 11 reads these nowhere; they are for the next human or agent."
+    },
+    "modules": {
+      "type": "array",
+      "description": "Empty for a flat (non-modular) course.",
+      "items": {
+        "type": "object",
+        "required": [
+          "module_number",
+          "title"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "module_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "platform_id": {
+            "type": [
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "Opaque platform id (Kajabi category id, etc). Never assume it is sequential."
+          },
+          "source_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "description_markdown": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Module description as markdown. Often where a course hides its resource links."
+          },
+          "external_links": {
+            "$ref": "#/$defs/externalLinks"
+          },
+          "lesson_count": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "locked": {
+            "type": "boolean",
+            "default": false
+          },
+          "drip_release_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "category_id": {
+            "type": [
+              "array",
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "The platform's own opaque id for this module."
+          },
+          "root_pages": {
+            "type": [
+              "array",
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "Pages attached directly to the module rather than to a lesson."
+          },
+          "sub_categories": {
+            "type": [
+              "array",
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "Nested category ids reached from this module, where the platform nests."
+          },
+          "sub_sections": {
+            "type": [
+              "array",
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "Sub-headings within this module, in display order."
+          }
+        }
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "lesson_number",
+          "slug",
+          "title",
+          "source_url",
+          "content_type"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "lesson_number": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "GLOBAL ordinal across the whole course, contiguous 1..N, no gaps or duplicates. Not the platform id, not a per-module counter."
+          },
+          "slug": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[0-9]{2,} - [^/\\\\:?*<>|\"]*[^/\\\\:?*<>|\".\\s]$",
+            "description": "'NN - Title'. Becomes a directory name AND a wikilink target, so it must be exact and stable. The pattern forbids / \\ : ? * < > | \" and a trailing dot or space — the same set _common._SLUG_STRIP removes, sourced here so a bad slug can never ARRIVE rather than being cleaned after the fact. Keep spaces, hyphens, apostrophes, # and &. Why each is banned, from measured damage rather than principle: '/' was allowed by the old pattern and ensure_dirs() calls mkdir(parents=True), so one lesson would silently have become three nested directories with every wikilink to it broken. A double quote is legal on macOS/Linux, illegal on Windows, must be percent-encoded in a URL, and is what produced 14 unloadable YAML frontmatter blocks in a live corpus: Phase 7 is agentic, so a model hand-writes references: - \"[[<slug>]]\", and a slug containing a quote makes that scalar invalid. A trailing dot or space is illegal on Windows/SMB and silently dropped by some tools. This pattern and PHASE-1-BROWSER-PROMPT's slug rules must say the same thing. They did not: the prompt's strip list omitted the double quote, and the prompt is what actually runs, so 7 of 470 slugs in a live corpus disagreed with the framework's own make_slug()."
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "module_number": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "module_title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "position_in_module": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "content_type": {
+            "enum": [
+              "video",
+              "video-silent",
+              "text",
+              "mixed",
+              "link-out"
+            ],
+            "description": "video = narrated media; video-silent = media with NO speech (a wordless screen recording); text = prose only; mixed = both; link-out = the lesson is essentially a pointer elsewhere. `video-silent` exists because a silent lesson expects media but cannot yield a transcript. Without it, Phase 11 demands a transcript for every video and a course containing one wordless screencast can never exit 0 — leaving the operator to choose between a fabricated transcript and a permanently red gate. Phase 6 also DETECTS this by probing audio levels, rather than relying on Phase 1 to have noticed."
+          },
+          "duration": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "MM:SS or H:MM:SS as displayed."
+          },
+          "duration_seconds": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "video": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "Host-agnostic by design. There is deliberately no vimeo_id/wistia_id key — the host is a VALUE in `host`, the id a VALUE in `media_id`. A new platform needs no schema change.",
+            "additionalProperties": true,
+            "properties": {
+              "host": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "wistia | vimeo | youtube | loom | mux | html5 | null"
+              },
+              "media_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "page_url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Page the media is embedded on — often needed as the Referer for a domain-restricted embed."
+              },
+              "direct_url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Populate only once durability has been MEASURED (capture a URL, wait, re-request it — confirm it still resolves) — never assumed from a platform's own documentation, which has been observed to understate real expiry by orders of magnitude. null for anything short-lived, signed-per-click, or unverified; see `assets[].url` for the full reasoning, which applies identically here."
+              },
+              "hls_master_url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "renditions": {
+                "type": "array",
+                "description": "Quality ladder with byte sizes — this is what lets Phase 4 pick a tier and forecast disk before downloading anything. Rendition heights are heterogeneous across lessons on a real course — screen recordings sized to whatever window the presenter happened to have open, so a single course can show heights like 600, 618, 650, 720, 826, 1080, and 2160 with no clean tiers at all. Select by pixel `height`, never by a `label` such as \"720p\" — labels are not comparable lesson to lesson. Some hosts also expose an untranscoded master/original rendition an order of magnitude or more larger than the largest normal rendition (a measured 3.58 GB master versus 197 MB for the same lesson's 720-tier); never fetch it. Treat a configured quality cap as a ceiling, not a target — when it cannot be honored for a lesson, fail toward the smallest available rendition, never the largest. Capture `size_bytes` for every rendition even when the platform makes it tedious to obtain — it is the only thing that makes a pre-download disk forecast possible.",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "properties": {
+                    "label": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "width": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "height": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "bitrate": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "size_bytes": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ]
+                    },
+                    "ext": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "size": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "description": "Byte size under the name several hosts use natively. _common.VideoRef normalizes it to size_bytes at load. Declared here because a manifest carrying only this spelling used to validate cleanly while Phase 4's disk forecast read 0 GB for every lesson."
+                    },
+                    "type": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "The host's own label for this rendition (e.g. its quality tier, or a master/original marker). Never use it for selection — labels are not comparable across lessons; select by height."
+                    }
+                  }
+                }
+              },
+              "captions": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "description": "Whether the HOST already has a transcript. When true, Phase 6 fetches it instead of running speech-to-text — the single biggest wall-time lever in the build.",
+                "additionalProperties": true,
+                "properties": {
+                  "available": {
+                    "type": "boolean",
+                    "default": false
+                  },
+                  "language": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "source": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "Exact endpoint or mechanism the caption text comes from."
+                  },
+                  "char_count": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "description": "Size only. Never inline caption text here — the manifest stays small."
+                  }
+                }
+              },
+              "member_download_enabled": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "hls_enabled": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "Whether the host offers an HLS manifest."
+              },
+              "max_height": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "description": "Tallest rendition the host exposes. Informational; Phase 4 selects by pixel height against media.max_height and never trusts a label."
+              },
+              "protected": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "Host-side access restriction flag, where the host reports one."
+              }
+            }
+          },
+          "body_markdown": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Full lesson prose as markdown for text/mixed lessons, with inline links preserved. null for pure video lessons."
+          },
+          "assets": {
+            "type": "array",
+            "description": "Files attached to the lesson.",
+            "items": {
+              "type": "object",
+              "required": [
+                "title",
+                "filename_hint"
+              ],
+              "additionalProperties": true,
+              "properties": {
+                "type": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "pdf | docx | xlsx | zip | mp3 | image | other"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Display title, used to match the asset back to a link at download time."
+                },
+                "filename_hint": {
+                  "type": "string",
+                  "description": "kebab-case filename to save as."
+                },
+                "url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Durability is a spectrum, not a yes/no: a stable application route, a long-lived presigned URL, a short-lived signed URL, and a one-shot per-click URL have all been observed on real platforms. Populate this ONLY once durability has been MEASURED — capture the URL, wait, and re-request it to confirm it still resolves; a stable application route that 302s to the underlying file, or a presigned URL with a verified long expiry, both qualify. Use null for anything short-lived, signed-per-click, or simply unverified — Phase 5 then re-harvests a fresh URL at download time with a live cookie and matches it back to this entry by title. Do not take a platform's own documentation about URL lifetime at face value: vendor docs stating URLs expire in roughly a minute have been measured to be wrong by orders of magnitude (a real 7-day presigned expiry behind a route documented as ~1 minute). A stored value may legitimately be a site-relative application route rather than an absolute URL; Phase 5 resolves it against the course origin before requesting it."
+                },
+                "size_hint": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "download_id": {
+                  "type": [
+                    "string",
+                    "integer",
+                    "null"
+                  ],
+                  "description": "Platform id for the download route, where one exists."
+                },
+                "s3_url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "A presigned storage URL, if one was observed. Expect it to be null: signed URLs expire, so the durable platform route in `url` is what a later fetch must re-resolve."
+                }
+              }
+            }
+          },
+          "external_links": {
+            "$ref": "#/$defs/externalLinks"
+          },
+          "epigraph": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": true,
+            "properties": {
+              "quote": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "author": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "locked": {
+            "type": "boolean",
+            "default": false,
+            "description": "Recorded rather than omitted — a locked lesson must still appear so nothing is silently missing."
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Anything non-uniform about this lesson."
+          },
+          "post_id": {
+            "type": [
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "The platform's own opaque id for this lesson. Recorded so a lesson can be re-fetched without re-crawling. NEVER used for ordering or for a slug — platform ids are not guaranteed contiguous or sortable."
+          },
+          "category_id": {
+            "type": [
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "The platform's own opaque id for this module the lesson sits in. Recorded so a lesson can be re-fetched without re-crawling. NEVER used for ordering or for a slug — platform ids are not guaranteed contiguous or sortable."
+          },
+          "module_category_id": {
+            "type": [
+              "string",
+              "integer",
+              "null"
+            ],
+            "description": "The platform's own opaque id for this module category. Recorded so a lesson can be re-fetched without re-crawling. NEVER used for ordering or for a slug — platform ids are not guaranteed contiguous or sortable."
+          },
+          "sub_section": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "A sub-heading within a module, where the platform has one. Purely descriptive; module_number and position_in_module carry the structure."
+          }
+        }
+      }
+    },
+    "course_level_links": {
+      "$ref": "#/$defs/externalLinks"
+    },
+    "non_lesson_pages": {
+      "type": "array",
+      "description": "Pages that are part of the product but are not lessons (reading lists, resource hubs, bonuses).",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "content_markdown": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "external_links": {
+            "$ref": "#/$defs/externalLinks"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Where the page lives. Declared because a real manifest carried it and the schema did not."
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "What kind of non-lesson page this is (e.g. a reading list, an FAQ, a bonus index). Open vocabulary."
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Free-form note about this page."
+          }
+        }
+      }
+    },
+    "total_lessons": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "The lesson count the PLATFORM asserts, independently of the crawl. Phase 11 checks the enumeration against it. This is the mechanized form of the most expensive lesson this framework has learned: one real course truncated each sub-section at ten items behind a 'show more' control, and a straightforward harvest collected 386 of 470 lessons while looking completely successful."
+    },
+    "total_modules": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "description": "The module count the platform asserts. Same falsifier role as total_lessons."
+    },
+    "caption_endpoint_template": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "URL template for fetching host captions, with the media id as a placeholder. Recorded by Phase 0 so Phase 6 does not have to rediscover it."
+    },
+    "instructor_source": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Where the instructor attribution was read from, so a contested value can be re-checked."
+    }
+  },
+  "$defs": {
+    "externalLinks": {
+      "type": "array",
+      "description": "Links out of the course platform. URLs verbatim — never shortened, normalized, or redirect-expanded. A dropped link is a real defect on a resource-heavy course.",
+      "items": {
+        "type": "object",
+        "required": [
+          "url"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "anchor_text": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Link text exactly as written, even when useless ('click here')."
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "description": "RECOMMENDED vocabulary, not a closed one — which is why it is `x-recommended` and NOT an `enum`. It names third-party products, so it grows with the world rather than with this codebase, and a JSON Schema enum is closed by definition: validating against one would make the gate red on a CORRECT manifest for essentially every new course. Phase 11 reads this list and WARNS on an unrecognized value (non-strictable, so --strict stays green too). The right response to a genuinely new product is to add it here. Recording the accurate name always beats flattening it to `other`: the point of the appendix is that a reader can tell a spreadsheet from a slide deck from a form without opening it.",
+            "type": "string",
+            "x-recommended": [
+              "airtable",
+              "article",
+              "book",
+              "community",
+              "course-app",
+              "docs",
+              "gamma",
+              "gdoc",
+              "gdrive-file",
+              "gdrive-folder",
+              "gform",
+              "gsheet",
+              "gslides",
+              "loom",
+              "notion",
+              "other",
+              "template",
+              "tool-signup",
+              "typeform",
+              "youtube"
+            ]
+          },
+          "found_in": {
+            "enum": [
+              "lesson_body",
+              "module_description",
+              "downloads_block",
+              "under_video",
+              "course_sidebar",
+              "course_level",
+              "non_lesson_page",
+              "unknown"
+            ],
+            "description": "CLOSED vocabulary — it describes where the extraction looked, not what it found, so an unrecognized value means the extraction recorded something the pipeline does not model and Phase 11 fails on it. Extend it deliberately when a real platform shows a region this list lacks (`course_sidebar` was added after a course kept its course-wide links in a persistent sidebar rather than in any lesson body). Unlike `type`, this stays closed: the set of page regions a pipeline knows how to look at is bounded by this codebase, not by the world."
+          },
+          "access": {
+            "enum": [
+              "public",
+              "gated",
+              "unknown",
+              "dead",
+              null
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

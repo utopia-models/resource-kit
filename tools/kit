@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""kit lookup "<text>" [--json] [-n N]: the Fleet resource kit entries that match the text, with where to read them.
+
+Standalone copy of the fleet's lookup: reads ../map.yaml of this checkout (or $FLEET_RESOURCE_KIT). Needs python3 and PyYAML.
+Prior art is Rust-RFC style: cite 'Prior art: <id>' (a map.yaml id in utopia-models/resource-kit) or 'Prior art: none found (searched: ...)'.
+"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import copymap  # noqa: E402
+
+
+def lookup(text: str, n: int = 3) -> dict:
+    es = copymap.load()
+    got = copymap.top(text, n, es)
+    rows = []
+    for s, e in got:
+        ptr = e.get("pointers") or {}
+        urls = [u for v in ptr.values() for u in (v if isinstance(v, list) else [v]) if isinstance(u, str) and u.startswith("http")]
+        rows.append({"id": e["ref"] or e["id"], "domain": e["domain"], "ring": e.get("ring"), "score": round(s, 1),
+                     "strong": copymap.is_strong(s, e), "target": e.get("target"),
+                     "copy": e.get("what_we_copy") or e.get("copy"), "where": urls[:3] + [copymap.kit_ref(r) for r in list(e.get("refs") or [])[:2]]})
+    return {"entries": rows, "owned": copymap.owned_sources(text), "kit": str(copymap.kit_path())}
+
+
+def main(argv: list[str]) -> int:
+    as_json = "--json" in argv
+    n = 3
+    if "-n" in argv:
+        i = argv.index("-n")
+        n = int(argv[i + 1])
+        argv = argv[:i] + argv[i + 2:]
+    args = [a for a in argv if a != "--json"]
+    if len(args) != 2 or args[0] != "lookup":
+        print(__doc__, file=sys.stderr)
+        return 2
+    try:
+        out = lookup(args[1], n)
+    except (OSError, ValueError) as e:
+        print(f"kit: resource kit unreadable: {e}", file=sys.stderr)
+        return 1
+    if as_json:
+        print(json.dumps(out))
+        return 0
+    for o in out["owned"]:
+        print(f"OWNED {o['id']}: {o['title']}. Local: {'; '.join(o['local'])}. {o.get('note', '')}")
+    for r in out["entries"]:
+        print(f"- {r['id']} [{r['domain']}, ring {r['ring']}{', STRONG' if r['strong'] else ''}]: {str(r['target'])[:90]}"
+              f" | copy: {str(r['copy'])[:160]} | where: {'; '.join(map(str, r['where']))[:200]}")
+    if not out["entries"] and not out["owned"]:
+        print("Prior art: none found in the resource kit map.yaml for that text")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

@@ -1,0 +1,668 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 279.78000000000003,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.84,
+      "end": 5.44,
+      "text": "Okay, so I want to make this video because it's very, very important that you understand"
+    },
+    {
+      "id": 1,
+      "start": 5.44,
+      "end": 10.52,
+      "text": "this and you understand the thinking behind how Upwork keyword maxing works."
+    },
+    {
+      "id": 2,
+      "start": 10.52,
+      "end": 14.68,
+      "text": "And the reason I'm making this is because what you'll see is below here, you're going"
+    },
+    {
+      "id": 3,
+      "start": 14.68,
+      "end": 21.88,
+      "text": "to see the main business models that are covered in Client Ascension or AI Assisted Agency."
+    },
+    {
+      "id": 4,
+      "start": 21.88,
+      "end": 24.92,
+      "text": "And we go back here and we go into the actual course."
+    },
+    {
+      "id": 5,
+      "start": 24.92,
+      "end": 27.32,
+      "text": "Let me just go here."
+    },
+    {
+      "id": 6,
+      "start": 27.32,
+      "end": 32.2,
+      "text": "So you'll see we have Ads and Funnels, we have Cold Email Lead Gen, AI Automation, Content"
+    },
+    {
+      "id": 7,
+      "start": 32.2,
+      "end": 36.36,
+      "text": "Marketing Agency, and then I believe the other one here, Ecommerce Email Marketing Agency,"
+    },
+    {
+      "id": 8,
+      "start": 36.36,
+      "end": 37.36,
+      "text": "which is what I have."
+    },
+    {
+      "id": 9,
+      "start": 37.36,
+      "end": 42.94,
+      "text": "So the reason this is important is because what you're going to notice on here is that"
+    },
+    {
+      "id": 10,
+      "start": 42.94,
+      "end": 48.14,
+      "text": "the most keywords listed for a business model are under Ecommerce Email Marketing."
+    },
+    {
+      "id": 11,
+      "start": 48.14,
+      "end": 51.8,
+      "text": "And that's because I own an Ecommerce Email Marketing Agency."
+    },
+    {
+      "id": 12,
+      "start": 51.8,
+      "end": 56.16,
+      "text": "Now I know people watching this video are going to own different kinds of agencies."
+    },
+    {
+      "id": 13,
+      "start": 56.16,
+      "end": 57.3,
+      "text": "You might own a Cold Email Agency."
+    },
+    {
+      "id": 14,
+      "start": 57.3,
+      "end": 58.599999999999994,
+      "text": "Or an Ads and Funnels Agency."
+    },
+    {
+      "id": 15,
+      "start": 58.599999999999994,
+      "end": 60.36,
+      "text": "Or an AI Automation Agency."
+    },
+    {
+      "id": 16,
+      "start": 60.36,
+      "end": 61.94,
+      "text": "Or a Content Agency."
+    },
+    {
+      "id": 17,
+      "start": 61.94,
+      "end": 64.74,
+      "text": "You're probably going to own one of these variations."
+    },
+    {
+      "id": 18,
+      "start": 64.74,
+      "end": 68.89999999999999,
+      "text": "Now when it comes to content, you might just have a YouTube agency."
+    },
+    {
+      "id": 19,
+      "start": 68.89999999999999,
+      "end": 71.0,
+      "text": "It might not just be a quote unquote content agency."
+    },
+    {
+      "id": 20,
+      "start": 71.0,
+      "end": 74.53999999999999,
+      "text": "It might specialize in YouTube or some other form of content."
+    },
+    {
+      "id": 21,
+      "start": 74.53999999999999,
+      "end": 81.17999999999999,
+      "text": "So that's why I want to show you how to actually think about this and how to figure it out."
+    },
+    {
+      "id": 22,
+      "start": 81.17999999999999,
+      "end": 85.53999999999999,
+      "text": "Because ultimately, you need the ability to figure things out."
+    },
+    {
+      "id": 23,
+      "start": 85.53999999999999,
+      "end": 86.74,
+      "text": "I can give you."
+    },
+    {
+      "id": 24,
+      "start": 86.74,
+      "end": 88.17999999999999,
+      "text": "As much as I can."
+    },
+    {
+      "id": 25,
+      "start": 88.17999999999999,
+      "end": 91.0,
+      "text": "But at the end of the day, there are going to be things that pertain only to your business"
+    },
+    {
+      "id": 26,
+      "start": 91.0,
+      "end": 95.39999999999999,
+      "text": "model that you need to be able to understand the thinking behind this so you understand"
+    },
+    {
+      "id": 27,
+      "start": 95.39999999999999,
+      "end": 96.67999999999999,
+      "text": "what keywords to maximize."
+    },
+    {
+      "id": 28,
+      "start": 96.67999999999999,
+      "end": 102.38,
+      "text": "So what I'm going to do is for example, let's say you are in the content agency game."
+    },
+    {
+      "id": 29,
+      "start": 102.38,
+      "end": 104.24,
+      "text": "Or let's say you're in any of these agencies."
+    },
+    {
+      "id": 30,
+      "start": 104.24,
+      "end": 105.89999999999999,
+      "text": "Doesn't really matter."
+    },
+    {
+      "id": 31,
+      "start": 105.89999999999999,
+      "end": 111.86,
+      "text": "What you want to do is you ultimately want to go on Upwork and you want to search for"
+    },
+    {
+      "id": 32,
+      "start": 111.86,
+      "end": 115.25999999999999,
+      "text": "what a person looking for your talent would be searching for."
+    },
+    {
+      "id": 33,
+      "start": 115.25999999999999,
+      "end": 116.22,
+      "text": "So ask yourself."
+    },
+    {
+      "id": 34,
+      "start": 116.74,
+      "end": 122.46,
+      "text": "If somebody was trying to find the service that I offer, what would they search?"
+    },
+    {
+      "id": 35,
+      "start": 122.46,
+      "end": 127.38,
+      "text": "So in my example, they would search for, they would go to freelancers or whatever their"
+    },
+    {
+      "id": 36,
+      "start": 127.38,
+      "end": 128.38,
+      "text": "screen looks like."
+    },
+    {
+      "id": 37,
+      "start": 128.38,
+      "end": 131.62,
+      "text": "Again, if you want to find freelancers on your profile, you're going to click the search"
+    },
+    {
+      "id": 38,
+      "start": 131.62,
+      "end": 132.62,
+      "text": "bar."
+    },
+    {
+      "id": 39,
+      "start": 132.62,
+      "end": 134.24,
+      "text": "You're going to filter this by freelancers."
+    },
+    {
+      "id": 40,
+      "start": 134.24,
+      "end": 139.45999999999998,
+      "text": "And then if they were searching for me, they're going to either search Klaviyo or email marketing"
+    },
+    {
+      "id": 41,
+      "start": 139.45999999999998,
+      "end": 140.95999999999998,
+      "text": "or Klaviyo email marketing."
+    },
+    {
+      "id": 42,
+      "start": 140.95999999999998,
+      "end": 144.42,
+      "text": "To be fully honest with you, the most accurate is probably going to be Klaviyo email marketing."
+    },
+    {
+      "id": 43,
+      "start": 144.42,
+      "end": 146.62,
+      "text": "That is what they are going to be searching for."
+    },
+    {
+      "id": 44,
+      "start": 146.62,
+      "end": 149.16,
+      "text": "When they're looking for talent that does what I do."
+    },
+    {
+      "id": 45,
+      "start": 149.16,
+      "end": 153.24,
+      "text": "Now let's say you are in the YouTube content game."
+    },
+    {
+      "id": 46,
+      "start": 153.24,
+      "end": 156.48000000000002,
+      "text": "To be fully honest with you, they're probably going to search YouTube."
+    },
+    {
+      "id": 47,
+      "start": 156.48000000000002,
+      "end": 158.14000000000001,
+      "text": "Now they might search YouTube video editor."
+    },
+    {
+      "id": 48,
+      "start": 158.14000000000001,
+      "end": 160.62,
+      "text": "There could be these other things, but I would say in general, if they're looking for somebody"
+    },
+    {
+      "id": 49,
+      "start": 160.62,
+      "end": 164.5,
+      "text": "who's an expert in the content side, they're probably just going to look up, look up YouTube."
+    },
+    {
+      "id": 50,
+      "start": 164.5,
+      "end": 168.28,
+      "text": "So if we go here and look up YouTube on Upwork, here's what we'll see."
+    },
+    {
+      "id": 51,
+      "start": 168.28,
+      "end": 172.32,
+      "text": "And let's just filter it by us so we don't get just a bunch of thumbnail editors."
+    },
+    {
+      "id": 52,
+      "start": 172.32,
+      "end": 175.70000000000002,
+      "text": "But this person right here, so YouTube growth strategist, then we have YouTube authority"
+    },
+    {
+      "id": 53,
+      "start": 175.70000000000002,
+      "end": 176.42000000000002,
+      "text": "strategist for expert."
+    },
+    {
+      "id": 54,
+      "start": 176.42,
+      "end": 177.83999999999997,
+      "text": "Expert led businesses."
+    },
+    {
+      "id": 55,
+      "start": 177.83999999999997,
+      "end": 181.73999999999998,
+      "text": "So if you were a person who owned a YouTube agency or YouTube growth agency, then probably"
+    },
+    {
+      "id": 56,
+      "start": 181.73999999999998,
+      "end": 184.56,
+      "text": "what you would want to do is you would want to go into these profiles and look at what"
+    },
+    {
+      "id": 57,
+      "start": 184.56,
+      "end": 186.17999999999998,
+      "text": "keywords they're maximizing."
+    },
+    {
+      "id": 58,
+      "start": 186.17999999999998,
+      "end": 190.77999999999997,
+      "text": "Now not all of these people understand the keyword strategy to be fully honest with you."
+    },
+    {
+      "id": 59,
+      "start": 190.77999999999997,
+      "end": 193.57999999999998,
+      "text": "Not every single one of these people, even if they have top rated plus, even if they're"
+    },
+    {
+      "id": 60,
+      "start": 193.57999999999998,
+      "end": 198.5,
+      "text": "a hundred percent job success, even if they have 200 K plus earned like this profile,"
+    },
+    {
+      "id": 61,
+      "start": 198.5,
+      "end": 201.7,
+      "text": "this person only mentions YouTube 24 times in their profile."
+    },
+    {
+      "id": 62,
+      "start": 201.7,
+      "end": 205.95999999999998,
+      "text": "But what I can tell you from this profile is that looking at it."
+    },
+    {
+      "id": 63,
+      "start": 205.96,
+      "end": 208.52,
+      "text": "Is that YouTube is one of the keywords that they are using."
+    },
+    {
+      "id": 64,
+      "start": 208.52,
+      "end": 212.22,
+      "text": "So I would maximize this keyword and I would want to use it 75, a hundred plus times in"
+    },
+    {
+      "id": 65,
+      "start": 212.22,
+      "end": 213.28,
+      "text": "my profile."
+    },
+    {
+      "id": 66,
+      "start": 213.28,
+      "end": 217.46,
+      "text": "But this gives you a good base of what people are looking for when they search on the, on"
+    },
+    {
+      "id": 67,
+      "start": 217.46,
+      "end": 219.62,
+      "text": "the platform for this talent."
+    },
+    {
+      "id": 68,
+      "start": 219.62,
+      "end": 222.8,
+      "text": "And the way we can see proof is how much, many earnings they have."
+    },
+    {
+      "id": 69,
+      "start": 222.8,
+      "end": 227.34,
+      "text": "This means that this person is getting a good amount of jobs and probably, you know, a very,"
+    },
+    {
+      "id": 70,
+      "start": 227.34,
+      "end": 229.94,
+      "text": "very steady flow of work on the platform."
+    },
+    {
+      "id": 71,
+      "start": 229.94,
+      "end": 231.14000000000001,
+      "text": "Same thing with this guy chat."
+    },
+    {
+      "id": 72,
+      "start": 231.14000000000001,
+      "end": 233.02,
+      "text": "He has over a million earned."
+    },
+    {
+      "id": 73,
+      "start": 233.02,
+      "end": 235.3,
+      "text": "If I search YouTube, he mentions it 44 times in his profile."
+    },
+    {
+      "id": 74,
+      "start": 235.3,
+      "end": 235.3,
+      "text": ""
+    },
+    {
+      "id": 75,
+      "start": 235.3,
+      "end": 235.4,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 76,
+      "start": 235.4,
+      "end": 235.44,
+      "text": "Okay."
+    },
+    {
+      "id": 77,
+      "start": 235.44,
+      "end": 235.5,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 78,
+      "start": 235.5,
+      "end": 235.54000000000002,
+      "text": "Okay."
+    },
+    {
+      "id": 79,
+      "start": 235.54000000000002,
+      "end": 235.60000000000002,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 80,
+      "start": 235.60000000000002,
+      "end": 235.66,
+      "text": "Okay."
+    },
+    {
+      "id": 81,
+      "start": 235.66,
+      "end": 235.72,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 82,
+      "start": 235.72,
+      "end": 235.76000000000002,
+      "text": "Okay."
+    },
+    {
+      "id": 83,
+      "start": 235.76,
+      "end": 236.26,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 84,
+      "start": 236.26,
+      "end": 236.28,
+      "text": "Okay."
+    },
+    {
+      "id": 85,
+      "start": 236.28,
+      "end": 236.29999999999998,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 86,
+      "start": 236.29999999999998,
+      "end": 236.32,
+      "text": "Okay."
+    },
+    {
+      "id": 87,
+      "start": 236.32,
+      "end": 236.34,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 88,
+      "start": 236.34,
+      "end": 236.35999999999999,
+      "text": "Okay."
+    },
+    {
+      "id": 89,
+      "start": 236.35999999999999,
+      "end": 236.42,
+      "text": "So that's a good base."
+    },
+    {
+      "id": 90,
+      "start": 236.42,
+      "end": 236.44,
+      "text": "Okay."
+    },
+    {
+      "id": 91,
+      "start": 236.44,
+      "end": 240.0,
+      "text": "So you will probably want to mention YouTube a lot of times if you are a YouTube content"
+    },
+    {
+      "id": 92,
+      "start": 240.0,
+      "end": 240.42,
+      "text": "agency."
+    },
+    {
+      "id": 93,
+      "start": 240.42,
+      "end": 244.48,
+      "text": "So that is just an example of what it looks like to go searching yourself to find the"
+    },
+    {
+      "id": 94,
+      "start": 244.48,
+      "end": 245.66,
+      "text": "keywords for yourself."
+    },
+    {
+      "id": 95,
+      "start": 245.66,
+      "end": 250.14,
+      "text": "Because again, at the end of the day, your business model is probably going to, or it"
+    },
+    {
+      "id": 96,
+      "start": 250.14,
+      "end": 253.51999999999998,
+      "text": "could vary from what we see or what you see inside of this document."
+    },
+    {
+      "id": 97,
+      "start": 253.7,
+      "end": 254.85999999999999,
+      "text": "It could vary slightly."
+    },
+    {
+      "id": 98,
+      "start": 254.94,
+      "end": 255.89999999999998,
+      "text": "It could vary heavily."
+    },
+    {
+      "id": 99,
+      "start": 256.02,
+      "end": 260.38,
+      "text": "Again, though, you're going to want to go and find what those keywords are for your"
+    },
+    {
+      "id": 100,
+      "start": 260.38,
+      "end": 263.18,
+      "text": "business model and then maximize those keywords throughout your profile."
+    },
+    {
+      "id": 101,
+      "start": 263.38,
+      "end": 264.36,
+      "text": "So hopefully that helps."
+    },
+    {
+      "id": 102,
+      "start": 264.44,
+      "end": 265.71999999999997,
+      "text": "But again, I just wanted you to understand."
+    },
+    {
+      "id": 103,
+      "start": 265.72,
+      "end": 267.40000000000003,
+      "text": "The thinking behind this, because that's key."
+    },
+    {
+      "id": 104,
+      "start": 268.38000000000005,
+      "end": 271.68,
+      "text": "I know that, again, there's going to be people watching this video that run all different"
+    },
+    {
+      "id": 105,
+      "start": 271.68,
+      "end": 273.42,
+      "text": "types of businesses, all different types of agencies."
+    },
+    {
+      "id": 106,
+      "start": 273.6,
+      "end": 274.98,
+      "text": "So I want you to understand how to do this."
+    },
+    {
+      "id": 107,
+      "start": 275.06,
+      "end": 276.34000000000003,
+      "text": "So anyway, that's everything."
+    },
+    {
+      "id": 108,
+      "start": 276.78000000000003,
+      "end": 278.72,
+      "text": "Try to keep this video as short and simple as possible."
+    },
+    {
+      "id": 109,
+      "start": 278.96000000000004,
+      "end": 279.78000000000003,
+      "text": "And yeah, that's it."
+    }
+  ]
+}

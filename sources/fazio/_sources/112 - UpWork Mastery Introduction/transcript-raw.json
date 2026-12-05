@@ -1,0 +1,3764 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1430.62,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.5,
+      "end": 4.84,
+      "text": "All right, welcome to Upwork Mastery."
+    },
+    {
+      "id": 1,
+      "start": 4.94,
+      "end": 8.1,
+      "text": "I've got my liquid dopamine, my coffee here,"
+    },
+    {
+      "id": 2,
+      "start": 8.22,
+      "end": 13.88,
+      "text": "and I am so excited to bring this course to you"
+    },
+    {
+      "id": 3,
+      "start": 13.88,
+      "end": 18.46,
+      "text": "because Upwork has been one of the most life-changing"
+    },
+    {
+      "id": 4,
+      "start": 18.46,
+      "end": 20.62,
+      "text": "client acquisition models"
+    },
+    {
+      "id": 5,
+      "start": 20.62,
+      "end": 24.18,
+      "text": "or client acquisition channels for my business."
+    },
+    {
+      "id": 6,
+      "start": 25.900000000000002,
+      "end": 27.94,
+      "text": "This method of acquiring clients"
+    },
+    {
+      "id": 7,
+      "start": 27.94,
+      "end": 29.62,
+      "text": "has literally transformed my business."
+    },
+    {
+      "id": 8,
+      "start": 29.62,
+      "end": 32.28,
+      "text": "It's added hundreds of thousands of dollars"
+    },
+    {
+      "id": 9,
+      "start": 32.28,
+      "end": 36.04,
+      "text": "worth of business for my agency,"
+    },
+    {
+      "id": 10,
+      "start": 36.04,
+      "end": 38.64,
+      "text": "and I'm just so excited to bring this to you"
+    },
+    {
+      "id": 11,
+      "start": 38.64,
+      "end": 42.46,
+      "text": "because so many people still do not know about Upwork,"
+    },
+    {
+      "id": 12,
+      "start": 42.64,
+      "end": 43.92,
+      "text": "and that's a problem,"
+    },
+    {
+      "id": 13,
+      "start": 44.18,
+      "end": 45.480000000000004,
+      "text": "and I don't want you to be that person."
+    },
+    {
+      "id": 14,
+      "start": 45.68,
+      "end": 49.16,
+      "text": "I want you to know how to get as many clients"
+    },
+    {
+      "id": 15,
+      "start": 49.16,
+      "end": 50.08,
+      "text": "as possible with Upwork,"
+    },
+    {
+      "id": 16,
+      "start": 50.2,
+      "end": 52.58,
+      "text": "and that is what this course is going to be about."
+    },
+    {
+      "id": 17,
+      "start": 52.760000000000005,
+      "end": 55.36,
+      "text": "So what we're gonna do with these videos"
+    },
+    {
+      "id": 18,
+      "start": 55.36,
+      "end": 57.06,
+      "text": "is we're going to go over the following."
+    },
+    {
+      "id": 19,
+      "start": 57.620000000000005,
+      "end": 59.6,
+      "text": "First and foremost is gonna be the Upwork Mindset,"
+    },
+    {
+      "id": 20,
+      "start": 59.62,
+      "end": 61.62,
+      "text": "which we're gonna cover next."
+    },
+    {
+      "id": 21,
+      "start": 61.62,
+      "end": 64.12,
+      "text": "Then we're gonna go into Profile Optimization."
+    },
+    {
+      "id": 22,
+      "start": 64.12,
+      "end": 66.12,
+      "text": "We're gonna talk about the Keyword Strategy."
+    },
+    {
+      "id": 23,
+      "start": 66.12,
+      "end": 68.12,
+      "text": "We're gonna talk about Portfolio Building,"
+    },
+    {
+      "id": 24,
+      "start": 68.12,
+      "end": 70.12,
+      "text": "and we're gonna talk about the 80-20 Rule"
+    },
+    {
+      "id": 25,
+      "start": 70.12,
+      "end": 71.12,
+      "text": "of Building Your Profile."
+    },
+    {
+      "id": 26,
+      "start": 71.12,
+      "end": 73.12,
+      "text": "Then we're gonna go into Proposal Mastery."
+    },
+    {
+      "id": 27,
+      "start": 73.12,
+      "end": 75.12,
+      "text": "We're gonna talk about the WOW Factor"
+    },
+    {
+      "id": 28,
+      "start": 75.12,
+      "end": 78.12,
+      "text": "and actually crafting proposals that get responses."
+    },
+    {
+      "id": 29,
+      "start": 78.12,
+      "end": 80.12,
+      "text": "Then we're gonna go into Client Communication."
+    },
+    {
+      "id": 30,
+      "start": 80.12,
+      "end": 82.12,
+      "text": "We're gonna talk about everything from Outbound Pipeline"
+    },
+    {
+      "id": 31,
+      "start": 82.12,
+      "end": 84.12,
+      "text": "to Nurturing Replies, Speed to Lead,"
+    },
+    {
+      "id": 32,
+      "start": 84.12,
+      "end": 86.12,
+      "text": "and Booking Calls that actually close."
+    },
+    {
+      "id": 33,
+      "start": 86.12,
+      "end": 88.12,
+      "text": "And then last but not least,"
+    },
+    {
+      "id": 34,
+      "start": 88.12,
+      "end": 89.62,
+      "text": "we're gonna go over First Job and Beyond."
+    },
+    {
+      "id": 35,
+      "start": 89.62,
+      "end": 91.62,
+      "text": "We're gonna talk about landing your first contract,"
+    },
+    {
+      "id": 36,
+      "start": 91.62,
+      "end": 93.12,
+      "text": "avoiding rookie mistakes,"
+    },
+    {
+      "id": 37,
+      "start": 93.12,
+      "end": 95.62,
+      "text": "and building long-term relationships."
+    },
+    {
+      "id": 38,
+      "start": 95.62,
+      "end": 97.12,
+      "text": "So with all that being said,"
+    },
+    {
+      "id": 39,
+      "start": 97.12,
+      "end": 99.62,
+      "text": "with that high-level overview of all the different modules"
+    },
+    {
+      "id": 40,
+      "start": 99.62,
+      "end": 102.62,
+      "text": "in this course, let's dive in."
+    },
+    {
+      "id": 41,
+      "start": 102.62,
+      "end": 107.12,
+      "text": "Alright, so before we go into the main parts of this course"
+    },
+    {
+      "id": 42,
+      "start": 107.12,
+      "end": 110.12,
+      "text": "and building your profile and doing all the fun stuff,"
+    },
+    {
+      "id": 43,
+      "start": 110.12,
+      "end": 112.62,
+      "text": "we need to talk about the myths that hold people back."
+    },
+    {
+      "id": 44,
+      "start": 112.62,
+      "end": 113.62,
+      "text": "Because if you're watching this,"
+    },
+    {
+      "id": 45,
+      "start": 113.62,
+      "end": 116.12,
+      "text": "you probably actually believe one of these three myths."
+    },
+    {
+      "id": 46,
+      "start": 116.12,
+      "end": 119.62,
+      "text": "And what I want to do with this part of the course"
+    },
+    {
+      "id": 47,
+      "start": 119.62,
+      "end": 122.62,
+      "text": "is tell you the myths and tell you why they are wrong."
+    },
+    {
+      "id": 48,
+      "start": 122.62,
+      "end": 127.62,
+      "text": "So myth number one is that Upwork only has cheap overseas labor."
+    },
+    {
+      "id": 49,
+      "start": 127.62,
+      "end": 130.62,
+      "text": "The reality is that big-name companies use Upwork"
+    },
+    {
+      "id": 50,
+      "start": 130.62,
+      "end": 132.62,
+      "text": "to skip traditional hiring."
+    },
+    {
+      "id": 51,
+      "start": 132.62,
+      "end": 135.62,
+      "text": "And I myself landed an $18,000 contract"
+    },
+    {
+      "id": 52,
+      "start": 135.62,
+      "end": 137.62,
+      "text": "with a $100 million supplement brand"
+    },
+    {
+      "id": 53,
+      "start": 137.62,
+      "end": 140.62,
+      "text": "that was specifically looking for not,"
+    },
+    {
+      "id": 54,
+      "start": 140.62,
+      "end": 142.62,
+      "text": "they were not looking for cheap overseas labor."
+    },
+    {
+      "id": 55,
+      "start": 142.62,
+      "end": 144.62,
+      "text": "They wanted somebody who knew what they were doing,"
+    },
+    {
+      "id": 56,
+      "start": 144.62,
+      "end": 147.62,
+      "text": "they wanted an expert, and then they came to me."
+    },
+    {
+      "id": 57,
+      "start": 147.62,
+      "end": 149.62,
+      "text": "And they want experts just like you,"
+    },
+    {
+      "id": 58,
+      "start": 149.62,
+      "end": 151.62,
+      "text": "that are on the platform."
+    },
+    {
+      "id": 59,
+      "start": 151.62,
+      "end": 154.62,
+      "text": "So it's not only cheap overseas labor,"
+    },
+    {
+      "id": 60,
+      "start": 154.62,
+      "end": 156.62,
+      "text": "that's not what is on the platform."
+    },
+    {
+      "id": 61,
+      "start": 156.62,
+      "end": 159.62,
+      "text": "Myth number two, which goes right along with myth number one,"
+    },
+    {
+      "id": 62,
+      "start": 159.62,
+      "end": 161.62,
+      "text": "is that Upwork equals Fiverr."
+    },
+    {
+      "id": 63,
+      "start": 161.62,
+      "end": 164.62,
+      "text": "The reality is that these are completely different platforms."
+    },
+    {
+      "id": 64,
+      "start": 164.62,
+      "end": 166.62,
+      "text": "Fiverr is low-ticket transactional work."
+    },
+    {
+      "id": 65,
+      "start": 166.62,
+      "end": 168.62,
+      "text": "So think, you know, I don't know,"
+    },
+    {
+      "id": 66,
+      "start": 168.62,
+      "end": 170.62,
+      "text": "I want to pay $5 for a YouTube thumbnail."
+    },
+    {
+      "id": 67,
+      "start": 170.62,
+      "end": 172.62,
+      "text": "That's an example of what you might see on Fiverr."
+    },
+    {
+      "id": 68,
+      "start": 172.62,
+      "end": 176.62,
+      "text": "On Upwork, Upwork is more so project-based."
+    },
+    {
+      "id": 69,
+      "start": 176.62,
+      "end": 177.62,
+      "text": "So it's relationship-driven,"
+    },
+    {
+      "id": 70,
+      "start": 177.62,
+      "end": 179.62,
+      "text": "and there's enterprise-level contracts."
+    },
+    {
+      "id": 71,
+      "start": 179.62,
+      "end": 181.62,
+      "text": "That come through Upwork all the time."
+    },
+    {
+      "id": 72,
+      "start": 181.62,
+      "end": 183.62,
+      "text": "Again, going back to my example,"
+    },
+    {
+      "id": 73,
+      "start": 183.62,
+      "end": 186.62,
+      "text": "I landed an 18K contract with a $100 million supplement brand."
+    },
+    {
+      "id": 74,
+      "start": 186.62,
+      "end": 190.62,
+      "text": "That is not a low-ticket, you know,"
+    },
+    {
+      "id": 75,
+      "start": 190.62,
+      "end": 191.62,
+      "text": "that's not a low-ticket client."
+    },
+    {
+      "id": 76,
+      "start": 191.62,
+      "end": 193.62,
+      "text": "That's a very high-ticket client."
+    },
+    {
+      "id": 77,
+      "start": 193.62,
+      "end": 196.62,
+      "text": "So ultimately, again, it's project-based, relationship-driven,"
+    },
+    {
+      "id": 78,
+      "start": 196.62,
+      "end": 199.62,
+      "text": "and there are enterprise-level opportunities on the platform."
+    },
+    {
+      "id": 79,
+      "start": 199.62,
+      "end": 200.62,
+      "text": "And then myth number three, again,"
+    },
+    {
+      "id": 80,
+      "start": 200.62,
+      "end": 202.62,
+      "text": "these go right along with myth number one and two,"
+    },
+    {
+      "id": 81,
+      "start": 202.62,
+      "end": 204.62,
+      "text": "is that no good jobs exist."
+    },
+    {
+      "id": 82,
+      "start": 204.62,
+      "end": 205.62,
+      "text": "This is a complete lie."
+    },
+    {
+      "id": 83,
+      "start": 205.62,
+      "end": 208.62,
+      "text": "Companies post on this platform because they want speed."
+    },
+    {
+      "id": 84,
+      "start": 208.62,
+      "end": 210.62,
+      "text": "They would rather pay a premium for pre-vetted talent"
+    },
+    {
+      "id": 85,
+      "start": 210.62,
+      "end": 213.62,
+      "text": "rather than run LinkedIn ads or do internal searches."
+    },
+    {
+      "id": 86,
+      "start": 213.62,
+      "end": 215.62,
+      "text": "You have to understand that people come to Upwork"
+    },
+    {
+      "id": 87,
+      "start": 215.62,
+      "end": 219.62,
+      "text": "because there are literally a database of endless experts"
+    },
+    {
+      "id": 88,
+      "start": 219.62,
+      "end": 220.62,
+      "text": "for whatever they need."
+    },
+    {
+      "id": 89,
+      "start": 220.62,
+      "end": 223.62,
+      "text": "They can go on the platform, they can post a job,"
+    },
+    {
+      "id": 90,
+      "start": 223.62,
+      "end": 226.62,
+      "text": "people apply for the jobs, which is going to be you,"
+    },
+    {
+      "id": 91,
+      "start": 226.62,
+      "end": 229.62,
+      "text": "and then they are going to hire one of those people."
+    },
+    {
+      "id": 92,
+      "start": 229.62,
+      "end": 230.62,
+      "text": "And they want to do it quick."
+    },
+    {
+      "id": 93,
+      "start": 230.62,
+      "end": 232.62,
+      "text": "They don't want to do all these crazy, you know,"
+    },
+    {
+      "id": 94,
+      "start": 232.62,
+      "end": 234.62,
+      "text": "they don't want to jump through hoops in order to hire somebody."
+    },
+    {
+      "id": 95,
+      "start": 234.62,
+      "end": 236.62,
+      "text": "They just want to make it simple and quick."
+    },
+    {
+      "id": 96,
+      "start": 236.62,
+      "end": 237.62,
+      "text": "And that's what this is for."
+    },
+    {
+      "id": 97,
+      "start": 237.62,
+      "end": 240.62,
+      "text": "So the truth is, is that Upwork is growing fast."
+    },
+    {
+      "id": 98,
+      "start": 240.62,
+      "end": 241.62,
+      "text": "There are whales."
+    },
+    {
+      "id": 99,
+      "start": 241.62,
+      "end": 243.62,
+      "text": "And the best time to start was yesterday,"
+    },
+    {
+      "id": 100,
+      "start": 243.62,
+      "end": 246.62,
+      "text": "which means the second best time to start is right now."
+    },
+    {
+      "id": 101,
+      "start": 246.62,
+      "end": 248.62,
+      "text": "So I hope you will start right now."
+    },
+    {
+      "id": 102,
+      "start": 248.62,
+      "end": 250.62,
+      "text": "And we're going to go further into this course."
+    },
+    {
+      "id": 103,
+      "start": 250.62,
+      "end": 251.62,
+      "text": "And as we get further into this course,"
+    },
+    {
+      "id": 104,
+      "start": 251.62,
+      "end": 253.62,
+      "text": "you're going to learn exactly how to start right now."
+    },
+    {
+      "id": 105,
+      "start": 253.62,
+      "end": 255.62,
+      "text": "So let's go into the next module."
+    },
+    {
+      "id": 106,
+      "start": 255.62,
+      "end": 256.62,
+      "text": "All right."
+    },
+    {
+      "id": 107,
+      "start": 256.62,
+      "end": 258.62,
+      "text": "So what are businesses actually buying on Upwork?"
+    },
+    {
+      "id": 108,
+      "start": 258.62,
+      "end": 261.62,
+      "text": "It's really important to know this because this is going to influence"
+    },
+    {
+      "id": 109,
+      "start": 261.62,
+      "end": 264.62,
+      "text": "exactly how you build out your profile, you apply for jobs,"
+    },
+    {
+      "id": 110,
+      "start": 264.62,
+      "end": 266.62,
+      "text": "and it's going to influence the mindset behind everything."
+    },
+    {
+      "id": 111,
+      "start": 266.62,
+      "end": 267.62,
+      "text": "So let's get started."
+    },
+    {
+      "id": 112,
+      "start": 267.62,
+      "end": 270.62,
+      "text": "So businesses are buying three things on Upwork."
+    },
+    {
+      "id": 113,
+      "start": 270.62,
+      "end": 272.62,
+      "text": "Number one is they are buying speed."
+    },
+    {
+      "id": 114,
+      "start": 272.62,
+      "end": 273.62,
+      "text": "They need someone now."
+    },
+    {
+      "id": 115,
+      "start": 273.62,
+      "end": 275.62,
+      "text": "They don't want a three-week interview process."
+    },
+    {
+      "id": 116,
+      "start": 275.62,
+      "end": 278.62,
+      "text": "They post it because they have a problem today."
+    },
+    {
+      "id": 117,
+      "start": 278.62,
+      "end": 280.62,
+      "text": "And I would say this is in most cases."
+    },
+    {
+      "id": 118,
+      "start": 280.62,
+      "end": 284.62,
+      "text": "So yes, there are some cases, depending on the industry you're in,"
+    },
+    {
+      "id": 119,
+      "start": 284.62,
+      "end": 286.62,
+      "text": "and not only that but also the exact project,"
+    },
+    {
+      "id": 120,
+      "start": 286.62,
+      "end": 288.62,
+      "text": "there could be a three-week interview process."
+    },
+    {
+      "id": 121,
+      "start": 288.62,
+      "end": 292.62,
+      "text": "But it's still saving them from potentially four-week, six-week, eight-week,"
+    },
+    {
+      "id": 122,
+      "start": 292.62,
+      "end": 294.62,
+      "text": "you know, interview process with tons of different, you know,"
+    },
+    {
+      "id": 123,
+      "start": 294.62,
+      "end": 296.62,
+      "text": "people that they had to run LinkedIn ads to get"
+    },
+    {
+      "id": 124,
+      "start": 296.62,
+      "end": 297.62,
+      "text": "or whatever the case."
+    },
+    {
+      "id": 125,
+      "start": 297.62,
+      "end": 300.62,
+      "text": "Whatever other method they could use to try and acquire talent"
+    },
+    {
+      "id": 126,
+      "start": 300.62,
+      "end": 303.62,
+      "text": "for their business, this is faster."
+    },
+    {
+      "id": 127,
+      "start": 303.62,
+      "end": 306.62,
+      "text": "So most times it's not going to take a three-week interview process."
+    },
+    {
+      "id": 128,
+      "start": 306.62,
+      "end": 310.62,
+      "text": "In most cases, these people are hiring somebody on the spot"
+    },
+    {
+      "id": 129,
+      "start": 310.62,
+      "end": 311.62,
+      "text": "or within a week or less."
+    },
+    {
+      "id": 130,
+      "start": 311.62,
+      "end": 314.62,
+      "text": "So they want somebody now."
+    },
+    {
+      "id": 131,
+      "start": 314.62,
+      "end": 315.62,
+      "text": "So that's number one."
+    },
+    {
+      "id": 132,
+      "start": 315.62,
+      "end": 316.62,
+      "text": "They want speed."
+    },
+    {
+      "id": 133,
+      "start": 316.62,
+      "end": 317.62,
+      "text": "And not only do they want somebody now,"
+    },
+    {
+      "id": 134,
+      "start": 317.62,
+      "end": 319.62,
+      "text": "but they want somebody who can execute their project quickly."
+    },
+    {
+      "id": 135,
+      "start": 319.62,
+      "end": 321.62,
+      "text": "Number two is quality."
+    },
+    {
+      "id": 136,
+      "start": 321.62,
+      "end": 323.62,
+      "text": "So they don't just want somebody to do the work fast."
+    },
+    {
+      "id": 137,
+      "start": 323.62,
+      "end": 326.62,
+      "text": "They want them to do it with quality, which again is why you want to be"
+    },
+    {
+      "id": 138,
+      "start": 326.62,
+      "end": 330.62,
+      "text": "on the platform because you, I'm assuming, do quality work"
+    },
+    {
+      "id": 139,
+      "start": 330.62,
+      "end": 331.62,
+      "text": "and you can do it fast."
+    },
+    {
+      "id": 140,
+      "start": 331.62,
+      "end": 334.62,
+      "text": "And if those two things are true, you want to be on the platform."
+    },
+    {
+      "id": 141,
+      "start": 334.62,
+      "end": 337.62,
+      "text": "So they want experienced talent who can execute without hand-holding."
+    },
+    {
+      "id": 142,
+      "start": 337.62,
+      "end": 340.62,
+      "text": "They came to Upwork because they're looking to hire the best because,"
+    },
+    {
+      "id": 143,
+      "start": 340.62,
+      "end": 345.62,
+      "text": "again, Upwork is a pool of talent, a giant pool of talent,"
+    },
+    {
+      "id": 144,
+      "start": 345.62,
+      "end": 348.62,
+      "text": "and they are coming and they are posting their job on Upwork"
+    },
+    {
+      "id": 145,
+      "start": 348.62,
+      "end": 352.62,
+      "text": "so that you will apply for it and that talent can take over their job"
+    },
+    {
+      "id": 146,
+      "start": 352.62,
+      "end": 354.62,
+      "text": "and get their work done."
+    },
+    {
+      "id": 147,
+      "start": 354.62,
+      "end": 355.62,
+      "text": "And then number three is certainty."
+    },
+    {
+      "id": 148,
+      "start": 355.62,
+      "end": 358.62,
+      "text": "So they want to know that you can get it done."
+    },
+    {
+      "id": 149,
+      "start": 358.62,
+      "end": 362.62,
+      "text": "And that's where reviews, money earned, and statuses like top-rated status"
+    },
+    {
+      "id": 150,
+      "start": 362.62,
+      "end": 364.62,
+      "text": "are pre-vetted credibility signals,"
+    },
+    {
+      "id": 151,
+      "start": 364.62,
+      "end": 366.62,
+      "text": "which we're going to get more into the statuses on Upwork"
+    },
+    {
+      "id": 152,
+      "start": 366.62,
+      "end": 369.62,
+      "text": "and how to gain status and how to get those badges"
+    },
+    {
+      "id": 153,
+      "start": 369.62,
+      "end": 372.62,
+      "text": "that you probably have seen on Upwork if you've been on the platform"
+    },
+    {
+      "id": 154,
+      "start": 372.62,
+      "end": 375.62,
+      "text": "where somebody has a badge like top-rated or top-rated plus."
+    },
+    {
+      "id": 155,
+      "start": 375.62,
+      "end": 380.62,
+      "text": "Again, we're going to go into that more later into this course."
+    },
+    {
+      "id": 156,
+      "start": 380.62,
+      "end": 383.62,
+      "text": "But for now, those are the three things that businesses want."
+    },
+    {
+      "id": 157,
+      "start": 383.62,
+      "end": 385.62,
+      "text": "And what I always say is that the top businesses"
+    },
+    {
+      "id": 158,
+      "start": 385.62,
+      "end": 388.62,
+      "text": "or the top business owners on Upwork are searching for all three."
+    },
+    {
+      "id": 159,
+      "start": 388.62,
+      "end": 391.62,
+      "text": "If you nail them, your opportunities will be endless."
+    },
+    {
+      "id": 160,
+      "start": 391.62,
+      "end": 393.62,
+      "text": "So that is everything about what businesses are buying."
+    },
+    {
+      "id": 161,
+      "start": 393.62,
+      "end": 397.62,
+      "text": "Next, let's go into Upwork in your channel mix."
+    },
+    {
+      "id": 162,
+      "start": 397.62,
+      "end": 402.62,
+      "text": "All right, so let's talk about Upwork in your channel mix."
+    },
+    {
+      "id": 163,
+      "start": 402.62,
+      "end": 406.62,
+      "text": "Now, I want to make one thing very, very, very, very clear."
+    },
+    {
+      "id": 164,
+      "start": 406.62,
+      "end": 409.62,
+      "text": "You should never do one form of client acquisition."
+    },
+    {
+      "id": 165,
+      "start": 409.62,
+      "end": 411.62,
+      "text": "You should not just do D100."
+    },
+    {
+      "id": 166,
+      "start": 411.62,
+      "end": 413.62,
+      "text": "You should not just do Upwork."
+    },
+    {
+      "id": 167,
+      "start": 413.62,
+      "end": 414.62,
+      "text": "And you should not just do cold email."
+    },
+    {
+      "id": 168,
+      "start": 414.62,
+      "end": 419.62,
+      "text": "For the love of God, do not just do one form of outreach or client acquisition."
+    },
+    {
+      "id": 169,
+      "start": 419.62,
+      "end": 422.62,
+      "text": "You should be running all three of these if you have the means to do so."
+    },
+    {
+      "id": 170,
+      "start": 422.62,
+      "end": 426.62,
+      "text": "It is very important because the cardinal sin of running a business"
+    },
+    {
+      "id": 171,
+      "start": 426.62,
+      "end": 428.62,
+      "text": "is only having one way of acquiring clients."
+    },
+    {
+      "id": 172,
+      "start": 428.62,
+      "end": 430.62,
+      "text": "If you only have one way of acquiring clients,"
+    },
+    {
+      "id": 173,
+      "start": 430.62,
+      "end": 434.62,
+      "text": "then the moment that method for acquiring clients,"
+    },
+    {
+      "id": 174,
+      "start": 434.62,
+      "end": 436.62,
+      "text": "let's say theoretically it stops working,"
+    },
+    {
+      "id": 175,
+      "start": 436.62,
+      "end": 439.62,
+      "text": "whether it's for a long period of time or a short period of time,"
+    },
+    {
+      "id": 176,
+      "start": 439.62,
+      "end": 441.62,
+      "text": "that means you completely stop acquiring clients"
+    },
+    {
+      "id": 177,
+      "start": 441.62,
+      "end": 442.62,
+      "text": "because that was your only method."
+    },
+    {
+      "id": 178,
+      "start": 442.62,
+      "end": 443.62,
+      "text": "So you want multiple methods of client acquisition."
+    },
+    {
+      "id": 179,
+      "start": 443.62,
+      "end": 447.62,
+      "text": "So the first one that I'm going to cover here at the top"
+    },
+    {
+      "id": 180,
+      "start": 447.62,
+      "end": 450.62,
+      "text": "because I'm doing this in order of investment"
+    },
+    {
+      "id": 181,
+      "start": 450.62,
+      "end": 452.62,
+      "text": "is going to be D100."
+    },
+    {
+      "id": 182,
+      "start": 452.62,
+      "end": 455.62,
+      "text": "So if you haven't watched Dan's course on D100,"
+    },
+    {
+      "id": 183,
+      "start": 455.62,
+      "end": 456.62,
+      "text": "go watch that."
+    },
+    {
+      "id": 184,
+      "start": 456.62,
+      "end": 457.62,
+      "text": "Not right now."
+    },
+    {
+      "id": 185,
+      "start": 457.62,
+      "end": 458.62,
+      "text": "Please finish this."
+    },
+    {
+      "id": 186,
+      "start": 458.62,
+      "end": 460.62,
+      "text": "But watch that because it's very important."
+    },
+    {
+      "id": 187,
+      "start": 460.62,
+      "end": 461.62,
+      "text": "Same thing with cold email."
+    },
+    {
+      "id": 188,
+      "start": 461.62,
+      "end": 463.62,
+      "text": "If you haven't watched the modules on cold email,"
+    },
+    {
+      "id": 189,
+      "start": 463.62,
+      "end": 464.62,
+      "text": "go watch this."
+    },
+    {
+      "id": 190,
+      "start": 464.62,
+      "end": 465.62,
+      "text": "It's very important to watch."
+    },
+    {
+      "id": 191,
+      "start": 465.62,
+      "end": 467.62,
+      "text": "But starting at the top, we have D100,"
+    },
+    {
+      "id": 192,
+      "start": 467.62,
+      "end": 469.62,
+      "text": "which this can be free."
+    },
+    {
+      "id": 193,
+      "start": 469.62,
+      "end": 471.62,
+      "text": "Let me make it very clear though."
+    },
+    {
+      "id": 194,
+      "start": 471.62,
+      "end": 473.62,
+      "text": "It's unlikely to be free because if you're doing this,"
+    },
+    {
+      "id": 195,
+      "start": 473.62,
+      "end": 474.62,
+      "text": "at scale or any type of scale,"
+    },
+    {
+      "id": 196,
+      "start": 474.62,
+      "end": 476.62,
+      "text": "you're going to have to buy domains,"
+    },
+    {
+      "id": 197,
+      "start": 476.62,
+      "end": 477.62,
+      "text": "et cetera, et cetera."
+    },
+    {
+      "id": 198,
+      "start": 477.62,
+      "end": 479.62,
+      "text": "Again, all the costs associated with that"
+    },
+    {
+      "id": 199,
+      "start": 479.62,
+      "end": 481.62,
+      "text": "are covered in Dan's course."
+    },
+    {
+      "id": 200,
+      "start": 481.62,
+      "end": 483.62,
+      "text": "That being said, you can start this for free"
+    },
+    {
+      "id": 201,
+      "start": 483.62,
+      "end": 484.62,
+      "text": "if you literally have no money."
+    },
+    {
+      "id": 202,
+      "start": 484.62,
+      "end": 486.62,
+      "text": "You could send emails from a personal email address"
+    },
+    {
+      "id": 203,
+      "start": 486.62,
+      "end": 488.62,
+      "text": "and therefore it would be free."
+    },
+    {
+      "id": 204,
+      "start": 488.62,
+      "end": 492.62,
+      "text": "Now, the time to first client here is 2 to 4 weeks"
+    },
+    {
+      "id": 205,
+      "start": 492.62,
+      "end": 494.62,
+      "text": "and then the scalability here with the right systems,"
+    },
+    {
+      "id": 206,
+      "start": 494.62,
+      "end": 496.62,
+      "text": "again, Dan covers that in his course,"
+    },
+    {
+      "id": 207,
+      "start": 496.62,
+      "end": 497.62,
+      "text": "is high."
+    },
+    {
+      "id": 208,
+      "start": 497.62,
+      "end": 498.62,
+      "text": "Then we have Upwork."
+    },
+    {
+      "id": 209,
+      "start": 498.62,
+      "end": 499.62,
+      "text": "This kind of sits in the middle."
+    },
+    {
+      "id": 210,
+      "start": 499.62,
+      "end": 502.62,
+      "text": "So this is going to be between $20 to $250 plus."
+    },
+    {
+      "id": 211,
+      "start": 503.62,
+      "end": 506.62,
+      "text": "The reason there is such a range here is because"
+    },
+    {
+      "id": 212,
+      "start": 506.62,
+      "end": 509.62,
+      "text": "$20 is the cost for the Freelancer Plus membership,"
+    },
+    {
+      "id": 213,
+      "start": 509.62,
+      "end": 511.62,
+      "text": "which I do suggest getting."
+    },
+    {
+      "id": 214,
+      "start": 511.62,
+      "end": 513.62,
+      "text": "And that is going to give you 100 connects per month"
+    },
+    {
+      "id": 215,
+      "start": 513.62,
+      "end": 515.62,
+      "text": "as well as a few other benefits."
+    },
+    {
+      "id": 216,
+      "start": 515.62,
+      "end": 517.62,
+      "text": "Now, connects are the currency that you use in Upwork"
+    },
+    {
+      "id": 217,
+      "start": 517.62,
+      "end": 519.62,
+      "text": "to go ahead and do things like apply for jobs"
+    },
+    {
+      "id": 218,
+      "start": 519.62,
+      "end": 521.62,
+      "text": "and other features in Upwork."
+    },
+    {
+      "id": 219,
+      "start": 521.62,
+      "end": 523.62,
+      "text": "We're going to get more into that later in this course,"
+    },
+    {
+      "id": 220,
+      "start": 523.62,
+      "end": 525.62,
+      "text": "so don't worry about that right now."
+    },
+    {
+      "id": 221,
+      "start": 525.62,
+      "end": 527.62,
+      "text": "But that is why we put $20 at the lowest."
+    },
+    {
+      "id": 222,
+      "start": 527.62,
+      "end": 530.62,
+      "text": "And then I put $250 because ultimately that's around"
+    },
+    {
+      "id": 223,
+      "start": 530.62,
+      "end": 532.62,
+      "text": "what I spend per month on the platform,"
+    },
+    {
+      "id": 224,
+      "start": 532.62,
+      "end": 534.62,
+      "text": "but it can range much higher than this."
+    },
+    {
+      "id": 225,
+      "start": 534.62,
+      "end": 536.62,
+      "text": "I've spent $400 in a single month, $500 a month,"
+    },
+    {
+      "id": 226,
+      "start": 536.62,
+      "end": 538.62,
+      "text": "I believe, in a single month on the platform."
+    },
+    {
+      "id": 227,
+      "start": 538.62,
+      "end": 543.62,
+      "text": "But regardless, I've spent more than $250 on any given month."
+    },
+    {
+      "id": 228,
+      "start": 543.62,
+      "end": 545.62,
+      "text": "I've spent more than $250."
+    },
+    {
+      "id": 229,
+      "start": 545.62,
+      "end": 547.62,
+      "text": "I believe last month was right around $250."
+    },
+    {
+      "id": 230,
+      "start": 547.62,
+      "end": 549.62,
+      "text": "So again, that's why this is a range."
+    },
+    {
+      "id": 231,
+      "start": 549.62,
+      "end": 551.62,
+      "text": "Depending on how many jobs are available"
+    },
+    {
+      "id": 232,
+      "start": 551.62,
+      "end": 553.62,
+      "text": "and how many jobs there are to apply for"
+    },
+    {
+      "id": 233,
+      "start": 553.62,
+      "end": 555.62,
+      "text": "and other things inside the platform,"
+    },
+    {
+      "id": 234,
+      "start": 555.62,
+      "end": 557.62,
+      "text": "again, we're going to go into that more later in this course,"
+    },
+    {
+      "id": 235,
+      "start": 557.62,
+      "end": 559.62,
+      "text": "it could cost you even more than $250."
+    },
+    {
+      "id": 236,
+      "start": 559.62,
+      "end": 560.62,
+      "text": "But it's well worth the investment."
+    },
+    {
+      "id": 237,
+      "start": 560.62,
+      "end": 562.62,
+      "text": "So the time to first client here,"
+    },
+    {
+      "id": 238,
+      "start": 562.62,
+      "end": 564.62,
+      "text": "is around one to two weeks."
+    },
+    {
+      "id": 239,
+      "start": 564.62,
+      "end": 566.62,
+      "text": "Now it could be shorter, it could be longer."
+    },
+    {
+      "id": 240,
+      "start": 566.62,
+      "end": 568.62,
+      "text": "I believe when I first started,"
+    },
+    {
+      "id": 241,
+      "start": 568.62,
+      "end": 570.62,
+      "text": "I landed a client within two weeks of being on the platform."
+    },
+    {
+      "id": 242,
+      "start": 570.62,
+      "end": 572.62,
+      "text": "So that's why I put that here."
+    },
+    {
+      "id": 243,
+      "start": 572.62,
+      "end": 574.62,
+      "text": "But again, it could be longer depending on, again,"
+    },
+    {
+      "id": 244,
+      "start": 574.62,
+      "end": 576.62,
+      "text": "how many jobs you're applying for,"
+    },
+    {
+      "id": 245,
+      "start": 576.62,
+      "end": 577.62,
+      "text": "the industry you're in,"
+    },
+    {
+      "id": 246,
+      "start": 577.62,
+      "end": 579.62,
+      "text": "how quickly you get your profile up and running"
+    },
+    {
+      "id": 247,
+      "start": 579.62,
+      "end": 580.62,
+      "text": "and fully filled out."
+    },
+    {
+      "id": 248,
+      "start": 580.62,
+      "end": 582.62,
+      "text": "So that is why I say one to two weeks."
+    },
+    {
+      "id": 249,
+      "start": 582.62,
+      "end": 584.62,
+      "text": "And then the scalability here is medium."
+    },
+    {
+      "id": 250,
+      "start": 584.62,
+      "end": 587.62,
+      "text": "So the reason I say this is because ultimately,"
+    },
+    {
+      "id": 251,
+      "start": 587.62,
+      "end": 589.62,
+      "text": "Upwork is going to be dictated"
+    },
+    {
+      "id": 252,
+      "start": 589.62,
+      "end": 591.62,
+      "text": "and like how many jobs you get on Upwork"
+    },
+    {
+      "id": 253,
+      "start": 591.62,
+      "end": 594.62,
+      "text": "is going to be dictated by how many jobs are available on Upwork."
+    },
+    {
+      "id": 254,
+      "start": 594.62,
+      "end": 597.62,
+      "text": "If it's a really slow month where nobody's posting jobs,"
+    },
+    {
+      "id": 255,
+      "start": 597.62,
+      "end": 598.62,
+      "text": "then you may have a slower month."
+    },
+    {
+      "id": 256,
+      "start": 598.62,
+      "end": 601.62,
+      "text": "And then the next month you may have a really, really busy month."
+    },
+    {
+      "id": 257,
+      "start": 601.62,
+      "end": 603.62,
+      "text": "And therefore, I put it kind of in the middle"
+    },
+    {
+      "id": 258,
+      "start": 603.62,
+      "end": 605.62,
+      "text": "because it is technically based on"
+    },
+    {
+      "id": 259,
+      "start": 605.62,
+      "end": 607.62,
+      "text": "how many jobs are on the platform."
+    },
+    {
+      "id": 260,
+      "start": 607.62,
+      "end": 609.62,
+      "text": "That being said, especially in my industry,"
+    },
+    {
+      "id": 261,
+      "start": 609.62,
+      "end": 610.62,
+      "text": "which is email marketing,"
+    },
+    {
+      "id": 262,
+      "start": 610.62,
+      "end": 612.62,
+      "text": "there's so many jobs that come through."
+    },
+    {
+      "id": 263,
+      "start": 612.62,
+      "end": 614.62,
+      "text": "So there's really, in my eyes,"
+    },
+    {
+      "id": 264,
+      "start": 614.62,
+      "end": 616.62,
+      "text": "I say the scalability is pretty high."
+    },
+    {
+      "id": 265,
+      "start": 616.62,
+      "end": 618.62,
+      "text": "But just as a general rule of thumb,"
+    },
+    {
+      "id": 266,
+      "start": 618.62,
+      "end": 620.62,
+      "text": "I say the scalability here is medium."
+    },
+    {
+      "id": 267,
+      "start": 620.62,
+      "end": 621.62,
+      "text": "Then we have cold email."
+    },
+    {
+      "id": 268,
+      "start": 621.62,
+      "end": 623.62,
+      "text": "So cold email, what I'm putting in the cost here"
+    },
+    {
+      "id": 269,
+      "start": 623.62,
+      "end": 625.62,
+      "text": "is $500 or more per month."
+    },
+    {
+      "id": 270,
+      "start": 625.62,
+      "end": 627.62,
+      "text": "I would say the bare minimum you're going to spend"
+    },
+    {
+      "id": 271,
+      "start": 627.62,
+      "end": 629.62,
+      "text": "if you actually are doing somewhat of significant volume"
+    },
+    {
+      "id": 272,
+      "start": 629.62,
+      "end": 631.62,
+      "text": "that can actually get you results,"
+    },
+    {
+      "id": 273,
+      "start": 631.62,
+      "end": 633.62,
+      "text": "you're going to be spending at least $500 per month."
+    },
+    {
+      "id": 274,
+      "start": 633.62,
+      "end": 635.62,
+      "text": "The time to first client here is going to be"
+    },
+    {
+      "id": 275,
+      "start": 635.62,
+      "end": 636.62,
+      "text": "anywhere from three to six weeks."
+    },
+    {
+      "id": 276,
+      "start": 636.62,
+      "end": 637.62,
+      "text": "It could be a little bit less,"
+    },
+    {
+      "id": 277,
+      "start": 637.62,
+      "end": 638.62,
+      "text": "could be a little bit more,"
+    },
+    {
+      "id": 278,
+      "start": 638.62,
+      "end": 640.62,
+      "text": "depending on how much volume you are doing."
+    },
+    {
+      "id": 279,
+      "start": 640.62,
+      "end": 642.62,
+      "text": "And the scalability here,"
+    },
+    {
+      "id": 280,
+      "start": 642.62,
+      "end": 644.62,
+      "text": "if you didn't know already, is very high."
+    },
+    {
+      "id": 281,
+      "start": 644.62,
+      "end": 646.62,
+      "text": "You can send tons of cold emails per month if you want."
+    },
+    {
+      "id": 282,
+      "start": 646.62,
+      "end": 648.62,
+      "text": "You could send 100,000 cold emails in a single month"
+    },
+    {
+      "id": 283,
+      "start": 648.62,
+      "end": 649.62,
+      "text": "if you wanted to."
+    },
+    {
+      "id": 284,
+      "start": 649.62,
+      "end": 650.62,
+      "text": "And the scalability there would be very high."
+    },
+    {
+      "id": 285,
+      "start": 650.62,
+      "end": 651.62,
+      "text": "You're going to get a lot of results."
+    },
+    {
+      "id": 286,
+      "start": 651.62,
+      "end": 652.62,
+      "text": "You're going to get clients faster"
+    },
+    {
+      "id": 287,
+      "start": 652.62,
+      "end": 654.62,
+      "text": "as long as your emails are good."
+    },
+    {
+      "id": 288,
+      "start": 654.62,
+      "end": 656.62,
+      "text": "Again, go watch the cold email modules."
+    },
+    {
+      "id": 289,
+      "start": 656.62,
+      "end": 658.62,
+      "text": "That is not what this course is on."
+    },
+    {
+      "id": 290,
+      "start": 658.62,
+      "end": 661.62,
+      "text": "But the strategy here, I would say in general,"
+    },
+    {
+      "id": 291,
+      "start": 661.62,
+      "end": 663.62,
+      "text": "is use Upwork to get cash in the door fast,"
+    },
+    {
+      "id": 292,
+      "start": 663.62,
+      "end": 665.62,
+      "text": "build case studies, and establish credibility."
+    },
+    {
+      "id": 293,
+      "start": 665.62,
+      "end": 668.62,
+      "text": "Again, Upwork is going to be one of those platforms"
+    },
+    {
+      "id": 294,
+      "start": 668.62,
+      "end": 670.62,
+      "text": "that you can get cash in the door really quickly."
+    },
+    {
+      "id": 295,
+      "start": 670.62,
+      "end": 671.62,
+      "text": "You can build those case studies"
+    },
+    {
+      "id": 296,
+      "start": 671.62,
+      "end": 673.62,
+      "text": "and you can establish credibility."
+    },
+    {
+      "id": 297,
+      "start": 673.62,
+      "end": 674.62,
+      "text": "Then you can leverage that credibility"
+    },
+    {
+      "id": 298,
+      "start": 674.62,
+      "end": 676.62,
+      "text": "in your D100 and cold email outreach."
+    },
+    {
+      "id": 299,
+      "start": 676.62,
+      "end": 679.62,
+      "text": "And all three channels should be running simultaneously."
+    },
+    {
+      "id": 300,
+      "start": 679.62,
+      "end": 680.62,
+      "text": "So that is everything I have for you today."
+    },
+    {
+      "id": 301,
+      "start": 680.62,
+      "end": 683.62,
+      "text": "That is everything about Upwork in your channel mix."
+    },
+    {
+      "id": 302,
+      "start": 683.62,
+      "end": 685.62,
+      "text": "Let's go to the next module."
+    },
+    {
+      "id": 303,
+      "start": 685.62,
+      "end": 686.62,
+      "text": "All right."
+    },
+    {
+      "id": 304,
+      "start": 686.62,
+      "end": 689.62,
+      "text": "So let's talk about the real cost of Upwork"
+    },
+    {
+      "id": 305,
+      "start": 689.62,
+      "end": 692.62,
+      "text": "because I want to make sure there are no surprises here."
+    },
+    {
+      "id": 306,
+      "start": 692.62,
+      "end": 695.62,
+      "text": "So there's kind of two different ways you can do Upwork."
+    },
+    {
+      "id": 307,
+      "start": 695.62,
+      "end": 697.62,
+      "text": "And the first way is kind of the free tier."
+    },
+    {
+      "id": 308,
+      "start": 697.62,
+      "end": 698.62,
+      "text": "Even if you are on the free tier,"
+    },
+    {
+      "id": 309,
+      "start": 698.62,
+      "end": 699.62,
+      "text": "you're still going to be spending money."
+    },
+    {
+      "id": 310,
+      "start": 699.62,
+      "end": 701.62,
+      "text": "We'll get more into that in a second."
+    },
+    {
+      "id": 311,
+      "start": 701.62,
+      "end": 703.62,
+      "text": "Then we have the freelancer plus tier."
+    },
+    {
+      "id": 312,
+      "start": 703.62,
+      "end": 705.62,
+      "text": "So the free tier just means"
+    },
+    {
+      "id": 313,
+      "start": 705.62,
+      "end": 706.62,
+      "text": "you're not paying for freelancer plus."
+    },
+    {
+      "id": 314,
+      "start": 706.62,
+      "end": 709.62,
+      "text": "In the free tier, you get about 40 to 50 connects on signup."
+    },
+    {
+      "id": 315,
+      "start": 709.62,
+      "end": 712.62,
+      "text": "Which connects are the currency that you use"
+    },
+    {
+      "id": 316,
+      "start": 712.62,
+      "end": 714.62,
+      "text": "to do things like apply for jobs on Upwork."
+    },
+    {
+      "id": 317,
+      "start": 714.62,
+      "end": 716.62,
+      "text": "Again, we're going to go into that more later in this course."
+    },
+    {
+      "id": 318,
+      "start": 716.62,
+      "end": 718.62,
+      "text": "You're going to get 10 free connects per month,"
+    },
+    {
+      "id": 319,
+      "start": 718.62,
+      "end": 720.62,
+      "text": "which I don't think is enough to build momentum"
+    },
+    {
+      "id": 320,
+      "start": 720.62,
+      "end": 723.62,
+      "text": "just based on the actual cost of applying for jobs."
+    },
+    {
+      "id": 321,
+      "start": 723.62,
+      "end": 724.62,
+      "text": "Again, more on that later."
+    },
+    {
+      "id": 322,
+      "start": 724.62,
+      "end": 726.62,
+      "text": "And limited profile features."
+    },
+    {
+      "id": 323,
+      "start": 726.62,
+      "end": 728.62,
+      "text": "There's no freelancer plus benefits,"
+    },
+    {
+      "id": 324,
+      "start": 728.62,
+      "end": 730.62,
+      "text": "which again, we're going to talk about those."
+    },
+    {
+      "id": 325,
+      "start": 730.62,
+      "end": 731.62,
+      "text": "So we have freelancer plus,"
+    },
+    {
+      "id": 326,
+      "start": 731.62,
+      "end": 733.62,
+      "text": "which you get 100 connects per month."
+    },
+    {
+      "id": 327,
+      "start": 733.62,
+      "end": 734.62,
+      "text": "You get higher profile visibility"
+    },
+    {
+      "id": 328,
+      "start": 734.62,
+      "end": 736.62,
+      "text": "and you get better insights and analytics."
+    },
+    {
+      "id": 329,
+      "start": 736.62,
+      "end": 737.62,
+      "text": "So actually let's go over"
+    },
+    {
+      "id": 330,
+      "start": 737.62,
+      "end": 738.62,
+      "text": "and I'm going to show you freelancer plus."
+    },
+    {
+      "id": 331,
+      "start": 738.62,
+      "end": 742.62,
+      "text": "Upwork benefits."
+    },
+    {
+      "id": 332,
+      "start": 742.62,
+      "end": 743.62,
+      "text": "So give me one second."
+    },
+    {
+      "id": 333,
+      "start": 743.62,
+      "end": 744.62,
+      "text": "Let's go over here."
+    },
+    {
+      "id": 334,
+      "start": 744.62,
+      "end": 746.62,
+      "text": "So if you just go on their website and you look,"
+    },
+    {
+      "id": 335,
+      "start": 746.62,
+      "end": 748.62,
+      "text": "it'll tell you exactly what freelancer plus is."
+    },
+    {
+      "id": 336,
+      "start": 748.62,
+      "end": 749.62,
+      "text": "So as I mentioned,"
+    },
+    {
+      "id": 337,
+      "start": 749.62,
+      "end": 751.62,
+      "text": "you get 100 connects each month to apply for jobs"
+    },
+    {
+      "id": 338,
+      "start": 751.62,
+      "end": 753.62,
+      "text": "once you've been on freelancer plus for one month."
+    },
+    {
+      "id": 339,
+      "start": 753.62,
+      "end": 756.62,
+      "text": "And your first month you'll get between 90 to 100 connects"
+    },
+    {
+      "id": 340,
+      "start": 756.62,
+      "end": 757.62,
+      "text": "depending on when you upgrade."
+    },
+    {
+      "id": 341,
+      "start": 757.62,
+      "end": 758.62,
+      "text": "So that is one thing to note."
+    },
+    {
+      "id": 342,
+      "start": 758.62,
+      "end": 760.62,
+      "text": "You can get instant job alerts,"
+    },
+    {
+      "id": 343,
+      "start": 760.62,
+      "end": 761.62,
+      "text": "which is very, very, very important"
+    },
+    {
+      "id": 344,
+      "start": 761.62,
+      "end": 762.62,
+      "text": "because one of the things"
+    },
+    {
+      "id": 345,
+      "start": 762.62,
+      "end": 764.62,
+      "text": "that we're going to talk about in this course"
+    },
+    {
+      "id": 346,
+      "start": 764.62,
+      "end": 767.62,
+      "text": "is you want to be applying for jobs as quickly as possible."
+    },
+    {
+      "id": 347,
+      "start": 767.62,
+      "end": 768.62,
+      "text": "So when they come up,"
+    },
+    {
+      "id": 348,
+      "start": 768.62,
+      "end": 769.62,
+      "text": "you want to be applying for those jobs"
+    },
+    {
+      "id": 349,
+      "start": 769.62,
+      "end": 771.62,
+      "text": "within the first 15 minutes ideally."
+    },
+    {
+      "id": 350,
+      "start": 771.62,
+      "end": 773.62,
+      "text": "You're going to get expanded data on proposal"
+    },
+    {
+      "id": 351,
+      "start": 773.62,
+      "end": 774.62,
+      "text": "and client insights."
+    },
+    {
+      "id": 352,
+      "start": 774.62,
+      "end": 776.62,
+      "text": "And then there's some other benefits."
+    },
+    {
+      "id": 353,
+      "start": 776.62,
+      "end": 777.62,
+      "text": "I don't really pay too much mind to those."
+    },
+    {
+      "id": 354,
+      "start": 777.62,
+      "end": 779.62,
+      "text": "The two main benefits that I care about"
+    },
+    {
+      "id": 355,
+      "start": 779.62,
+      "end": 781.62,
+      "text": "are the connects and the instant job alerts."
+    },
+    {
+      "id": 356,
+      "start": 781.62,
+      "end": 783.62,
+      "text": "So that is the reality"
+    },
+    {
+      "id": 357,
+      "start": 783.62,
+      "end": 785.62,
+      "text": "and the real cost of Upwork is that,"
+    },
+    {
+      "id": 358,
+      "start": 785.62,
+      "end": 787.62,
+      "text": "again, you can kind of go the free tier."
+    },
+    {
+      "id": 359,
+      "start": 787.62,
+      "end": 789.62,
+      "text": "You're still going to have to end up paying for connects anyway though"
+    },
+    {
+      "id": 360,
+      "start": 789.62,
+      "end": 791.62,
+      "text": "because to apply for jobs you have to have them."
+    },
+    {
+      "id": 361,
+      "start": 791.62,
+      "end": 792.62,
+      "text": "And then you have freelancer plus,"
+    },
+    {
+      "id": 362,
+      "start": 792.62,
+      "end": 793.62,
+      "text": "which is $20 a month."
+    },
+    {
+      "id": 363,
+      "start": 793.62,
+      "end": 794.62,
+      "text": "That's the lowest you're going to be,"
+    },
+    {
+      "id": 364,
+      "start": 794.62,
+      "end": 797.62,
+      "text": "you know, paying for Upwork per month."
+    },
+    {
+      "id": 365,
+      "start": 797.62,
+      "end": 798.62,
+      "text": "And, you know,"
+    },
+    {
+      "id": 366,
+      "start": 798.62,
+      "end": 800.62,
+      "text": "what I put down here is ultimately a reality check."
+    },
+    {
+      "id": 367,
+      "start": 800.62,
+      "end": 802.62,
+      "text": "So you knew joining this program,"
+    },
+    {
+      "id": 368,
+      "start": 802.62,
+      "end": 804.62,
+      "text": "especially if you're new,"
+    },
+    {
+      "id": 369,
+      "start": 804.62,
+      "end": 807.62,
+      "text": "you know, you probably paying somewhat like $20 a month for Claude"
+    },
+    {
+      "id": 370,
+      "start": 807.62,
+      "end": 809.62,
+      "text": "because that's how much a Claude subscription is."
+    },
+    {
+      "id": 371,
+      "start": 809.62,
+      "end": 811.62,
+      "text": "And there's probably other subscriptions"
+    },
+    {
+      "id": 372,
+      "start": 811.62,
+      "end": 813.62,
+      "text": "that you pretty much knew you're going to have to pay for."
+    },
+    {
+      "id": 373,
+      "start": 813.62,
+      "end": 815.62,
+      "text": "So this is the same kind of investment."
+    },
+    {
+      "id": 374,
+      "start": 815.62,
+      "end": 817.62,
+      "text": "Ultimately, I spent $245 in June"
+    },
+    {
+      "id": 375,
+      "start": 817.62,
+      "end": 819.62,
+      "text": "and I landed $8,000 in contracts."
+    },
+    {
+      "id": 376,
+      "start": 819.62,
+      "end": 821.62,
+      "text": "That's a 32X ROI."
+    },
+    {
+      "id": 377,
+      "start": 821.62,
+      "end": 823.62,
+      "text": "So ultimately what I have to tell you"
+    },
+    {
+      "id": 378,
+      "start": 823.62,
+      "end": 824.62,
+      "text": "is that this is not a cost."
+    },
+    {
+      "id": 379,
+      "start": 824.62,
+      "end": 825.62,
+      "text": "This is an investment."
+    },
+    {
+      "id": 380,
+      "start": 825.62,
+      "end": 827.62,
+      "text": "And honestly, I should freaking update this"
+    },
+    {
+      "id": 381,
+      "start": 827.62,
+      "end": 829.62,
+      "text": "because this isn't a cost."
+    },
+    {
+      "id": 382,
+      "start": 829.62,
+      "end": 831.62,
+      "text": "I'm going to say the real investment."
+    },
+    {
+      "id": 383,
+      "start": 831.62,
+      "end": 833.62,
+      "text": "Let's update that real quick in live."
+    },
+    {
+      "id": 384,
+      "start": 833.62,
+      "end": 835.62,
+      "text": "Like I'm just doing it live with you"
+    },
+    {
+      "id": 385,
+      "start": 835.62,
+      "end": 838.62,
+      "text": "because ultimately it's an investment."
+    },
+    {
+      "id": 386,
+      "start": 838.62,
+      "end": 839.62,
+      "text": "It's not a cost."
+    },
+    {
+      "id": 387,
+      "start": 839.62,
+      "end": 842.62,
+      "text": "If you could put $245 into a system"
+    },
+    {
+      "id": 388,
+      "start": 842.62,
+      "end": 845.62,
+      "text": "and it spits back out $8,000,"
+    },
+    {
+      "id": 389,
+      "start": 845.62,
+      "end": 846.62,
+      "text": "you would do that all day every day."
+    },
+    {
+      "id": 390,
+      "start": 846.62,
+      "end": 849.62,
+      "text": "Now again, I'm not guaranteeing that's going to happen for you."
+    },
+    {
+      "id": 391,
+      "start": 849.62,
+      "end": 851.62,
+      "text": "There's going to be a lot of variables that go into this."
+    },
+    {
+      "id": 392,
+      "start": 851.62,
+      "end": 855.62,
+      "text": "But ultimately this platform is amazing."
+    },
+    {
+      "id": 393,
+      "start": 855.62,
+      "end": 856.62,
+      "text": "And if you follow the steps in this course,"
+    },
+    {
+      "id": 394,
+      "start": 856.62,
+      "end": 858.62,
+      "text": "I know you can get similar results"
+    },
+    {
+      "id": 395,
+      "start": 858.62,
+      "end": 860.62,
+      "text": "or even better results than this."
+    },
+    {
+      "id": 396,
+      "start": 860.62,
+      "end": 862.62,
+      "text": "So that is the real investment of Upwork."
+    },
+    {
+      "id": 397,
+      "start": 862.62,
+      "end": 863.62,
+      "text": "Not the real cost."
+    },
+    {
+      "id": 398,
+      "start": 863.62,
+      "end": 864.62,
+      "text": "Forget that word cost."
+    },
+    {
+      "id": 399,
+      "start": 864.62,
+      "end": 866.62,
+      "text": "Take it out of your brain."
+    },
+    {
+      "id": 400,
+      "start": 866.62,
+      "end": 868.62,
+      "text": "But yeah, that's everything on the investment."
+    },
+    {
+      "id": 401,
+      "start": 868.62,
+      "end": 870.62,
+      "text": "Now let's go into the next module."
+    },
+    {
+      "id": 402,
+      "start": 870.62,
+      "end": 873.62,
+      "text": "So let's talk about the do's and don'ts"
+    },
+    {
+      "id": 403,
+      "start": 873.62,
+      "end": 875.62,
+      "text": "and actually staying alive on Upwork."
+    },
+    {
+      "id": 404,
+      "start": 875.62,
+      "end": 878.62,
+      "text": "So this is so freaking important"
+    },
+    {
+      "id": 405,
+      "start": 878.62,
+      "end": 882.62,
+      "text": "because a lot of people never do this."
+    },
+    {
+      "id": 406,
+      "start": 882.62,
+      "end": 884.62,
+      "text": "It's so simple."
+    },
+    {
+      "id": 407,
+      "start": 884.62,
+      "end": 886.62,
+      "text": "But you need to follow these steps"
+    },
+    {
+      "id": 408,
+      "start": 886.62,
+      "end": 888.62,
+      "text": "and the simple do's and don'ts of Upwork"
+    },
+    {
+      "id": 409,
+      "start": 888.62,
+      "end": 890.62,
+      "text": "to make sure that you avoid getting banned."
+    },
+    {
+      "id": 410,
+      "start": 890.62,
+      "end": 892.62,
+      "text": "Now I say the word avoid"
+    },
+    {
+      "id": 411,
+      "start": 892.62,
+      "end": 895.62,
+      "text": "because there is technically no guarantee of anything."
+    },
+    {
+      "id": 412,
+      "start": 895.62,
+      "end": 899.62,
+      "text": "I've heard of people getting randomly banned from Upwork."
+    },
+    {
+      "id": 413,
+      "start": 899.62,
+      "end": 903.62,
+      "text": "That being said, that is very rare from my understanding."
+    },
+    {
+      "id": 414,
+      "start": 903.62,
+      "end": 904.62,
+      "text": "I have never personally been banned"
+    },
+    {
+      "id": 415,
+      "start": 904.62,
+      "end": 906.62,
+      "text": "because I also follow the terms of service."
+    },
+    {
+      "id": 416,
+      "start": 906.62,
+      "end": 910.62,
+      "text": "So it's one of those things that if you simply follow the terms of service,"
+    },
+    {
+      "id": 417,
+      "start": 910.62,
+      "end": 912.62,
+      "text": "you're usually going to be in the clear."
+    },
+    {
+      "id": 418,
+      "start": 912.62,
+      "end": 915.62,
+      "text": "But there have been random people that have gotten banned."
+    },
+    {
+      "id": 419,
+      "start": 915.62,
+      "end": 918.62,
+      "text": "I've heard of it before, but I think it's rare."
+    },
+    {
+      "id": 420,
+      "start": 918.62,
+      "end": 921.62,
+      "text": "But ultimately, all you can do is follow the rules."
+    },
+    {
+      "id": 421,
+      "start": 921.62,
+      "end": 926.62,
+      "text": "And then if you do that, you just need to let things play out as they should."
+    },
+    {
+      "id": 422,
+      "start": 926.62,
+      "end": 930.62,
+      "text": "So ultimately, there's three things on the do side."
+    },
+    {
+      "id": 423,
+      "start": 930.62,
+      "end": 933.62,
+      "text": "So number one is read the terms of service monthly."
+    },
+    {
+      "id": 424,
+      "start": 933.62,
+      "end": 936.62,
+      "text": "You can go and search up Upwork terms of service"
+    },
+    {
+      "id": 425,
+      "start": 936.62,
+      "end": 938.62,
+      "text": "and you can read through it, the whole thing."
+    },
+    {
+      "id": 426,
+      "start": 938.62,
+      "end": 942.62,
+      "text": "Or what I suggest is actually copy and paste all the terms of service"
+    },
+    {
+      "id": 427,
+      "start": 942.62,
+      "end": 944.62,
+      "text": "into ChatGPT and then ask ChatGPT for the terms of service."
+    },
+    {
+      "id": 428,
+      "start": 944.62,
+      "end": 948.62,
+      "text": "And then you can ask ChatGPT for a summary of the terms of service."
+    },
+    {
+      "id": 429,
+      "start": 948.62,
+      "end": 952.62,
+      "text": "Now, I would do this on a monthly basis because the terms of service can update."
+    },
+    {
+      "id": 430,
+      "start": 952.62,
+      "end": 954.62,
+      "text": "Now, I see it updates constantly here."
+    },
+    {
+      "id": 431,
+      "start": 954.62,
+      "end": 957.62,
+      "text": "I should probably change that because it doesn't usually update constantly,"
+    },
+    {
+      "id": 432,
+      "start": 957.62,
+      "end": 958.62,
+      "text": "but it can."
+    },
+    {
+      "id": 433,
+      "start": 958.62,
+      "end": 960.62,
+      "text": "And they're able to update it at any time."
+    },
+    {
+      "id": 434,
+      "start": 960.62,
+      "end": 962.62,
+      "text": "Usually, you will get an email that the terms of service are updating"
+    },
+    {
+      "id": 435,
+      "start": 962.62,
+      "end": 964.62,
+      "text": "or there will be an announcement bar on Upwork"
+    },
+    {
+      "id": 436,
+      "start": 964.62,
+      "end": 966.62,
+      "text": "that says the terms of service are updating."
+    },
+    {
+      "id": 437,
+      "start": 966.62,
+      "end": 968.62,
+      "text": "So I would just suggest every single month to go ahead"
+    },
+    {
+      "id": 438,
+      "start": 968.62,
+      "end": 970.62,
+      "text": "and ask ChatGPT to give you a summary."
+    },
+    {
+      "id": 439,
+      "start": 970.62,
+      "end": 973.62,
+      "text": "And then, you know, you can ask, you know, if there have been any changes."
+    },
+    {
+      "id": 440,
+      "start": 973.62,
+      "end": 975.62,
+      "text": "If there have been any changes in the terms of service."
+    },
+    {
+      "id": 441,
+      "start": 975.62,
+      "end": 978.62,
+      "text": "But ultimately, that's just a simple thing you can do every single month."
+    },
+    {
+      "id": 442,
+      "start": 978.62,
+      "end": 981.62,
+      "text": "And it will give you a summary of what to do and what not to do."
+    },
+    {
+      "id": 443,
+      "start": 981.62,
+      "end": 984.62,
+      "text": "And then number two is stop thinking about moving things off platform."
+    },
+    {
+      "id": 444,
+      "start": 984.62,
+      "end": 988.62,
+      "text": "We're going to talk about the fee of Upwork in, I think, the next slide."
+    },
+    {
+      "id": 445,
+      "start": 988.62,
+      "end": 990.62,
+      "text": "Let me just actually see real quick."
+    },
+    {
+      "id": 446,
+      "start": 990.62,
+      "end": 991.62,
+      "text": "Yeah, the 10% fee."
+    },
+    {
+      "id": 447,
+      "start": 991.62,
+      "end": 993.62,
+      "text": "So that's the next slide."
+    },
+    {
+      "id": 448,
+      "start": 993.62,
+      "end": 1001.62,
+      "text": "So a lot of times, people will look at that 10% fee or, you know, the fee in general,"
+    },
+    {
+      "id": 449,
+      "start": 1001.62,
+      "end": 1003.62,
+      "text": "which it can be around 10% to 15%."
+    },
+    {
+      "id": 450,
+      "start": 1003.62,
+      "end": 1006.62,
+      "text": "And they're going to instantly think about moving things off platform"
+    },
+    {
+      "id": 451,
+      "start": 1006.62,
+      "end": 1008.62,
+      "text": "because they're like, I don't want to pay the fee."
+    },
+    {
+      "id": 452,
+      "start": 1008.62,
+      "end": 1010.62,
+      "text": "Ultimately, this is up to you."
+    },
+    {
+      "id": 453,
+      "start": 1010.62,
+      "end": 1012.62,
+      "text": "But you need to be careful."
+    },
+    {
+      "id": 454,
+      "start": 1012.62,
+      "end": 1017.62,
+      "text": "You need to be careful because when you get in that mindset of moving things off platform,"
+    },
+    {
+      "id": 455,
+      "start": 1017.62,
+      "end": 1020.62,
+      "text": "a lot of times you'll do things that you shouldn't do to move it off platform"
+    },
+    {
+      "id": 456,
+      "start": 1020.62,
+      "end": 1021.62,
+      "text": "and then you'll get banned."
+    },
+    {
+      "id": 457,
+      "start": 1021.62,
+      "end": 1022.62,
+      "text": "So stop thinking that way."
+    },
+    {
+      "id": 458,
+      "start": 1022.62,
+      "end": 1024.62,
+      "text": "Number three is be respectful and professional."
+    },
+    {
+      "id": 459,
+      "start": 1024.62,
+      "end": 1026.62,
+      "text": "This is such a simple thing and this is a no-brainer."
+    },
+    {
+      "id": 460,
+      "start": 1026.62,
+      "end": 1027.62,
+      "text": "I shouldn't even have to say this."
+    },
+    {
+      "id": 461,
+      "start": 1027.62,
+      "end": 1033.62,
+      "text": "But your ultimate goal with Upwork is even though you are a trusted person on the platform,"
+    },
+    {
+      "id": 462,
+      "start": 1033.62,
+      "end": 1037.62,
+      "text": "and you're on the platform which they automatically trust the platform more,"
+    },
+    {
+      "id": 463,
+      "start": 1037.62,
+      "end": 1039.62,
+      "text": "you still have to build that trust with them personally."
+    },
+    {
+      "id": 464,
+      "start": 1039.62,
+      "end": 1043.62,
+      "text": "So be respectful, be professional, be fast to respond to them."
+    },
+    {
+      "id": 465,
+      "start": 1043.62,
+      "end": 1047.62,
+      "text": "And if you follow those rules, you'll be pretty much in the green."
+    },
+    {
+      "id": 466,
+      "start": 1047.62,
+      "end": 1049.62,
+      "text": "Then we have the don'ts."
+    },
+    {
+      "id": 467,
+      "start": 1049.62,
+      "end": 1052.62,
+      "text": "So do not share contact info in chat."
+    },
+    {
+      "id": 468,
+      "start": 1052.62,
+      "end": 1054.62,
+      "text": "Upwork states this exactly."
+    },
+    {
+      "id": 469,
+      "start": 1054.62,
+      "end": 1059.62,
+      "text": "Sharing personal contact information on Upwork is strictly prohibited before a contract starts."
+    },
+    {
+      "id": 470,
+      "start": 1059.62,
+      "end": 1062.62,
+      "text": "So how Upwork works is whenever you start a job,"
+    },
+    {
+      "id": 471,
+      "start": 1062.62,
+      "end": 1064.62,
+      "text": "which don't get that term confusing your brain,"
+    },
+    {
+      "id": 472,
+      "start": 1064.62,
+      "end": 1067.62,
+      "text": "it is just their way of talking about a contract."
+    },
+    {
+      "id": 473,
+      "start": 1067.62,
+      "end": 1070.62,
+      "text": "When you start that job, you will be under a contract."
+    },
+    {
+      "id": 474,
+      "start": 1070.62,
+      "end": 1073.62,
+      "text": "When you are under that contract on Upwork,"
+    },
+    {
+      "id": 475,
+      "start": 1073.62,
+      "end": 1077.62,
+      "text": "you are technically at that point, once the contract starts,"
+    },
+    {
+      "id": 476,
+      "start": 1077.62,
+      "end": 1079.62,
+      "text": "you are allowed to share contact information."
+    },
+    {
+      "id": 477,
+      "start": 1079.62,
+      "end": 1083.62,
+      "text": "But if you do it before, they can flag you because you aren't on a contract on Upwork."
+    },
+    {
+      "id": 478,
+      "start": 1083.62,
+      "end": 1087.62,
+      "text": "So please be careful and also, again, do your due diligence about what you need to do"
+    },
+    {
+      "id": 479,
+      "start": 1087.62,
+      "end": 1092.62,
+      "text": "in terms of sharing personal contact information or not sharing personal contact information."
+    },
+    {
+      "id": 480,
+      "start": 1092.62,
+      "end": 1097.62,
+      "text": "As a general rule of thumb, if you want to be the safest, keep everything in Upwork."
+    },
+    {
+      "id": 481,
+      "start": 1097.62,
+      "end": 1101.62,
+      "text": "Message clients on LinkedIn. Do not do this."
+    },
+    {
+      "id": 482,
+      "start": 1101.62,
+      "end": 1104.62,
+      "text": "So what I mean by this is a lot of people will go on to Upwork"
+    },
+    {
+      "id": 483,
+      "start": 1104.62,
+      "end": 1107.62,
+      "text": "and you're going to know how to do this later in the course"
+    },
+    {
+      "id": 484,
+      "start": 1107.62,
+      "end": 1110.62,
+      "text": "is you're going to be able to find the name of the person posting the job."
+    },
+    {
+      "id": 485,
+      "start": 1110.62,
+      "end": 1112.62,
+      "text": "There's a simple way to do it. We're going to go into that more later."
+    },
+    {
+      "id": 486,
+      "start": 1112.62,
+      "end": 1116.62,
+      "text": "But when you find their name, a lot of times you're going to be able to easily find their company name online"
+    },
+    {
+      "id": 487,
+      "start": 1116.62,
+      "end": 1120.62,
+      "text": "because you can literally just look up their name and then if they post that,"
+    },
+    {
+      "id": 488,
+      "start": 1120.62,
+      "end": 1122.62,
+      "text": "you know, for example, in a Klaviyo project,"
+    },
+    {
+      "id": 489,
+      "start": 1122.62,
+      "end": 1125.62,
+      "text": "they might be like, hey, you know, we have a beauty brand."
+    },
+    {
+      "id": 490,
+      "start": 1125.62,
+      "end": 1129.62,
+      "text": "And then you might scroll down and their name is Kyle and, you know, you look up Kyle Beauty Brand"
+    },
+    {
+      "id": 491,
+      "start": 1129.62,
+      "end": 1132.62,
+      "text": "and it pops up the result. So you may be able to find them on LinkedIn."
+    },
+    {
+      "id": 492,
+      "start": 1132.62,
+      "end": 1135.62,
+      "text": "But do not do this because what can happen a lot of times, I've heard of at least,"
+    },
+    {
+      "id": 493,
+      "start": 1135.62,
+      "end": 1140.62,
+      "text": "is you will try and contact them through LinkedIn after you found them on Upwork"
+    },
+    {
+      "id": 494,
+      "start": 1140.62,
+      "end": 1143.62,
+      "text": "because you're like, hey, I can avoid, you know, I can avoid any fees"
+    },
+    {
+      "id": 495,
+      "start": 1143.62,
+      "end": 1145.62,
+      "text": "and I can just directly message them on LinkedIn."
+    },
+    {
+      "id": 496,
+      "start": 1145.62,
+      "end": 1148.62,
+      "text": "But what can happen is that person might want to work directly through Upwork"
+    },
+    {
+      "id": 497,
+      "start": 1148.62,
+      "end": 1150.62,
+      "text": "and then they might tell Upwork that you messaged them off platform"
+    },
+    {
+      "id": 498,
+      "start": 1150.62,
+      "end": 1151.62,
+      "text": "and then Upwork might be angry."
+    },
+    {
+      "id": 499,
+      "start": 1152.62,
+      "end": 1153.62,
+      "text": "And then they might not want to talk to you as a result."
+    },
+    {
+      "id": 500,
+      "start": 1153.62,
+      "end": 1154.62,
+      "text": "So be careful."
+    },
+    {
+      "id": 501,
+      "start": 1154.62,
+      "end": 1158.62,
+      "text": "Next up is never or do not discuss off platform in the UI."
+    },
+    {
+      "id": 502,
+      "start": 1158.62,
+      "end": 1162.62,
+      "text": "So never mention anything in Upwork chat like, hey, let's go somewhere else."
+    },
+    {
+      "id": 503,
+      "start": 1162.62,
+      "end": 1163.62,
+      "text": "Let's pay through Stripe."
+    },
+    {
+      "id": 504,
+      "start": 1163.62,
+      "end": 1164.62,
+      "text": "Let's do all these other things."
+    },
+    {
+      "id": 505,
+      "start": 1164.62,
+      "end": 1165.62,
+      "text": "Don't talk about that."
+    },
+    {
+      "id": 506,
+      "start": 1165.62,
+      "end": 1166.62,
+      "text": "Do not."
+    },
+    {
+      "id": 507,
+      "start": 1166.62,
+      "end": 1168.62,
+      "text": "Next up is do not trade reviews."
+    },
+    {
+      "id": 508,
+      "start": 1168.62,
+      "end": 1171.62,
+      "text": "Now, I learned about this method."
+    },
+    {
+      "id": 509,
+      "start": 1171.62,
+      "end": 1173.62,
+      "text": "I'm going to have to explain this method to you right now"
+    },
+    {
+      "id": 510,
+      "start": 1173.62,
+      "end": 1175.62,
+      "text": "because I didn't even know about this before somebody told me about it."
+    },
+    {
+      "id": 511,
+      "start": 1175.62,
+      "end": 1178.62,
+      "text": "So what this means is when you are starting on Upwork,"
+    },
+    {
+      "id": 512,
+      "start": 1178.62,
+      "end": 1180.62,
+      "text": "you are going to have zero reviews on Upwork naturally"
+    },
+    {
+      "id": 513,
+      "start": 1180.62,
+      "end": 1182.62,
+      "text": "because you haven't been on Upwork."
+    },
+    {
+      "id": 514,
+      "start": 1182.62,
+      "end": 1183.62,
+      "text": "You're going to be on the platform."
+    },
+    {
+      "id": 515,
+      "start": 1183.62,
+      "end": 1186.62,
+      "text": "So what people I've heard have tried to do"
+    },
+    {
+      "id": 516,
+      "start": 1186.62,
+      "end": 1189.62,
+      "text": "is they will have their friend post a job on Upwork"
+    },
+    {
+      "id": 517,
+      "start": 1189.62,
+      "end": 1191.62,
+      "text": "as if they're a real client."
+    },
+    {
+      "id": 518,
+      "start": 1191.62,
+      "end": 1195.62,
+      "text": "Then they will go and apply for their friend's job."
+    },
+    {
+      "id": 519,
+      "start": 1195.62,
+      "end": 1198.62,
+      "text": "Their friend will quickly mark the job as complete"
+    },
+    {
+      "id": 520,
+      "start": 1198.62,
+      "end": 1200.62,
+      "text": "and then they will leave a review for their friend"
+    },
+    {
+      "id": 521,
+      "start": 1200.62,
+      "end": 1202.62,
+      "text": "as if they completed a job."
+    },
+    {
+      "id": 522,
+      "start": 1202.62,
+      "end": 1206.62,
+      "text": "Now, I don't know Upwork's exact policy around this"
+    },
+    {
+      "id": 523,
+      "start": 1206.62,
+      "end": 1209.62,
+      "text": "because I've never been stupid enough to try this"
+    },
+    {
+      "id": 524,
+      "start": 1209.62,
+      "end": 1211.62,
+      "text": "and don't do this because it's stupid."
+    },
+    {
+      "id": 525,
+      "start": 1211.62,
+      "end": 1212.62,
+      "text": "But my opinion is that"
+    },
+    {
+      "id": 526,
+      "start": 1212.62,
+      "end": 1215.62,
+      "text": "Upwork is only going to get smarter with their AI"
+    },
+    {
+      "id": 527,
+      "start": 1215.62,
+      "end": 1217.62,
+      "text": "and being able to detect things like this."
+    },
+    {
+      "id": 528,
+      "start": 1217.62,
+      "end": 1221.62,
+      "text": "So if you're doing stupid black hat hacks"
+    },
+    {
+      "id": 529,
+      "start": 1221.62,
+      "end": 1223.62,
+      "text": "to try and game the system,"
+    },
+    {
+      "id": 530,
+      "start": 1223.62,
+      "end": 1225.62,
+      "text": "you're probably going to get banned."
+    },
+    {
+      "id": 531,
+      "start": 1225.62,
+      "end": 1226.62,
+      "text": "So do not do that."
+    },
+    {
+      "id": 532,
+      "start": 1226.62,
+      "end": 1230.62,
+      "text": "And what I put down here is ultimately a ban equals game over."
+    },
+    {
+      "id": 533,
+      "start": 1230.62,
+      "end": 1233.62,
+      "text": "Now, I don't mean to be doom and gloom with this."
+    },
+    {
+      "id": 534,
+      "start": 1233.62,
+      "end": 1236.62,
+      "text": "I've just heard that getting your account back after your ban is really hard."
+    },
+    {
+      "id": 535,
+      "start": 1236.62,
+      "end": 1239.62,
+      "text": "So I've heard also that appeals are difficult and time-consuming"
+    },
+    {
+      "id": 536,
+      "start": 1239.62,
+      "end": 1240.62,
+      "text": "and most bans are permanent."
+    },
+    {
+      "id": 537,
+      "start": 1240.62,
+      "end": 1241.62,
+      "text": "So the number one rule is"
+    },
+    {
+      "id": 538,
+      "start": 1241.62,
+      "end": 1244.62,
+      "text": "if you are unsure, ask on the weekly call before you do it."
+    },
+    {
+      "id": 539,
+      "start": 1244.62,
+      "end": 1246.62,
+      "text": "Do not be an idiot."
+    },
+    {
+      "id": 540,
+      "start": 1246.62,
+      "end": 1249.62,
+      "text": "Please, please, please, for the love of God, just don't be an idiot."
+    },
+    {
+      "id": 541,
+      "start": 1249.62,
+      "end": 1253.62,
+      "text": "Follow the do's and don't do the don'ts"
+    },
+    {
+      "id": 542,
+      "start": 1253.62,
+      "end": 1255.62,
+      "text": "and you should be good."
+    },
+    {
+      "id": 543,
+      "start": 1255.62,
+      "end": 1258.62,
+      "text": "So that is everything on the do's and don'ts of staying alive on Upwork."
+    },
+    {
+      "id": 544,
+      "start": 1258.62,
+      "end": 1261.62,
+      "text": "Now let's go into talking about one of the funnest parts of Upwork"
+    },
+    {
+      "id": 545,
+      "start": 1261.62,
+      "end": 1263.62,
+      "text": "which is the 10% fee."
+    },
+    {
+      "id": 546,
+      "start": 1263.62,
+      "end": 1264.62,
+      "text": "All right."
+    },
+    {
+      "id": 547,
+      "start": 1264.62,
+      "end": 1268.62,
+      "text": "So let's talk about the 10% fee and why it is worth it."
+    },
+    {
+      "id": 548,
+      "start": 1268.62,
+      "end": 1270.62,
+      "text": "So ultimately, here's the way I want you to look at this."
+    },
+    {
+      "id": 549,
+      "start": 1270.62,
+      "end": 1273.62,
+      "text": "There's two things."
+    },
+    {
+      "id": 550,
+      "start": 1273.62,
+      "end": 1275.62,
+      "text": "One is if you didn't know already,"
+    },
+    {
+      "id": 551,
+      "start": 1275.62,
+      "end": 1279.62,
+      "text": "Upwork takes 10% to 15% or not 10% to 15%"
+    },
+    {
+      "id": 552,
+      "start": 1279.62,
+      "end": 1282.62,
+      "text": "but I should say up to 15% of every contract."
+    },
+    {
+      "id": 553,
+      "start": 1282.62,
+      "end": 1283.62,
+      "text": "So when you start a contract,"
+    },
+    {
+      "id": 554,
+      "start": 1283.62,
+      "end": 1285.62,
+      "text": "let's say you're doing a $1,000 project,"
+    },
+    {
+      "id": 555,
+      "start": 1285.62,
+      "end": 1287.62,
+      "text": "you're going to keep around $900."
+    },
+    {
+      "id": 556,
+      "start": 1287.62,
+      "end": 1289.62,
+      "text": "I say around because again that fee can scale."
+    },
+    {
+      "id": 557,
+      "start": 1289.62,
+      "end": 1290.62,
+      "text": "It depends on what industry you're in."
+    },
+    {
+      "id": 558,
+      "start": 1290.62,
+      "end": 1293.62,
+      "text": "I'm in the like Klaviyo email marketing industry"
+    },
+    {
+      "id": 559,
+      "start": 1293.62,
+      "end": 1295.62,
+      "text": "so my fee is usually right around 10% every single time."
+    },
+    {
+      "id": 560,
+      "start": 1295.62,
+      "end": 1298.62,
+      "text": "So on a $5,000 project, you would keep around $4,500."
+    },
+    {
+      "id": 561,
+      "start": 1298.62,
+      "end": 1299.62,
+      "text": "Okay."
+    },
+    {
+      "id": 562,
+      "start": 1300.62,
+      "end": 1302.62,
+      "text": "Now, here's what's so interesting."
+    },
+    {
+      "id": 563,
+      "start": 1302.62,
+      "end": 1304.62,
+      "text": "People complain about this fee"
+    },
+    {
+      "id": 564,
+      "start": 1304.62,
+      "end": 1308.62,
+      "text": "as if it's something that's detrimental to the business."
+    },
+    {
+      "id": 565,
+      "start": 1308.62,
+      "end": 1313.62,
+      "text": "And what I tell them is if you had an agency"
+    },
+    {
+      "id": 566,
+      "start": 1313.62,
+      "end": 1317.62,
+      "text": "or a person that came to you and handed you a client"
+    },
+    {
+      "id": 567,
+      "start": 1317.62,
+      "end": 1319.62,
+      "text": "that was a really high quality client"
+    },
+    {
+      "id": 568,
+      "start": 1319.62,
+      "end": 1323.62,
+      "text": "and they said I want a 10% or 15% commission"
+    },
+    {
+      "id": 569,
+      "start": 1323.62,
+      "end": 1324.62,
+      "text": "for referring you that client,"
+    },
+    {
+      "id": 570,
+      "start": 1324.62,
+      "end": 1326.62,
+      "text": "you would happily pay that all day."
+    },
+    {
+      "id": 571,
+      "start": 1326.62,
+      "end": 1328.62,
+      "text": "Well, this is the same exact thing."
+    },
+    {
+      "id": 572,
+      "start": 1328.62,
+      "end": 1329.62,
+      "text": "It's like paying a referral fee."
+    },
+    {
+      "id": 573,
+      "start": 1329.62,
+      "end": 1332.62,
+      "text": "Upwork ultimately allows you to go on the platform,"
+    },
+    {
+      "id": 574,
+      "start": 1332.62,
+      "end": 1334.62,
+      "text": "create a profile and apply for jobs"
+    },
+    {
+      "id": 575,
+      "start": 1334.62,
+      "end": 1336.62,
+      "text": "which can take you like 5 to 10 minutes per day"
+    },
+    {
+      "id": 576,
+      "start": 1336.62,
+      "end": 1339.62,
+      "text": "and they're going to take 10% to 15% of the project fee."
+    },
+    {
+      "id": 577,
+      "start": 1339.62,
+      "end": 1340.62,
+      "text": "It makes sense."
+    },
+    {
+      "id": 578,
+      "start": 1340.62,
+      "end": 1341.62,
+      "text": "They should take a fee"
+    },
+    {
+      "id": 579,
+      "start": 1341.62,
+      "end": 1343.62,
+      "text": "because they're literally giving you clients"
+    },
+    {
+      "id": 580,
+      "start": 1343.62,
+      "end": 1345.62,
+      "text": "or practically handing you clients."
+    },
+    {
+      "id": 581,
+      "start": 1345.62,
+      "end": 1346.62,
+      "text": "So don't complain about it."
+    },
+    {
+      "id": 582,
+      "start": 1346.62,
+      "end": 1347.62,
+      "text": "Get over it."
+    },
+    {
+      "id": 583,
+      "start": 1347.62,
+      "end": 1348.62,
+      "text": "It's 10% to 15%."
+    },
+    {
+      "id": 584,
+      "start": 1348.62,
+      "end": 1349.62,
+      "text": "If that destroys your business,"
+    },
+    {
+      "id": 585,
+      "start": 1349.62,
+      "end": 1351.62,
+      "text": "you have much bigger problems."
+    },
+    {
+      "id": 586,
+      "start": 1351.62,
+      "end": 1354.62,
+      "text": "And then ultimately what I talk about here is what you get"
+    },
+    {
+      "id": 587,
+      "start": 1354.62,
+      "end": 1355.62,
+      "text": "which I just explained."
+    },
+    {
+      "id": 588,
+      "start": 1355.62,
+      "end": 1356.62,
+      "text": "You're getting pre-qualified leads."
+    },
+    {
+      "id": 589,
+      "start": 1356.62,
+      "end": 1357.62,
+      "text": "You're getting payment protection."
+    },
+    {
+      "id": 590,
+      "start": 1357.62,
+      "end": 1358.62,
+      "text": "You're getting dispute resolution."
+    },
+    {
+      "id": 591,
+      "start": 1358.62,
+      "end": 1361.62,
+      "text": "Again, we're going to talk about that later"
+    },
+    {
+      "id": 592,
+      "start": 1361.62,
+      "end": 1363.62,
+      "text": "where you know how contracts work."
+    },
+    {
+      "id": 593,
+      "start": 1363.62,
+      "end": 1365.62,
+      "text": "But ultimately this platform,"
+    },
+    {
+      "id": 594,
+      "start": 1365.62,
+      "end": 1367.62,
+      "text": "it's not handing you clients"
+    },
+    {
+      "id": 595,
+      "start": 1367.62,
+      "end": 1369.62,
+      "text": "but it's as close to handing you clients"
+    },
+    {
+      "id": 596,
+      "start": 1369.62,
+      "end": 1370.62,
+      "text": "as it possibly could be."
+    },
+    {
+      "id": 597,
+      "start": 1370.62,
+      "end": 1372.62,
+      "text": "So don't worry about the fee."
+    },
+    {
+      "id": 598,
+      "start": 1372.62,
+      "end": 1373.62,
+      "text": "And then we have the long game."
+    },
+    {
+      "id": 599,
+      "start": 1373.62,
+      "end": 1376.62,
+      "text": "So what I say is the first contract can go through Upwork"
+    },
+    {
+      "id": 600,
+      "start": 1376.62,
+      "end": 1378.62,
+      "text": "and then recurring work may move off platform."
+    },
+    {
+      "id": 601,
+      "start": 1378.62,
+      "end": 1381.62,
+      "text": "There can be situations where clients contact you directly"
+    },
+    {
+      "id": 602,
+      "start": 1381.62,
+      "end": 1382.62,
+      "text": "off the platform being like,"
+    },
+    {
+      "id": 603,
+      "start": 1382.62,
+      "end": 1384.62,
+      "text": "hey, I don't want to go through Upwork anymore."
+    },
+    {
+      "id": 604,
+      "start": 1384.62,
+      "end": 1386.62,
+      "text": "That is up to you if you want to take that on."
+    },
+    {
+      "id": 605,
+      "start": 1386.62,
+      "end": 1388.62,
+      "text": "I'm not going to say I haven't done that."
+    },
+    {
+      "id": 606,
+      "start": 1388.62,
+      "end": 1390.62,
+      "text": "I haven't taken that on before."
+    },
+    {
+      "id": 607,
+      "start": 1390.62,
+      "end": 1392.62,
+      "text": "But ultimately that is up to you."
+    },
+    {
+      "id": 608,
+      "start": 1392.62,
+      "end": 1394.62,
+      "text": "And then, oops, sorry, wrong one."
+    },
+    {
+      "id": 609,
+      "start": 1394.62,
+      "end": 1395.62,
+      "text": "We have don't rush it."
+    },
+    {
+      "id": 610,
+      "start": 1395.62,
+      "end": 1398.62,
+      "text": "So ultimately let the client suggest moving off platform."
+    },
+    {
+      "id": 611,
+      "start": 1398.62,
+      "end": 1399.62,
+      "text": "Never bring it up in chat."
+    },
+    {
+      "id": 612,
+      "start": 1399.62,
+      "end": 1402.62,
+      "text": "It's going to happen naturally on calls once trust is established."
+    },
+    {
+      "id": 613,
+      "start": 1402.62,
+      "end": 1404.62,
+      "text": "So do not bring that up."
+    },
+    {
+      "id": 614,
+      "start": 1404.62,
+      "end": 1406.62,
+      "text": "And then ultimately what I say,"
+    },
+    {
+      "id": 615,
+      "start": 1406.62,
+      "end": 1408.62,
+      "text": "and again I've kind of said this before,"
+    },
+    {
+      "id": 616,
+      "start": 1408.62,
+      "end": 1410.62,
+      "text": "is if there's a platform essentially handing you clients"
+    },
+    {
+      "id": 617,
+      "start": 1410.62,
+      "end": 1411.62,
+      "text": "with very little work,"
+    },
+    {
+      "id": 618,
+      "start": 1411.62,
+      "end": 1414.62,
+      "text": "why are you arguing about 10% or even 15%?"
+    },
+    {
+      "id": 619,
+      "start": 1414.62,
+      "end": 1416.62,
+      "text": "That's money you wouldn't have had otherwise."
+    },
+    {
+      "id": 620,
+      "start": 1416.62,
+      "end": 1417.62,
+      "text": "I will take all day,"
+    },
+    {
+      "id": 621,
+      "start": 1417.62,
+      "end": 1419.62,
+      "text": "if somebody wants to give me $5,000,"
+    },
+    {
+      "id": 622,
+      "start": 1419.62,
+      "end": 1423.62,
+      "text": "I'm more than happy to give them $500 for giving me $5,000."
+    },
+    {
+      "id": 623,
+      "start": 1423.62,
+      "end": 1424.62,
+      "text": "And I think you would be too."
+    },
+    {
+      "id": 624,
+      "start": 1424.62,
+      "end": 1427.62,
+      "text": "So that is everything on the 10% fee."
+    },
+    {
+      "id": 625,
+      "start": 1427.62,
+      "end": 1430.62,
+      "text": "Let's keep going to the next module."
+    }
+  ]
+}

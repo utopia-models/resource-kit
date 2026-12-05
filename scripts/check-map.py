@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""map.yaml checks for the guard workflow: it parses, entry ids are unique and kebab-case, every entry's domain is listed in
+`domains`, every domain holds an entry, and `fleet_domains` maps each kit domain to exactly one of the seven ADR-0049 domains
+(the grouping Eagle Eye's Playbooks view shows). copy_kinds name real ids. Exit 1 lists every problem."""
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ADR_0049 = ["hunts", "universe", "funnel", "roosts", "finance", "life", "platform"]
+doc = yaml.safe_load((Path(__file__).resolve().parents[1] / "map.yaml").read_text())
+bad = []
+domains, entries = doc.get("domains") or [], doc.get("entries") or []
+ids = [e.get("id") for e in entries]
+for i in sorted({i for i in ids if ids.count(i) > 1}):
+    bad.append(f"duplicate id {i}")
+for e in entries:
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", str(e.get("id"))):
+        bad.append(f"id not kebab-case: {e.get('id')!r}")
+    if e.get("domain") not in domains:
+        bad.append(f"{e.get('id')}: domain {e.get('domain')!r} not in domains")
+    if e.get("fleet_domain") and e["fleet_domain"] not in ADR_0049:
+        bad.append(f"{e.get('id')}: fleet_domain {e['fleet_domain']!r} is not an ADR-0049 domain")
+for d in domains:
+    if not any(e.get("domain") == d for e in entries):
+        bad.append(f"domain {d} holds no entry")
+fd = doc.get("fleet_domains") or {}
+for k in fd:
+    if k not in ADR_0049:
+        bad.append(f"fleet_domains key {k!r} is not an ADR-0049 domain")
+seen = {}
+for k, ds in fd.items():
+    for d in ds or []:
+        if d in seen:
+            bad.append(f"kit domain {d} maps to both {seen[d]} and {k}")
+        seen[d] = k
+for d in domains:
+    if d not in seen:
+        bad.append(f"kit domain {d} maps to no ADR-0049 domain (fleet_domains)")
+for kind, eid in (doc.get("copy_kinds") or {}).items():
+    if eid not in ids:
+        bad.append(f"copy_kinds {kind} -> {eid}: no such entry")
+print("\n".join(bad) if bad else f"✓ map.yaml: {len(entries)} entries, {len(domains)} kit domains, all mapped to ADR-0049")
+sys.exit(1 if bad else 0)

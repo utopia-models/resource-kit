@@ -1,0 +1,554 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 415.73999999999995,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.98,
+      "text": "Cool. So let's talk about communicating with clients and specifically inbound clients. So"
+    },
+    {
+      "id": 1,
+      "start": 6.98,
+      "end": 10.48,
+      "text": "there are two different types of clients on Upwork. We have outbound, which is where you're"
+    },
+    {
+      "id": 2,
+      "start": 10.48,
+      "end": 14.5,
+      "text": "applying for jobs. Casey just covered that. And then we have inbound, which is what I'm covering"
+    },
+    {
+      "id": 3,
+      "start": 14.5,
+      "end": 20.28,
+      "text": "now. So clients can contact you personally on Upwork and that can be an inbound message. And"
+    },
+    {
+      "id": 4,
+      "start": 20.28,
+      "end": 25.580000000000002,
+      "text": "that's without even applying for a job. So this is like one of the best case scenarios because"
+    },
+    {
+      "id": 5,
+      "start": 25.58,
+      "end": 30.959999999999997,
+      "text": "they may have reached out to other people, but they also specifically reached out to you."
+    },
+    {
+      "id": 6,
+      "start": 31.299999999999997,
+      "end": 34.96,
+      "text": "And like, that's it. They didn't put a job out or maybe they do have a job out, but they also"
+    },
+    {
+      "id": 7,
+      "start": 34.96,
+      "end": 40.16,
+      "text": "like personally inbound message you. But the truth is, is that you can randomly get messages"
+    },
+    {
+      "id": 8,
+      "start": 40.16,
+      "end": 46.84,
+      "text": "in your DMs from potential clients. So here's what you need to know about communicating with"
+    },
+    {
+      "id": 9,
+      "start": 46.84,
+      "end": 52.5,
+      "text": "clients inbound. So a lot of the same principles that apply to outbound apply to inbound. The"
+    },
+    {
+      "id": 10,
+      "start": 52.5,
+      "end": 55.4,
+      "text": "moment you get that message, you want to reply."
+    },
+    {
+      "id": 11,
+      "start": 55.58,
+      "end": 62.18,
+      "text": "As fast as humanly possible. I don't care if you are in the office. I don't care if you are out of"
+    },
+    {
+      "id": 12,
+      "start": 62.18,
+      "end": 68.1,
+      "text": "the office. Do you want the client or not? If you get a response and you have your phone on you,"
+    },
+    {
+      "id": 13,
+      "start": 68.16,
+      "end": 73.25999999999999,
+      "text": "which by the way, you should have Upwork on your phone and you should have notifications set up to"
+    },
+    {
+      "id": 14,
+      "start": 73.25999999999999,
+      "end": 78.56,
+      "text": "go to your phone whenever you get a message. Whenever you get that message, you need to reply"
+    },
+    {
+      "id": 15,
+      "start": 78.56,
+      "end": 82.34,
+      "text": "to them extremely, extremely fast. A lot of times it's going to be, for example, I'll just, I'll just"
+    },
+    {
+      "id": 16,
+      "start": 82.34,
+      "end": 85.46,
+      "text": "give you an example from my end. So there could be like, Hey, you know, uh, you know, I'm looking"
+    },
+    {
+      "id": 17,
+      "start": 85.46,
+      "end": 85.56,
+      "text": "for a job. I'm looking for a job. I'm looking for a job. I'm looking for a job. I'm looking for a job."
+    },
+    {
+      "id": 18,
+      "start": 85.58,
+      "end": 90.17999999999999,
+      "text": "I'm looking for somebody to help with my, uh, Klaviyo account. Would be excited to chat, you know,"
+    },
+    {
+      "id": 19,
+      "start": 90.17999999999999,
+      "end": 93.8,
+      "text": "this week about it. Then what I do is I immediately reply and be like, Hey, we'd love to chat. And I"
+    },
+    {
+      "id": 20,
+      "start": 93.8,
+      "end": 98.44,
+      "text": "immediately send them a booking link to book a call with me through Upwork. I do that immediately."
+    },
+    {
+      "id": 21,
+      "start": 98.72,
+      "end": 103.28,
+      "text": "And then after that, you know, we, you know, I send more messages about, you know, authority"
+    },
+    {
+      "id": 22,
+      "start": 103.28,
+      "end": 109.16,
+      "text": "and different things that I have inside of my industry. So what I say here is that when they"
+    },
+    {
+      "id": 23,
+      "start": 109.16,
+      "end": 112.86,
+      "text": "message, you're probably not the only one. So it could be that you're the only one. They may have"
+    },
+    {
+      "id": 24,
+      "start": 112.86,
+      "end": 115.52,
+      "text": "only reached out to you, but they probably have messaged other people as well. You,"
+    },
+    {
+      "id": 25,
+      "start": 115.52,
+      "end": 118.42,
+      "text": "you want to reply fast and send them more info about what you've done immediately."
+    },
+    {
+      "id": 26,
+      "start": 118.78,
+      "end": 123.6,
+      "text": "Going back to this example, let's say a random guy named Andrew messages me on Upwork about his"
+    },
+    {
+      "id": 27,
+      "start": 123.6,
+      "end": 127.67999999999999,
+      "text": "Klaviyo account. He's like, Hey man, I need help with my Klaviyo account. Would love to set up a"
+    },
+    {
+      "id": 28,
+      "start": 127.67999999999999,
+      "end": 133.42,
+      "text": "call with you tomorrow. All I do is I mean to say, Hey, Andrew would love to, would love to hop on a"
+    },
+    {
+      "id": 29,
+      "start": 133.42,
+      "end": 138.2,
+      "text": "call with you. Here's my, uh, you know, here's my link to book a call. And again, that link comes"
+    },
+    {
+      "id": 30,
+      "start": 138.2,
+      "end": 141.8,
+      "text": "directly from Upwork. You just, there's like a little three dots in the top right corner."
+    },
+    {
+      "id": 31,
+      "start": 141.8,
+      "end": 145.4,
+      "text": "You hit that, you, you put the booking call or the, the book of call link,"
+    },
+    {
+      "id": 32,
+      "start": 145.4,
+      "end": 151.4,
+      "text": "in the, in the chat. And then after you send that, you also send more information about what"
+    },
+    {
+      "id": 33,
+      "start": 151.4,
+      "end": 156.36,
+      "text": "you've done. So I suggest having some sort of Google document that has a quick message that"
+    },
+    {
+      "id": 34,
+      "start": 156.36,
+      "end": 159.86,
+      "text": "you can just copy and paste. And it says like, here's more information about me. And then it"
+    },
+    {
+      "id": 35,
+      "start": 159.86,
+      "end": 164.24,
+      "text": "has like three bullet points with proof. Mine is like, Hey, I've had $15 million in email marketing"
+    },
+    {
+      "id": 36,
+      "start": 164.24,
+      "end": 168.46,
+      "text": "results through Klaviyo, et cetera, et cetera. It's just like proof elements. So once they message"
+    },
+    {
+      "id": 37,
+      "start": 168.46,
+      "end": 172.34,
+      "text": "you again, you reply and say, yeah, let's set up a call. Here's my call link. And then from there,"
+    },
+    {
+      "id": 38,
+      "start": 172.38,
+      "end": 174.96,
+      "text": "I also send them information on what I've done."
+    },
+    {
+      "id": 39,
+      "start": 175.4,
+      "end": 181.0,
+      "text": "And then the call. So how should the call go? First and foremost, I am not a sales expert."
+    },
+    {
+      "id": 40,
+      "start": 181.44,
+      "end": 186.06,
+      "text": "So I'm, I'm going to put that right out there. But what I would say is there are sales experts"
+    },
+    {
+      "id": 41,
+      "start": 186.06,
+      "end": 191.6,
+      "text": "that, that have courses or have modules in this course. So go watch those. Don't fully listen"
+    },
+    {
+      "id": 42,
+      "start": 191.6,
+      "end": 196.68,
+      "text": "to me on this, but what I will tell you is what I've experienced is that when you get on these"
+    },
+    {
+      "id": 43,
+      "start": 196.68,
+      "end": 201.04000000000002,
+      "text": "calls, these people are already very, very warm. And since they reached out to you, especially"
+    },
+    {
+      "id": 44,
+      "start": 201.04000000000002,
+      "end": 205.36,
+      "text": "inbound, they already trust you or have a good amount of trust with you. They probably have"
+    },
+    {
+      "id": 45,
+      "start": 205.4,
+      "end": 211.42000000000002,
+      "text": "some last minute questions. So all I typically do on that call is first and foremost, my mindset"
+    },
+    {
+      "id": 46,
+      "start": 211.42000000000002,
+      "end": 216.0,
+      "text": "is like, I'm the man and I can do this. Like I can get this project done for the person. So a lot of"
+    },
+    {
+      "id": 47,
+      "start": 216.0,
+      "end": 220.16,
+      "text": "it's just a mindset issue. Like get in your head that you are the man, you are the person, the man"
+    },
+    {
+      "id": 48,
+      "start": 220.16,
+      "end": 227.44,
+      "text": "or the woman, whatever. You are the person that can get this job done for this person. So understand"
+    },
+    {
+      "id": 49,
+      "start": 227.44,
+      "end": 232.88,
+      "text": "that. And then secondly, is just have a conversation with them. Typically how these calls go is let's,"
+    },
+    {
+      "id": 50,
+      "start": 232.88,
+      "end": 235.38,
+      "text": "let's go back to the Andrew example. I'm like, Hey, Andrew, you know, I'm a sales expert. I'm a"
+    },
+    {
+      "id": 51,
+      "start": 235.4,
+      "end": 240.16,
+      "text": "really excited to chat with you. Great to, great to meet, officially meet you. Tell me more about"
+    },
+    {
+      "id": 52,
+      "start": 240.16,
+      "end": 243.72,
+      "text": "your situation. Like that's how it goes. And then they open up, tell you about their situation."
+    },
+    {
+      "id": 53,
+      "start": 243.9,
+      "end": 248.9,
+      "text": "You just listen. And then you reply with what you think you can help them with. It's as simple as"
+    },
+    {
+      "id": 54,
+      "start": 248.9,
+      "end": 253.38,
+      "text": "that. Again, I am not a sales expert by any means that I don't claim to be, but it's super, super"
+    },
+    {
+      "id": 55,
+      "start": 253.38,
+      "end": 261.94,
+      "text": "simple. Now with my specific industry, typically how the sales process goes is I have a call."
+    },
+    {
+      "id": 56,
+      "start": 261.94,
+      "end": 267.21999999999997,
+      "text": "I say, I need to do an audit to understand everything that you need. Then I do an audit"
+    },
+    {
+      "id": 57,
+      "start": 267.21999999999997,
+      "end": 271.14,
+      "text": "and then I send the audit. We have another call. And then I close from that second call."
+    },
+    {
+      "id": 58,
+      "start": 271.4,
+      "end": 276.42,
+      "text": "So it's going to vary depending on what industry you're in. I can't predict what industry you're"
+    },
+    {
+      "id": 59,
+      "start": 276.42,
+      "end": 280.76,
+      "text": "in because I'm just making this video right now. But what I can tell you is post call,"
+    },
+    {
+      "id": 60,
+      "start": 281.08,
+      "end": 285.26,
+      "text": "you want to follow up immediately. You want to summarize what you discussed and you want to get"
+    },
+    {
+      "id": 61,
+      "start": 285.26,
+      "end": 289.65999999999997,
+      "text": "next steps in writing immediately at the upward chat. So for example, if I had that call with"
+    },
+    {
+      "id": 62,
+      "start": 289.65999999999997,
+      "end": 291.92,
+      "text": "Andrew, I'm like, Hey, Andrew is great chatting with you. I'm going to send you a call. I'm going to"
+    },
+    {
+      "id": 63,
+      "start": 291.94,
+      "end": 296.78,
+      "text": "you today. Let's go ahead. And, or I can say, um, you know, what we discussed is the following."
+    },
+    {
+      "id": 64,
+      "start": 296.78,
+      "end": 301.94,
+      "text": "And then I can say, uh, you know, let's get a Klaviyo audit set up. Here's exactly how to set"
+    },
+    {
+      "id": 65,
+      "start": 301.94,
+      "end": 306.72,
+      "text": "that up. That simple. And then one, one thing I do put here is the off platform warning. So"
+    },
+    {
+      "id": 66,
+      "start": 306.72,
+      "end": 311.46,
+      "text": "do not sit there and immediately try to take it off upward. Do not do that. Don't go back to the"
+    },
+    {
+      "id": 67,
+      "start": 311.46,
+      "end": 317.86,
+      "text": "chat and be like, yeah, let's continue this via email. Do not say that. Like if you watched my"
+    },
+    {
+      "id": 68,
+      "start": 317.86,
+      "end": 321.3,
+      "text": "previous videos in this course where I talk about like the do's and don'ts of Upwork, I always"
+    },
+    {
+      "id": 69,
+      "start": 321.3,
+      "end": 321.92,
+      "text": "suggest not to do that. I always suggest not to do that. I always suggest not to do that. I always"
+    },
+    {
+      "id": 70,
+      "start": 321.92,
+      "end": 326.04,
+      "text": "suggest not moving things off Upwork and being very, very careful about that. But you want to"
+    },
+    {
+      "id": 71,
+      "start": 326.04,
+      "end": 330.96000000000004,
+      "text": "make sure that if for some reason you would get banned, that you have substantial proof that you"
+    },
+    {
+      "id": 72,
+      "start": 330.96000000000004,
+      "end": 335.1,
+      "text": "were not the one that suggested taking it off Upwork. Because if you're in a chat and the"
+    },
+    {
+      "id": 73,
+      "start": 335.1,
+      "end": 341.34000000000003,
+      "text": "client says, Hey, let's, let's move this to email. If you, if they do that and they get flagged,"
+    },
+    {
+      "id": 74,
+      "start": 341.36,
+      "end": 347.64,
+      "text": "then it's their fault. So what I typically do is even if the client suggests taking it off Upwork,"
+    },
+    {
+      "id": 75,
+      "start": 347.64,
+      "end": 351.70000000000005,
+      "text": "I will reply in Upwork and be like, Hey, um, you know, due to Upwork's terms of service,"
+    },
+    {
+      "id": 76,
+      "start": 351.82,
+      "end": 351.90000000000003,
+      "text": "I don't want to take it off Upwork. So if you're in a chat and the client suggests taking it off"
+    },
+    {
+      "id": 77,
+      "start": 351.92,
+      "end": 354.6,
+      "text": "Upwork, I don't want to take this off because that goes against their terms of service. So you"
+    },
+    {
+      "id": 78,
+      "start": 354.6,
+      "end": 359.26,
+      "text": "really, you really, uh, you really make sure that you're following their TOS and you put it in"
+    },
+    {
+      "id": 79,
+      "start": 359.26,
+      "end": 364.48,
+      "text": "writing in the chat so that Upwork, it signals to Upwork that you're following the rules. Um,"
+    },
+    {
+      "id": 80,
+      "start": 365.14000000000004,
+      "end": 368.96000000000004,
+      "text": "so that's what I suggest. Again, communicating with clients inbound is super, super simple."
+    },
+    {
+      "id": 81,
+      "start": 369.20000000000005,
+      "end": 373.52000000000004,
+      "text": "It's as simple as reply fast, give them proof that you know what you're talking about. Because"
+    },
+    {
+      "id": 82,
+      "start": 373.52000000000004,
+      "end": 377.34000000000003,
+      "text": "again, if they come inbound, so, so if they reply to you or if they reach out to you,"
+    },
+    {
+      "id": 83,
+      "start": 377.34000000000003,
+      "end": 381.86,
+      "text": "they send you an inbound message. They know nothing except what's on your profile. So I,"
+    },
+    {
+      "id": 84,
+      "start": 381.86,
+      "end": 385.94,
+      "text": "I immediately reply. I say, you know, thanks for reaching out. Here's the link to book a call with"
+    },
+    {
+      "id": 85,
+      "start": 385.94,
+      "end": 391.56,
+      "text": "me. And then I send proof elements to them about what I've done. And then when we're on the call,"
+    },
+    {
+      "id": 86,
+      "start": 391.64,
+      "end": 396.32,
+      "text": "I diagnosed their issue. I just have a conversation with them. It's as simple as that. After the call,"
+    },
+    {
+      "id": 87,
+      "start": 396.36,
+      "end": 400.48,
+      "text": "I follow up immediately, summarize what we discussed and immediately put next steps in"
+    },
+    {
+      "id": 88,
+      "start": 400.48,
+      "end": 404.86,
+      "text": "writing. And then again, like I said, the off platform warning, don't push to take it off of"
+    },
+    {
+      "id": 89,
+      "start": 404.86,
+      "end": 410.40000000000003,
+      "text": "Upwork. Keep it on Upwork, follow the terms of service and you will be okay. So that's everything"
+    },
+    {
+      "id": 90,
+      "start": 410.4,
+      "end": 415.73999999999995,
+      "text": "about communicate communicating with clients inbound. Let's keep moving on to the next module."
+    }
+  ]
+}

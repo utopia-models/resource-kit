@@ -1,0 +1,254 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 89.24,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.7600000000000002,
+      "text": "So I want to talk about this graphic I made right here."
+    },
+    {
+      "id": 1,
+      "start": 3.84,
+      "end": 5.84,
+      "text": "Is this graphic 100% perfect?"
+    },
+    {
+      "id": 2,
+      "start": 6.08,
+      "end": 8.0,
+      "text": "No, and that's okay."
+    },
+    {
+      "id": 3,
+      "start": 8.42,
+      "end": 11.5,
+      "text": "So I one-shotted this with the prompt of something like,"
+    },
+    {
+      "id": 4,
+      "start": 11.86,
+      "end": 16.04,
+      "text": "here's my ad script, turn this into a prompt"
+    },
+    {
+      "id": 5,
+      "start": 16.04,
+      "end": 19.1,
+      "text": "that can turn this into a flow chart"
+    },
+    {
+      "id": 6,
+      "start": 19.1,
+      "end": 21.400000000000002,
+      "text": "to communicate all the details"
+    },
+    {
+      "id": 7,
+      "start": 21.400000000000002,
+      "end": 23.240000000000002,
+      "text": "that are listed in the script, right?"
+    },
+    {
+      "id": 8,
+      "start": 23.42,
+      "end": 25.16,
+      "text": "That's pretty much what I said."
+    },
+    {
+      "id": 9,
+      "start": 25.6,
+      "end": 26.92,
+      "text": "Am I completely happy with it?"
+    },
+    {
+      "id": 10,
+      "start": 27.0,
+      "end": 27.28,
+      "text": "No."
+    },
+    {
+      "id": 11,
+      "start": 27.64,
+      "end": 29.98,
+      "text": "Like right here, what the hell is a professional profile"
+    },
+    {
+      "id": 12,
+      "start": 29.98,
+      "end": 30.28,
+      "text": "of this?"
+    },
+    {
+      "id": 13,
+      "start": 30.36,
+      "end": 31.04,
+      "text": "It means nothing."
+    },
+    {
+      "id": 14,
+      "start": 31.240000000000002,
+      "end": 32.12,
+      "text": "Who is this guy?"
+    },
+    {
+      "id": 15,
+      "start": 32.22,
+      "end": 33.02,
+      "text": "It's kind of cheesy."
+    },
+    {
+      "id": 16,
+      "start": 33.56,
+      "end": 34.16,
+      "text": "And then what is this?"
+    },
+    {
+      "id": 17,
+      "start": 34.3,
+      "end": 36.120000000000005,
+      "text": "Contact info at information."
+    },
+    {
+      "id": 18,
+      "start": 36.34,
+      "end": 38.120000000000005,
+      "text": "Like it doesn't matter."
+    },
+    {
+      "id": 19,
+      "start": 38.36,
+      "end": 39.72,
+      "text": "This is about speed, right?"
+    },
+    {
+      "id": 20,
+      "start": 39.8,
+      "end": 42.02,
+      "text": "So it was most of the way there."
+    },
+    {
+      "id": 21,
+      "start": 42.2,
+      "end": 44.94,
+      "text": "I checked everything for making sure"
+    },
+    {
+      "id": 22,
+      "start": 44.94,
+      "end": 46.72,
+      "text": "that there was no spelling mistakes."
+    },
+    {
+      "id": 23,
+      "start": 46.72,
+      "end": 48.04,
+      "text": "And then I ran with it, right?"
+    },
+    {
+      "id": 24,
+      "start": 48.06,
+      "end": 49.980000000000004,
+      "text": "And I made the most of what I created here."
+    },
+    {
+      "id": 25,
+      "start": 49.980000000000004,
+      "end": 54.22,
+      "text": "If you get something that is 90%, 95% of the way there,"
+    },
+    {
+      "id": 26,
+      "start": 54.42,
+      "end": 55.68,
+      "text": "use it and make the video."
+    },
+    {
+      "id": 27,
+      "start": 56.08,
+      "end": 59.74,
+      "text": "Don't worry about making the graphic 100% perfect."
+    },
+    {
+      "id": 28,
+      "start": 59.98,
+      "end": 62.14,
+      "text": "And spending an hour doing that"
+    },
+    {
+      "id": 29,
+      "start": 62.14,
+      "end": 64.2,
+      "text": "before you just make your video."
+    },
+    {
+      "id": 30,
+      "start": 64.53999999999999,
+      "end": 66.74,
+      "text": "So that's what this video was about."
+    },
+    {
+      "id": 31,
+      "start": 66.84,
+      "end": 68.17999999999999,
+      "text": "Wanted to show you the graphic,"
+    },
+    {
+      "id": 32,
+      "start": 68.42,
+      "end": 70.0,
+      "text": "show you some problems I saw with it,"
+    },
+    {
+      "id": 33,
+      "start": 70.02,
+      "end": 71.97999999999999,
+      "text": "but I didn't care and I didn't change it."
+    },
+    {
+      "id": 34,
+      "start": 72.06,
+      "end": 72.96,
+      "text": "I just made the video."
+    },
+    {
+      "id": 35,
+      "start": 73.12,
+      "end": 76.4,
+      "text": "I sent it off because I know my winning factor,"
+    },
+    {
+      "id": 36,
+      "start": 76.6,
+      "end": 79.02,
+      "text": "my number one advantage in Upwork is my speed to lead."
+    },
+    {
+      "id": 37,
+      "start": 79.3,
+      "end": 81.5,
+      "text": "And I know I've already done more work"
+    },
+    {
+      "id": 38,
+      "start": 81.5,
+      "end": 83.58,
+      "text": "creating this graphic and making a video"
+    },
+    {
+      "id": 39,
+      "start": 83.58,
+      "end": 87.44,
+      "text": "than probably 95% of the people applying"
+    },
+    {
+      "id": 40,
+      "start": 87.44,
+      "end": 89.24,
+      "text": "for the same gig that I was going after."
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+# Resource kit pass: outbound_copy, vsl, one_shot, domain_sales_pipeline_crm
+# Researched 2026-11-28. Every add pointer was fetched (HTTP 200) with a browser UA from this box on 2026-11-28
+# unless marked `fetch: 403` (bot wall, page exists, search returned it). Pages marked evidence: read were opened;
+# evidence: verify = found by search/200 only, not read.
+# Vendor-sourced numbers (GigRadar, UpHunt, Instantly, lemlist) are vendor-reported, not independent; each add says so.
+# Doctrine check: no add cites our own sends. Fazio is not an add and gates nothing.
+summary:
+  adds: 25
+  changes: 22
+  gaps_found:
+    - "No public primary page found where Saraev, Ottley or Fazio publishes a VSL/proposal script word for word. Only video titles + third-party digests. Transcript pull (yt-dlp captions) is the next step, not more search."
+    - "No named external 45-70 s personalised-video script with a full transcript exists in the kit yet; vsl-external-scripts points only at our own docs."
+    - "Jon Benson, Eric Nowoslawski, Alex Berman, Sam McKenna: no primary public framework found (sites 403/000/search empty). Not added."
+    - "Upwork's own proposal pages return 403 to curl (exist, bot-walled); not added as pointers."
+add:
+- id: gigradar-reply-rate-data
+  domain: outbound_copy
+  target: GigRadar "Upwork proposal template reply rate" (data from 133,872 proposals, Dec 2025-Feb 2026)
+  kind: doc
+  status: chosen
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://gigradar.io/blog/upwork-proposal-template-reply-rate
+  what_we_copy: "Closing line 'answer any questions' +5.89pp (n=630) vs 'would you be open to' -2.74pp (n=1,268); 'send a Loom' offer +3.70pp (n=1,892); first-name greeting 8.50% vs 'Hi there' 6.88%. External data, not our sends. Education and design niches invert the Loom effect, so gate per category."
+  caveat: vendor-reported, univariate lifts, own customers; Loom-offer letters got ~50% more replies but not more contracts (n=210)
+  decided_where: this pass (RK-outbound); supports Tyler card 11-27 close 'Happy to answer any questions'
+  owner: architect
+- id: gigradar-winning-proposals
+  domain: outbound_copy
+  target: 'GigRadar "5 real Upwork jobs: winning proposals"'
+  kind: doc
+  status: candidate
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://gigradar.io/blog/5-real-upwork-jobs-winning-proposals
+  what_we_copy: "Opener names two specifics from the post in the buyer's words ('Two details stood out:'), then a first milestone written 'Done = <client metric>', ONE proof artifact, choice CTA. Slots straight into Fazio S7 first line."
+  caveat: cases anonymised and lightly composited (page says so); use structure, not outcomes
+  decided_where: this pass
+  owner: architect
+- id: gigradar-proposal-library
+  domain: domain_sales_pipeline_crm
+  target: GigRadar "Upwork proposal library guide"
+  kind: doc
+  status: chosen
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://gigradar.io/blog/upwork-proposal-library-guide
+  what_we_copy: "Tag every template lane__outcome__icp__vX.Y; keep a variant only if it lifts reply >=~20% without hurting wins, tested on 30-50 sends; track reply, shortlist, win, revenue-per-proposal per lane. Gives Eagle Eye hunts a template-registry shape and the A/B rule."
+  decided_where: this pass; extends gigradar-upwork-funnel
+  owner: eagle
+- id: gigradar-ai-vs-handwritten
+  domain: outbound_copy
+  target: GigRadar "why hand-written templates beat GPT-4o on Upwork"
+  kind: doc
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://gigradar.io/blog/ai-proposals-upwork
+  what_we_copy: "Reply rate falls as AI-cliche count rises (8.13% hand-written vs 7.13% GPT-4o per search summary): the data basis for the unslop pass on the cover letter. Read the page before citing numbers."
+  decided_where: this pass
+  owner: architect
+- id: gigradar-monthly-report
+  domain: outbound_copy
+  target: GigRadar monthly Upwork market report
+  kind: doc
+  status: reference
+  evidence: verify
+  how: run
+  pointers:
+    docs: https://gigradar.io/upwork/reports/2026/03/all-industries
+  what_we_copy: "Use as the baseline for our own reply-rate target (agency average ~7.45%, top quartile ~12.86% per search summary); check monthly, no code."
+  decided_where: this pass
+  owner: architect
+- id: instantly-benchmark-2026
+  domain: outbound_copy
+  target: Instantly 2026 Cold Email Benchmark Report
+  kind: doc
+  status: chosen
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://instantly.ai/cold-email-benchmark-report-2026
+  what_we_copy: "Follow-up written to read like a reply beats a formal follow-up by ~30%; first touch under 80 words; one CTA; 58% of replies come from step one. Use for the day-3 follow-up slot where Fazio has no template."
+  caveat: vendor data, covers 2025 sends, cold B2B email not Upwork
+  decided_where: this pass
+  owner: architect
+- id: lemlist-cold-email-benchmarks
+  domain: outbound_copy
+  target: lemlist cold email benchmarks
+  kind: doc
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://lemlist.com/blog/cold-email-benchmarks/
+  what_we_copy: "Cross-check Instantly numbers; copy nothing until a figure agrees across both."
+  decided_where: this pass
+  owner: architect
+- id: lemlist-template-library
+  domain: outbound_copy
+  target: lemlist 21 cold email templates / Close cold email templates / Woodpecker template gallery
+  kind: doc
+  status: candidate
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://lemlist.com/blog/cold-email-templates
+    - https://close.com/blog/cold-email-templates
+    - https://woodpecker.co/templates/
+  what_we_copy: "Slot-level source for non-Upwork outreach (warm/cold/network, rule 17): copy one named template verbatim per slot, cite the page. Pick by audience, never edit for uniqueness."
+  decided_where: 'this pass; Tyler 11-24 #3240'
+  owner: architect
+- id: uphunt-video-proposal-script
+  domain: vsl
+  target: UpHunt "Upwork video proposals / Loom reply rates 2026"
+  kind: doc
+  status: candidate
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://uphunt.io/blog/upwork-video-proposals-loom-reply-rates-2026
+  what_we_copy: "Four-block script: hook 0:00-0:15 (client first name + exact project title), react 0:15-0:45 (screen-share their material, name one thing), plan 0:45-1:00 (week 1/2/3-4), close 1:00-1:15 (one binary question). Link on cover-letter line 1, letter under 150 words. Fits the 45-70 s target."
+  caveat: 'reply-rate table is unsourced (UpHunt sells alerts); copy the script shape only. ''Generic intro lowers reply'' conflicts with reusable-intro plan (rule 10): test, do not assume.'
+  decided_where: this pass
+  owner: architect
+- id: loom-video-prospecting-demo
+  domain: vsl
+  target: Loom (Atlassian) "video prospecting" - demo-built-for-their-site example
+  kind: doc
+  status: chosen
+  evidence: read
+  how: copy
+  pointers:
+    docs:
+    - https://www.atlassian.com/blog/loom/video-prospecting
+    - https://www.loom.com/learn/sales-prospecting
+  what_we_copy: "Five beats that match our one-shot exactly: email hook names a need and says 'I built a demo for your site'; walk their site; show your tool inside it; type a realistic visitor question live; close on the sales result plus one CTA in the video. Under 3 min, no script, animated GIF thumbnail."
+  caveat: Intercom +19% reply is vendor-cited
+  decided_where: this pass
+  owner: architect
+- id: lemlist-video-for-sales
+  domain: vsl
+  target: lemlist "video for sales" (video prospecting guide)
+  kind: doc
+  status: candidate
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://www.lemlist.com/blog/video-for-sales
+  what_we_copy: "Thumbnail = screenshot of the prospect's own site with their name; 30-60 s; tier 1 leads get a unique video, tier 2 a reusable one per bucket (our intro-per-job-type plan); unlisted YouTube host."
+  caveat: vendor claims; Upwork attaches MP4, so thumbnail rule applies to the poster frame only
+  decided_where: this pass
+  owner: architect
+- id: lemlist-zendesk-video
+  domain: vsl
+  target: lemlist x Zendesk "30 meetings with personalized videos"
+  kind: doc
+  status: reference
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://lemlist.com/blog/how-zendesk-booked-30-meetings-using-personalized-videos-at-scale-with-lemlist
+  what_we_copy: "Clickable video thumbnail (play button over their site screenshot + name) drove most clicks (80% CTR, 60% open per page); video and booking link on one page. Exact copy not published."
+  decided_where: this pass
+  owner: architect
+- id: lemlist-atomic-agency
+  domain: vsl
+  target: lemlist x The Atomic Agency (agency video outreach)
+  kind: doc
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://lemlist.com/use-cases/the-atomic-agency
+  what_we_copy: "Agency selling to clients with per-lead video thumbnail plus landing page with calendar; read before citing numbers."
+  decided_where: this pass
+  owner: architect
+- id: saraev-upwork-loom
+  domain: outbound_copy
+  target: Nick Saraev - "Watch me send Upwork apps & generate leads (real Loom vids)" and his Upwork automation videos
+  kind: person
+  status: candidate
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://www.youtube.com/@nicksaraev
+    - https://recapio.com/digest/watch-me-send-upwork-apps-generate-leads-real-loom-vids-by-nick-saraev-daily-updates
+    - https://www.leftclick.ai
+  what_we_copy: "Pull the captions of that one video (yt-dlp) and copy his spoken Loom intro and application order beat for beat. Only the video title and a two-minute-Loom quote were confirmed; the recapio digest page had no transcript."
+  caveat: 'his Upwork template pack is paid (leftclicker.gumroad.com): cite by path, never public, never required'
+  decided_where: this pass; replaces the empty 'operators' entry
+  owner: architect
+- id: ottley-first-client
+  domain: outbound_copy
+  target: Liam Ottley - "How to make your first $1,000 online with AI" (Upwork profile, proposals) and "I signed 3 AAA clients in 2 days"
+  kind: person
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://www.youtube.com/@LiamOttley
+    - https://recapio.com/digest/how-to-make-your-first-1000-online-with-ai-no-bs-guide-by-liam-ottley
+  what_we_copy: "Profile video plus proposal tracking steps; outreach channel list (LinkedIn, IG DM, cold email, calls). Digest pages only; pull his captions before citing a line."
+  decided_where: this pass
+  owner: architect
+- id: nate-herk-ai-automation
+  domain: outbound_copy
+  target: Nate Herk - AI Automation Society (free community, Upwork and outreach videos)
+  kind: person
+  status: candidate
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://www.youtube.com/@nateherk
+    - https://www.skool.com/ai-automation-society
+  what_we_copy: "Channel only confirmed (200). Candidate third source beside Saraev and Ottley for Upwork-AI-agency applications; extract one video transcript with a named script before promoting."
+  decided_where: this pass
+  owner: architect
+- id: n8n-loom-script-from-upwork
+  domain: one_shot
+  target: n8n template 11965 "personalized Loom video scripts from Upwork jobs with Claude"
+  kind: repo
+  status: candidate
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://n8n.io/workflows/11965-create-personalized-loom-video-scripts-from-upwork-jobs-with-claude-ai/
+  what_we_copy: "Prompt and node order for turning a job post into a Loom script; compare with our script writer. Also n8n 15789 ('Nick Saraev formula', 55-75 word letter) https://n8n.io/workflows/15789-write-upwork-proposals-from-vollna-alerts-using-claude-gmail-and-sheets/ for the letter length."
+  decided_where: this pass
+  owner: architect
+- id: oneshot-open-lovable
+  domain: one_shot
+  target: Firecrawl open-lovable (clone any website as a React app, MIT, ~29k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  how: fork
+  pointers:
+    repo: https://github.com/firecrawl/open-lovable
+  what_we_copy: "Scrape the client's own site to seed the demo: URL in, React app out, sandboxed (E2B or a self-hosted sandbox). Fork the scrape-then-generate step into the one-shot so the demo shows THEIR brand. Needs a Firecrawl key (check cred find before use)."
+  decided_where: this pass
+  owner: eagle
+- id: oneshot-screenshot-to-code
+  domain: one_shot
+  target: abi/screenshot-to-code
+  kind: repo
+  status: candidate
+  evidence: verify
+  how: fork
+  pointers:
+    repo: https://github.com/abi/screenshot-to-code
+  what_we_copy: "Screenshot or recording of a client page to HTML/React; fallback for sites open-lovable cannot scrape. Read license before forking."
+  decided_where: this pass
+  owner: eagle
+- id: oneshot-bolt-diy
+  domain: one_shot
+  target: stackblitz-labs/bolt.diy (open Bolt)
+  kind: repo
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    repo:
+    - https://github.com/stackblitz-labs/bolt.diy
+    - https://github.com/stackblitz/bolt.new
+  what_we_copy: "System prompt and WebContainer in-browser run loop as the model for 'live preview URL inside the video'. Read only."
+  decided_where: this pass
+  owner: eagle
+- id: oneshot-v0-prompt-formula
+  domain: one_shot
+  target: Vercel "How to prompt v0"
+  kind: doc
+  status: chosen
+  evidence: read
+  how: copy
+  pointers:
+    docs:
+    - https://vercel.com/blog/how-to-prompt-v0
+    - https://v0.app/docs
+  what_we_copy: "Prompt template for the one-shot builder: 'Build [surface: components, data, actions]. Used by [who] in [moment] to [decision]. Constraints: device, tone, layout.' Fill from the job post."
+  decided_where: this pass
+  owner: eagle
+- id: oneshot-lovable-prompting
+  domain: one_shot
+  target: Lovable prompting guide (docs.lovable.dev)
+  kind: doc
+  status: chosen
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://docs.lovable.dev/prompting/prompting-one
+  what_we_copy: "Four questions before building (what, who, why, the one key action) plus 'design with real content, not placeholders' plus 'ask clarifying questions first'. The last two map to our never-mock-data rule."
+  decided_where: this pass
+  owner: eagle
+- id: oneshot-showcases
+  domain: one_shot
+  target: Lovable templates (official gallery), Replit Agent docs
+  kind: doc
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://v0.app/templates
+    - https://docs.replit.com/replitai/agent
+    - https://replit.com/agent
+  what_we_copy: "Pick the closest gallery template per job type as the demo skeleton (census of what real builds look like). Lovable's gallery is login-gated (403 to curl); Replit and Bolt have no official gallery."
+  decided_where: this pass
+  owner: eagle
+- id: oneshot-system-prompts
+  domain: one_shot
+  target: x1xhlol/system-prompts-and-models-of-ai-tools (collected v0, Lovable, Bolt, Replit prompts)
+  kind: repo
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    repo: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+  what_we_copy: "Read how v0/Lovable/Bolt structure their build prompts; third-party extraction, unofficial. Never ship or quote verbatim; adopt the structure only."
+  decided_where: this pass
+  owner: eagle
+- id: vsl-structure-guides
+  domain: vsl
+  target: Vidpros VSL examples, ContentBeta best VSLs, Copy Posse VSL how-to
+  kind: doc
+  status: reference
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://vidpros.com/video-sales-letter-examples/
+    - https://www.contentbeta.com/blog/best-video-sales-letter-examples/
+    - https://copyposse.com/
+  what_we_copy: "Use only as an index of real VSLs to pull transcripts from (the guides give a generic hook-problem-stakes-solution-proof-offer spine, no transcripts). Copy Posse's paid course is out; free blog only."
+  decided_where: this pass
+  owner: architect
+change:
+- target: operators
+  field: copy
+  old: "NONE VERIFIED. Searches this pass found no primary page where any of the three publishes a pipeline or cadence..."
+  new: "Superseded: Saraev, Ottley, Herk are now separate entries (saraev-upwork-loom, ottley-first-client, nate-herk-ai-automation) with one named video each. Remove Fazio from this entry."
+  why: one entry held three people and listed Fazio's channel, duplicating copy-fazio; entries cite one id each
+- target: operators
+  field: pointers.docs
+  old: "nicksaraev.com, skool.com/makerschool, 3 YouTube channels, morningsideai.com"
+  new: "Delete the entry after the three splits land; if kept, status rejected for sales_pipeline (none of them publishes a pipeline)."
+  why: all pointers were landing pages; the entry never produced a mechanism
+- target: copy-fazio
+  field: pointers.docs
+  old: "https://ocp.wiki/docs"
+  new: "(remove URL) refs: net/work/offers/fazio/ and utopia-models/eagle-eye-utopia library/sources/fazio via fleet/kit/checkout.sh"
+  why: ocp.wiki/docs answers 200 publicly; the Fazio playbook is cited by path (LLM-augmented agency playbook built by Max from course notes; ours to publish (Tyler, 12-02))
+- target: copy-fazio
+  field: copy
+  old: "Upwork proposals, hooks, intros, cadence. ONE resource in the kit..."
+  new: "Three slots by lesson: S7 first personalised line ('Hey {name}, I noticed ..., so I made you ..., so that you can ...'), S10 reason-for-reaching-out hook, S18 Upwork intro + CTA. One resource, never a gate; where he has no template, take a slot source from gigradar-reply-rate-data / instantly-benchmark-2026."
+  why: one concrete mechanism per slot; makes the 'external research fills gaps' rule point at entries
+- target: copy-hormozi-others
+  field: status
+  old: candidate
+  new: reference
+  why: 5 of 6 names have no primary link and most material is member-only; nothing here was exercised
+- target: copy-hormozi-others
+  field: pointers
+  old: "6 names, docs: acquisition.com"
+  new: "people: [Alex Hormozi]; docs: [https://www.acquisition.com/, https://www.hormozi.com/]; drop Charlie Morgan, Enns, Stark, Dunn, Gadzhi until each has a primary page (evidence: verify)"
+  why: unverifiable names in a kit that requires pointers
+- target: copy-hormozi-others
+  field: copy
+  old: "offers, outbound structure; most sources are member-only..."
+  new: "Value equation (dream outcome x likelihood / time x effort) as the test for the letter's outcome line; free content only, member-only material cited by path."
+  why: one mechanism
+- target: copy-agencies
+  field: pointers.docs
+  old: "alovate.ai/premium, gigabit.agency, redleg.dev"
+  new: "add https://www.designjoy.co, https://superside.com, https://conversionfactory.co (all 200); named in target but had no pointer"
+  why: target names 8 agencies, only 3 had links
+- target: copy-agencies
+  field: copy
+  old: "offer structure, pricing page order, site section order for the retainer offer"
+  new: "Scope: retainer offer page ONLY, never Upwork letters. Copy one agency's pricing-page section order exactly per page; cite the agency."
+  why: stop agency-site copy bleeding into proposal copy
+- target: copy-doctrine
+  field: copy
+  old: "every public output starts from a proven real external example, copied exactly; work backwards from the audience"
+  new: "A line with no cited external source line is rejected, not 'improved' (copy-reviewer checks per line against the transcript)."
+  why: makes the doctrine testable
+- target: vsl-external-scripts
+  field: status
+  old: chosen
+  new: candidate
+  why: both pointers are our own docs; no named external VSL transcript exists in the kit, which is the doctrine's whole point
+- target: vsl-external-scripts
+  field: pointers
+  old: "2 internal fleet docs"
+  new: "add loom-video-prospecting-demo, uphunt-video-proposal-script, saraev-upwork-loom as the first three external sources; keep internal docs under refs"
+  why: 'doctrine rule 5: external, not ours'
+- target: vsl-external-scripts
+  field: copy
+  old: "steal scripts of VSLs that work, exact transcript; titles and descriptions copied from another creator..."
+  new: "Pull captions (yt-dlp) of ONE named external 45-70 s prospecting video and reproduce its beats (hook, react, plan, close) with the client's words in the slots; promote to chosen once one transcript is stored by path."
+  why: one concrete mechanism and an exit criterion
+- target: vsl-mohamed-first-sentence
+  field: copy
+  old: "the only own-history copy: 'I created a video for you ...'"
+  new: "Tyler-fixed line 1 (card 11-27: 'Hi, I recorded a short video for you (attached)...'); GigRadar shows a Loom offer +3.70pp and 1-minute framing +4.26pp, so the external data agrees. Reconcile 'I created' (11-24) vs 'I recorded' (11-27) on one card."
+  why: two wordings are live in the notes; external data now backs the idea, not the exact words
+- target: vsl-remotion
+  field: how
+  old: copy
+  new: run
+  why: Remotion is used as-is for rendering; nothing is rebuilt
+- target: oneshot-eagle-eye-kit
+  field: how
+  old: copy
+  new: run
+  why: 'our own repo used as-is (README: run); also /srv/eagle-eye/config/library on this box holds only README.md + sources/fazio, so the public tree must come from the repo checkout'
+- target: oneshot-templates-products
+  field: target
+  old: "Clay, n8n, Zapier Copilot, Instantly, Lindy, Relevance, 11x"
+  new: "Clay University, n8n templates, 11x"
+  why: 7 names, 3 pointers; Clay duplicates the sales_pipeline entry; Zapier, Lindy, Relevance, Instantly had no pointer (Instantly now in instantly-benchmark-2026)
+- target: oneshot-agentskills
+  field: domain
+  old: one_shot
+  new: agents
+  why: SKILL.md standard is spine/agents material, not one-shot; verify no duplicate there first (grep showed a single agentskills.io pointer)
+- target: close
+  field: pointers.docs
+  old: "https://www.close.com/pricing"
+  new: "https://close.com/blog/cold-email-templates (200)"
+  why: pricing page gives no mechanism; templates page does
+- target: folk
+  field: status
+  old: reference
+  new: rejected
+  why: pricing-page pointer only, no mechanism, per-seat; Eagle Eye hunts/roosts is the CRM
+- target: hubspot-free
+  field: status
+  old: reference
+  new: rejected
+  why: entry itself says 'not adopted'; no mechanism beyond stage names, which gigradar-upwork-funnel supplies
+- target: gigradar-upwork-funnel
+  field: pointers.docs
+  old: "3 GigRadar blog links"
+  new: "add https://gigradar.io/blog/upwork-proposal-library-guide (see gigradar-proposal-library); all 3 existing re-fetched 200 today"
+  why: same source family, the template-tagging half was missing

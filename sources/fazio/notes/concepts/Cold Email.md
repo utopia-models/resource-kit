@@ -1,0 +1,136 @@
+---
+artifact_type: note
+type: concept
+role: concept_page
+status: active
+version: 1.0
+tenant: personal
+created: 2026-10-09
+updated: 2026-10-09
+concept_name: Cold Email
+lesson_count: 109
+kind: concept
+tool_section_share: 0.33
+access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+tags: [ai-assisted-agency, client-ascension, concept, cold-email]
+---
+
+# Cold Email
+
+> A recurring **idea** in this course, derived by frequency across every synthesis. 109 lesson(s) discuss this concept.
+
+## Lessons that discuss this concept
+
+- [[005 - Onboarding Module]]
+- [[007 - How To Maximize Productivity & Scale Your Agency]]
+- [[019 - Understanding Front-End Cold Traffic Offers]]
+- [[020 - Product-Market Fit]]
+- [[021 - Claims & Guarantees]]
+- [[025 - Demand Capture Vs. Demand Generation Offers]]
+- [[026 - Intro How to Pick a Niche as a Beginner]]
+- [[031 - How you'll be signing clients (the map forward)]]
+- [[033 - Offer Packagings for AdsFunnels Agency]]
+- [[035 - 1 - Landing Pages 101]]
+- [[037 - 3 - Landing Page Psychology]]
+- [[047 - VSL Examples + Templates]]
+- [[049 - HOW TO CONDUCT A CASE STUDY INTERVIEW]]
+- [[063 - Full D100 Masterclass (90 Minutes)]]
+- [[064 - Dream 100 Tech Setup]]
+- [[075 - Dream 100 Hot Seat]]
+- [[077 - How To Create No-Brainer D100 Offers]]
+- [[079 - How To Create D100s for Your Specific Offer]]
+- [[089 - Social Proof Deck Creation]]
+- [[090 - Intro to Cold Email]]
+- [[091 - How to Do Cold Email in 2026]]
+- [[092 - Cold Email KPIs and What to Look For]]
+- [[093 - How To Set Up Domains & Inboxes]]
+- [[094 - Leads List Building 101 Before You Start]]
+- [[102 - Leads List Building 101 KPIs]]
+- [[103 - How to Write a High-Converting Cold Email Script]]
+- [[104 - Writing Cold Email Scripts Using AI]]
+- [[105 - EXAMPLES of Winning Cold Email Scripts]]
+- [[106 - Claude Skills For Cold Email]]
+- [[107 - Setting Up A Campaign From Scratch (Scripts + Leads)]]
+- [[108 - Inbox Management & Booking Sales Calls from Cold Email]]
+- [[109 - Testing New Cold Email Strategies]]
+- [[110 - Filming Loom Videos for Cold Outreach]]
+- [[111 - Financial Modeling for Lead Gen Systems]]
+- [[112 - UpWork Mastery Introduction]]
+- [[115 - UpWork Keyword Maxxing]]
+- [[119 - Finding Jobs on UpWork]]
+- [[121 - Winning Proposals on UpWork]]
+- [[143 - 14 - How To Make Improvements Cold Calling]]
+- [[144 - BONUS How Dylan Rich Books 40-60 Meetings a Month (Cold Calling Repliers to Cold Emails)]]
+- [[145 - BONUS - LIVE COLD CALLING #1]]
+- [[147 - The Definitive Guide to Who Should Focus On LinkedIn Marketing, How Much, and Why]]
+- [[158 - How to Generate 100 Pieces of Content in 30 Minutes]]
+- [[161 - Super Simple YouTube Video Ideas For You To Start With]]
+- [[169 - Million Dollar Pitch Architecture]]
+- [[175 - Creating Your Pipeline in GHL]]
+- [[176 - Setting Up Your Calendar + Automations in GHL]]
+- [[177 - Pre-Call Copy to Maximize Show Rates]]
+- [[182 - How to Sell to Non Decision Makers]]
+- [[184 - Implication Questions]]
+- [[199 - 2 - ROI Calculator Logic]]
+- [[200 - 3 - Prompt Engineering ROI Calculators]]
+- [[203 - AI Dashboard Overview]]
+- [[204 - Chat With AI Clones]]
+- [[207 - Sales Checklists & Call Reviewer]]
+- [[208 - Cold Email Scriptwriter & Script Reviewer]]
+- [[209 - Landing Page Copywriter & Hiring Scorecard Creator]]
+- [[215 - What Makes a Good Ad]]
+- [[249 - Making Static Ads with AI]]
+- [[254 - 3 - Dream 100 Deliverables]]
+- [[258 - 7 - Mistakes to Avoid]]
+- [[259 - 8 - Common FAQs]]
+- [[260 - 9 - KPIs & Targets]]
+- [[263 - 12 - Path to Scaling Your Agency With Dream 100]]
+- [[265 - BONUS The Ultimate Dream 100 Implementation Guide]]
+- [[266 - Intro to Cold Email]]
+- [[267 - How to Do Cold Email in 2026]]
+- [[268 - Cold Email KPIs - What does a successful campaign look like]]
+- [[269 - Key Cold Email Terms You Need to Know]]
+- [[270 - THE Best Pricing + Offer Structure for a Lead Generation Agency]]
+- [[271 - How to Write Cold Emails 101]]
+- [[272 - Real Cold Email Examples]]
+- [[273 - Writing Cold Email Scripts Using AI]]
+- [[274 - How to Setup Smartlead]]
+- [[275 - Inbox Management & Response Handling]]
+- [[276 - How to Audit & Optimize Your Cold Email Campaigns]]
+- [[277 - Testing New Strategies]]
+- [[278 - Executing the Loom Video Strategy]]
+- [[279 - How to Mass Personalize Your Cold Email Campaigns]]
+- [[280 - BONUS How to get cold email clients & how to scale ops by Nick Abraham]]
+- [[281 - Course Overview]]
+- [[282 - Module 1 - Onboarding]]
+- [[283 - Module 2 -Infrastructure]]
+- [[284 - Module 3 -Billing Ops]]
+- [[285 - Module 4 -The Campaign Engine]]
+- [[286 - Module 5 -Inbox Management]]
+- [[287 - Module 6 -Client Communication]]
+- [[288 - Module 7 -Quick Wins]]
+- [[289 - Module 8 -Scaling]]
+- [[290 - Module 9 -Hiring]]
+- [[291 - Assets Pack]]
+- [[292 - WORKFLOW Domain Health Analyzer & Alerting Tool]]
+- [[293 - WORKFLOW AI Client Onboarding Automation]]
+- [[294 - WORKFLOW Automated Prospecting GHL CRM]]
+- [[295 - WORKFLOW Cold Email Mass Personalizer Workflow]]
+- [[296 - WORKFLOW Cold Email Scriptwriter]]
+- [[297 - WORKFLOW Booked Meeting Notification + Prospect Research Doc Creator]]
+- [[298 - WORKFLOW Daily Campaign Reports, Health Metrics & Bounce Rate Alerts]]
+- [[304 - 6 - Lead Gen - Ads]]
+- [[305 - 7 - Lead Gen - Cold Email]]
+- [[306 - 8 - Lead Gen - LinkedIn]]
+- [[308 - 10 - Lead Gen - Upwork]]
+- [[309 - 11 - Lead Gen - TLDR]]
+- [[344 - ICP + Lead Generation Methods]]
+- [[352 - Agency Marketing]]
+- [[401 - Quick intro by Andre Haykal Jr]]
+- [[412 - Hiring Masterclass by Andre Haykal Jr]]
+- [[424 - What To Do When Your Clients Are Getting Results]]
+- [[426 - CEO Dashboard]]
+
+---
+
+_Regenerated by `_system/scripts/08_extract_concepts.py` on every Phase 8 run — the whole file is rewritten wholesale, so hand edits here will be lost. For personal commentary on this concept, use a separate note and link to this page instead._

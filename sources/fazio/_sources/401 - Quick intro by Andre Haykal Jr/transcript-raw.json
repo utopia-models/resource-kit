@@ -1,0 +1,782 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 490.66,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.4,
+      "end": 5.7,
+      "text": "What's up guys, Andre Hagel Jr. here and in this video I'm going to give you a quick overview"
+    },
+    {
+      "id": 1,
+      "start": 5.7,
+      "end": 12.24,
+      "text": "and a few pointers and tips on how to navigate this part of the program, AI Assisted Agency,"
+    },
+    {
+      "id": 2,
+      "start": 12.68,
+      "end": 17.52,
+      "text": "to maximize success in the program but also in your business."
+    },
+    {
+      "id": 3,
+      "start": 17.68,
+      "end": 22.8,
+      "text": "And so first off, if you've made it to the operations, fulfillment, and hiring section"
+    },
+    {
+      "id": 4,
+      "start": 22.8,
+      "end": 29.240000000000002,
+      "text": "of the program, congratulations because that means you've signed a handful of clients and"
+    },
+    {
+      "id": 5,
+      "start": 29.24,
+      "end": 31.58,
+      "text": "now you're busy with fulfillment."
+    },
+    {
+      "id": 6,
+      "start": 31.9,
+      "end": 36.22,
+      "text": "And so to sign a handful of clients is a huge accomplishment, it's a huge milestone, and"
+    },
+    {
+      "id": 7,
+      "start": 36.22,
+      "end": 41.18,
+      "text": "to have clients coming into your business that now overwhelms your fulfillment and overwhelms"
+    },
+    {
+      "id": 8,
+      "start": 41.18,
+      "end": 45.0,
+      "text": "your operations to the point where you're even thinking about maybe making your first"
+    },
+    {
+      "id": 9,
+      "start": 45.0,
+      "end": 49.94,
+      "text": "hire, that is a huge accomplishment guys, going way back to when you first started in"
+    },
+    {
+      "id": 10,
+      "start": 49.94,
+      "end": 54.519999999999996,
+      "text": "your business and even in this program, to get to this point would have been an absolute"
+    },
+    {
+      "id": 11,
+      "start": 54.519999999999996,
+      "end": 54.9,
+      "text": "dream."
+    },
+    {
+      "id": 12,
+      "start": 54.9,
+      "end": 59.019999999999996,
+      "text": "So I just want to first and foremost congratulate you guys and recognize you."
+    },
+    {
+      "id": 13,
+      "start": 59.24,
+      "end": 62.480000000000004,
+      "text": "Thank you guys for making it to this point in the program."
+    },
+    {
+      "id": 14,
+      "start": 62.480000000000004,
+      "end": 66.74000000000001,
+      "text": "I also want to set the expectation that we're going to get to know each other pretty well."
+    },
+    {
+      "id": 15,
+      "start": 66.74000000000001,
+      "end": 73.18,
+      "text": "I expect to be working with you and seeing you for a long time going forward because"
+    },
+    {
+      "id": 16,
+      "start": 73.18,
+      "end": 78.42,
+      "text": "operations, fulfillment, hiring, it's not a one-time solution, it's not a quick fix,"
+    },
+    {
+      "id": 17,
+      "start": 78.42,
+      "end": 81.04,
+      "text": "it's an evolving process."
+    },
+    {
+      "id": 18,
+      "start": 81.04,
+      "end": 85.98,
+      "text": "Here at ListKit and Client Attention, we're at both companies actually onboarding anywhere"
+    },
+    {
+      "id": 19,
+      "start": 85.98,
+      "end": 87.9,
+      "text": "from 50 to 100 new clients and students every year."
+    },
+    {
+      "id": 20,
+      "start": 87.9,
+      "end": 87.9,
+      "text": ""
+    },
+    {
+      "id": 21,
+      "start": 87.9,
+      "end": 90.80000000000001,
+      "text": "Clients and students every single month."
+    },
+    {
+      "id": 22,
+      "start": 90.80000000000001,
+      "end": 95.16000000000001,
+      "text": "Every single month we're onboarding 50 to 100 new students for Client Attention and"
+    },
+    {
+      "id": 23,
+      "start": 95.16000000000001,
+      "end": 100.30000000000001,
+      "text": "50 to 100 new clients for ListKit's Done For You cold email service."
+    },
+    {
+      "id": 24,
+      "start": 100.30000000000001,
+      "end": 104.78,
+      "text": "And so imagine what it would look like for your business to bring on 100 to 200 new clients"
+    },
+    {
+      "id": 25,
+      "start": 104.78,
+      "end": 105.78,
+      "text": "every single month."
+    },
+    {
+      "id": 26,
+      "start": 105.78,
+      "end": 110.46000000000001,
+      "text": "A lot of you guys haven't worked with 100 clients yet or maybe even 10 clients yet,"
+    },
+    {
+      "id": 27,
+      "start": 110.46000000000001,
+      "end": 111.46000000000001,
+      "text": "right?"
+    },
+    {
+      "id": 28,
+      "start": 111.46000000000001,
+      "end": 114.4,
+      "text": "Maybe you're just getting your first client and now ops, fulfillment, hiring, these things"
+    },
+    {
+      "id": 29,
+      "start": 114.4,
+      "end": 116.14000000000001,
+      "text": "are starting to be relevant."
+    },
+    {
+      "id": 30,
+      "start": 116.14000000000001,
+      "end": 117.14000000000001,
+      "text": "But regardless."
+    },
+    {
+      "id": 31,
+      "start": 117.14000000000001,
+      "end": 117.14000000000001,
+      "text": ""
+    },
+    {
+      "id": 32,
+      "start": 117.9,
+      "end": 121.18,
+      "text": "If you're there yet or not, it doesn't matter."
+    },
+    {
+      "id": 33,
+      "start": 121.18,
+      "end": 127.2,
+      "text": "The point is you're learning from someone who has experience and knows what you're currently"
+    },
+    {
+      "id": 34,
+      "start": 127.2,
+      "end": 128.20000000000002,
+      "text": "feeling."
+    },
+    {
+      "id": 35,
+      "start": 128.20000000000002,
+      "end": 132.5,
+      "text": "It knows the overwhelm, knows the fact that you want to strive to get results and deliver"
+    },
+    {
+      "id": 36,
+      "start": 132.5,
+      "end": 134.02,
+      "text": "actual value for clients."
+    },
+    {
+      "id": 37,
+      "start": 134.02,
+      "end": 137.62,
+      "text": "You want to do a really good job because you know that doing a good job means you delivered"
+    },
+    {
+      "id": 38,
+      "start": 137.62,
+      "end": 142.74,
+      "text": "on your promises, but also through word of mouth, through case studies, through social"
+    },
+    {
+      "id": 39,
+      "start": 142.74,
+      "end": 146.52,
+      "text": "proof, you'll be able to get even more clients signed on a lot easier than those first few"
+    },
+    {
+      "id": 40,
+      "start": 146.52,
+      "end": 147.9,
+      "text": "clients were to get."
+    },
+    {
+      "id": 41,
+      "start": 147.9,
+      "end": 155.70000000000002,
+      "text": "And so a couple of resources, a couple of things."
+    },
+    {
+      "id": 42,
+      "start": 155.70000000000002,
+      "end": 158.20000000000002,
+      "text": "Number one, don't DM me on Slack."
+    },
+    {
+      "id": 43,
+      "start": 158.20000000000002,
+      "end": 160.34,
+      "text": "There's really not much we can do in the DMs on Slack."
+    },
+    {
+      "id": 44,
+      "start": 160.34,
+      "end": 164.56,
+      "text": "And so a lot of times your guys' default or students in the program's default was to send"
+    },
+    {
+      "id": 45,
+      "start": 164.56,
+      "end": 166.02,
+      "text": "me a DM on Slack."
+    },
+    {
+      "id": 46,
+      "start": 166.02,
+      "end": 168.28,
+      "text": "There's really not much to do in the DMs."
+    },
+    {
+      "id": 47,
+      "start": 168.28,
+      "end": 171.02,
+      "text": "What I will do, however, is tell you to watch this video."
+    },
+    {
+      "id": 48,
+      "start": 171.02,
+      "end": 175.42000000000002,
+      "text": "So if you're here, save us both the time and continue watching and follow the instructions"
+    },
+    {
+      "id": 49,
+      "start": 175.42000000000002,
+      "end": 176.18,
+      "text": "I give in this video."
+    },
+    {
+      "id": 50,
+      "start": 176.18,
+      "end": 176.78,
+      "text": "And the instructions are really simple."
+    },
+    {
+      "id": 51,
+      "start": 176.78,
+      "end": 177.28,
+      "text": "I'm going to go ahead and get started."
+    },
+    {
+      "id": 52,
+      "start": 177.28,
+      "end": 177.78,
+      "text": "I'm going to go ahead and get started."
+    },
+    {
+      "id": 53,
+      "start": 177.78,
+      "end": 178.28,
+      "text": "I'm going to go ahead and get started."
+    },
+    {
+      "id": 54,
+      "start": 178.28,
+      "end": 183.4,
+      "text": "Number one, watch all of the videos in the operations, hiring and fulfillment section"
+    },
+    {
+      "id": 55,
+      "start": 183.4,
+      "end": 184.04,
+      "text": "of the program."
+    },
+    {
+      "id": 56,
+      "start": 184.16,
+      "end": 186.2,
+      "text": "Starting with this one, watch all of them."
+    },
+    {
+      "id": 57,
+      "start": 186.28,
+      "end": 188.22,
+      "text": "It's probably 10 hours worth of content."
+    },
+    {
+      "id": 58,
+      "start": 188.36,
+      "end": 192.3,
+      "text": "It's super important that you drink from a fire hose and you watch everything to just"
+    },
+    {
+      "id": 59,
+      "start": 192.3,
+      "end": 198.72,
+      "text": "understand how I think about and how you should be thinking about operations, client fulfillment"
+    },
+    {
+      "id": 60,
+      "start": 198.72,
+      "end": 199.74,
+      "text": "and hiring."
+    },
+    {
+      "id": 61,
+      "start": 199.86,
+      "end": 201.78,
+      "text": "Super, super, super, super important."
+    },
+    {
+      "id": 62,
+      "start": 202.12,
+      "end": 203.58,
+      "text": "And so start there."
+    },
+    {
+      "id": 63,
+      "start": 203.58,
+      "end": 207.76,
+      "text": "Watch all of the videos and there will be certain videos that you watch twice."
+    },
+    {
+      "id": 64,
+      "start": 207.78,
+      "end": 211.78,
+      "text": "Or five times or 10 times even because they're so relevant at the time."
+    },
+    {
+      "id": 65,
+      "start": 211.78,
+      "end": 213.78,
+      "text": "And you'll revisit videos as well."
+    },
+    {
+      "id": 66,
+      "start": 213.78,
+      "end": 215.78,
+      "text": "And I'm always adding new videos as well."
+    },
+    {
+      "id": 67,
+      "start": 215.78,
+      "end": 220.78,
+      "text": "So first things first, just just rip through all of the videos, however best you can rip"
+    },
+    {
+      "id": 68,
+      "start": 220.78,
+      "end": 221.82,
+      "text": "through all the videos."
+    },
+    {
+      "id": 69,
+      "start": 221.82,
+      "end": 224.52,
+      "text": "Make sure you watch and actually listen to them."
+    },
+    {
+      "id": 70,
+      "start": 224.52,
+      "end": 226.66,
+      "text": "Take notes, get an understanding."
+    },
+    {
+      "id": 71,
+      "start": 226.66,
+      "end": 227.66,
+      "text": "That's the basis."
+    },
+    {
+      "id": 72,
+      "start": 227.66,
+      "end": 231.78,
+      "text": "Number two is to add my weekly coaching calls to your calendar."
+    },
+    {
+      "id": 73,
+      "start": 231.78,
+      "end": 236.16,
+      "text": "Like I need you to be on my weekly coaching calls every Thursday at 2pm Eastern."
+    },
+    {
+      "id": 74,
+      "start": 236.16,
+      "end": 237.16,
+      "text": "I don't care what you have on your calendar."
+    },
+    {
+      "id": 75,
+      "start": 237.16,
+      "end": 239.04,
+      "text": "I don't care what you have at that time."
+    },
+    {
+      "id": 76,
+      "start": 239.04,
+      "end": 240.57999999999998,
+      "text": "You must be on those calls."
+    },
+    {
+      "id": 77,
+      "start": 240.57999999999998,
+      "end": 242.38,
+      "text": "It's once a week for one hour."
+    },
+    {
+      "id": 78,
+      "start": 242.38,
+      "end": 246.38,
+      "text": "And that's when we can really dig in and start to do a lot of this work together."
+    },
+    {
+      "id": 79,
+      "start": 246.38,
+      "end": 252.35999999999999,
+      "text": "The actual content in Kajabi, the different modules that I told you to watch in step one,"
+    },
+    {
+      "id": 80,
+      "start": 252.35999999999999,
+      "end": 256.78,
+      "text": "that's going to go that's going to cover like 80% of what you need."
+    },
+    {
+      "id": 81,
+      "start": 256.78,
+      "end": 260.4,
+      "text": "The other 20% is going to be custom to your business and your unique situation and the"
+    },
+    {
+      "id": 82,
+      "start": 260.4,
+      "end": 264.15999999999997,
+      "text": "services you're selling and the clients you're fulfilling for and the team you have or don't"
+    },
+    {
+      "id": 83,
+      "start": 264.15999999999997,
+      "end": 265.15999999999997,
+      "text": "have."
+    },
+    {
+      "id": 84,
+      "start": 265.15999999999997,
+      "end": 266.15999999999997,
+      "text": "And so make sure."
+    },
+    {
+      "id": 85,
+      "start": 266.15999999999997,
+      "end": 267.15999999999997,
+      "text": "Not only are you watching."
+    },
+    {
+      "id": 86,
+      "start": 267.16,
+      "end": 270.98,
+      "text": "All of the videos, but you're attending my weekly live coaching call every Thursday at"
+    },
+    {
+      "id": 87,
+      "start": 270.98,
+      "end": 272.48,
+      "text": "one at 2pm Eastern."
+    },
+    {
+      "id": 88,
+      "start": 272.48,
+      "end": 275.18,
+      "text": "I need to see you on those calls consistently."
+    },
+    {
+      "id": 89,
+      "start": 275.18,
+      "end": 278.42,
+      "text": "Otherwise we're not going to be able to really dig in and solve the issues that you're running"
+    },
+    {
+      "id": 90,
+      "start": 278.42,
+      "end": 279.42,
+      "text": "into."
+    },
+    {
+      "id": 91,
+      "start": 279.42,
+      "end": 285.46000000000004,
+      "text": "And then number three, if you go into the AI dashboard and if you go to AI chats, there's"
+    },
+    {
+      "id": 92,
+      "start": 285.46000000000004,
+      "end": 287.98,
+      "text": "an option to chat with Andre."
+    },
+    {
+      "id": 93,
+      "start": 287.98,
+      "end": 291.96000000000004,
+      "text": "This is essentially my personal clone."
+    },
+    {
+      "id": 94,
+      "start": 291.96000000000004,
+      "end": 296.16,
+      "text": "It's my AI clone and is trained on all of my coaching calls."
+    },
+    {
+      "id": 95,
+      "start": 296.16,
+      "end": 297.16,
+      "text": "All of my."
+    },
+    {
+      "id": 96,
+      "start": 297.16,
+      "end": 303.04,
+      "text": "Hiring methodologies, fulfillment methodologies, business operations methodologies."
+    },
+    {
+      "id": 97,
+      "start": 303.04,
+      "end": 310.18,
+      "text": "How to use AI methodologies is trained on over 500 of my coaching call recordings."
+    },
+    {
+      "id": 98,
+      "start": 310.18,
+      "end": 314.90000000000003,
+      "text": "And so if I've ever answered a question that you have on one of my coaching calls, which"
+    },
+    {
+      "id": 99,
+      "start": 314.90000000000003,
+      "end": 319.48,
+      "text": "most likely I have, I answer, I feel like the same questions every single time for every"
+    },
+    {
+      "id": 100,
+      "start": 319.48,
+      "end": 320.48,
+      "text": "student."
+    },
+    {
+      "id": 101,
+      "start": 320.48,
+      "end": 325.06,
+      "text": "Cause every business kind of runs and operates and fulfills and hires the same way."
+    },
+    {
+      "id": 102,
+      "start": 325.06,
+      "end": 327.02000000000004,
+      "text": "And so most likely you can actually interact."
+    },
+    {
+      "id": 103,
+      "start": 327.02,
+      "end": 333.08,
+      "text": "with my AI clone and get a lot of really good answers and clarity on where you're currently at"
+    },
+    {
+      "id": 104,
+      "start": 333.08,
+      "end": 338.84,
+      "text": "to fill in the time in between our weekly live coaching calls. So between the modules in Kajabi"
+    },
+    {
+      "id": 105,
+      "start": 338.84,
+      "end": 344.5,
+      "text": "and continuously updating those, the weekly live coaching calls on Thursdays at 2 p.m. and making"
+    },
+    {
+      "id": 106,
+      "start": 344.5,
+      "end": 350.53999999999996,
+      "text": "sure you mark those on your personal calendar to attend on a weekly basis for the foreseeable"
+    },
+    {
+      "id": 107,
+      "start": 350.54,
+      "end": 356.98,
+      "text": "future, not just once, but for the foreseeable future. And then you make the AI clone here a"
+    },
+    {
+      "id": 108,
+      "start": 356.98,
+      "end": 361.12,
+      "text": "bookmark on your computer so that you open it up and use it throughout the week. And you should be"
+    },
+    {
+      "id": 109,
+      "start": 361.12,
+      "end": 365.84000000000003,
+      "text": "chatting with this AI clone bot multiple times per day based on some of the questions you have"
+    },
+    {
+      "id": 110,
+      "start": 365.84000000000003,
+      "end": 370.18,
+      "text": "after watching my videos and seeing how it applies to your specific business or even taking some of"
+    },
+    {
+      "id": 111,
+      "start": 370.18,
+      "end": 375.22,
+      "text": "the things that we talked about on the live calls on Thursdays here to add more color or to go more"
+    },
+    {
+      "id": 112,
+      "start": 375.22,
+      "end": 380.3,
+      "text": "in depth or to give it more context or maybe even ask for quick feedback after you implement what we"
+    },
+    {
+      "id": 113,
+      "start": 380.3,
+      "end": 380.52000000000004,
+      "text": "talked about."
+    },
+    {
+      "id": 114,
+      "start": 380.54,
+      "end": 387.02000000000004,
+      "text": "So those are really the three ways in which I can serve you in this point of your business."
+    },
+    {
+      "id": 115,
+      "start": 387.98,
+      "end": 395.42,
+      "text": "Again, I'm stoked that another one of our students is here in the program, meaning that they've"
+    },
+    {
+      "id": 116,
+      "start": 395.42,
+      "end": 400.02000000000004,
+      "text": "started to sign clients. They've cracked the code on marketing and outreach and sales,"
+    },
+    {
+      "id": 117,
+      "start": 400.26,
+      "end": 404.58000000000004,
+      "text": "which is a huge, huge, huge milestone and accomplishment. And so now we get to work"
+    },
+    {
+      "id": 118,
+      "start": 404.58000000000004,
+      "end": 409.98,
+      "text": "together. We get to work together to continue to maintain that sales velocity, which is a concept"
+    },
+    {
+      "id": 119,
+      "start": 409.98,
+      "end": 410.48,
+      "text": "I teach."
+    },
+    {
+      "id": 120,
+      "start": 410.54,
+      "end": 415.22,
+      "text": "You'll hear more about as you watch through some of these videos. And we'll also do it in a way where"
+    },
+    {
+      "id": 121,
+      "start": 415.22,
+      "end": 421.12,
+      "text": "you're not sacrificing quality of service delivery and you're also not sacrificing your time to be"
+    },
+    {
+      "id": 122,
+      "start": 421.12,
+      "end": 426.64000000000004,
+      "text": "the one that delivers the service entirely. So anyways, there's a lot for us to dive into."
+    },
+    {
+      "id": 123,
+      "start": 427.12,
+      "end": 432.68,
+      "text": "But again, just to TLDR this, number one, watch all of the videos in this section of the program"
+    },
+    {
+      "id": 124,
+      "start": 432.68,
+      "end": 437.48,
+      "text": "at least once, probably multiple times, the ones that are most specific and relevant to your"
+    },
+    {
+      "id": 125,
+      "start": 437.48,
+      "end": 440.3,
+      "text": "situation now. And then a month from now, there's probably going to be some videos that are going to be"
+    },
+    {
+      "id": 126,
+      "start": 440.3,
+      "end": 440.52000000000004,
+      "text": "available to you. So if you're interested in that, I'd love to hear more about that."
+    },
+    {
+      "id": 127,
+      "start": 440.54,
+      "end": 470.52000000000004,
+      "text": "And I'll see you in the next video."
+    },
+    {
+      "id": 128,
+      "start": 470.54,
+      "end": 490.66,
+      "text": "Thanks so much."
+    }
+  ]
+}

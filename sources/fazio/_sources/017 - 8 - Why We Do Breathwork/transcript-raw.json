@@ -1,0 +1,1910 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1050.16,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.24,
+      "text": "Month to month, we host a nervous system reset session."
+    },
+    {
+      "id": 1,
+      "start": 4.78,
+      "end": 8.22,
+      "text": "And now I'm going to go over some very important guidelines and expectations."
+    },
+    {
+      "id": 2,
+      "start": 8.8,
+      "end": 13.040000000000001,
+      "text": "And I recommend that you take about 10 to 15 minutes to really familiarize yourself"
+    },
+    {
+      "id": 3,
+      "start": 13.040000000000001,
+      "end": 17.48,
+      "text": "with each of the parts that I will be going through, because they're incredibly beneficial"
+    },
+    {
+      "id": 4,
+      "start": 17.48,
+      "end": 25.0,
+      "text": "to what you do as a founder and to how much you're actually able to perform on a consistent"
+    },
+    {
+      "id": 5,
+      "start": 25.0,
+      "end": 25.400000000000002,
+      "text": "basis."
+    },
+    {
+      "id": 6,
+      "start": 25.4,
+      "end": 30.54,
+      "text": "So what is the nervous system and why does it even matter?"
+    },
+    {
+      "id": 7,
+      "start": 30.82,
+      "end": 36.26,
+      "text": "The nervous system is essentially a system inside your body that controls three things."
+    },
+    {
+      "id": 8,
+      "start": 36.42,
+      "end": 38.36,
+      "text": "How you respond to pressure."
+    },
+    {
+      "id": 9,
+      "start": 38.839999999999996,
+      "end": 43.06,
+      "text": "Are you going to cave in or are you going to rise and actually face the pressure?"
+    },
+    {
+      "id": 10,
+      "start": 43.459999999999994,
+      "end": 50.8,
+      "text": "How you make decisions, the speed of your decisions, and how you handle stress, conflict,"
+    },
+    {
+      "id": 11,
+      "start": 50.94,
+      "end": 51.64,
+      "text": "and uncertainty."
+    },
+    {
+      "id": 12,
+      "start": 52.2,
+      "end": 55.08,
+      "text": "And so with that, it directly determines..."
+    },
+    {
+      "id": 13,
+      "start": 55.4,
+      "end": 57.26,
+      "text": "How you operate as a founder."
+    },
+    {
+      "id": 14,
+      "start": 57.4,
+      "end": 62.019999999999996,
+      "text": "Just take a moment to think about the way you currently respond to pressure."
+    },
+    {
+      "id": 15,
+      "start": 62.8,
+      "end": 69.14,
+      "text": "And more often than not, you probably notice that when the pressure gets too much, you"
+    },
+    {
+      "id": 16,
+      "start": 69.14,
+      "end": 72.96,
+      "text": "go into avoidance or you're going to delay or you're going to procrastination."
+    },
+    {
+      "id": 17,
+      "start": 73.06,
+      "end": 80.3,
+      "text": "That's a very normal thing to do, which is why when you're in this circle here, we train"
+    },
+    {
+      "id": 18,
+      "start": 80.3,
+      "end": 85.38,
+      "text": "you to level up and increase the capacity of what you can handle as a founder."
+    },
+    {
+      "id": 19,
+      "start": 85.4,
+      "end": 94.30000000000001,
+      "text": "Now, in practice, your nervous system at any given moment is either in one or the other"
+    },
+    {
+      "id": 20,
+      "start": 94.30000000000001,
+      "end": 94.80000000000001,
+      "text": "state."
+    },
+    {
+      "id": 21,
+      "start": 95.34,
+      "end": 100.86000000000001,
+      "text": "There is the regulated state, which is the state that you want to be in all the time,"
+    },
+    {
+      "id": 22,
+      "start": 100.98,
+      "end": 101.74000000000001,
+      "text": "ideally, right?"
+    },
+    {
+      "id": 23,
+      "start": 101.78,
+      "end": 108.52000000000001,
+      "text": "It is pretty unrealistic to be in it all the time, but you want to be a lot more in the"
+    },
+    {
+      "id": 24,
+      "start": 108.52000000000001,
+      "end": 110.62,
+      "text": "regulated state than you want in the dysregulated state."
+    },
+    {
+      "id": 25,
+      "start": 110.62,
+      "end": 113.74000000000001,
+      "text": "Because in a regulated state, you are able to think clearly."
+    },
+    {
+      "id": 26,
+      "start": 113.74000000000001,
+      "end": 115.38000000000001,
+      "text": "You can make fast decisions."
+    },
+    {
+      "id": 27,
+      "start": 115.4,
+      "end": 118.08000000000001,
+      "text": "You're not reacting to emotions."
+    },
+    {
+      "id": 28,
+      "start": 118.32000000000001,
+      "end": 122.92,
+      "text": "Maybe you get frustrated or angry or overwhelmed or just anxious."
+    },
+    {
+      "id": 29,
+      "start": 123.36,
+      "end": 125.80000000000001,
+      "text": "And then those emotions, they determine your decisions."
+    },
+    {
+      "id": 30,
+      "start": 126.52000000000001,
+      "end": 131.52,
+      "text": "But this allows you, when you're in a regulated state, allows you to just notice and experience"
+    },
+    {
+      "id": 31,
+      "start": 131.52,
+      "end": 136.92000000000002,
+      "text": "the emotions that are uncomfortable and then stay with them and still continue the course."
+    },
+    {
+      "id": 32,
+      "start": 137.48000000000002,
+      "end": 145.38,
+      "text": "When you're in a regulated state, your communication is much, much clearer and more direct versus"
+    },
+    {
+      "id": 33,
+      "start": 145.4,
+      "end": 147.0,
+      "text": "in a dysregulated state."
+    },
+    {
+      "id": 34,
+      "start": 147.12,
+      "end": 148.04,
+      "text": "I mean, just think about it."
+    },
+    {
+      "id": 35,
+      "start": 148.28,
+      "end": 153.18,
+      "text": "When you're feeling anxious, when you're feeling tired, overwhelmed, you're not going to be"
+    },
+    {
+      "id": 36,
+      "start": 153.18,
+      "end": 157.84,
+      "text": "communicating in the way that you are when you feel really good about yourself, really"
+    },
+    {
+      "id": 37,
+      "start": 157.84,
+      "end": 159.34,
+      "text": "relaxed, really clear."
+    },
+    {
+      "id": 38,
+      "start": 160.28,
+      "end": 163.74,
+      "text": "The dysregulated state is usually what shows up under pressure."
+    },
+    {
+      "id": 39,
+      "start": 164.48000000000002,
+      "end": 169.9,
+      "text": "And the way that it manifests is in terms of overthinking or decision delay, right?"
+    },
+    {
+      "id": 40,
+      "start": 169.9,
+      "end": 174.88,
+      "text": "If your nervous system is dysregulated, it creates this monkey mind."
+    },
+    {
+      "id": 41,
+      "start": 175.04000000000002,
+      "end": 175.32,
+      "text": "It's very."
+    },
+    {
+      "id": 42,
+      "start": 175.4,
+      "end": 176.62,
+      "text": "Active kind of mind."
+    },
+    {
+      "id": 43,
+      "start": 176.74,
+      "end": 181.28,
+      "text": "And because of that, the way you're communicating seems to be all over the place."
+    },
+    {
+      "id": 44,
+      "start": 181.44,
+      "end": 188.38,
+      "text": "It also leads to an avoidance of hard conversations and feeling overwhelmed, even though you know"
+    },
+    {
+      "id": 45,
+      "start": 188.38,
+      "end": 190.4,
+      "text": "what you need to be doing, right?"
+    },
+    {
+      "id": 46,
+      "start": 190.4,
+      "end": 193.22,
+      "text": "That's the result of a dysregulated nervous system."
+    },
+    {
+      "id": 47,
+      "start": 193.34,
+      "end": 199.64000000000001,
+      "text": "And if you want to know more about this, throw this into your favorite AI or into YouTube"
+    },
+    {
+      "id": 48,
+      "start": 199.64000000000001,
+      "end": 205.28,
+      "text": "and learn more about the nervous system, what it does, how it's regulated, what to"
+    },
+    {
+      "id": 49,
+      "start": 205.28,
+      "end": 207.0,
+      "text": "do, what techniques can be used."
+    },
+    {
+      "id": 50,
+      "start": 207.5,
+      "end": 216.28,
+      "text": "Now, when it comes to business, a lot of founders believe that their growth comes from constraints"
+    },
+    {
+      "id": 51,
+      "start": 216.28,
+      "end": 218.86,
+      "text": "in strategy and marketing or in execution."
+    },
+    {
+      "id": 52,
+      "start": 219.0,
+      "end": 225.5,
+      "text": "But if you bring it down to the baseline, everything depends on your ability to execute."
+    },
+    {
+      "id": 53,
+      "start": 225.76,
+      "end": 230.28,
+      "text": "All of these is fully dependent on your state, right?"
+    },
+    {
+      "id": 54,
+      "start": 230.68,
+      "end": 234.7,
+      "text": "Whether you have the best strategy in the world or not, if you're in a dysregulated"
+    },
+    {
+      "id": 55,
+      "start": 235.28,
+      "end": 239.76,
+      "text": "state and you're overthinking and you're properly communicating and you're avoiding"
+    },
+    {
+      "id": 56,
+      "start": 239.76,
+      "end": 242.66,
+      "text": "hard conversation, then your strategy is completely meaningless."
+    },
+    {
+      "id": 57,
+      "start": 243.3,
+      "end": 249.62,
+      "text": "You can have the best posts in the world, the best knowledge and understanding of how"
+    },
+    {
+      "id": 58,
+      "start": 249.62,
+      "end": 255.12,
+      "text": "to make things go viral, of how to position yourself, of how to increase your authority"
+    },
+    {
+      "id": 59,
+      "start": 255.12,
+      "end": 256.48,
+      "text": "with your branding."
+    },
+    {
+      "id": 60,
+      "start": 256.6,
+      "end": 257.62,
+      "text": "You can have all of that."
+    },
+    {
+      "id": 61,
+      "start": 257.72,
+      "end": 263.38,
+      "text": "But if your state is running the show and if you're dysregulated, then all of that goes"
+    },
+    {
+      "id": 62,
+      "start": 263.38,
+      "end": 263.96,
+      "text": "out of the window."
+    },
+    {
+      "id": 63,
+      "start": 263.96,
+      "end": 264.96,
+      "text": "And of course, execution."
+    },
+    {
+      "id": 64,
+      "start": 265.28,
+      "end": 266.09999999999997,
+      "text": "It's the same thing."
+    },
+    {
+      "id": 65,
+      "start": 266.17999999999995,
+      "end": 271.17999999999995,
+      "text": "This is the classical, I know what I need to do, but I'm not doing it, right?"
+    },
+    {
+      "id": 66,
+      "start": 271.29999999999995,
+      "end": 272.71999999999997,
+      "text": "And this is what I'm talking about here, right?"
+    },
+    {
+      "id": 67,
+      "start": 272.73999999999995,
+      "end": 278.9,
+      "text": "You already know who to hire or fire, where the problem really sits, what needs to change,"
+    },
+    {
+      "id": 68,
+      "start": 279.0,
+      "end": 279.2,
+      "text": "right?"
+    },
+    {
+      "id": 69,
+      "start": 279.28,
+      "end": 280.88,
+      "text": "You know, oh, I need to do more outreach."
+    },
+    {
+      "id": 70,
+      "start": 280.96,
+      "end": 282.09999999999997,
+      "text": "I need to increase my offer."
+    },
+    {
+      "id": 71,
+      "start": 282.2,
+      "end": 286.46,
+      "text": "I need to consolidate my pricing."
+    },
+    {
+      "id": 72,
+      "start": 286.53999999999996,
+      "end": 287.76,
+      "text": "I need to limit my scope."
+    },
+    {
+      "id": 73,
+      "start": 287.84,
+      "end": 289.46,
+      "text": "I need to fire that client, right?"
+    },
+    {
+      "id": 74,
+      "start": 289.46,
+      "end": 294.76,
+      "text": "You know a lot of the things that actually move the needle forward, but then you don't"
+    },
+    {
+      "id": 75,
+      "start": 294.76,
+      "end": 295.08,
+      "text": "act."
+    },
+    {
+      "id": 76,
+      "start": 295.28,
+      "end": 297.59999999999997,
+      "text": "So this is not a knowledge problem."
+    },
+    {
+      "id": 77,
+      "start": 297.7,
+      "end": 301.73999999999995,
+      "text": "It's a nervous system problem because you can have the best knowledge in the world."
+    },
+    {
+      "id": 78,
+      "start": 301.85999999999996,
+      "end": 304.29999999999995,
+      "text": "You can pay the best consultants and mentors in the world."
+    },
+    {
+      "id": 79,
+      "start": 304.47999999999996,
+      "end": 307.46,
+      "text": "If your nervous system is dysregulated, it's not going to happen."
+    },
+    {
+      "id": 80,
+      "start": 308.21999999999997,
+      "end": 314.03999999999996,
+      "text": "So then if you don't know that, if you're not aware of it, then the default trap is"
+    },
+    {
+      "id": 81,
+      "start": 314.03999999999996,
+      "end": 319.94,
+      "text": "you're thinking, I just have to push harder, work longer, or just stop being such a little"
+    },
+    {
+      "id": 82,
+      "start": 319.94,
+      "end": 321.23999999999995,
+      "text": "bitch, you know?"
+    },
+    {
+      "id": 83,
+      "start": 321.23999999999995,
+      "end": 324.78,
+      "text": "And that gives you a short-term boost in energy."
+    },
+    {
+      "id": 84,
+      "start": 325.05999999999995,
+      "end": 325.15999999999997,
+      "text": "You know?"
+    },
+    {
+      "id": 85,
+      "start": 325.16,
+      "end": 326.88000000000005,
+      "text": "Your nervous system is up regular."
+    },
+    {
+      "id": 86,
+      "start": 326.98,
+      "end": 331.38000000000005,
+      "text": "You're like, let's fucking go kind of energy, but it doesn't last long."
+    },
+    {
+      "id": 87,
+      "start": 331.44,
+      "end": 333.14000000000004,
+      "text": "I like to call it the cocaine energy."
+    },
+    {
+      "id": 88,
+      "start": 333.36,
+      "end": 333.56,
+      "text": "You know?"
+    },
+    {
+      "id": 89,
+      "start": 333.82000000000005,
+      "end": 334.92,
+      "text": "It'll last for 10 minutes."
+    },
+    {
+      "id": 90,
+      "start": 334.92,
+      "end": 336.82000000000005,
+      "text": "You feel like the king or the queen of the world."
+    },
+    {
+      "id": 91,
+      "start": 337.06,
+      "end": 339.1,
+      "text": "And then after that, crash."
+    },
+    {
+      "id": 92,
+      "start": 339.3,
+      "end": 341.26000000000005,
+      "text": "And then you need to keep supplementing."
+    },
+    {
+      "id": 93,
+      "start": 341.34000000000003,
+      "end": 343.86,
+      "text": "But at some point, something is going to break."
+    },
+    {
+      "id": 94,
+      "start": 344.20000000000005,
+      "end": 349.20000000000005,
+      "text": "And that's why over time when you're applying that, the quality of your decision drops and"
+    },
+    {
+      "id": 95,
+      "start": 349.20000000000005,
+      "end": 350.64000000000004,
+      "text": "also the amount of decisions."
+    },
+    {
+      "id": 96,
+      "start": 350.96000000000004,
+      "end": 352.90000000000003,
+      "text": "You'll just keep holding on to them."
+    },
+    {
+      "id": 97,
+      "start": 353.70000000000005,
+      "end": 354.92,
+      "text": "You're going to be much more reactive."
+    },
+    {
+      "id": 98,
+      "start": 354.92,
+      "end": 358.6,
+      "text": "Because when you're so dysregulated, you're stressed out, you're overwhelmed."
+    },
+    {
+      "id": 99,
+      "start": 359.32,
+      "end": 365.96000000000004,
+      "text": "And so now your mind is starting to context shift constantly."
+    },
+    {
+      "id": 100,
+      "start": 366.36,
+      "end": 370.5,
+      "text": "And that's when, because of that, all of the mistakes start compounding."
+    },
+    {
+      "id": 101,
+      "start": 371.78000000000003,
+      "end": 376.66,
+      "text": "So scaling is not about just adding more stuff to your plate."
+    },
+    {
+      "id": 102,
+      "start": 377.16,
+      "end": 381.22,
+      "text": "Scaling is about how you are learning to operate better under pressure."
+    },
+    {
+      "id": 103,
+      "start": 381.22,
+      "end": 384.40000000000003,
+      "text": "Because you're going to be facing a ton of pressure."
+    },
+    {
+      "id": 104,
+      "start": 384.40000000000003,
+      "end": 384.70000000000005,
+      "text": "As you're learning to operate better under pressure, you're going to be facing a ton of pressure."
+    },
+    {
+      "id": 105,
+      "start": 384.7,
+      "end": 386.7,
+      "text": "As you build and scale your business."
+    },
+    {
+      "id": 106,
+      "start": 386.7,
+      "end": 388.74,
+      "text": "That's just part of where you are."
+    },
+    {
+      "id": 107,
+      "start": 388.74,
+      "end": 390.94,
+      "text": "Because you're wearing all the hats in the beginning."
+    },
+    {
+      "id": 108,
+      "start": 390.94,
+      "end": 395.47999999999996,
+      "text": "And then you have to now let go of wearing all the hats and start putting hats on other"
+    },
+    {
+      "id": 109,
+      "start": 395.47999999999996,
+      "end": 397.38,
+      "text": "people's heads and empowering them."
+    },
+    {
+      "id": 110,
+      "start": 397.5,
+      "end": 398.64,
+      "text": "So you remove yourself."
+    },
+    {
+      "id": 111,
+      "start": 398.76,
+      "end": 400.86,
+      "text": "And that comes with a lot of pressure."
+    },
+    {
+      "id": 112,
+      "start": 401.34,
+      "end": 406.14,
+      "text": "So when your system is regulated, you make better and faster decisions."
+    },
+    {
+      "id": 113,
+      "start": 406.56,
+      "end": 410.84,
+      "text": "Being inside conversations, even difficult conversations, gets easier."
+    },
+    {
+      "id": 114,
+      "start": 411.14,
+      "end": 412.06,
+      "text": "So think sales."
+    },
+    {
+      "id": 115,
+      "start": 412.32,
+      "end": 413.02,
+      "text": "Think prospect."
+    },
+    {
+      "id": 116,
+      "start": 413.58,
+      "end": 414.59999999999997,
+      "text": "Think client calls."
+    },
+    {
+      "id": 117,
+      "start": 414.6,
+      "end": 415.68,
+      "text": "Think team calls."
+    },
+    {
+      "id": 118,
+      "start": 415.86,
+      "end": 417.58000000000004,
+      "text": "Think in your personal life."
+    },
+    {
+      "id": 119,
+      "start": 417.66,
+      "end": 418.82000000000005,
+      "text": "All of that gets easier."
+    },
+    {
+      "id": 120,
+      "start": 419.08000000000004,
+      "end": 425.32000000000005,
+      "text": "And you're going to be executing more consistently over longer periods of time."
+    },
+    {
+      "id": 121,
+      "start": 426.12,
+      "end": 432.98,
+      "text": "So these sessions, the way that I designed them, they are to help you reduce stress that you've been accumulating."
+    },
+    {
+      "id": 122,
+      "start": 433.58000000000004,
+      "end": 438.1,
+      "text": "They help you bring your nervous system back to a healthy baseline."
+    },
+    {
+      "id": 123,
+      "start": 438.1,
+      "end": 441.76000000000005,
+      "text": "Rather than being in this upregulated, dysregulated state."
+    },
+    {
+      "id": 124,
+      "start": 441.88,
+      "end": 443.78000000000003,
+      "text": "It brings you to a more grounded space."
+    },
+    {
+      "id": 125,
+      "start": 443.78,
+      "end": 447.61999999999995,
+      "text": "And that allows you to operate with a lot more clarity."
+    },
+    {
+      "id": 126,
+      "start": 447.96,
+      "end": 452.65999999999997,
+      "text": "So you can stay level-headed and you can make the right decisions again and again and again"
+    },
+    {
+      "id": 127,
+      "start": 452.65999999999997,
+      "end": 453.58,
+      "text": "on a daily basis."
+    },
+    {
+      "id": 128,
+      "start": 453.58,
+      "end": 454.44,
+      "text": "So they compound."
+    },
+    {
+      "id": 129,
+      "start": 455.05999999999995,
+      "end": 459.79999999999995,
+      "text": "And at higher levels, managing your state becomes part of maintaining your performance."
+    },
+    {
+      "id": 130,
+      "start": 460.4,
+      "end": 463.79999999999995,
+      "text": "This is the most important thing that you have to do on a daily basis."
+    },
+    {
+      "id": 131,
+      "start": 464.26,
+      "end": 470.0,
+      "text": "And we'll talk more, not here, but in the sessions on things you can do day to day."
+    },
+    {
+      "id": 132,
+      "start": 470.0,
+      "end": 473.2,
+      "text": "But what we're doing inside here, the monthly breath work,"
+    },
+    {
+      "id": 133,
+      "start": 473.21999999999997,
+      "end": 473.55999999999995,
+      "text": "is extraordinary."
+    },
+    {
+      "id": 134,
+      "start": 473.78,
+      "end": 474.85999999999996,
+      "text": "Extremely important for that."
+    },
+    {
+      "id": 135,
+      "start": 475.58,
+      "end": 476.55999999999995,
+      "text": "So think about it this way."
+    },
+    {
+      "id": 136,
+      "start": 476.55999999999995,
+      "end": 483.02,
+      "text": "If your system is overloaded, your decisions will be compromised, no matter how good your strategy is."
+    },
+    {
+      "id": 137,
+      "start": 483.55999999999995,
+      "end": 485.52,
+      "text": "So, all right."
+    },
+    {
+      "id": 138,
+      "start": 485.52,
+      "end": 491.46,
+      "text": "You talked about this, what these sessions are designed for."
+    },
+    {
+      "id": 139,
+      "start": 491.82,
+      "end": 493.28,
+      "text": "I'm not going to go over that again."
+    },
+    {
+      "id": 140,
+      "start": 493.53999999999996,
+      "end": 496.58,
+      "text": "But now let's talk about what to expect."
+    },
+    {
+      "id": 141,
+      "start": 496.64,
+      "end": 502.52,
+      "text": "So you're going to be guided into a structured breathing process."
+    },
+    {
+      "id": 142,
+      "start": 502.7,
+      "end": 503.7,
+      "text": "And inside that, you're going to be guided into a structured breathing process."
+    },
+    {
+      "id": 143,
+      "start": 503.7,
+      "end": 503.76,
+      "text": "And inside that, you're going to be guided into a structured breathing process."
+    },
+    {
+      "id": 144,
+      "start": 503.78,
+      "end": 508.29999999999995,
+      "text": "And inside that process, you're going to likely experience physical sensations."
+    },
+    {
+      "id": 145,
+      "start": 508.58,
+      "end": 515.8,
+      "text": "You might experience shaking or tingling sensations in your fingers, in your lips, your face,"
+    },
+    {
+      "id": 146,
+      "start": 516.24,
+      "end": 522.52,
+      "text": "other parts of your body, temperature shifts between warm and cooler,"
+    },
+    {
+      "id": 147,
+      "start": 523.22,
+      "end": 528.4399999999999,
+      "text": "heaviness, heavy sensations on your chest or your shoulders, your head."
+    },
+    {
+      "id": 148,
+      "start": 528.8,
+      "end": 530.92,
+      "text": "All of that is perfectly fine."
+    },
+    {
+      "id": 149,
+      "start": 530.92,
+      "end": 533.6999999999999,
+      "text": "All of that just means that your body is properly..."
+    },
+    {
+      "id": 150,
+      "start": 533.7,
+      "end": 534.6,
+      "text": "All of that just means that your body is properly..."
+    },
+    {
+      "id": 151,
+      "start": 534.6,
+      "end": 536.58,
+      "text": "All of that just means that your body is properly..."
+    },
+    {
+      "id": 152,
+      "start": 536.58,
+      "end": 538.0400000000001,
+      "text": "stored up emotions."
+    },
+    {
+      "id": 153,
+      "start": 539.0400000000001,
+      "end": 542.76,
+      "text": "You may have been suppressing a lot of the stress, a lot of the anxiety, a lot of the overwhelm."
+    },
+    {
+      "id": 154,
+      "start": 542.86,
+      "end": 543.32,
+      "text": "You've just been pushing."
+    },
+    {
+      "id": 155,
+      "start": 543.46,
+      "end": 544.38,
+      "text": "I don't have time for this now."
+    },
+    {
+      "id": 156,
+      "start": 544.46,
+      "end": 545.0400000000001,
+      "text": "I got to work."
+    },
+    {
+      "id": 157,
+      "start": 545.58,
+      "end": 546.0400000000001,
+      "text": "Busy, busy."
+    },
+    {
+      "id": 158,
+      "start": 546.5400000000001,
+      "end": 550.9000000000001,
+      "text": "It's like you're creating this little mountain that you haven't been aware of."
+    },
+    {
+      "id": 159,
+      "start": 551.36,
+      "end": 555.0,
+      "text": "And in a session like that, you finally have the time to go,"
+    },
+    {
+      "id": 160,
+      "start": 555.3000000000001,
+      "end": 557.8000000000001,
+      "text": "oh, wow, I've been holding on to all this stress."
+    },
+    {
+      "id": 161,
+      "start": 558.38,
+      "end": 559.0600000000001,
+      "text": "Let me let it go."
+    },
+    {
+      "id": 162,
+      "start": 559.22,
+      "end": 563.4200000000001,
+      "text": "But part of that comes with experiencing shifts in physical sensations."
+    },
+    {
+      "id": 163,
+      "start": 563.42,
+      "end": 564.56,
+      "text": "So that's perfectly normal."
+    },
+    {
+      "id": 164,
+      "start": 565.0999999999999,
+      "end": 567.8,
+      "text": "And then the release happens."
+    },
+    {
+      "id": 165,
+      "start": 567.9599999999999,
+      "end": 570.4799999999999,
+      "text": "And the release can be a sense of like,"
+    },
+    {
+      "id": 166,
+      "start": 571.5999999999999,
+      "end": 577.5999999999999,
+      "text": "wow, finally, man, all that."
+    },
+    {
+      "id": 167,
+      "start": 579.0,
+      "end": 584.28,
+      "text": "It's like you finally arrive at the end of year vacation and you're reflecting on the year"
+    },
+    {
+      "id": 168,
+      "start": 584.28,
+      "end": 588.3199999999999,
+      "text": "and you're sitting with a cold beer on your porch and you're drinking and you're like,"
+    },
+    {
+      "id": 169,
+      "start": 588.42,
+      "end": 592.3399999999999,
+      "text": "oh, wow, finally I can relax, that kind of thing."
+    },
+    {
+      "id": 170,
+      "start": 593.42,
+      "end": 595.66,
+      "text": "And it often also comes with emotion."
+    },
+    {
+      "id": 171,
+      "start": 595.8399999999999,
+      "end": 598.04,
+      "text": "So you might be shedding tears."
+    },
+    {
+      "id": 172,
+      "start": 598.42,
+      "end": 602.3399999999999,
+      "text": "You might be feeling like a lot of anger coming up."
+    },
+    {
+      "id": 173,
+      "start": 602.4399999999999,
+      "end": 605.8399999999999,
+      "text": "And then because what we're doing is we're consciously and purposely"
+    },
+    {
+      "id": 174,
+      "start": 605.8399999999999,
+      "end": 613.0,
+      "text": "bringing you to an intensified moment where all of the things that you've been spreading out"
+    },
+    {
+      "id": 175,
+      "start": 613.0,
+      "end": 617.86,
+      "text": "in terms of stress that you've been accumulating can now be like pushed through a narrow gate"
+    },
+    {
+      "id": 176,
+      "start": 617.86,
+      "end": 619.16,
+      "text": "and it can be released."
+    },
+    {
+      "id": 177,
+      "start": 619.8399999999999,
+      "end": 621.8,
+      "text": "And that often comes with emotions, you know?"
+    },
+    {
+      "id": 178,
+      "start": 621.88,
+      "end": 622.9599999999999,
+      "text": "But if it doesn't come, then we're not going to be able to do it."
+    },
+    {
+      "id": 179,
+      "start": 622.9599999999999,
+      "end": 623.02,
+      "text": "So that's part of it."
+    },
+    {
+      "id": 180,
+      "start": 623.02,
+      "end": 623.06,
+      "text": "And then the release happens."
+    },
+    {
+      "id": 181,
+      "start": 623.06,
+      "end": 623.1999999999999,
+      "text": "And then the release happens."
+    },
+    {
+      "id": 182,
+      "start": 623.1999999999999,
+      "end": 623.4,
+      "text": "And then the release happens."
+    },
+    {
+      "id": 183,
+      "start": 623.4,
+      "end": 624.3,
+      "text": "We're not here to force that."
+    },
+    {
+      "id": 184,
+      "start": 624.76,
+      "end": 631.16,
+      "text": "After that, there's usually a really strong sense of clarity, mental clarity,"
+    },
+    {
+      "id": 185,
+      "start": 631.36,
+      "end": 636.0,
+      "text": "a sense of quietness, peace, and you're like really sharp and locked in."
+    },
+    {
+      "id": 186,
+      "start": 636.62,
+      "end": 642.28,
+      "text": "And so the goal is really simple, is to leave the session more regulated, clear, and in control."
+    },
+    {
+      "id": 187,
+      "start": 643.78,
+      "end": 647.9,
+      "text": "Now, the technique that we're using is called holotropic breathing."
+    },
+    {
+      "id": 188,
+      "start": 648.56,
+      "end": 651.92,
+      "text": "And, you know, the session is breath work."
+    },
+    {
+      "id": 189,
+      "start": 651.92,
+      "end": 653.18,
+      "text": "So you are..."
+    },
+    {
+      "id": 190,
+      "start": 653.18,
+      "end": 658.5,
+      "text": "You are required to consciously and repetitively breathe in the same style."
+    },
+    {
+      "id": 191,
+      "start": 658.76,
+      "end": 661.4599999999999,
+      "text": "The way that we're doing that is through the mouth."
+    },
+    {
+      "id": 192,
+      "start": 662.0,
+      "end": 664.38,
+      "text": "And there is a continuous rhythm."
+    },
+    {
+      "id": 193,
+      "start": 664.38,
+      "end": 667.8199999999999,
+      "text": "So you're not pausing between the inhale and the exhale."
+    },
+    {
+      "id": 194,
+      "start": 668.7199999999999,
+      "end": 673.1999999999999,
+      "text": "Now, the way that it looks like is you're breathing, again, only through the mouth."
+    },
+    {
+      "id": 195,
+      "start": 673.5,
+      "end": 677.28,
+      "text": "You're breathing into the lower part of your belly while you inhale."
+    },
+    {
+      "id": 196,
+      "start": 677.28,
+      "end": 681.4,
+      "text": "And then during the same inhale, you're pushing the air up into the chest."
+    },
+    {
+      "id": 197,
+      "start": 681.56,
+      "end": 682.9,
+      "text": "And then you're letting it go."
+    },
+    {
+      "id": 198,
+      "start": 683.18,
+      "end": 684.3199999999999,
+      "text": "Almost like a wave."
+    },
+    {
+      "id": 199,
+      "start": 684.38,
+      "end": 686.52,
+      "text": "Like if this was your stomach, you're breathing in."
+    },
+    {
+      "id": 200,
+      "start": 687.78,
+      "end": 690.14,
+      "text": "And then up into the chest."
+    },
+    {
+      "id": 201,
+      "start": 690.28,
+      "end": 691.3599999999999,
+      "text": "So something like this."
+    },
+    {
+      "id": 202,
+      "start": 699.9599999999999,
+      "end": 701.9399999999999,
+      "text": "So these are deep breaths, right?"
+    },
+    {
+      "id": 203,
+      "start": 702.12,
+      "end": 704.04,
+      "text": "There's an active inhalation."
+    },
+    {
+      "id": 204,
+      "start": 704.2399999999999,
+      "end": 707.3399999999999,
+      "text": "And then there's a passive exhalation."
+    },
+    {
+      "id": 205,
+      "start": 707.3399999999999,
+      "end": 709.3399999999999,
+      "text": "So you're not actively going like..."
+    },
+    {
+      "id": 206,
+      "start": 710.4399999999999,
+      "end": 711.3399999999999,
+      "text": "It's more like..."
+    },
+    {
+      "id": 207,
+      "start": 713.18,
+      "end": 719.1999999999999,
+      "text": "And you're going to be briefed on this at the beginning of every single session."
+    },
+    {
+      "id": 208,
+      "start": 719.38,
+      "end": 721.6999999999999,
+      "text": "So you don't need to remember this right now."
+    },
+    {
+      "id": 209,
+      "start": 721.76,
+      "end": 723.4,
+      "text": "I just want to give you an idea."
+    },
+    {
+      "id": 210,
+      "start": 724.5999999999999,
+      "end": 730.52,
+      "text": "And at the end of the breath work, there's going to be a breath hold that I instruct."
+    },
+    {
+      "id": 211,
+      "start": 730.7199999999999,
+      "end": 732.54,
+      "text": "Otherwise, there's no breath holding."
+    },
+    {
+      "id": 212,
+      "start": 732.6999999999999,
+      "end": 735.76,
+      "text": "It's a continuous breathing for 10 minutes."
+    },
+    {
+      "id": 213,
+      "start": 735.92,
+      "end": 738.4599999999999,
+      "text": "And then you have a controlled breath hold."
+    },
+    {
+      "id": 214,
+      "start": 738.56,
+      "end": 740.8599999999999,
+      "text": "And then you continue for breathing for 10 minutes."
+    },
+    {
+      "id": 215,
+      "start": 740.9399999999999,
+      "end": 741.62,
+      "text": "And on we go."
+    },
+    {
+      "id": 216,
+      "start": 741.78,
+      "end": 741.8599999999999,
+      "text": "Right?"
+    },
+    {
+      "id": 217,
+      "start": 741.9,
+      "end": 743.16,
+      "text": "And we usually do the three to four."
+    },
+    {
+      "id": 218,
+      "start": 743.1999999999999,
+      "end": 743.66,
+      "text": "Four rounds."
+    },
+    {
+      "id": 219,
+      "start": 745.28,
+      "end": 748.56,
+      "text": "During this practice, don't overthink the technique."
+    },
+    {
+      "id": 220,
+      "start": 748.6999999999999,
+      "end": 751.3199999999999,
+      "text": "You're not here to create a perfect technique."
+    },
+    {
+      "id": 221,
+      "start": 751.3199999999999,
+      "end": 754.9799999999999,
+      "text": "You're here to be consistent as much as you can."
+    },
+    {
+      "id": 222,
+      "start": 755.12,
+      "end": 760.06,
+      "text": "And when you consistently join the session over time, you're going to get better and better and better."
+    },
+    {
+      "id": 223,
+      "start": 760.3599999999999,
+      "end": 768.0,
+      "text": "But I advise you not to try to force your way into like a breakthrough into an emotional release."
+    },
+    {
+      "id": 224,
+      "start": 768.0799999999999,
+      "end": 769.4599999999999,
+      "text": "It'll come naturally."
+    },
+    {
+      "id": 225,
+      "start": 769.9399999999999,
+      "end": 770.06,
+      "text": "Right?"
+    },
+    {
+      "id": 226,
+      "start": 770.14,
+      "end": 772.4399999999999,
+      "text": "Let the breathing pattern guide your state."
+    },
+    {
+      "id": 227,
+      "start": 773.18,
+      "end": 783.9399999999999,
+      "text": "What happens during it is because you're increasing oxygen flow, it tends to activate tension in the body."
+    },
+    {
+      "id": 228,
+      "start": 784.38,
+      "end": 787.3599999999999,
+      "text": "Like it intensifies it for a short period of time."
+    },
+    {
+      "id": 229,
+      "start": 787.4399999999999,
+      "end": 789.7199999999999,
+      "text": "And then the nervous system can release it."
+    },
+    {
+      "id": 230,
+      "start": 789.7199999999999,
+      "end": 790.3599999999999,
+      "text": "You know?"
+    },
+    {
+      "id": 231,
+      "start": 791.6999999999999,
+      "end": 798.5,
+      "text": "And so with that, we're shifting from high stress to a regulated kind of nervous system."
+    },
+    {
+      "id": 232,
+      "start": 798.5999999999999,
+      "end": 803.0799999999999,
+      "text": "But just notice that in between, there's going to be uncomfortable moments and experience."
+    },
+    {
+      "id": 233,
+      "start": 803.08,
+      "end": 805.2,
+      "text": "Which are perfectly fine."
+    },
+    {
+      "id": 234,
+      "start": 805.64,
+      "end": 808.84,
+      "text": "But again, you're working through that to the regulated state."
+    },
+    {
+      "id": 235,
+      "start": 809.3000000000001,
+      "end": 811.5200000000001,
+      "text": "So again, you may be feeling some tingling."
+    },
+    {
+      "id": 236,
+      "start": 811.74,
+      "end": 815.82,
+      "text": "You know, your body may start to activate in terms of different sensations."
+    },
+    {
+      "id": 237,
+      "start": 815.82,
+      "end": 820.6800000000001,
+      "text": "You might be shaking, which is sort of, which is a natural form of release when your body shakes."
+    },
+    {
+      "id": 238,
+      "start": 821.0600000000001,
+      "end": 822.82,
+      "text": "And you just allow that to happen."
+    },
+    {
+      "id": 239,
+      "start": 822.86,
+      "end": 823.24,
+      "text": "Right?"
+    },
+    {
+      "id": 240,
+      "start": 823.36,
+      "end": 824.86,
+      "text": "And then emotional and physical release."
+    },
+    {
+      "id": 241,
+      "start": 824.96,
+      "end": 825.84,
+      "text": "We talked about that."
+    },
+    {
+      "id": 242,
+      "start": 826.12,
+      "end": 826.4000000000001,
+      "text": "Okay."
+    },
+    {
+      "id": 243,
+      "start": 826.7,
+      "end": 829.6800000000001,
+      "text": "So remember, you're always in control."
+    },
+    {
+      "id": 244,
+      "start": 829.84,
+      "end": 832.6800000000001,
+      "text": "At any moment, you can slow yourself down."
+    },
+    {
+      "id": 245,
+      "start": 832.68,
+      "end": 835.0799999999999,
+      "text": "Pause or return to normal breathing."
+    },
+    {
+      "id": 246,
+      "start": 835.0799999999999,
+      "end": 839.3599999999999,
+      "text": "I recommend that you do this when you're feeling a sense of pain."
+    },
+    {
+      "id": 247,
+      "start": 839.3599999999999,
+      "end": 840.9,
+      "text": "Pain is not what we want."
+    },
+    {
+      "id": 248,
+      "start": 841.02,
+      "end": 842.18,
+      "text": "Discomfort is okay."
+    },
+    {
+      "id": 249,
+      "start": 843.0,
+      "end": 850.62,
+      "text": "And when you're feeling like emotionally so overwhelmed that you're like, I, you know, I'm, I'm, this is too much for me to handle right now."
+    },
+    {
+      "id": 250,
+      "start": 850.62,
+      "end": 853.9599999999999,
+      "text": "Then slow down, pause and return to normal breathing."
+    },
+    {
+      "id": 251,
+      "start": 853.9599999999999,
+      "end": 856.26,
+      "text": "And if you're feeling better, you can always come back in."
+    },
+    {
+      "id": 252,
+      "start": 857.18,
+      "end": 858.1999999999999,
+      "text": "How to prepare."
+    },
+    {
+      "id": 253,
+      "start": 858.1999999999999,
+      "end": 862.66,
+      "text": "So before the session, you want to be in a quiet uninterrupted space."
+    },
+    {
+      "id": 254,
+      "start": 862.68,
+      "end": 867.0799999999999,
+      "text": "Make sure no one comes in and bothers you, whether it's an animal or a real person."
+    },
+    {
+      "id": 255,
+      "start": 867.3399999999999,
+      "end": 868.92,
+      "text": "You must use headphones."
+    },
+    {
+      "id": 256,
+      "start": 869.1999999999999,
+      "end": 871.3199999999999,
+      "text": "You can lie down or sit."
+    },
+    {
+      "id": 257,
+      "start": 871.4,
+      "end": 873.06,
+      "text": "I do recommend lying down."
+    },
+    {
+      "id": 258,
+      "start": 873.1999999999999,
+      "end": 877.28,
+      "text": "If you lie down, use a yoga mat on your bed, couch floor."
+    },
+    {
+      "id": 259,
+      "start": 877.52,
+      "end": 881.4399999999999,
+      "text": "I always recommend having a yoga mat or like a gymnastics mat."
+    },
+    {
+      "id": 260,
+      "start": 881.4599999999999,
+      "end": 882.0999999999999,
+      "text": "It doesn't really matter."
+    },
+    {
+      "id": 261,
+      "start": 882.1999999999999,
+      "end": 884.42,
+      "text": "Even a thick blanket on the floor can work."
+    },
+    {
+      "id": 262,
+      "start": 884.54,
+      "end": 884.68,
+      "text": "Right?"
+    },
+    {
+      "id": 263,
+      "start": 885.2399999999999,
+      "end": 887.78,
+      "text": "Use a little bit of a small pillow."
+    },
+    {
+      "id": 264,
+      "start": 888.04,
+      "end": 890.02,
+      "text": "So your head is a little bit elevated."
+    },
+    {
+      "id": 265,
+      "start": 890.5999999999999,
+      "end": 891.88,
+      "text": "Avoid heavy meals."
+    },
+    {
+      "id": 266,
+      "start": 891.88,
+      "end": 892.66,
+      "text": "60 to 90."
+    },
+    {
+      "id": 267,
+      "start": 892.6999999999999,
+      "end": 894.76,
+      "text": "90 minutes before the session begins."
+    },
+    {
+      "id": 268,
+      "start": 895.4399999999999,
+      "end": 896.4,
+      "text": "Go to the bathroom."
+    },
+    {
+      "id": 269,
+      "start": 896.4,
+      "end": 898.3399999999999,
+      "text": "So you don't have to interrupt that in the session."
+    },
+    {
+      "id": 270,
+      "start": 899.0,
+      "end": 901.0999999999999,
+      "text": "This is optional, but I do recommend it."
+    },
+    {
+      "id": 271,
+      "start": 901.38,
+      "end": 906.5799999999999,
+      "text": "Have a blanket and a small pillow and then use an eye mask because that's why also you"
+    },
+    {
+      "id": 272,
+      "start": 906.5799999999999,
+      "end": 910.78,
+      "text": "want to use headphones because the more you are with your own experience and you're not"
+    },
+    {
+      "id": 273,
+      "start": 910.78,
+      "end": 915.12,
+      "text": "seeing things or hearing things, the better this experience is going to be."
+    },
+    {
+      "id": 274,
+      "start": 916.06,
+      "end": 918.64,
+      "text": "A couple of things about when not to participate."
+    },
+    {
+      "id": 275,
+      "start": 919.06,
+      "end": 922.54,
+      "text": "So if you have any serious cardiovascular conditions."
+    },
+    {
+      "id": 276,
+      "start": 922.54,
+      "end": 927.16,
+      "text": "Heart conditions or you know, like blood pressure conditions, do not join."
+    },
+    {
+      "id": 277,
+      "start": 927.5999999999999,
+      "end": 931.48,
+      "text": "If you have epilepsy or seizure disorders, also don't join."
+    },
+    {
+      "id": 278,
+      "start": 931.48,
+      "end": 932.86,
+      "text": "If you're pregnant, definitely not."
+    },
+    {
+      "id": 279,
+      "start": 933.3399999999999,
+      "end": 938.64,
+      "text": "If you're under the influence of any drugs or alcohol, or if you're currently in a really"
+    },
+    {
+      "id": 280,
+      "start": 938.6999999999999,
+      "end": 942.06,
+      "text": "unstable emotional mental state, do not join."
+    },
+    {
+      "id": 281,
+      "start": 942.3199999999999,
+      "end": 948.48,
+      "text": "If you're not sure, communicate this with me 24 hours before the session."
+    },
+    {
+      "id": 282,
+      "start": 949.54,
+      "end": 952.3399999999999,
+      "text": "Now, because this is a physical and neurological."
+    },
+    {
+      "id": 283,
+      "start": 952.3399999999999,
+      "end": 952.4399999999999,
+      "text": "Okay."
+    },
+    {
+      "id": 284,
+      "start": 952.4399999999999,
+      "end": 952.52,
+      "text": "Okay."
+    },
+    {
+      "id": 285,
+      "start": 952.54,
+      "end": 953.12,
+      "text": "Practice."
+    },
+    {
+      "id": 286,
+      "start": 953.76,
+      "end": 959.4399999999999,
+      "text": "You may encounter dizziness, emotional discomfort, or even temporary disorientation."
+    },
+    {
+      "id": 287,
+      "start": 959.68,
+      "end": 966.0999999999999,
+      "text": "This is normal, but if it becomes too much or there's pain again, return to normal breathing,"
+    },
+    {
+      "id": 288,
+      "start": 966.5,
+      "end": 970.52,
+      "text": "sit up and then remove yourself from the session and communicate this with me."
+    },
+    {
+      "id": 289,
+      "start": 970.66,
+      "end": 974.9599999999999,
+      "text": "Most important, you are responsible for regulating your own participation."
+    },
+    {
+      "id": 290,
+      "start": 975.12,
+      "end": 976.36,
+      "text": "It is an online experience."
+    },
+    {
+      "id": 291,
+      "start": 976.5999999999999,
+      "end": 981.9,
+      "text": "I am not there with you and you need to make sure you're going through these things to"
+    },
+    {
+      "id": 292,
+      "start": 981.9,
+      "end": 982.4399999999999,
+      "text": "decide."
+    },
+    {
+      "id": 293,
+      "start": 982.44,
+      "end": 984.12,
+      "text": "Whether you are fit to join or not."
+    },
+    {
+      "id": 294,
+      "start": 984.12,
+      "end": 985.58,
+      "text": "And you can always talk to me."
+    },
+    {
+      "id": 295,
+      "start": 985.58,
+      "end": 987.1800000000001,
+      "text": "I'm happy to validate that."
+    },
+    {
+      "id": 296,
+      "start": 987.96,
+      "end": 988.5,
+      "text": "Okay."
+    },
+    {
+      "id": 297,
+      "start": 988.7,
+      "end": 995.1600000000001,
+      "text": "So last thing after the session, I want you to notice how, how do you make decisions?"
+    },
+    {
+      "id": 298,
+      "start": 995.1600000000001,
+      "end": 996.2,
+      "text": "How does that changing?"
+    },
+    {
+      "id": 299,
+      "start": 996.2,
+      "end": 998.0,
+      "text": "Have you seen any difference now?"
+    },
+    {
+      "id": 300,
+      "start": 998.0,
+      "end": 999.44,
+      "text": "Does it time shrink?"
+    },
+    {
+      "id": 301,
+      "start": 999.44,
+      "end": 1001.22,
+      "text": "Do you make bigger decisions faster?"
+    },
+    {
+      "id": 302,
+      "start": 1001.5,
+      "end": 1002.4000000000001,
+      "text": "How do you communicate?"
+    },
+    {
+      "id": 303,
+      "start": 1002.4000000000001,
+      "end": 1005.32,
+      "text": "Is that more clearly, more courageously, more confidently?"
+    },
+    {
+      "id": 304,
+      "start": 1005.6400000000001,
+      "end": 1011.2600000000001,
+      "text": "And how quickly do you now act on what you've been delaying before the more you reflect on that?"
+    },
+    {
+      "id": 305,
+      "start": 1011.2600000000001,
+      "end": 1012.36,
+      "text": "The more you start to see it?"
+    },
+    {
+      "id": 306,
+      "start": 1012.36,
+      "end": 1015.14,
+      "text": "See the connection to the nervous system regulation."
+    },
+    {
+      "id": 307,
+      "start": 1015.38,
+      "end": 1018.98,
+      "text": "The more you're going to do it on your own, the better you're going to get with decisions,"
+    },
+    {
+      "id": 308,
+      "start": 1018.98,
+      "end": 1025.3600000000001,
+      "text": "communications, and avoiding the thing and no longer avoiding the things that move the needle in your business."
+    },
+    {
+      "id": 309,
+      "start": 1025.92,
+      "end": 1026.42,
+      "text": "All right."
+    },
+    {
+      "id": 310,
+      "start": 1027.42,
+      "end": 1030.48,
+      "text": "Remember this session is not about fixing yourself."
+    },
+    {
+      "id": 311,
+      "start": 1030.48,
+      "end": 1032.02,
+      "text": "This is not therapy."
+    },
+    {
+      "id": 312,
+      "start": 1032.28,
+      "end": 1038.42,
+      "text": "This is not analyzing your past, and this is not processing all the traumas that happen in your life."
+    },
+    {
+      "id": 313,
+      "start": 1038.68,
+      "end": 1041.88,
+      "text": "This session is simply about bringing your system back to a state."
+    },
+    {
+      "id": 314,
+      "start": 1041.88,
+      "end": 1045.94,
+      "text": "Where you can think clearly and operate effectively."
+    },
+    {
+      "id": 315,
+      "start": 1046.24,
+      "end": 1048.74,
+      "text": "And with that, I look forward to seeing you inside the session."
+    },
+    {
+      "id": 316,
+      "start": 1048.7800000000002,
+      "end": 1050.16,
+      "text": "Let me know if you have any questions."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 170.78,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Alright, this is where things start to get really, really exciting."
+    },
+    {
+      "id": 1,
+      "start": 6.0,
+      "end": 9.64,
+      "text": "So, we're going to talk about in this video the three keys to Upwork and then we're going"
+    },
+    {
+      "id": 2,
+      "start": 9.64,
+      "end": 14.52,
+      "text": "to directly go into how to build your profile for maximum success."
+    },
+    {
+      "id": 3,
+      "start": 14.52,
+      "end": 19.72,
+      "text": "So before we go into building your profile, which is where things get, I mean, just super,"
+    },
+    {
+      "id": 4,
+      "start": 19.72,
+      "end": 20.72,
+      "text": "super exciting."
+    },
+    {
+      "id": 5,
+      "start": 20.72,
+      "end": 23.48,
+      "text": "We're talking about the three keys to Upwork because you need to understand this, you need"
+    },
+    {
+      "id": 6,
+      "start": 23.48,
+      "end": 26.66,
+      "text": "to internalize this to really just understand the platform overall."
+    },
+    {
+      "id": 7,
+      "start": 26.66,
+      "end": 29.72,
+      "text": "So number one is the 80-20 rule of Upwork."
+    },
+    {
+      "id": 8,
+      "start": 29.72,
+      "end": 32.76,
+      "text": "80% of your time should be spent on sending proposals."
+    },
+    {
+      "id": 9,
+      "start": 32.76,
+      "end": 36.519999999999996,
+      "text": "20% of your time should be focused on profile optimization."
+    },
+    {
+      "id": 10,
+      "start": 36.519999999999996,
+      "end": 40.480000000000004,
+      "text": "Do not let perfecting your profile become procrastination."
+    },
+    {
+      "id": 11,
+      "start": 40.480000000000004,
+      "end": 43.84,
+      "text": "In the beginning, you should sprint to complete your profile."
+    },
+    {
+      "id": 12,
+      "start": 43.84,
+      "end": 47.3,
+      "text": "So what that means is that this is usually going to be flipped."
+    },
+    {
+      "id": 13,
+      "start": 47.3,
+      "end": 52.18,
+      "text": "So in the beginning, 80% of your time is going to be spent on optimizing your profile and"
+    },
+    {
+      "id": 14,
+      "start": 52.18,
+      "end": 53.18,
+      "text": "building your profile."
+    },
+    {
+      "id": 15,
+      "start": 53.18,
+      "end": 55.5,
+      "text": "Again, we're going to go into that next."
+    },
+    {
+      "id": 16,
+      "start": 55.5,
+      "end": 56.5,
+      "text": "Then it's going to flip."
+    },
+    {
+      "id": 17,
+      "start": 56.5,
+      "end": 58.9,
+      "text": "Flip the other way."
+    },
+    {
+      "id": 18,
+      "start": 58.9,
+      "end": 62.92,
+      "text": "It's going to flip to 80% of your time is sending proposals and 20% of your time is"
+    },
+    {
+      "id": 19,
+      "start": 62.92,
+      "end": 64.72,
+      "text": "profile optimization."
+    },
+    {
+      "id": 20,
+      "start": 64.72,
+      "end": 67.02,
+      "text": "Number two is keywords are king."
+    },
+    {
+      "id": 21,
+      "start": 67.02,
+      "end": 68.56,
+      "text": "So you have to understand this."
+    },
+    {
+      "id": 22,
+      "start": 68.56,
+      "end": 75.0,
+      "text": "A lot of people spend time building their profile around like perfect copy."
+    },
+    {
+      "id": 23,
+      "start": 75.0,
+      "end": 77.72,
+      "text": "Whereas that's not the key to Upwork."
+    },
+    {
+      "id": 24,
+      "start": 77.72,
+      "end": 81.28,
+      "text": "People aren't reading every single sentence typically on your profile."
+    },
+    {
+      "id": 25,
+      "start": 81.28,
+      "end": 83.92,
+      "text": "But if they do, you want to make sure it looks good."
+    },
+    {
+      "id": 26,
+      "start": 83.92,
+      "end": 85.6,
+      "text": "That being said, Upwork is more a search engine."
+    },
+    {
+      "id": 27,
+      "start": 85.6,
+      "end": 85.6,
+      "text": ""
+    },
+    {
+      "id": 28,
+      "start": 85.6,
+      "end": 85.9,
+      "text": "All right."
+    },
+    {
+      "id": 29,
+      "start": 85.9,
+      "end": 86.4,
+      "text": "All right."
+    },
+    {
+      "id": 30,
+      "start": 86.4,
+      "end": 86.5,
+      "text": "All right."
+    },
+    {
+      "id": 31,
+      "start": 86.5,
+      "end": 88.4,
+      "text": "Now you're going to want to optimize your keywords around your specific business model."
+    },
+    {
+      "id": 32,
+      "start": 88.4,
+      "end": 94.96000000000001,
+      "text": "So if you have strong mentions and a lot of mentions of the right keywords on your profile,"
+    },
+    {
+      "id": 33,
+      "start": 95.1,
+      "end": 97.98,
+      "text": "you're going to be pushed to the top of Upwork."
+    },
+    {
+      "id": 34,
+      "start": 98.2,
+      "end": 99.2,
+      "text": "And that is what you want to do."
+    },
+    {
+      "id": 35,
+      "start": 99.46000000000001,
+      "end": 102.76,
+      "text": "So you want to optimize for keywords around your specific business model."
+    },
+    {
+      "id": 36,
+      "start": 102.84,
+      "end": 107.42,
+      "text": "And again, we're going to have more for you on the next video."
+    },
+    {
+      "id": 37,
+      "start": 108.14,
+      "end": 111.22,
+      "text": "And then number three is use the platform."
+    },
+    {
+      "id": 38,
+      "start": 111.6,
+      "end": 116.4,
+      "text": "This, I mean, this is literally so brain dead simple, but like a lot of people just don't"
+    },
+    {
+      "id": 39,
+      "start": 116.4,
+      "end": 123.80000000000001,
+      "text": "just don't do it. It's like, you don't just let your profile sit stagnant. You don't just apply"
+    },
+    {
+      "id": 40,
+      "start": 123.80000000000001,
+      "end": 130.66,
+      "text": "for a few jobs a week. It's like, use the platform every single day because ultimately Upwork rewards"
+    },
+    {
+      "id": 41,
+      "start": 130.66,
+      "end": 135.58,
+      "text": "activity. You should be constantly using the platform because stagnant profiles sink in the"
+    },
+    {
+      "id": 42,
+      "start": 135.58,
+      "end": 141.48000000000002,
+      "text": "algorithm. Ultimately, when you make money on the platform, Upwork makes money. So you want to make"
+    },
+    {
+      "id": 43,
+      "start": 141.48000000000002,
+      "end": 145.1,
+      "text": "as much money on the platform because they make more money. And when they make more money, they"
+    },
+    {
+      "id": 44,
+      "start": 145.1,
+      "end": 149.4,
+      "text": "like you. And when they like you, you're going to get better results on the platform. Now, again,"
+    },
+    {
+      "id": 45,
+      "start": 149.5,
+      "end": 153.48,
+      "text": "that's kind of like a little bit tricky there. I'm not saying, oh, they're just going to automatically"
+    },
+    {
+      "id": 46,
+      "start": 153.48,
+      "end": 157.32,
+      "text": "like you. That's not the point. The point is that if you use the platform more, you're going to make"
+    },
+    {
+      "id": 47,
+      "start": 157.32,
+      "end": 161.38,
+      "text": "more money with the platform. So use the platform more to make more money. Hopefully that makes"
+    },
+    {
+      "id": 48,
+      "start": 161.38,
+      "end": 165.94,
+      "text": "sense. So let's go on to the next module where we're going to talk about actually building out"
+    },
+    {
+      "id": 49,
+      "start": 165.94,
+      "end": 170.78,
+      "text": "your profile. Again, this is where things get super, super, super exciting. Let's get into it."
+    }
+  ]
+}

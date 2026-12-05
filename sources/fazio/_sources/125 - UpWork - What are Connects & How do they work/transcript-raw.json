@@ -1,0 +1,950 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 549.94,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.5200000000000005,
+      "text": "Alright, so let's go into the bidding strategy for Upwork and before I dive into exactly"
+    },
+    {
+      "id": 1,
+      "start": 6.5200000000000005,
+      "end": 11.0,
+      "text": "how I would go about applying for a job on Upwork and the bidding strategy behind it,"
+    },
+    {
+      "id": 2,
+      "start": 11.0,
+      "end": 15.860000000000001,
+      "text": "I want to explain what connects are and then also how much they cost."
+    },
+    {
+      "id": 3,
+      "start": 15.860000000000001,
+      "end": 22.3,
+      "text": "So if we go in here to buy connects, you're going to see that 10 connects cost $1.50."
+    },
+    {
+      "id": 4,
+      "start": 22.3,
+      "end": 27.84,
+      "text": "So you can buy connects at any point and if you are on Freelancer Plus, it's $20 a month,"
+    },
+    {
+      "id": 5,
+      "start": 27.84,
+      "end": 31.36,
+      "text": "you're going to get 100 connects per month automatically."
+    },
+    {
+      "id": 6,
+      "start": 31.36,
+      "end": 35.44,
+      "text": "Now to be fair, you're going to run through connects very quickly because if you're applying"
+    },
+    {
+      "id": 7,
+      "start": 35.44,
+      "end": 39.72,
+      "text": "for multiple jobs a day, like it's going to cost you like that's going to cost you probably"
+    },
+    {
+      "id": 8,
+      "start": 39.72,
+      "end": 43.26,
+      "text": "if you apply for three jobs in a single day, that's probably going to cost you bare minimum"
+    },
+    {
+      "id": 9,
+      "start": 43.26,
+      "end": 44.3,
+      "text": "30 connects."
+    },
+    {
+      "id": 10,
+      "start": 44.3,
+      "end": 49.34,
+      "text": "Now every single connect is 15 cents so you can buy 10 for $1.50."
+    },
+    {
+      "id": 11,
+      "start": 49.34,
+      "end": 53.36,
+      "text": "You can go all the way up to 300 connects for $45 at the end of the day it's still 15"
+    },
+    {
+      "id": 12,
+      "start": 53.36,
+      "end": 57.58,
+      "text": "cents no matter if you buy 10 or buy 1000 because you could enter a custom amount like"
+    },
+    {
+      "id": 13,
+      "start": 57.58,
+      "end": 57.58,
+      "text": ""
+    },
+    {
+      "id": 14,
+      "start": 57.58,
+      "end": 57.82,
+      "text": "would cost $15 a month and then if you enter 100 or 1000 it would cost $15 a month and then"
+    },
+    {
+      "id": 15,
+      "start": 57.82,
+      "end": 61.06,
+      "text": "if you enter a custom amount here I could buy I mean I could literally buy 10,000."
+    },
+    {
+      "id": 16,
+      "start": 61.06,
+      "end": 62.44,
+      "text": "I think 1000 is the limit."
+    },
+    {
+      "id": 17,
+      "start": 62.44,
+      "end": 70.1,
+      "text": "So I guess 1000 is the limit and it's $150 so again that comes out to 15 cents per connect."
+    },
+    {
+      "id": 18,
+      "start": 70.1,
+      "end": 73.12,
+      "text": "And then again they will expire at a certain point but you should have no issues with them"
+    },
+    {
+      "id": 19,
+      "start": 73.12,
+      "end": 78.48,
+      "text": "expiring but essentially your currency on Upwork is connects and the main place you're"
+    },
+    {
+      "id": 20,
+      "start": 78.48,
+      "end": 83.52,
+      "text": "going to be using them of course is going ahead and you know applying for jobs."
+    },
+    {
+      "id": 21,
+      "start": 83.52,
+      "end": 87.56,
+      "text": "So I'm just going to go down here to this job and show you how."
+    },
+    {
+      "id": 22,
+      "start": 87.56,
+      "end": 93.22,
+      "text": "Bidding works and what you should do so I want to make this very very clear if this"
+    },
+    {
+      "id": 23,
+      "start": 93.22,
+      "end": 99.24000000000001,
+      "text": "hasn't been made like extensively clear in this program already or in this course already"
+    },
+    {
+      "id": 24,
+      "start": 99.24000000000001,
+      "end": 104.7,
+      "text": "is that speed is king like repeat that get it in your head that is the number one thing"
+    },
+    {
+      "id": 25,
+      "start": 104.7,
+      "end": 110.14,
+      "text": "here speed is absolutely king what I mean by that is when jobs are posted you want to"
+    },
+    {
+      "id": 26,
+      "start": 110.14,
+      "end": 113.92,
+      "text": "be applying within the first 15 minutes of it being posted now what I would say is you"
+    },
+    {
+      "id": 27,
+      "start": 113.92,
+      "end": 116.98,
+      "text": "don't be too fast that you don't want to apply within one minute because what that's going"
+    },
+    {
+      "id": 28,
+      "start": 116.98,
+      "end": 120.16000000000001,
+      "text": "to signify to the client is like they're like oh I just posted this job and this person"
+    },
+    {
+      "id": 29,
+      "start": 120.16000000000001,
+      "end": 123.58,
+      "text": "wrote a cover letter and all this stuff and apply for this job in one minute they must"
+    },
+    {
+      "id": 30,
+      "start": 123.58,
+      "end": 127.52000000000001,
+      "text": "have been using AI you do not want that whatsoever you want to apply right around at like the"
+    },
+    {
+      "id": 31,
+      "start": 127.52000000000001,
+      "end": 131.66,
+      "text": "15-20 minute mark and that's like the sweet spot because that tells them they're like"
+    },
+    {
+      "id": 32,
+      "start": 131.66,
+      "end": 137.22,
+      "text": "hey they read my you know they read my job posting which you should read the full job"
+    },
+    {
+      "id": 33,
+      "start": 137.22,
+      "end": 144.64000000000001,
+      "text": "posting and they took the time to write a you know cover letter for it so that's what"
+    },
+    {
+      "id": 34,
+      "start": 144.64000000000001,
+      "end": 145.64000000000001,
+      "text": "I would say."
+    },
+    {
+      "id": 35,
+      "start": 145.64000000000001,
+      "end": 146.94,
+      "text": "You want to apply fast."
+    },
+    {
+      "id": 36,
+      "start": 146.98,
+      "end": 149.48,
+      "text": "You don't want to apply too fast."
+    },
+    {
+      "id": 37,
+      "start": 149.48,
+      "end": 154.04,
+      "text": "Now once you are in a job you're going to be able to click apply now once you click"
+    },
+    {
+      "id": 38,
+      "start": 154.04,
+      "end": 158.56,
+      "text": "apply now you're going to be brought to a page like this now you're probably not going"
+    },
+    {
+      "id": 39,
+      "start": 158.56,
+      "end": 162.1,
+      "text": "to see these options I technically do have an agency account that's not really important"
+    },
+    {
+      "id": 40,
+      "start": 162.1,
+      "end": 166.35999999999999,
+      "text": "for the the point of this video or even this course right now you're just going to see"
+    },
+    {
+      "id": 41,
+      "start": 166.35999999999999,
+      "end": 168.72,
+      "text": "you're not even going to see an option to choose it's just going to you're just going"
+    },
+    {
+      "id": 42,
+      "start": 168.72,
+      "end": 172.57999999999998,
+      "text": "to have a freelancer account so what you're going to notice is that it says this proposal"
+    },
+    {
+      "id": 43,
+      "start": 172.57999999999998,
+      "end": 174.64,
+      "text": "requires 22 connects."
+    },
+    {
+      "id": 44,
+      "start": 176.98,
+      "end": 182.22,
+      "text": "Now of course we do describe that you know the average job is costing anywhere from 6"
+    },
+    {
+      "id": 45,
+      "start": 182.22,
+      "end": 187.35999999999999,
+      "text": "to 20 connects but the truth is is that it can vary heavily and I'm only in one industry"
+    },
+    {
+      "id": 46,
+      "start": 187.35999999999999,
+      "end": 190.83999999999997,
+      "text": "so I don't know the exact industry you're in or the niche that you're in and that could"
+    },
+    {
+      "id": 47,
+      "start": 190.83999999999997,
+      "end": 195.32,
+      "text": "vary there could be a job that might cost 30 or 40 connects to apply for I don't know"
+    },
+    {
+      "id": 48,
+      "start": 195.32,
+      "end": 199.98,
+      "text": "that but what I know is that based on my experience it's in between 6 and around 20 now this one's"
+    },
+    {
+      "id": 49,
+      "start": 199.98,
+      "end": 205.06,
+      "text": "on the high end it's all around 22 I've seen a little bit higher like 25 or 26 maybe even"
+    },
+    {
+      "id": 50,
+      "start": 205.06,
+      "end": 206.51999999999998,
+      "text": "28 before to apply for a job."
+    },
+    {
+      "id": 51,
+      "start": 206.52,
+      "end": 210.52,
+      "text": "And this is probably going to vary over time this might get more and more expensive over"
+    },
+    {
+      "id": 52,
+      "start": 210.52,
+      "end": 213.70000000000002,
+      "text": "time but I still think it's it's you know obviously worth it."
+    },
+    {
+      "id": 53,
+      "start": 213.70000000000002,
+      "end": 216.92000000000002,
+      "text": "So whenever you go in here you're obviously going to be able to select your you know your"
+    },
+    {
+      "id": 54,
+      "start": 216.92000000000002,
+      "end": 220.72,
+      "text": "terms your hourly rate I just put it at the hourly rate that I have set on my profile"
+    },
+    {
+      "id": 55,
+      "start": 220.72,
+      "end": 225.62,
+      "text": "so my profile says $50 an hour I just set it at that even though if it says 35 you can"
+    },
+    {
+      "id": 56,
+      "start": 225.62,
+      "end": 230.10000000000002,
+      "text": "if you want to you can set the hourly rate at 35 to match with their maximum hourly rate"
+    },
+    {
+      "id": 57,
+      "start": 230.10000000000002,
+      "end": 234.72,
+      "text": "is for like what they want for this job but again that's up to you."
+    },
+    {
+      "id": 58,
+      "start": 234.72,
+      "end": 236.48000000000002,
+      "text": "If you want your best bet then I would suggest loan."
+    },
+    {
+      "id": 59,
+      "start": 236.52,
+      "end": 241.76000000000002,
+      "text": "Lowering it to the to the top amount or if you want to be even more strategic I've been"
+    },
+    {
+      "id": 60,
+      "start": 241.76000000000002,
+      "end": 245.8,
+      "text": "tested this myself you could put it right in the middle so if it's like 12 to 35 you"
+    },
+    {
+      "id": 61,
+      "start": 245.8,
+      "end": 247.66000000000003,
+      "text": "could put like 25 something like that."
+    },
+    {
+      "id": 62,
+      "start": 248.44,
+      "end": 249.9,
+      "text": "How often do you want a rate increase?"
+    },
+    {
+      "id": 63,
+      "start": 250.02,
+      "end": 255.58,
+      "text": "I just put never that's just something that I do again your mileage may vary and we're"
+    },
+    {
+      "id": 64,
+      "start": 255.58,
+      "end": 259.34000000000003,
+      "text": "not going to get into cover letter here because that's already you know covered by Casey and"
+    },
+    {
+      "id": 65,
+      "start": 259.34000000000003,
+      "end": 262.56,
+      "text": "another part of this course but what I do want to do is skip down here."
+    },
+    {
+      "id": 66,
+      "start": 263.08000000000004,
+      "end": 264.46000000000004,
+      "text": "So boost your proposional."
+    },
+    {
+      "id": 67,
+      "start": 265.6,
+      "end": 265.96000000000004,
+      "text": "Proposional?"
+    },
+    {
+      "id": 68,
+      "start": 266.16,
+      "end": 266.44,
+      "text": "What am I?"
+    },
+    {
+      "id": 69,
+      "start": 266.52,
+      "end": 268.84,
+      "text": "I say boost your proposal."
+    },
+    {
+      "id": 70,
+      "start": 269.14,
+      "end": 270.15999999999997,
+      "text": "So what should you do here?"
+    },
+    {
+      "id": 71,
+      "start": 270.46,
+      "end": 275.74,
+      "text": "What I suggest is that you do not boost your proposal because I personally believe from"
+    },
+    {
+      "id": 72,
+      "start": 275.74,
+      "end": 277.96,
+      "text": "what I've seen is that volume is king and speed is king."
+    },
+    {
+      "id": 73,
+      "start": 278.08,
+      "end": 282.59999999999997,
+      "text": "So you want to apply for as many jobs as possible as fast as possible meaning as quickly as"
+    },
+    {
+      "id": 74,
+      "start": 282.59999999999997,
+      "end": 287.08,
+      "text": "you can once they go live and to reiterate do not apply within like one or two minutes"
+    },
+    {
+      "id": 75,
+      "start": 287.08,
+      "end": 290.41999999999996,
+      "text": "because that's going to signify to them that you copy and pasted your cover letter and"
+    },
+    {
+      "id": 76,
+      "start": 290.41999999999996,
+      "end": 291.84,
+      "text": "everything was used like with AI."
+    },
+    {
+      "id": 77,
+      "start": 292.24,
+      "end": 293.82,
+      "text": "You don't want to signify that whatsoever."
+    },
+    {
+      "id": 78,
+      "start": 294.02,
+      "end": 296.5,
+      "text": "You want to apply within like 15 to 20 minutes of the job being posted."
+    },
+    {
+      "id": 79,
+      "start": 296.52,
+      "end": 300.18,
+      "text": "But when you get to this boost your proposal there is going to be options where you can bid"
+    },
+    {
+      "id": 80,
+      "start": 300.18,
+      "end": 302.03999999999996,
+      "text": "for first place, second place, third place, fourth place."
+    },
+    {
+      "id": 81,
+      "start": 303.24,
+      "end": 309.18,
+      "text": "I don't personally do this often because I'm just trying to go for maximum volume and my"
+    },
+    {
+      "id": 82,
+      "start": 309.18,
+      "end": 314.0,
+      "text": "profile should do the talking on who they want to hire and also the fact that I applied quickly."
+    },
+    {
+      "id": 83,
+      "start": 314.14,
+      "end": 315.29999999999995,
+      "text": "So they know that I'm fast."
+    },
+    {
+      "id": 84,
+      "start": 316.5,
+      "end": 321.94,
+      "text": "They know that I'm quality and yeah and quality because of my profile and how good the profile"
+    },
+    {
+      "id": 85,
+      "start": 321.94,
+      "end": 325.46,
+      "text": "is and those are like two of the key things that get you hired on Upwork."
+    },
+    {
+      "id": 86,
+      "start": 325.46,
+      "end": 325.85999999999996,
+      "text": "So."
+    },
+    {
+      "id": 87,
+      "start": 326.52,
+      "end": 329.85999999999996,
+      "text": "Apply fast but I would not suggest boosting your proposal."
+    },
+    {
+      "id": 88,
+      "start": 329.97999999999996,
+      "end": 331.56,
+      "text": "Now there are times when I do boost."
+    },
+    {
+      "id": 89,
+      "start": 331.78,
+      "end": 332.52,
+      "text": "I will say that."
+    },
+    {
+      "id": 90,
+      "start": 333.2,
+      "end": 339.34,
+      "text": "If there is a job on Upwork that you're really, really, really wanting to get it can get quite"
+    },
+    {
+      "id": 91,
+      "start": 339.34,
+      "end": 341.24,
+      "text": "crazy in the boost your proposal section."
+    },
+    {
+      "id": 92,
+      "start": 341.41999999999996,
+      "end": 343.0,
+      "text": "There are people I've boosted three."
+    },
+    {
+      "id": 93,
+      "start": 343.14,
+      "end": 348.2,
+      "text": "I have spent 300 connects on a single proposal or a single proposal before."
+    },
+    {
+      "id": 94,
+      "start": 349.12,
+      "end": 350.7,
+      "text": "That's $45 to do that."
+    },
+    {
+      "id": 95,
+      "start": 350.88,
+      "end": 354.5,
+      "text": "Like that's how much that would cost in actuality and I would have to buy more connects in order"
+    },
+    {
+      "id": 96,
+      "start": 354.5,
+      "end": 354.91999999999996,
+      "text": "to do that."
+    },
+    {
+      "id": 97,
+      "start": 354.91999999999996,
+      "end": 355.15999999999997,
+      "text": "But."
+    },
+    {
+      "id": 98,
+      "start": 356.52,
+      "end": 359.58,
+      "text": "The point is is that from the beginning I would not suggest boosting."
+    },
+    {
+      "id": 99,
+      "start": 359.58,
+      "end": 360.91999999999996,
+      "text": "I would just focus on volume."
+    },
+    {
+      "id": 100,
+      "start": 362.08,
+      "end": 362.58,
+      "text": "Again."
+    },
+    {
+      "id": 101,
+      "start": 363.08,
+      "end": 364.96,
+      "text": "We already covered the the connect cost."
+    },
+    {
+      "id": 102,
+      "start": 364.96,
+      "end": 365.78,
+      "text": "I'm not going to go over that."
+    },
+    {
+      "id": 103,
+      "start": 366.52,
+      "end": 367.35999999999996,
+      "text": "Advanced strategy."
+    },
+    {
+      "id": 104,
+      "start": 367.35999999999996,
+      "end": 372.53999999999996,
+      "text": "So once established you can test bidding on high high on dream contacts or contracts."
+    },
+    {
+      "id": 105,
+      "start": 372.59999999999997,
+      "end": 378.24,
+      "text": "So what I would say is that a lot of times when you're in when you're looking at a job you can"
+    },
+    {
+      "id": 106,
+      "start": 378.24,
+      "end": 382.94,
+      "text": "even scroll down here for example and you can read the feedback and you can probably find what"
+    },
+    {
+      "id": 107,
+      "start": 382.94,
+      "end": 383.7,
+      "text": "their company is."
+    },
+    {
+      "id": 108,
+      "start": 383.74,
+      "end": 385.24,
+      "text": "So for example this one."
+    },
+    {
+      "id": 109,
+      "start": 385.58,
+      "end": 386.34,
+      "text": "This is the feedback."
+    },
+    {
+      "id": 110,
+      "start": 386.34,
+      "end": 386.44,
+      "text": "To."
+    },
+    {
+      "id": 111,
+      "start": 386.44,
+      "end": 386.52,
+      "text": "The."
+    },
+    {
+      "id": 112,
+      "start": 386.52,
+      "end": 386.96,
+      "text": "Client."
+    },
+    {
+      "id": 113,
+      "start": 386.96,
+      "end": 388.79999999999995,
+      "text": "So it says Anthony is a fantastic client."
+    },
+    {
+      "id": 114,
+      "start": 389.03999999999996,
+      "end": 390.91999999999996,
+      "text": "So that means the client's name is Anthony."
+    },
+    {
+      "id": 115,
+      "start": 391.2,
+      "end": 394.9,
+      "text": "So I know that Anthony owns an e-commerce brand and they're in Orlando."
+    },
+    {
+      "id": 116,
+      "start": 394.91999999999996,
+      "end": 397.91999999999996,
+      "text": "If I could find the brand name let's see if I can do it."
+    },
+    {
+      "id": 117,
+      "start": 397.97999999999996,
+      "end": 399.32,
+      "text": "I might not be able to do it here."
+    },
+    {
+      "id": 118,
+      "start": 399.7,
+      "end": 400.68,
+      "text": "Let's just see."
+    },
+    {
+      "id": 119,
+      "start": 403.74,
+      "end": 406.2,
+      "text": "Seeing if I can find the brand name."
+    },
+    {
+      "id": 120,
+      "start": 407.2,
+      "end": 410.28,
+      "text": "So actually is this company does have some negative feedback so that's important."
+    },
+    {
+      "id": 121,
+      "start": 410.29999999999995,
+      "end": 416.32,
+      "text": "But anyway I cannot find the brand name but a lot of times what what will happen is if you scroll down here"
+    },
+    {
+      "id": 122,
+      "start": 416.32,
+      "end": 421.44,
+      "text": "you'll see feedback left on the client and it'll say it was great working with Anthony from so and so company."
+    },
+    {
+      "id": 123,
+      "start": 422.04,
+      "end": 427.4,
+      "text": "If that company happens to be like a dream client of yours or you know company you really want to get in front of then you could bid."
+    },
+    {
+      "id": 124,
+      "start": 427.56,
+      "end": 438.94,
+      "text": "I'm not going to necessarily turn you against it completely but I think at the beginning and for the sake of most people watching these videos you're you're just going to want to do high volume and the way you're going to do that for the lowest cost possible is not bidding."
+    },
+    {
+      "id": 125,
+      "start": 438.94,
+      "end": 442.12,
+      "text": "So in this case it would cost 22 connects in order to apply for that."
+    },
+    {
+      "id": 126,
+      "start": 444.12,
+      "end": 446.14,
+      "text": "And then again just kind of doing the math."
+    },
+    {
+      "id": 127,
+      "start": 446.32,
+      "end": 449.0,
+      "text": "Here so the freelancer plus like I said is 20 dollars a month."
+    },
+    {
+      "id": 128,
+      "start": 449.12,
+      "end": 456.94,
+      "text": "I do believe you are going to blow through that pretty quickly and you're going to know exactly when you've blown through your connects because it's going to notify you that you have to keep buying connects."
+    },
+    {
+      "id": 129,
+      "start": 458.4,
+      "end": 462.18,
+      "text": "And I would say at 20 dollars a month 100 connects is probably going to get you give or take 10 jobs."
+    },
+    {
+      "id": 130,
+      "start": 462.58,
+      "end": 471.4,
+      "text": "It could be a little bit less or it's probably honestly going to be a little bit less because the average cost per per application for each job is going to cost a little bit more than 10 connects."
+    },
+    {
+      "id": 131,
+      "start": 472.65999999999997,
+      "end": 476.3,
+      "text": "But again even at a 10 percent close rate you know that's one class."
+    },
+    {
+      "id": 132,
+      "start": 476.32,
+      "end": 479.21999999999997,
+      "text": "So if you're applying a month at a 1K average that's 1K for 20 dollars."
+    },
+    {
+      "id": 133,
+      "start": 479.4,
+      "end": 480.86,
+      "text": "I mean again do the math."
+    },
+    {
+      "id": 134,
+      "start": 481.64,
+      "end": 487.15999999999997,
+      "text": "You know the math is just like it works out in your favor every single time even if you're spending a ton on connects."
+    },
+    {
+      "id": 135,
+      "start": 487.24,
+      "end": 494.64,
+      "text": "And when I say a ton like even if you spent like 250 dollars the like last month like I did on connects it's still well worth it."
+    },
+    {
+      "id": 136,
+      "start": 494.71999999999997,
+      "end": 500.68,
+      "text": "Like I said I made eight thousand dollars on the platform and I spent two hundred forty seven dollars."
+    },
+    {
+      "id": 137,
+      "start": 500.9,
+      "end": 502.58,
+      "text": "So I will take that all day long."
+    },
+    {
+      "id": 138,
+      "start": 502.58,
+      "end": 505.38,
+      "text": "Anyway that's everything in terms of bidding strategy."
+    },
+    {
+      "id": 139,
+      "start": 505.53999999999996,
+      "end": 506.24,
+      "text": "Just to recap."
+    },
+    {
+      "id": 140,
+      "start": 507.04,
+      "end": 510.84,
+      "text": "Don't bid at the beginning unless it's a dream client and you know it's a dream client."
+    },
+    {
+      "id": 141,
+      "start": 511.32,
+      "end": 515.48,
+      "text": "And then make sure you continue purchasing more connects as needed."
+    },
+    {
+      "id": 142,
+      "start": 515.78,
+      "end": 520.9,
+      "text": "Because also in my previous video I talk about you know your visibility strategy."
+    },
+    {
+      "id": 143,
+      "start": 521.48,
+      "end": 522.72,
+      "text": "And just going back here real quick."
+    },
+    {
+      "id": 144,
+      "start": 523.64,
+      "end": 526.78,
+      "text": "Whenever you run out of connects these are going to turn off."
+    },
+    {
+      "id": 145,
+      "start": 526.9,
+      "end": 530.38,
+      "text": "So if you have no connects your availability badge will turn off because you have to have connects to run that."
+    },
+    {
+      "id": 146,
+      "start": 530.38,
+      "end": 531.36,
+      "text": "And then boost your profile."
+    },
+    {
+      "id": 147,
+      "start": 531.5,
+      "end": 532.96,
+      "text": "You have to have connects to run that."
+    },
+    {
+      "id": 148,
+      "start": 533.1,
+      "end": 535.22,
+      "text": "So those are going to turn off if you do not have connects."
+    },
+    {
+      "id": 149,
+      "start": 535.3199999999999,
+      "end": 536.2,
+      "text": "So you need to make sure."
+    },
+    {
+      "id": 150,
+      "start": 536.6400000000001,
+      "end": 538.5,
+      "text": "Your account is topped off with connects."
+    },
+    {
+      "id": 151,
+      "start": 538.62,
+      "end": 541.12,
+      "text": "I always keep multiple hundreds of connects in my account."
+    },
+    {
+      "id": 152,
+      "start": 541.72,
+      "end": 542.84,
+      "text": "Regardless of what's happening."
+    },
+    {
+      "id": 153,
+      "start": 542.98,
+      "end": 544.6400000000001,
+      "text": "Just to make sure everything stays turned on."
+    },
+    {
+      "id": 154,
+      "start": 545.74,
+      "end": 546.46,
+      "text": "And yeah that's everything."
+    },
+    {
+      "id": 155,
+      "start": 546.6400000000001,
+      "end": 548.2,
+      "text": "So let's let's continue going."
+    },
+    {
+      "id": 156,
+      "start": 548.2800000000001,
+      "end": 549.94,
+      "text": "Let's move on to the next module."
+    }
+  ]
+}

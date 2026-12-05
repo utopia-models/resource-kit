@@ -1,0 +1,446 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 410.42,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.68,
+      "text": "If your business tends to feel more reactive, unpredictable, and you find yourself constantly"
+    },
+    {
+      "id": 1,
+      "start": 6.68,
+      "end": 13.540000000000001,
+      "text": "fixing fires, then this is not a sign of normal growth. This is a signal that your operations"
+    },
+    {
+      "id": 2,
+      "start": 13.540000000000001,
+      "end": 22.0,
+      "text": "are unstable. Now when you find yourself constantly fixing smaller issues, jumping from one problem to"
+    },
+    {
+      "id": 3,
+      "start": 22.0,
+      "end": 30.259999999999998,
+      "text": "the next, and always reacting to what's happening day to day rather than setting a proper plan in"
+    },
+    {
+      "id": 4,
+      "start": 30.259999999999998,
+      "end": 38.36,
+      "text": "place, then you're going to see clients start complaining, your teams underperforming, and more"
+    },
+    {
+      "id": 5,
+      "start": 38.36,
+      "end": 44.46,
+      "text": "and more and more things starting to slip through the cracks. And then your daily priority is"
+    },
+    {
+      "id": 6,
+      "start": 44.46,
+      "end": 49.56,
+      "text": "make it through the day and just deal with whatever comes onto my plate."
+    },
+    {
+      "id": 7,
+      "start": 50.36,
+      "end": 51.34,
+      "text": "And we"
+    },
+    {
+      "id": 8,
+      "start": 51.34,
+      "end": 51.56,
+      "text": "live"
+    },
+    {
+      "id": 9,
+      "start": 52.0,
+      "end": 56.66,
+      "text": "with this pattern. Look at this as a decision making pattern that is called constant firefighting."
+    },
+    {
+      "id": 10,
+      "start": 57.6,
+      "end": 66.34,
+      "text": "And this pattern creates a very unstable kind of business operational structure. Because the pattern"
+    },
+    {
+      "id": 11,
+      "start": 66.56,
+      "end": 73.53999999999999,
+      "text": "requires you to be constantly fixing small problems and reacting to whatever is calling your urgent"
+    },
+    {
+      "id": 12,
+      "start": 73.53999999999999,
+      "end": 80.68,
+      "text": "attention. And this is an internal pattern that creates the structure. So there is no randomness"
+    },
+    {
+      "id": 13,
+      "start": 80.68,
+      "end": 81.98,
+      "text": "here. This is not Oh, you know,"
+    },
+    {
+      "id": 14,
+      "start": 82.16,
+      "end": 83.12,
+      "text": "no ok bye Simon"
+    },
+    {
+      "id": 15,
+      "start": 83.32,
+      "end": 103.84,
+      "text": "core"
+    },
+    {
+      "id": 16,
+      "start": 108.68,
+      "end": 110.03999999999999,
+      "text": "freezing"
+    },
+    {
+      "id": 17,
+      "start": 110.03999999999999,
+      "end": 111.0,
+      "text": "aroo"
+    },
+    {
+      "id": 18,
+      "start": 111.0,
+      "end": 111.86,
+      "text": "sundris"
+    },
+    {
+      "id": 19,
+      "start": 111.86,
+      "end": 118.06,
+      "text": "there are all these problems but it still feels like you're doing something"
+    },
+    {
+      "id": 20,
+      "start": 118.06,
+      "end": 122.96,
+      "text": "productive because you're always solving problems it's just that the problems are"
+    },
+    {
+      "id": 21,
+      "start": 122.96,
+      "end": 126.98,
+      "text": "too small you need to be focusing your time on the bigger problems which are"
+    },
+    {
+      "id": 22,
+      "start": 126.98,
+      "end": 133.9,
+      "text": "the standards the team the the systems the division the the overall strategy so"
+    },
+    {
+      "id": 23,
+      "start": 133.9,
+      "end": 141.5,
+      "text": "if your day is constantly inside these small origin problems then your business"
+    },
+    {
+      "id": 24,
+      "start": 141.5,
+      "end": 146.82,
+      "text": "is entirely dependent on your intervention which means you cannot"
+    },
+    {
+      "id": 25,
+      "start": 146.82,
+      "end": 152.46,
+      "text": "predictably scale to seven figures and one other thing that I often see inside"
+    },
+    {
+      "id": 26,
+      "start": 152.46,
+      "end": 158.54,
+      "text": "this same setup is another founder pattern which is an execution"
+    },
+    {
+      "id": 27,
+      "start": 158.54,
+      "end": 165.12,
+      "text": "attachment so one is you love always fixing problems but then the other one"
+    },
+    {
+      "id": 28,
+      "start": 165.12,
+      "end": 170.94,
+      "text": "is you're attached to doing everything yourself which means you're gonna"
+    },
+    {
+      "id": 29,
+      "start": 170.94,
+      "end": 171.5,
+      "text": "struggle with your problems and then you're gonna struggle with your solutions"
+    },
+    {
+      "id": 30,
+      "start": 171.5,
+      "end": 171.5,
+      "text": ""
+    },
+    {
+      "id": 31,
+      "start": 171.5,
+      "end": 171.5,
+      "text": ""
+    },
+    {
+      "id": 32,
+      "start": 171.5,
+      "end": 176.4,
+      "text": "so this is one example of an execution attachment because it's really"
+    },
+    {
+      "id": 33,
+      "start": 176.4,
+      "end": 182.3,
+      "text": "clear that it's not about just being able to let go of certain tasks but"
+    },
+    {
+      "id": 34,
+      "start": 182.3,
+      "end": 187.96,
+      "text": "maybe because you don't trust other people enough or maybe because you're"
+    },
+    {
+      "id": 35,
+      "start": 187.96,
+      "end": 192.12,
+      "text": "just really attached to being the one that executes so it's more of like an"
+    },
+    {
+      "id": 36,
+      "start": 192.12,
+      "end": 196.96,
+      "text": "like an operator kind of mindset and the logical fallacy is look I'm just"
+    },
+    {
+      "id": 37,
+      "start": 196.96,
+      "end": 200.94,
+      "text": "maintaining a high level of quality but that's actually execution attachment"
+    },
+    {
+      "id": 38,
+      "start": 200.94,
+      "end": 208.34,
+      "text": "you're suppressing operational leverage. Leverage meaning work happening without you,"
+    },
+    {
+      "id": 39,
+      "start": 208.92,
+      "end": 216.24,
+      "text": "which is the actual value of a business. And side note, if you ever think about selling your"
+    },
+    {
+      "id": 40,
+      "start": 216.24,
+      "end": 222.86,
+      "text": "business with an execution attachment pattern, this is going to become impossible because there's"
+    },
+    {
+      "id": 41,
+      "start": 222.86,
+      "end": 229.32,
+      "text": "no value for the business when you are the one that's doing all the work and that's holding on"
+    },
+    {
+      "id": 42,
+      "start": 229.32,
+      "end": 235.06,
+      "text": "to all the decisions. Because if I take you out of the organization, everything will fall away."
+    },
+    {
+      "id": 43,
+      "start": 235.64,
+      "end": 242.29999999999998,
+      "text": "And a common belief system is here is I have to stay involved because if I'm involved,"
+    },
+    {
+      "id": 44,
+      "start": 242.29999999999998,
+      "end": 248.98,
+      "text": "I make sure that everything works rightly. But that's the exact bottom line because you should"
+    },
+    {
+      "id": 45,
+      "start": 248.98,
+      "end": 255.56,
+      "text": "be less involved and you should have standards, systems, and people replace your involvement,"
+    },
+    {
+      "id": 46,
+      "start": 255.88,
+      "end": 258.3,
+      "text": "which means the value of the business increases."
+    },
+    {
+      "id": 47,
+      "start": 258.3,
+      "end": 264.88,
+      "text": "And now when you're too involved, you end up actually throttling your scale."
+    },
+    {
+      "id": 48,
+      "start": 265.18,
+      "end": 269.28000000000003,
+      "text": "You burn out because you're too involved, too many decisions that you have to make."
+    },
+    {
+      "id": 49,
+      "start": 269.90000000000003,
+      "end": 276.3,
+      "text": "Now your team is depending on you, which means they can't step up in ownership. They can't become"
+    },
+    {
+      "id": 50,
+      "start": 276.3,
+      "end": 282.3,
+      "text": "better leaders, which means they remain executors that are just waiting on your command for them to"
+    },
+    {
+      "id": 51,
+      "start": 282.3,
+      "end": 288.18,
+      "text": "go left or right. That's not an A player. So when the business scales with this pattern,"
+    },
+    {
+      "id": 52,
+      "start": 288.3,
+      "end": 293.68,
+      "text": "you're not actually scaling the business. You're just scaling the dependency and the effort"
+    },
+    {
+      "id": 53,
+      "start": 293.68,
+      "end": 302.06,
+      "text": "of the founder, which is you. So now I want to invite you to begin to remove yourself."
+    },
+    {
+      "id": 54,
+      "start": 302.68,
+      "end": 311.24,
+      "text": "So look at where in your business do things keep recurring? Where do you see a problem"
+    },
+    {
+      "id": 55,
+      "start": 311.24,
+      "end": 318.1,
+      "text": "that keeps requiring your intervention? Because when your intervention has already been,"
+    },
+    {
+      "id": 56,
+      "start": 318.1,
+      "end": 323.38,
+      "text": "happening multiple times, it means that you have a system already in place in your mind."
+    },
+    {
+      "id": 57,
+      "start": 324.02000000000004,
+      "end": 328.58000000000004,
+      "text": "And what I want you to do is I want you to pick that one area where you have that recurring"
+    },
+    {
+      "id": 58,
+      "start": 328.58000000000004,
+      "end": 334.34000000000003,
+      "text": "problem and then define what is the standard and how this gets solved. What is the system"
+    },
+    {
+      "id": 59,
+      "start": 334.34000000000003,
+      "end": 342.16,
+      "text": "that's involved? Then find someone to take that over, define what role is responsible for that,"
+    },
+    {
+      "id": 60,
+      "start": 342.16,
+      "end": 346.90000000000003,
+      "text": "and then remove yourself from it. So the rule of thumb is,"
+    },
+    {
+      "id": 61,
+      "start": 347.44,
+      "end": 348.08000000000004,
+      "text": "if something is not working, then you have to remove yourself from it."
+    },
+    {
+      "id": 62,
+      "start": 348.08,
+      "end": 353.35999999999996,
+      "text": "If something happens more than once, it should not be solved more than twice."
+    },
+    {
+      "id": 63,
+      "start": 353.96,
+      "end": 361.03999999999996,
+      "text": "That's how you know this is where a system, a role or a standard needs to be defined so that I will"
+    },
+    {
+      "id": 64,
+      "start": 361.03999999999996,
+      "end": 367.76,
+      "text": "never be the one that solves this problem again. Okay, now identify the recurring issue and then"
+    },
+    {
+      "id": 65,
+      "start": 367.76,
+      "end": 373.21999999999997,
+      "text": "define the standard, the system and the role that is going to take that away from your plate."
+    },
+    {
+      "id": 66,
+      "start": 373.21999999999997,
+      "end": 377.41999999999996,
+      "text": "Remember, chaos is never random. Chaos is never random. Chaos is never random. Chaos is never random."
+    },
+    {
+      "id": 67,
+      "start": 377.42,
+      "end": 385.40000000000003,
+      "text": "Chaos is a result of too much dependency of the founder. And in our case today, we looked at the"
+    },
+    {
+      "id": 68,
+      "start": 386.04,
+      "end": 392.76,
+      "text": "execution attachment like you being the one that always does it and the firefighting tendency where"
+    },
+    {
+      "id": 69,
+      "start": 392.76,
+      "end": 398.0,
+      "text": "you are constantly looking for small problems to fix. Both of these prevent the business from"
+    },
+    {
+      "id": 70,
+      "start": 398.0,
+      "end": 404.68,
+      "text": "scaling. But I'm confident that if you start identifying the areas where this is happening and"
+    },
+    {
+      "id": 71,
+      "start": 404.68,
+      "end": 407.3,
+      "text": "you remove yourself from it, you're going to be scaling faster. So let's talk about how we're going"
+    },
+    {
+      "id": 72,
+      "start": 407.3,
+      "end": 410.42,
+      "text": "to be scaling very quickly. I hope this was helpful and I'll see you in the next video."
+    }
+  ]
+}

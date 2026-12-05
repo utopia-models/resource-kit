@@ -1,0 +1,51 @@
+name: guard
+# The public-lane checks, copied from utopia-models/knowledge .github/workflows/guard.yml (secret-scan) and
+# utopia-models/eagle-eye scripts/pii-grep.sh (the PII grep its CONTRIBUTING.md names). Three jobs:
+#   secret-scan : gitleaks over the working tree and the FULL history (the kit is small: 40 commits scan in ~4 s)
+#   pii         : scripts/pii-grep.sh, no phone number, personal email or private path in a tracked file
+#   map         : scripts/check-map.py, map.yaml parses, ids are unique, every domain maps to one ADR-0049 domain
+# Runs on every push to main and every PR, never path-filtered (the knowledge #1204 lesson).
+# GitHub-hosted runners, not the fleet's self-hosted pool: this repository is public, so a fork's PR must never
+# run code on a fleet box.
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: guard-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  secret-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: gitleaks, no secret ever lands in a tracked file
+        run: |
+          set -euo pipefail
+          GL=/tmp/gitleaks-8.24.3
+          curl -sL https://github.com/gitleaks/gitleaks/releases/download/v8.24.3/gitleaks_8.24.3_linux_x64.tar.gz \
+            | tar xz -C /tmp gitleaks && mv /tmp/gitleaks "$GL"
+          # 1) the working tree as merged
+          "$GL" dir . --no-banner --redact --config .gitleaks.toml
+          # 2) every commit (catches a secret added then removed)
+          "$GL" git . --no-banner --redact --config .gitleaks.toml
+          echo "✓ no secrets."
+  pii:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: no phone number, personal email or private path in a tracked file
+        run: bash scripts/pii-grep.sh
+  map:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: map.yaml parses and every domain maps to an ADR-0049 domain
+        run: python3 -m pip install --quiet pyyaml && python3 scripts/check-map.py

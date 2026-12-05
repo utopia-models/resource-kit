@@ -1,0 +1,1142 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 523.9,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.24,
+      "end": 3.02,
+      "text": "Okay, now we are on wow factor proposals."
+    },
+    {
+      "id": 1,
+      "start": 3.2600000000000002,
+      "end": 4.96,
+      "text": "This is the bulk of this module"
+    },
+    {
+      "id": 2,
+      "start": 4.96,
+      "end": 7.66,
+      "text": "on how do we actually make wow factor proposals"
+    },
+    {
+      "id": 3,
+      "start": 7.66,
+      "end": 10.88,
+      "text": "that stand out against the competition and other AI slop."
+    },
+    {
+      "id": 4,
+      "start": 11.34,
+      "end": 12.9,
+      "text": "So jumping right into things,"
+    },
+    {
+      "id": 5,
+      "start": 13.38,
+      "end": 15.38,
+      "text": "this is the structure of a winning proposal."
+    },
+    {
+      "id": 6,
+      "start": 15.56,
+      "end": 17.78,
+      "text": "We have our hook, we have our custom video,"
+    },
+    {
+      "id": 7,
+      "start": 17.92,
+      "end": 19.400000000000002,
+      "text": "and then we have the cover letter."
+    },
+    {
+      "id": 8,
+      "start": 19.56,
+      "end": 21.38,
+      "text": "So the hook is gonna be the one-liner"
+    },
+    {
+      "id": 9,
+      "start": 21.38,
+      "end": 23.46,
+      "text": "that gets previewed against all the other proposals."
+    },
+    {
+      "id": 10,
+      "start": 23.900000000000002,
+      "end": 26.32,
+      "text": "So from the client's end, when they post a job,"
+    },
+    {
+      "id": 11,
+      "start": 26.5,
+      "end": 27.7,
+      "text": "they're gonna have a dashboard"
+    },
+    {
+      "id": 12,
+      "start": 27.7,
+      "end": 29.78,
+      "text": "that's gonna show all of the proposals"
+    },
+    {
+      "id": 13,
+      "start": 29.78,
+      "end": 30.400000000000002,
+      "text": "that come in."
+    },
+    {
+      "id": 14,
+      "start": 30.700000000000003,
+      "end": 31.8,
+      "text": "And next to your name,"
+    },
+    {
+      "id": 15,
+      "start": 32.06,
+      "end": 34.28,
+      "text": "it's gonna have a little preview of the sentence."
+    },
+    {
+      "id": 16,
+      "start": 34.46,
+      "end": 35.88,
+      "text": "And so that's what I mean by the hook,"
+    },
+    {
+      "id": 17,
+      "start": 35.94,
+      "end": 37.34,
+      "text": "that sentence that gets previewed."
+    },
+    {
+      "id": 18,
+      "start": 37.38,
+      "end": 38.3,
+      "text": "How do we compete on that?"
+    },
+    {
+      "id": 19,
+      "start": 38.38,
+      "end": 39.980000000000004,
+      "text": "And I'm gonna give you a winning hook for that."
+    },
+    {
+      "id": 20,
+      "start": 40.54,
+      "end": 42.42,
+      "text": "Next, we're gonna talk about the custom video"
+    },
+    {
+      "id": 21,
+      "start": 42.42,
+      "end": 45.5,
+      "text": "and all the elements that go into making a banger video"
+    },
+    {
+      "id": 22,
+      "start": 45.5,
+      "end": 46.8,
+      "text": "that provides that wow factor."
+    },
+    {
+      "id": 23,
+      "start": 47.08,
+      "end": 49.22,
+      "text": "And then we're gonna close out going over the cover letter."
+    },
+    {
+      "id": 24,
+      "start": 49.620000000000005,
+      "end": 51.900000000000006,
+      "text": "So the hook, here is the banger hook."
+    },
+    {
+      "id": 25,
+      "start": 52.02,
+      "end": 54.46,
+      "text": "I made this video specifically applying for"
+    },
+    {
+      "id": 26,
+      "start": 54.46,
+      "end": 55.84,
+      "text": "this gig or position,"
+    },
+    {
+      "id": 27,
+      "start": 55.980000000000004,
+      "end": 58.5,
+      "text": "whatever they have in the title of their posts, right?"
+    },
+    {
+      "id": 28,
+      "start": 58.5,
+      "end": 59.760000000000005,
+      "text": "With the link right here."
+    },
+    {
+      "id": 29,
+      "start": 59.78,
+      "end": 61.86,
+      "text": "And like I said, this gets previewed like an email."
+    },
+    {
+      "id": 30,
+      "start": 62.02,
+      "end": 64.58,
+      "text": "So this will stand out because it interrupts the pattern."
+    },
+    {
+      "id": 31,
+      "start": 64.92,
+      "end": 65.62,
+      "text": "They're like, oh, wow,"
+    },
+    {
+      "id": 32,
+      "start": 65.74,
+      "end": 67.62,
+      "text": "someone took the time to make a video for me."
+    },
+    {
+      "id": 33,
+      "start": 67.72,
+      "end": 68.64,
+      "text": "Oh, that sounds cool."
+    },
+    {
+      "id": 34,
+      "start": 68.64,
+      "end": 70.82000000000001,
+      "text": "They're more likely to buy the click"
+    },
+    {
+      "id": 35,
+      "start": 70.82000000000001,
+      "end": 71.92,
+      "text": "and that's what we're selling, right?"
+    },
+    {
+      "id": 36,
+      "start": 71.96000000000001,
+      "end": 73.96000000000001,
+      "text": "We're selling them to click in and look at our proposal."
+    },
+    {
+      "id": 37,
+      "start": 74.12,
+      "end": 74.68,
+      "text": "So that's that."
+    },
+    {
+      "id": 38,
+      "start": 74.98,
+      "end": 76.48,
+      "text": "This is the line right here."
+    },
+    {
+      "id": 39,
+      "start": 76.58,
+      "end": 78.64,
+      "text": "Pretty simple and self-explanatory."
+    },
+    {
+      "id": 40,
+      "start": 78.82,
+      "end": 80.8,
+      "text": "And this is built off the back of our video."
+    },
+    {
+      "id": 41,
+      "start": 81.0,
+      "end": 85.68,
+      "text": "So here is the outline to script a banger video with AI"
+    },
+    {
+      "id": 42,
+      "start": 85.68,
+      "end": 89.32,
+      "text": "or how to set yourself up for effective freestyling."
+    },
+    {
+      "id": 43,
+      "start": 89.32,
+      "end": 91.75999999999999,
+      "text": "My style, I tend to like to freestyle these videos."
+    },
+    {
+      "id": 44,
+      "start": 91.75999999999999,
+      "end": 93.67999999999999,
+      "text": "And this is also how you'll get faster."
+    },
+    {
+      "id": 45,
+      "start": 93.88,
+      "end": 97.67999999999999,
+      "text": "And we will talk about that, how to increase your proposal speed."
+    },
+    {
+      "id": 46,
+      "start": 97.88,
+      "end": 102.08,
+      "text": "But to start things off, to set up your Loom video on the right foot,"
+    },
+    {
+      "id": 47,
+      "start": 102.08,
+      "end": 104.0,
+      "text": "this is an idea of how your prompt should go."
+    },
+    {
+      "id": 48,
+      "start": 104.03999999999999,
+      "end": 109.0,
+      "text": "You're going to tell them I need a punchy video script intro to land this job."
+    },
+    {
+      "id": 49,
+      "start": 109.0,
+      "end": 110.91999999999999,
+      "text": "And then you're going to paste in the job description."
+    },
+    {
+      "id": 50,
+      "start": 111.11999999999999,
+      "end": 114.28,
+      "text": "And then you're going to tell AI, make sure that you exude a lot"
+    },
+    {
+      "id": 51,
+      "start": 114.28,
+      "end": 118.35999999999999,
+      "text": "of confidence, telling them I'm the most ideal candidate for this because and then"
+    },
+    {
+      "id": 52,
+      "start": 118.35999999999999,
+      "end": 118.75999999999999,
+      "text": "have."
+    },
+    {
+      "id": 53,
+      "start": 118.75999999999999,
+      "end": 119.16,
+      "text": "Ask AI."
+    },
+    {
+      "id": 54,
+      "start": 119.16,
+      "end": 119.16,
+      "text": ""
+    },
+    {
+      "id": 55,
+      "start": 119.16,
+      "end": 123.32,
+      "text": "To be like, give me three character traits that will likely result in me succeeding"
+    },
+    {
+      "id": 56,
+      "start": 123.52,
+      "end": 124.88,
+      "text": "in this given job."
+    },
+    {
+      "id": 57,
+      "start": 124.88,
+      "end": 126.03999999999999,
+      "text": "So that's going to be the intro."
+    },
+    {
+      "id": 58,
+      "start": 126.03999999999999,
+      "end": 128.28,
+      "text": "Next, you're also going to weave into this script."
+    },
+    {
+      "id": 59,
+      "start": 128.48,
+      "end": 133.04,
+      "text": "Make sure to include that I worked for X or I've done projects with Y that got Z"
+    },
+    {
+      "id": 60,
+      "start": 133.04,
+      "end": 135.07999999999998,
+      "text": "results and you want to oversell yourself here."
+    },
+    {
+      "id": 61,
+      "start": 135.28,
+      "end": 139.6,
+      "text": "So even if you've had a history as a janitor at Google, you might even want"
+    },
+    {
+      "id": 62,
+      "start": 139.6,
+      "end": 143.84,
+      "text": "to say, hey, I used to work at Google and I'm applying for this job and name drop"
+    },
+    {
+      "id": 63,
+      "start": 143.84,
+      "end": 145.48,
+      "text": "other recognizable names wins."
+    },
+    {
+      "id": 64,
+      "start": 145.48,
+      "end": 147.68,
+      "text": "This is an example with Evan and Jim Long, right?"
+    },
+    {
+      "id": 65,
+      "start": 147.68,
+      "end": 148.84,
+      "text": "We are going to oversell ourselves."
+    },
+    {
+      "id": 66,
+      "start": 149.16,
+      "end": 151.92,
+      "text": "The reason why we might use Google or something here, even if we had an"
+    },
+    {
+      "id": 67,
+      "start": 151.92,
+      "end": 156.07999999999998,
+      "text": "unrelated position is that usually conveys, you know, oh, this person's smart."
+    },
+    {
+      "id": 68,
+      "start": 156.07999999999998,
+      "end": 158.96,
+      "text": "If you worked at NASA, you're going to say, hey, I worked at NASA."
+    },
+    {
+      "id": 69,
+      "start": 158.96,
+      "end": 162.24,
+      "text": "Even if it was just an intern for a summer, you're going to try to pull from"
+    },
+    {
+      "id": 70,
+      "start": 162.24,
+      "end": 165.2,
+      "text": "household names to pull in that credibility, right?"
+    },
+    {
+      "id": 71,
+      "start": 165.2,
+      "end": 168.51999999999998,
+      "text": "Next, we're going to showcase relevant projects and past experiences."
+    },
+    {
+      "id": 72,
+      "start": 168.51999999999998,
+      "end": 172.32,
+      "text": "You might have a mural board or a Google doc ready that shows your past projects"
+    },
+    {
+      "id": 73,
+      "start": 172.32,
+      "end": 173.92,
+      "text": "and the results that you've driven for them."
+    },
+    {
+      "id": 74,
+      "start": 173.92,
+      "end": 177.51999999999998,
+      "text": "And if you don't have any yet, you can show mock or spec projects."
+    },
+    {
+      "id": 75,
+      "start": 177.51999999999998,
+      "end": 178.96,
+      "text": "An example might be."
+    },
+    {
+      "id": 76,
+      "start": 178.96,
+      "end": 180.92000000000002,
+      "text": "An email sequence or an email audit."
+    },
+    {
+      "id": 77,
+      "start": 180.92000000000002,
+      "end": 185.12,
+      "text": "If you're doing e-comm email for cold email, it might be cold email copy or just walking"
+    },
+    {
+      "id": 78,
+      "start": 185.12,
+      "end": 188.76000000000002,
+      "text": "them through the whole process of, hey, this is how cold email works, right?"
+    },
+    {
+      "id": 79,
+      "start": 188.76000000000002,
+      "end": 193.04000000000002,
+      "text": "With AI, we can scrape these leads and then we put it into a sequencer and then this is"
+    },
+    {
+      "id": 80,
+      "start": 193.04000000000002,
+      "end": 193.8,
+      "text": "how it goes, right?"
+    },
+    {
+      "id": 81,
+      "start": 193.8,
+      "end": 196.04000000000002,
+      "text": "So you might map that out for them in ad."
+    },
+    {
+      "id": 82,
+      "start": 196.04000000000002,
+      "end": 198.4,
+      "text": "You might show them, hey, this is an ad I made, right?"
+    },
+    {
+      "id": 83,
+      "start": 198.4,
+      "end": 200.28,
+      "text": "And this is why it's likely to do well."
+    },
+    {
+      "id": 84,
+      "start": 200.28,
+      "end": 204.44,
+      "text": "If these are spec projects for AI automation, you could do a flow chart because usually"
+    },
+    {
+      "id": 85,
+      "start": 204.44,
+      "end": 208.92000000000002,
+      "text": "in the job description for AI automation and I'll talk about this more is they describe."
+    },
+    {
+      "id": 86,
+      "start": 208.96,
+      "end": 209.96,
+      "text": "What they want built."
+    },
+    {
+      "id": 87,
+      "start": 209.96,
+      "end": 214.20000000000002,
+      "text": "So you can have AI give you a outline on how you would go about building out that automation."
+    },
+    {
+      "id": 88,
+      "start": 214.20000000000002,
+      "end": 215.66,
+      "text": "These don't need to be in depth."
+    },
+    {
+      "id": 89,
+      "start": 215.66,
+      "end": 217.26000000000002,
+      "text": "They just need to portray competence."
+    },
+    {
+      "id": 90,
+      "start": 217.26000000000002,
+      "end": 220.64000000000001,
+      "text": "And what I mean by in depth is we want to be cognizant of the client's time."
+    },
+    {
+      "id": 91,
+      "start": 220.64000000000001,
+      "end": 223.06,
+      "text": "They don't want to watch a 20 minute loom video, right?"
+    },
+    {
+      "id": 92,
+      "start": 223.06,
+      "end": 226.98000000000002,
+      "text": "They want to watch a quick loom video that shows confidence and competence."
+    },
+    {
+      "id": 93,
+      "start": 226.98000000000002,
+      "end": 229.94,
+      "text": "And then after you showcase your work, you're going to go over your process."
+    },
+    {
+      "id": 94,
+      "start": 229.94,
+      "end": 234.52,
+      "text": "Here is an overview about how you think about cold email, e-comm email, automations, ads,"
+    },
+    {
+      "id": 95,
+      "start": 234.52,
+      "end": 235.52,
+      "text": "content."
+    },
+    {
+      "id": 96,
+      "start": 235.52,
+      "end": 236.78,
+      "text": "What is your system for driving results?"
+    },
+    {
+      "id": 97,
+      "start": 236.78,
+      "end": 238.4,
+      "text": "So with cold email, you might."
+    },
+    {
+      "id": 98,
+      "start": 238.4,
+      "end": 238.4,
+      "text": ""
+    },
+    {
+      "id": 99,
+      "start": 238.4,
+      "end": 238.9,
+      "text": "More."
+    },
+    {
+      "id": 100,
+      "start": 238.9,
+      "end": 241.62,
+      "text": "On, Hey, this is how we go after your ICP."
+    },
+    {
+      "id": 101,
+      "start": 241.62,
+      "end": 245.12,
+      "text": "This is the research I do after I do that, you know, then I pull all the leads and I"
+    },
+    {
+      "id": 102,
+      "start": 245.12,
+      "end": 246.12,
+      "text": "verify them."
+    },
+    {
+      "id": 103,
+      "start": 246.12,
+      "end": 247.98000000000002,
+      "text": "And then you're going to close with a CTA."
+    },
+    {
+      "id": 104,
+      "start": 247.98000000000002,
+      "end": 248.98000000000002,
+      "text": "That's something like this."
+    },
+    {
+      "id": 105,
+      "start": 248.98000000000002,
+      "end": 252.72,
+      "text": "I feel like this gig or position is perfect for me for the reason stated, and I'm excited"
+    },
+    {
+      "id": 106,
+      "start": 252.72,
+      "end": 257.08,
+      "text": "to talk soon, reply to my proposal so we can schedule a call and get this solved."
+    },
+    {
+      "id": 107,
+      "start": 257.08,
+      "end": 261.1,
+      "text": "So we're also hitting them with a CTA right then and there in the video."
+    },
+    {
+      "id": 108,
+      "start": 261.1,
+      "end": 266.22,
+      "text": "So you can even, you know, take a screenshot of this, get the copy and be Intel AI."
+    },
+    {
+      "id": 109,
+      "start": 266.22,
+      "end": 268.34000000000003,
+      "text": "Hey, this is the rough outline."
+    },
+    {
+      "id": 110,
+      "start": 268.34,
+      "end": 271.09999999999997,
+      "text": "Of how this video needs to go."
+    },
+    {
+      "id": 111,
+      "start": 271.09999999999997,
+      "end": 272.15999999999997,
+      "text": "Can you help me build this?"
+    },
+    {
+      "id": 112,
+      "start": 272.15999999999997,
+      "end": 274.32,
+      "text": "And then paste the job description in there."
+    },
+    {
+      "id": 113,
+      "start": 274.32,
+      "end": 279.85999999999996,
+      "text": "So I know I'm not giving like a very clear prompt because when you actually go to make"
+    },
+    {
+      "id": 114,
+      "start": 279.85999999999996,
+      "end": 283.2,
+      "text": "it happen, there's going to be some refinement, but over time you are going to get a nice"
+    },
+    {
+      "id": 115,
+      "start": 283.2,
+      "end": 286.14,
+      "text": "prompt that allows you to produce these pretty quickly, right?"
+    },
+    {
+      "id": 116,
+      "start": 286.14,
+      "end": 289.41999999999996,
+      "text": "Everyone's going to have their own unique style here, but overall, these are all the"
+    },
+    {
+      "id": 117,
+      "start": 289.41999999999996,
+      "end": 292.62,
+      "text": "components that your video needs to touch on."
+    },
+    {
+      "id": 118,
+      "start": 292.62,
+      "end": 297.55999999999995,
+      "text": "So here are all the components showcased in a visual manner, and this is something I recommend,"
+    },
+    {
+      "id": 119,
+      "start": 297.56,
+      "end": 299.7,
+      "text": "I recommend that you guys do as well."
+    },
+    {
+      "id": 120,
+      "start": 299.7,
+      "end": 301.94,
+      "text": "And I just got my script done."
+    },
+    {
+      "id": 121,
+      "start": 301.94,
+      "end": 306.22,
+      "text": "And then I said, turn this into an image prompt of an info chart."
+    },
+    {
+      "id": 122,
+      "start": 306.22,
+      "end": 307.72,
+      "text": "And then this is the info chart in mate."
+    },
+    {
+      "id": 123,
+      "start": 307.72,
+      "end": 312.12,
+      "text": "And I just did this with Gemini and this right here actually landed me a gig."
+    },
+    {
+      "id": 124,
+      "start": 312.12,
+      "end": 316.26,
+      "text": "So here's a summary about me, my overall goals, excited about the role."
+    },
+    {
+      "id": 125,
+      "start": 316.26,
+      "end": 318.0,
+      "text": "I want to deepen my experience in this."
+    },
+    {
+      "id": 126,
+      "start": 318.0,
+      "end": 319.0,
+      "text": "And some of my core strengths."
+    },
+    {
+      "id": 127,
+      "start": 319.0,
+      "end": 321.28,
+      "text": "Here are some results I was able to showcase."
+    },
+    {
+      "id": 128,
+      "start": 321.28,
+      "end": 325.66,
+      "text": "If you don't have this, then you might be like past, past projects, things like that."
+    },
+    {
+      "id": 129,
+      "start": 325.66,
+      "end": 327.36,
+      "text": "And then next is, you know, industry experience."
+    },
+    {
+      "id": 130,
+      "start": 327.36,
+      "end": 330.44,
+      "text": "I had with this and then how I think about running ads."
+    },
+    {
+      "id": 131,
+      "start": 330.44,
+      "end": 336.26,
+      "text": "So here's this, you see these one, two, three, four sort of columns, and then this maps pretty"
+    },
+    {
+      "id": 132,
+      "start": 336.26,
+      "end": 337.26,
+      "text": "well here."
+    },
+    {
+      "id": 133,
+      "start": 337.26,
+      "end": 340.96000000000004,
+      "text": "So you have one, two, three, four, you get the gist of it."
+    },
+    {
+      "id": 134,
+      "start": 340.96000000000004,
+      "end": 346.62,
+      "text": "Next, this strategy right here, producing this image with it works really well for freestyling"
+    },
+    {
+      "id": 135,
+      "start": 346.62,
+      "end": 352.76,
+      "text": "and it works really well in the AI automation space because their job description usually"
+    },
+    {
+      "id": 136,
+      "start": 352.76,
+      "end": 355.88,
+      "text": "has what they're looking to have built written into it."
+    },
+    {
+      "id": 137,
+      "start": 355.88,
+      "end": 357.3,
+      "text": "So you can just feed the job."
+    },
+    {
+      "id": 138,
+      "start": 357.3,
+      "end": 361.46000000000004,
+      "text": "Description to AI and be like, map this out and make it into a prompt that I can feed"
+    },
+    {
+      "id": 139,
+      "start": 361.46000000000004,
+      "end": 365.0,
+      "text": "to an image model to create a flow chart or infographic."
+    },
+    {
+      "id": 140,
+      "start": 365.0,
+      "end": 367.86,
+      "text": "Then you can walk them through that exact flow chart."
+    },
+    {
+      "id": 141,
+      "start": 367.86,
+      "end": 370.92,
+      "text": "And you're going to want to say something in the video of, Hey, you're looking to have"
+    },
+    {
+      "id": 142,
+      "start": 370.92,
+      "end": 371.92,
+      "text": "this bill."
+    },
+    {
+      "id": 143,
+      "start": 371.92,
+      "end": 373.48,
+      "text": "This is how I was thinking about going at it."
+    },
+    {
+      "id": 144,
+      "start": 373.48,
+      "end": 377.44,
+      "text": "Of course, I'd love to talk in case I missed any key details that weren't listed in the"
+    },
+    {
+      "id": 145,
+      "start": 377.44,
+      "end": 378.44,
+      "text": "job description."
+    },
+    {
+      "id": 146,
+      "start": 378.44,
+      "end": 381.3,
+      "text": "And then you're going to go over each bubble quickly on like, Hey, this is how I'm thinking"
+    },
+    {
+      "id": 147,
+      "start": 381.3,
+      "end": 382.3,
+      "text": "about it."
+    },
+    {
+      "id": 148,
+      "start": 382.3,
+      "end": 385.2,
+      "text": "This why this wins because everyone else is going to try to pitch themselves."
+    },
+    {
+      "id": 149,
+      "start": 385.2,
+      "end": 387.2,
+      "text": "And in some cases, yes."
+    },
+    {
+      "id": 150,
+      "start": 387.2,
+      "end": 389.62,
+      "text": "Just like there, I'm mostly pitching myself."
+    },
+    {
+      "id": 151,
+      "start": 389.62,
+      "end": 392.71999999999997,
+      "text": "But in this example, you've already started planning their project, right?"
+    },
+    {
+      "id": 152,
+      "start": 392.71999999999997,
+      "end": 396.44,
+      "text": "You've effectively started the job before you're hired, which shows competence, which"
+    },
+    {
+      "id": 153,
+      "start": 396.44,
+      "end": 400.26,
+      "text": "is likely going to help you stand out against the AI slop of other people being like, yeah,"
+    },
+    {
+      "id": 154,
+      "start": 400.26,
+      "end": 401.26,
+      "text": "I can do it."
+    },
+    {
+      "id": 155,
+      "start": 401.26,
+      "end": 402.26,
+      "text": "Check out my portfolio."
+    },
+    {
+      "id": 156,
+      "start": 402.26,
+      "end": 403.26,
+      "text": "You went above and beyond."
+    },
+    {
+      "id": 157,
+      "start": 403.26,
+      "end": 406.2,
+      "text": "So you're likely to win that out next in advanced strategy."
+    },
+    {
+      "id": 158,
+      "start": 406.2,
+      "end": 410.76,
+      "text": "I'm recommending, you know, you do these videos right here on, on loom."
+    },
+    {
+      "id": 159,
+      "start": 410.76,
+      "end": 414.82,
+      "text": "And even if you just had this here and you're a little bubble here in this corner and you"
+    },
+    {
+      "id": 160,
+      "start": 414.82,
+      "end": 415.82,
+      "text": "talk to it."
+    },
+    {
+      "id": 161,
+      "start": 415.82,
+      "end": 416.82,
+      "text": "Great."
+    },
+    {
+      "id": 162,
+      "start": 417.2,
+      "end": 422.44,
+      "text": "You can download that loom video or use a different software like melder OBS, and then"
+    },
+    {
+      "id": 163,
+      "start": 422.44,
+      "end": 423.84,
+      "text": "upload that video to YouTube."
+    },
+    {
+      "id": 164,
+      "start": 423.84,
+      "end": 428.9,
+      "text": "And now the hook becomes, Hey, I made a YouTube specifically for applying for this gig or position."
+    },
+    {
+      "id": 165,
+      "start": 428.9,
+      "end": 433.71999999999997,
+      "text": "The reason this works well is it provides more value than a loom and think about how"
+    },
+    {
+      "id": 166,
+      "start": 433.71999999999997,
+      "end": 435.5,
+      "text": "people already think about YouTube, right?"
+    },
+    {
+      "id": 167,
+      "start": 435.5,
+      "end": 438.68,
+      "text": "They think about YouTube as usually having quality content on it."
+    },
+    {
+      "id": 168,
+      "start": 438.68,
+      "end": 442.26,
+      "text": "So you're likely to sell the click because they're like, wow, who took the time to make"
+    },
+    {
+      "id": 169,
+      "start": 442.26,
+      "end": 443.26,
+      "text": "a YouTube for me?"
+    },
+    {
+      "id": 170,
+      "start": 443.26,
+      "end": 446.65999999999997,
+      "text": "And then turns to find out it's just a basic loom style video."
+    },
+    {
+      "id": 171,
+      "start": 446.66,
+      "end": 450.48,
+      "text": "But it still helps you sell the click and provides that wow factor."
+    },
+    {
+      "id": 172,
+      "start": 450.48,
+      "end": 453.96000000000004,
+      "text": "And then you have the satisfaction of knowing they took the time to watch your video."
+    },
+    {
+      "id": 173,
+      "start": 453.96000000000004,
+      "end": 457.04,
+      "text": "Next is the cover letter TLDR of the video."
+    },
+    {
+      "id": 174,
+      "start": 457.04,
+      "end": 461.02000000000004,
+      "text": "So you could just take your video script once you're happy with it and say, make this into"
+    },
+    {
+      "id": 175,
+      "start": 461.02000000000004,
+      "end": 462.02000000000004,
+      "text": "a cover letter."
+    },
+    {
+      "id": 176,
+      "start": 462.02000000000004,
+      "end": 465.66,
+      "text": "Ideally, you want to showcase tangible results with this."
+    },
+    {
+      "id": 177,
+      "start": 465.66,
+      "end": 469.26000000000005,
+      "text": "And you want to also close it out with, you know, something like I'm definitely the most"
+    },
+    {
+      "id": 178,
+      "start": 469.26000000000005,
+      "end": 471.66,
+      "text": "ideal person for this role and excited for it."
+    },
+    {
+      "id": 179,
+      "start": 471.66,
+      "end": 472.66,
+      "text": "Right."
+    },
+    {
+      "id": 180,
+      "start": 472.66,
+      "end": 475.26000000000005,
+      "text": "Looking forward to talk soon, reply to my proposal so we can schedule a call and get"
+    },
+    {
+      "id": 181,
+      "start": 475.26000000000005,
+      "end": 476.26000000000005,
+      "text": "it solved."
+    },
+    {
+      "id": 182,
+      "start": 476.26,
+      "end": 492.9,
+      "text": "And then you can also do a little bit of a"
+    },
+    {
+      "id": 183,
+      "start": 492.9,
+      "end": 493.9,
+      "text": "!"
+    },
+    {
+      "id": 184,
+      "start": 506.26,
+      "end": 508.78,
+      "text": "Some interesting stuff here."
+    },
+    {
+      "id": 185,
+      "start": 508.78,
+      "end": 512.7,
+      "text": "So we just went over the wow factor proposal right here."
+    },
+    {
+      "id": 186,
+      "start": 512.7,
+      "end": 516.12,
+      "text": "And I'm excited to see what you guys make as far as your proposals go."
+    },
+    {
+      "id": 187,
+      "start": 516.12,
+      "end": 519.86,
+      "text": "And this is why we'll be having the coaching call so you can get feedback mostly on your"
+    },
+    {
+      "id": 188,
+      "start": 519.86,
+      "end": 523.9,
+      "text": "proposals and help make your videos better over time."
+    }
+  ]
+}

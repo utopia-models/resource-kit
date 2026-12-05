@@ -1,0 +1,1142 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 604.88,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.32,
+      "end": 3.64,
+      "text": "What's going on guys, Lucas here, the landing page coach inside of Client Ascension."
+    },
+    {
+      "id": 1,
+      "start": 3.92,
+      "end": 6.78,
+      "text": "Today I've got a cool little module for you. I'm going to be talking about"
+    },
+    {
+      "id": 2,
+      "start": 6.78,
+      "end": 11.38,
+      "text": "how you can use ChatGBT to generate a lot of the copy for your landing page."
+    },
+    {
+      "id": 3,
+      "start": 11.5,
+      "end": 15.32,
+      "text": "Now this copy may not be top quality, it may not be the final copy you go with,"
+    },
+    {
+      "id": 4,
+      "start": 15.34,
+      "end": 18.94,
+      "text": "but it should at least give you some inspiration or create some variations of copy you maybe have"
+    },
+    {
+      "id": 5,
+      "start": 18.94,
+      "end": 23.34,
+      "text": "already written and want to get some more ideas on it. This should hopefully be beneficial for"
+    },
+    {
+      "id": 6,
+      "start": 23.34,
+      "end": 25.6,
+      "text": "you guys that are just starting out and don't really know where to start with writing the"
+    },
+    {
+      "id": 7,
+      "start": 25.6,
+      "end": 29.98,
+      "text": "actual copy for your landing page. I've created a number of prompts that I think should work well."
+    },
+    {
+      "id": 8,
+      "start": 30.96,
+      "end": 34.44,
+      "text": "I'm going to be including these in a Notion doc that you're going to have access to in the Kajabi,"
+    },
+    {
+      "id": 9,
+      "start": 34.92,
+      "end": 39.120000000000005,
+      "text": "so hopefully these will help you out. So switch over to ChatGBT here."
+    },
+    {
+      "id": 10,
+      "start": 39.88,
+      "end": 46.06,
+      "text": "Now I am a ChatGBT Plus subscriber, but I'm going to be using the default model of GBT 3.5."
+    },
+    {
+      "id": 11,
+      "start": 46.58,
+      "end": 50.94,
+      "text": "I imagine GBT 4 will give you better results, but I'm going to assume that most of you aren't"
+    },
+    {
+      "id": 12,
+      "start": 50.94,
+      "end": 54.78,
+      "text": "subscribers and just go with 3.5. You can put the exact same prompts that I'm going to be showing"
+    },
+    {
+      "id": 13,
+      "start": 54.78,
+      "end": 59.14,
+      "text": "you into GBT 4 and get probably better results or the same."
+    },
+    {
+      "id": 14,
+      "start": 59.66,
+      "end": 59.980000000000004,
+      "text": "So..."
+    },
+    {
+      "id": 15,
+      "start": 59.98,
+      "end": 62.599999999999994,
+      "text": "The first thing you're going to want to do is you're going to want to explain your business"
+    },
+    {
+      "id": 16,
+      "start": 62.599999999999994,
+      "end": 67.1,
+      "text": "to ChatGBT. Just a few lines about what it is you do, the sort of market that you serve,"
+    },
+    {
+      "id": 17,
+      "start": 67.44,
+      "end": 71.84,
+      "text": "and your general kind of services. So I'm going to imagine that I am a lead generation company"
+    },
+    {
+      "id": 18,
+      "start": 71.84,
+      "end": 77.02,
+      "text": "named SendLead. So I've pre-written this. It says, I run a lead generation agency named SendLead."
+    },
+    {
+      "id": 19,
+      "start": 77.17999999999999,
+      "end": 80.78,
+      "text": "We aim to book five to 10 sales calls per month for our clients on a paper show basis."
+    },
+    {
+      "id": 20,
+      "start": 81.36,
+      "end": 84.6,
+      "text": "We identify the target players in our client's market, get their services in front of them,"
+    },
+    {
+      "id": 21,
+      "start": 84.6,
+      "end": 88.46,
+      "text": "and get them to get on the phone with our clients. So you can imagine if you're an email marketing"
+    },
+    {
+      "id": 22,
+      "start": 88.46,
+      "end": 89.67999999999999,
+      "text": "agency or if you're a..."
+    },
+    {
+      "id": 23,
+      "start": 89.98,
+      "end": 94.28,
+      "text": "TikTok short form content agency, you will know kind of what to replace in here. You know what"
+    },
+    {
+      "id": 24,
+      "start": 94.28,
+      "end": 99.36,
+      "text": "you're aiming to do. You know how you do it for your clients. The basic sales pitch you've all"
+    },
+    {
+      "id": 25,
+      "start": 99.36,
+      "end": 102.5,
+      "text": "developed around your service is kind of what you want to include here. This is going to teach"
+    },
+    {
+      "id": 26,
+      "start": 102.5,
+      "end": 106.68,
+      "text": "ChatGBT about your business. So the more information you can get in here, the better."
+    },
+    {
+      "id": 27,
+      "start": 107.84,
+      "end": 113.32000000000001,
+      "text": "So put this in. It's going to... Here's a few... It gave me a few tips off the bot, right?"
+    },
+    {
+      "id": 28,
+      "start": 114.22,
+      "end": 118.9,
+      "text": "So I'm going to ask it now. We're going to kind of go with following the format of the"
+    },
+    {
+      "id": 29,
+      "start": 119.98,
+      "end": 123.56,
+      "text": "landing page. So the first thing you want to fix is your headline. So I'm going to tell it to write"
+    },
+    {
+      "id": 30,
+      "start": 123.56,
+      "end": 128.6,
+      "text": "10 headline variations for our agency. I'm going to add some extra things here. I'm going to tell"
+    },
+    {
+      "id": 31,
+      "start": 128.6,
+      "end": 135.46,
+      "text": "it to keep it between six to 10 words. I'm going to tell it to explain the benefits of our agency"
+    },
+    {
+      "id": 32,
+      "start": 135.46,
+      "end": 142.74,
+      "text": "and to include numbers. So if you have, you know, we book five to 10 sales calls, we W revenue,"
+    },
+    {
+      "id": 33,
+      "start": 142.94,
+      "end": 148.7,
+      "text": "we three extra followers, you want it to include that in the headline. Straight away, there's 10"
+    },
+    {
+      "id": 34,
+      "start": 148.7,
+      "end": 149.38,
+      "text": "off the bot."
+    },
+    {
+      "id": 35,
+      "start": 149.98,
+      "end": 153.38,
+      "text": "If you like one of these, you want to see some, you're like, it's not quite right. Want to see some"
+    },
+    {
+      "id": 36,
+      "start": 153.38,
+      "end": 165.14,
+      "text": "more? Maybe something like... This is a good one, right? So we're going to say, write five variations"
+    },
+    {
+      "id": 37,
+      "start": 165.14,
+      "end": 176.6,
+      "text": "of this headline. I'm going to say include the word boost. Boost your sales to five to 10 monthly"
+    },
+    {
+      "id": 38,
+      "start": 176.6,
+      "end": 179.72,
+      "text": "calls from Sandlead. You know, like there's, there's a ton you can kind of do there that,"
+    },
+    {
+      "id": 39,
+      "start": 179.98,
+      "end": 183.42,
+      "text": "that work really well. So the next thing we're going to go into is the pain point section."
+    },
+    {
+      "id": 40,
+      "start": 185.61999999999998,
+      "end": 190.14,
+      "text": "Now, one of the benefits of ChatGPT is that it is pretty good at research. You know, it, it can get"
+    },
+    {
+      "id": 41,
+      "start": 190.14,
+      "end": 193.2,
+      "text": "some things wrong. So always make sure to read over what it says, but in general, when it comes"
+    },
+    {
+      "id": 42,
+      "start": 193.2,
+      "end": 197.0,
+      "text": "to asking a basic questions about certain markets and things, it does a pretty good job. So we're"
+    },
+    {
+      "id": 43,
+      "start": 197.0,
+      "end": 199.76,
+      "text": "going to, instead of trying to think of the pain points ourselves, we're going to have ChatGPT do"
+    },
+    {
+      "id": 44,
+      "start": 199.76,
+      "end": 202.89999999999998,
+      "text": "that first. So we're going to say, identify the pain points that a business that might use our"
+    },
+    {
+      "id": 45,
+      "start": 202.89999999999998,
+      "end": 204.01999999999998,
+      "text": "services could currently be facing. Here's a ton, right? So we look at the first one, we go,"
+    },
+    {
+      "id": 46,
+      "start": 204.01999999999998,
+      "end": 209.66,
+      "text": "here's a ton, right? So we look at the first one, we go, here's a ton, right? So we look at the first"
+    },
+    {
+      "id": 47,
+      "start": 209.66,
+      "end": 213.74,
+      "text": "one, we go, okay, this is good, but it's, it's, it's, uh, it's pretty short, right? It's not too"
+    },
+    {
+      "id": 48,
+      "start": 213.74,
+      "end": 217.92,
+      "text": "long. Inconsistent or unpredictable sales leads. So the next thing we're going to do is we're going"
+    },
+    {
+      "id": 49,
+      "start": 217.92,
+      "end": 225.3,
+      "text": "to say to it, I want you to expand on this point. And then you're going to copy and paste whichever"
+    },
+    {
+      "id": 50,
+      "start": 225.3,
+      "end": 229.2,
+      "text": "section in. You want about, as I mentioned before, the landing page, you want about three pain points."
+    },
+    {
+      "id": 51,
+      "start": 229.94,
+      "end": 235.4,
+      "text": "Um, so there you go straight away. It's got a ton there. So I'm going to say now, uh,"
+    },
+    {
+      "id": 52,
+      "start": 237.2,
+      "end": 239.54,
+      "text": "now you sometimes have to be a bit specific with this prompt to make sure it doesn't"
+    },
+    {
+      "id": 53,
+      "start": 239.54,
+      "end": 239.64,
+      "text": "kind of, you know, it doesn't kind of, you know, it doesn't kind of, you know, it doesn't"
+    },
+    {
+      "id": 54,
+      "start": 239.64,
+      "end": 239.64,
+      "text": ""
+    },
+    {
+      "id": 55,
+      "start": 239.64,
+      "end": 242.57999999999998,
+      "text": "it turns the general conversation back and forth as if it's talking to a customer. We're"
+    },
+    {
+      "id": 56,
+      "start": 242.57999999999998,
+      "end": 245.88,
+      "text": "going to say, we're going to do this as if you were talking to the customer and asking questions"
+    },
+    {
+      "id": 57,
+      "start": 245.88,
+      "end": 257.62,
+      "text": "about your service as the solution, make it a one sided conversation and sales pitch."
+    },
+    {
+      "id": 58,
+      "start": 259.56,
+      "end": 266.38,
+      "text": "See, it does this, it kind of creates a conversation. So write this. So there is only"
+    },
+    {
+      "id": 59,
+      "start": 266.38,
+      "end": 269.52,
+      "text": "one speaker do not include."
+    },
+    {
+      "id": 60,
+      "start": 269.52,
+      "end": 270.52,
+      "text": "The customer's"
+    },
+    {
+      "id": 61,
+      "start": 270.52,
+      "end": 274.91999999999996,
+      "text": "comments."
+    },
+    {
+      "id": 62,
+      "start": 274.91999999999996,
+      "end": 281.34,
+      "text": "There we go. This is what we're looking for, right? So if you're struggling with inconsistent"
+    },
+    {
+      "id": 63,
+      "start": 281.34,
+      "end": 283.85999999999996,
+      "text": "sales leads, something that can help or lead generation services designed to provide a steady"
+    },
+    {
+      "id": 64,
+      "start": 283.85999999999996,
+      "end": 290.5,
+      "text": "flow of high quality leads. Perfect, right? Bit long. This isn't going to fit on your three point"
+    },
+    {
+      "id": 65,
+      "start": 290.5,
+      "end": 296.09999999999997,
+      "text": "section. This is too many paragraphs. So very simply make this shorter, underwords maximum."
+    },
+    {
+      "id": 66,
+      "start": 296.1,
+      "end": 304.40000000000003,
+      "text": "Some of the pain of inconsistent sales leads or lead generation service can help you meet our sales goals and generate more revenue."
+    },
+    {
+      "id": 67,
+      "start": 304.40000000000003,
+      "end": 314.02000000000004,
+      "text": "This is perfect. This is all we need. So you can even cut that down even further. You can cut it up. You can remove sections. You can edit it however you see fit. But you've got the basics of your first pain point already done there."
+    },
+    {
+      "id": 68,
+      "start": 314.02000000000004,
+      "end": 316.02000000000004,
+      "text": "So the next section is the process."
+    },
+    {
+      "id": 69,
+      "start": 316.02000000000004,
+      "end": 324.1,
+      "text": "This one very, very simple. You have to do very little with this. You can obviously edit it based on what it is that you actually do. But write a three step process for a potential client to begin working with this."
+    },
+    {
+      "id": 70,
+      "start": 324.1,
+      "end": 325.1,
+      "text": "But write a three step process for a potential client to begin working with this."
+    },
+    {
+      "id": 71,
+      "start": 325.1,
+      "end": 326.1,
+      "text": "But write a three step process for a potential client to begin working with this."
+    },
+    {
+      "id": 72,
+      "start": 326.1,
+      "end": 331.96000000000004,
+      "text": "this schedule a consultation sign up for our service start generating more leads"
+    },
+    {
+      "id": 73,
+      "start": 331.96000000000004,
+      "end": 336.54,
+      "text": "basically that's basically what it is you know uh rewrite this again"
+    },
+    {
+      "id": 74,
+      "start": 336.54,
+      "end": 339.62,
+      "text": "vary it"
+    },
+    {
+      "id": 75,
+      "start": 339.62,
+      "end": 348.02000000000004,
+      "text": "even more it's like you can just keep doing this over and over until you get it how you want or"
+    },
+    {
+      "id": 76,
+      "start": 348.02000000000004,
+      "end": 351.18,
+      "text": "you can think of this as a specific thing that you actually do as part of your signup process"
+    },
+    {
+      "id": 77,
+      "start": 351.18,
+      "end": 355.92,
+      "text": "you know rewrite this include x you know whatever it is that you you do as part of your"
+    },
+    {
+      "id": 78,
+      "start": 355.92,
+      "end": 360.66,
+      "text": "of your process next section is going to be your benefits so i'm going to tell to write six"
+    },
+    {
+      "id": 79,
+      "start": 360.66,
+      "end": 367.74,
+      "text": "benefits for working with our agency here are six benefits working with send lead reliable consistent"
+    },
+    {
+      "id": 80,
+      "start": 367.74,
+      "end": 372.14,
+      "text": "flow of high quality leads guaranteed results cost effective customized lead gen plan experience"
+    },
+    {
+      "id": 81,
+      "start": 372.14,
+      "end": 376.32,
+      "text": "knowledgeable team time and resource savings savings that's perfect because you don't need"
+    },
+    {
+      "id": 82,
+      "start": 376.32,
+      "end": 379.84000000000003,
+      "text": "this section of the features to be huge this is meant to be just six little boxes with very basic"
+    },
+    {
+      "id": 83,
+      "start": 379.84000000000003,
+      "end": 384.56,
+      "text": "you know a logo and some some uh some text so this is exactly what we're looking for here um"
+    },
+    {
+      "id": 84,
+      "start": 384.56,
+      "end": 385.90000000000003,
+      "text": "the next part"
+    },
+    {
+      "id": 85,
+      "start": 385.92,
+      "end": 388.96000000000004,
+      "text": "is going to be your features i always this is actually i talked about your productizing your"
+    },
+    {
+      "id": 86,
+      "start": 388.96000000000004,
+      "end": 393.36,
+      "text": "service what are the two main elements of your service that you kind of want to sell so write"
+    },
+    {
+      "id": 87,
+      "start": 393.36,
+      "end": 397.6,
+      "text": "two key features for our agency and what we offer make each feature at least 200 words because if"
+    },
+    {
+      "id": 88,
+      "start": 397.6,
+      "end": 403.36,
+      "text": "you remember the layout is going to be image block of text image block of text so you want a bit extra"
+    },
+    {
+      "id": 89,
+      "start": 403.36,
+      "end": 408.32,
+      "text": "extra content in here in terms of actual words and text and copy so let's see what it says"
+    },
+    {
+      "id": 90,
+      "start": 409.84000000000003,
+      "end": 415.20000000000005,
+      "text": "personalized customers lead generation plan key feature paper show model perfect so hopefully you"
+    },
+    {
+      "id": 91,
+      "start": 415.92,
+      "end": 443.52000000000004,
+      "text": "difficult nowadays however tomorrow morning fantastic"
+    },
+    {
+      "id": 92,
+      "start": 443.52000000000004,
+      "end": 444.56,
+      "text": "eh"
+    },
+    {
+      "id": 93,
+      "start": 444.56,
+      "end": 445.76,
+      "text": "info"
+    },
+    {
+      "id": 94,
+      "start": 445.76,
+      "end": 447.92,
+      "text": "It shows you have an actual system that you've developed."
+    },
+    {
+      "id": 95,
+      "start": 448.02,
+      "end": 449.06,
+      "text": "You're not just throwing shit at the wall"
+    },
+    {
+      "id": 96,
+      "start": 449.06,
+      "end": 449.76,
+      "text": "and seeing what works."
+    },
+    {
+      "id": 97,
+      "start": 450.2,
+      "end": 452.34,
+      "text": "So I have to kind of mess around a bit with the prompt here,"
+    },
+    {
+      "id": 98,
+      "start": 452.4,
+      "end": 453.46,
+      "text": "but I'm going to show you a prompt"
+    },
+    {
+      "id": 99,
+      "start": 453.46,
+      "end": 455.02,
+      "text": "that I think will give you a good idea"
+    },
+    {
+      "id": 100,
+      "start": 455.02,
+      "end": 456.32,
+      "text": "of how to lay out your flowchart."
+    },
+    {
+      "id": 101,
+      "start": 457.71999999999997,
+      "end": 459.15999999999997,
+      "text": "Create an example layout of a flowchart"
+    },
+    {
+      "id": 102,
+      "start": 459.15999999999997,
+      "end": 460.76,
+      "text": "detailing how we create, launch, and optimize"
+    },
+    {
+      "id": 103,
+      "start": 460.76,
+      "end": 462.0,
+      "text": "cold email campaigns for clients."
+    },
+    {
+      "id": 104,
+      "start": 462.36,
+      "end": 463.58,
+      "text": "Write the text inside a code box,"
+    },
+    {
+      "id": 105,
+      "start": 463.65999999999997,
+      "end": 464.58,
+      "text": "include branching items."
+    },
+    {
+      "id": 106,
+      "start": 466.32,
+      "end": 467.71999999999997,
+      "text": "So ChatGP will get to work,"
+    },
+    {
+      "id": 107,
+      "start": 468.03999999999996,
+      "end": 468.9,
+      "text": "and it's going to create this."
+    },
+    {
+      "id": 108,
+      "start": 468.9,
+      "end": 470.74,
+      "text": "So you can copy and paste this into any text editor,"
+    },
+    {
+      "id": 109,
+      "start": 471.3,
+      "end": 473.03999999999996,
+      "text": "and you can use this as your plan"
+    },
+    {
+      "id": 110,
+      "start": 473.03999999999996,
+      "end": 474.52,
+      "text": "for creating a flowchart."
+    },
+    {
+      "id": 111,
+      "start": 474.52,
+      "end": 476.09999999999997,
+      "text": "So client discovery and onboarding,"
+    },
+    {
+      "id": 112,
+      "start": 476.14,
+      "end": 477.59999999999997,
+      "text": "step one, identify target audience"
+    },
+    {
+      "id": 113,
+      "start": 477.59999999999997,
+      "end": 478.74,
+      "text": "and create email list."
+    },
+    {
+      "id": 114,
+      "start": 478.88,
+      "end": 481.44,
+      "text": "Step two, develop email content and copy."
+    },
+    {
+      "id": 115,
+      "start": 481.88,
+      "end": 484.06,
+      "text": "Step three, like it goes through each section,"
+    },
+    {
+      "id": 116,
+      "start": 484.15999999999997,
+      "end": 485.62,
+      "text": "even has metrics with expectations,"
+    },
+    {
+      "id": 117,
+      "start": 485.85999999999996,
+      "end": 487.0,
+      "text": "provide detailed analytics report,"
+    },
+    {
+      "id": 118,
+      "start": 487.53999999999996,
+      "end": 488.21999999999997,
+      "text": "metrics with expectations,"
+    },
+    {
+      "id": 119,
+      "start": 488.53999999999996,
+      "end": 490.29999999999995,
+      "text": "analyze metrics and optimize campaign."
+    },
+    {
+      "id": 120,
+      "start": 490.71999999999997,
+      "end": 492.24,
+      "text": "It's just a quick way to give you a plan"
+    },
+    {
+      "id": 121,
+      "start": 492.24,
+      "end": 493.85999999999996,
+      "text": "to develop your flowchart in an app"
+    },
+    {
+      "id": 122,
+      "start": 493.85999999999996,
+      "end": 495.12,
+      "text": "like Lucidchart, Canva,"
+    },
+    {
+      "id": 123,
+      "start": 495.29999999999995,
+      "end": 497.4,
+      "text": "any of the other kind of flowchart creation"
+    },
+    {
+      "id": 124,
+      "start": 497.4,
+      "end": 498.74,
+      "text": "sort of softwares."
+    },
+    {
+      "id": 125,
+      "start": 499.59999999999997,
+      "end": 500.96,
+      "text": "The next one, now,"
+    },
+    {
+      "id": 126,
+      "start": 501.12,
+      "end": 503.59999999999997,
+      "text": "obviously we want real testimonials on your website,"
+    },
+    {
+      "id": 127,
+      "start": 503.59999999999997,
+      "end": 504.46,
+      "text": "but if you want,"
+    },
+    {
+      "id": 128,
+      "start": 504.52,
+      "end": 506.0,
+      "text": "you can also put in some placeholder text"
+    },
+    {
+      "id": 129,
+      "start": 506.0,
+      "end": 508.71999999999997,
+      "text": "to see how it would look on the landing page."
+    },
+    {
+      "id": 130,
+      "start": 509.28,
+      "end": 510.68,
+      "text": "You can use something like this,"
+    },
+    {
+      "id": 131,
+      "start": 510.68,
+      "end": 512.34,
+      "text": "write three example testimonials from clients"
+    },
+    {
+      "id": 132,
+      "start": 512.34,
+      "end": 514.1999999999999,
+      "text": "that have used and loved our services."
+    },
+    {
+      "id": 133,
+      "start": 518.56,
+      "end": 519.66,
+      "text": "You can even, if you want it,"
+    },
+    {
+      "id": 134,
+      "start": 519.66,
+      "end": 521.02,
+      "text": "I guess, send this to a client and go,"
+    },
+    {
+      "id": 135,
+      "start": 521.02,
+      "end": 521.92,
+      "text": "do you sign off on this?"
+    },
+    {
+      "id": 136,
+      "start": 521.92,
+      "end": 523.92,
+      "text": "And we got all these results that we're claiming in here."
+    },
+    {
+      "id": 137,
+      "start": 523.92,
+      "end": 526.02,
+      "text": "I could be gonna be pre-done for them."
+    },
+    {
+      "id": 138,
+      "start": 527.12,
+      "end": 530.1999999999999,
+      "text": "And finally, we're gonna write our FAQ."
+    },
+    {
+      "id": 139,
+      "start": 530.1999999999999,
+      "end": 532.18,
+      "text": "Very simple, write an FAQ for our services,"
+    },
+    {
+      "id": 140,
+      "start": 532.18,
+      "end": 533.52,
+      "text": "include six questions."
+    },
+    {
+      "id": 141,
+      "start": 534.52,
+      "end": 535.36,
+      "text": "What is the need?"
+    },
+    {
+      "id": 142,
+      "start": 535.36,
+      "end": 536.18,
+      "text": "Who can help my business?"
+    },
+    {
+      "id": 143,
+      "start": 536.18,
+      "end": 537.52,
+      "text": "And these are cold generation agencies"
+    },
+    {
+      "id": 144,
+      "start": 537.52,
+      "end": 539.52,
+      "text": "that specializes in creating launching options."
+    },
+    {
+      "id": 145,
+      "start": 539.52,
+      "end": 540.36,
+      "text": "How much does it cost?"
+    },
+    {
+      "id": 146,
+      "start": 540.36,
+      "end": 541.36,
+      "text": "We offer different pricing boxes"
+    },
+    {
+      "id": 147,
+      "start": 541.36,
+      "end": 542.1999999999999,
+      "text": "based on the needs of our clients."
+    },
+    {
+      "id": 148,
+      "start": 542.1999999999999,
+      "end": 543.52,
+      "text": "The pricing is on a paper shell basis,"
+    },
+    {
+      "id": 149,
+      "start": 543.52,
+      "end": 544.36,
+      "text": "being on paper sales calls,"
+    },
+    {
+      "id": 150,
+      "start": 544.36,
+      "end": 545.1999999999999,
+      "text": "we book on your behalf,"
+    },
+    {
+      "id": 151,
+      "start": 545.1999999999999,
+      "end": 546.04,
+      "text": "contact us somewhere."
+    },
+    {
+      "id": 152,
+      "start": 546.04,
+      "end": 546.88,
+      "text": "Perfect."
+    },
+    {
+      "id": 153,
+      "start": 546.88,
+      "end": 547.72,
+      "text": "Everything here is perfect."
+    },
+    {
+      "id": 154,
+      "start": 547.72,
+      "end": 549.52,
+      "text": "You don't really need to change anything here."
+    },
+    {
+      "id": 155,
+      "start": 549.52,
+      "end": 551.02,
+      "text": "Like the FAQs are one of the things"
+    },
+    {
+      "id": 156,
+      "start": 551.02,
+      "end": 552.76,
+      "text": "that ChatGPT seems to do really well."
+    },
+    {
+      "id": 157,
+      "start": 552.76,
+      "end": 554.3199999999999,
+      "text": "So hopefully this gave you a bit of an insight"
+    },
+    {
+      "id": 158,
+      "start": 554.3199999999999,
+      "end": 556.52,
+      "text": "into how you can use ChatGPT"
+    },
+    {
+      "id": 159,
+      "start": 556.52,
+      "end": 559.52,
+      "text": "to create the basis of your copy for your landing page,"
+    },
+    {
+      "id": 160,
+      "start": 559.52,
+      "end": 560.36,
+      "text": "give you some ideas,"
+    },
+    {
+      "id": 161,
+      "start": 560.36,
+      "end": 562.1999999999999,
+      "text": "and then you can go ahead and do your own thing."
+    },
+    {
+      "id": 162,
+      "start": 562.1999999999999,
+      "end": 563.04,
+      "text": "So if you're interested,"
+    },
+    {
+      "id": 163,
+      "start": 563.04,
+      "end": 563.84,
+      "text": "you can go ahead and do that."
+    },
+    {
+      "id": 164,
+      "start": 563.84,
+      "end": 565.8000000000001,
+      "text": "Give you some ideas on, you know,"
+    },
+    {
+      "id": 165,
+      "start": 565.8000000000001,
+      "end": 567.72,
+      "text": "how it can be used to create variations,"
+    },
+    {
+      "id": 166,
+      "start": 567.72,
+      "end": 568.5600000000001,
+      "text": "how you can mess with it"
+    },
+    {
+      "id": 167,
+      "start": 568.5600000000001,
+      "end": 570.8000000000001,
+      "text": "to kind of develop new sort of styles"
+    },
+    {
+      "id": 168,
+      "start": 570.8000000000001,
+      "end": 572.26,
+      "text": "and ways of developing copy."
+    },
+    {
+      "id": 169,
+      "start": 573.1800000000001,
+      "end": 574.5,
+      "text": "I think this is a super powerful way"
+    },
+    {
+      "id": 170,
+      "start": 574.5,
+      "end": 576.0600000000001,
+      "text": "to get started on your landing page copy,"
+    },
+    {
+      "id": 171,
+      "start": 576.0600000000001,
+      "end": 577.52,
+      "text": "but I would always suggest editing it,"
+    },
+    {
+      "id": 172,
+      "start": 577.52,
+      "end": 578.96,
+      "text": "you know, personalizing it,"
+    },
+    {
+      "id": 173,
+      "start": 578.96,
+      "end": 579.88,
+      "text": "changing things around."
+    },
+    {
+      "id": 174,
+      "start": 579.88,
+      "end": 580.72,
+      "text": "And of course,"
+    },
+    {
+      "id": 175,
+      "start": 580.72,
+      "end": 581.8000000000001,
+      "text": "when it comes to the design of your landing page,"
+    },
+    {
+      "id": 176,
+      "start": 581.8000000000001,
+      "end": 582.88,
+      "text": "you will have to edit the copy"
+    },
+    {
+      "id": 177,
+      "start": 582.88,
+      "end": 584.02,
+      "text": "in order to make sure that it all fits"
+    },
+    {
+      "id": 178,
+      "start": 584.02,
+      "end": 586.36,
+      "text": "and looks good on the page itself."
+    },
+    {
+      "id": 179,
+      "start": 586.36,
+      "end": 587.7800000000001,
+      "text": "But hope this is interesting at least,"
+    },
+    {
+      "id": 180,
+      "start": 587.7800000000001,
+      "end": 589.7,
+      "text": "and maybe it's something you guys can mess around with."
+    },
+    {
+      "id": 181,
+      "start": 589.7,
+      "end": 590.5400000000001,
+      "text": "If you have any more questions"
+    },
+    {
+      "id": 182,
+      "start": 590.5400000000001,
+      "end": 592.26,
+      "text": "or if you'd like to ask me any more questions"
+    },
+    {
+      "id": 183,
+      "start": 592.26,
+      "end": 593.82,
+      "text": "about ChatGPT or landing pages in general,"
+    },
+    {
+      "id": 184,
+      "start": 593.82,
+      "end": 596.0600000000001,
+      "text": "feel free to hit me up on Slack"
+    },
+    {
+      "id": 185,
+      "start": 596.0600000000001,
+      "end": 598.5,
+      "text": "and you can get a copy of this Notion doc"
+    },
+    {
+      "id": 186,
+      "start": 598.5,
+      "end": 600.82,
+      "text": "with these prompts in it in the Kajabi."
+    },
+    {
+      "id": 187,
+      "start": 600.82,
+      "end": 602.6,
+      "text": "So hope this was beneficial."
+    },
+    {
+      "id": 188,
+      "start": 602.6,
+      "end": 604.88,
+      "text": "Hope you got something out of it and good luck."
+    }
+  ]
+}

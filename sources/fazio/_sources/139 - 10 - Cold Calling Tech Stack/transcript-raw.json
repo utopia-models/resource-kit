@@ -1,0 +1,296 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 270.98,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.66,
+      "text": "what's going on. So in this video, we're going to briefly touch on like cold calling"
+    },
+    {
+      "id": 1,
+      "start": 5.66,
+      "end": 10.98,
+      "text": "software technology to be able to do cold calling efficiently, right? Because the last thing you"
+    },
+    {
+      "id": 2,
+      "start": 10.98,
+      "end": 18.8,
+      "text": "want to do is make manual dials off of your phone because A, it's hard to track. B, you can't get"
+    },
+    {
+      "id": 3,
+      "start": 18.8,
+      "end": 23.98,
+      "text": "any call recordings. And C, it's a very manual process, right? It just allows you not to make"
+    },
+    {
+      "id": 4,
+      "start": 23.98,
+      "end": 28.64,
+      "text": "a lot of calls in the same time period it would if you're able to use technology to help you become"
+    },
+    {
+      "id": 5,
+      "start": 28.64,
+      "end": 34.14,
+      "text": "more effective and efficient. So the first thing and probably the easiest thing to do is just"
+    },
+    {
+      "id": 6,
+      "start": 34.14,
+      "end": 40.1,
+      "text": "calling natively out of your own CRM that you have. So everyone uses Twilio. So it's really"
+    },
+    {
+      "id": 7,
+      "start": 40.1,
+      "end": 46.28,
+      "text": "a personal preference on what CRM that you have or which CRM that you like. GoHighLevel has its"
+    },
+    {
+      "id": 8,
+      "start": 46.28,
+      "end": 51.7,
+      "text": "own dialer. It also has an auto dialer functionality, close.io. You can also make native"
+    },
+    {
+      "id": 9,
+      "start": 51.7,
+      "end": 57.56,
+      "text": "calling as well as HubSpot if you upgrade to like the outbound package. So I think GHL is your"
+    },
+    {
+      "id": 10,
+      "start": 57.56,
+      "end": 58.56,
+      "text": "cheapest. Close.io would be second."
+    },
+    {
+      "id": 11,
+      "start": 58.64,
+      "end": 64.22,
+      "text": "HubSpot would be most expensive. But that just allows you to go into your CRM and essentially"
+    },
+    {
+      "id": 12,
+      "start": 64.22,
+      "end": 70.88,
+      "text": "be able to call people directly out of the CRM. That allows notes and tasks and everything to be"
+    },
+    {
+      "id": 13,
+      "start": 70.88,
+      "end": 77.52,
+      "text": "in a single source of truth, right? Or what we recommend is having a dedicated"
+    },
+    {
+      "id": 14,
+      "start": 77.52,
+      "end": 80.92,
+      "text": "dialer software that integrates directly with your CRM."
+    },
+    {
+      "id": 15,
+      "start": 84.14,
+      "end": 87.54,
+      "text": "So the three that I would recommend is Kixi, JustCall, and AloeWare."
+    },
+    {
+      "id": 16,
+      "start": 88.64,
+      "end": 95.24,
+      "text": "Essentially, it just allows you to have a little bit more features based in your dialer. So you're"
+    },
+    {
+      "id": 17,
+      "start": 95.24,
+      "end": 101.28,
+      "text": "able to do local presence. So I have a 973 area code on my cell phone. If you were calling me"
+    },
+    {
+      "id": 18,
+      "start": 101.28,
+      "end": 107.64,
+      "text": "through a local presence dialer, it would call from a 973 number. It masks the area code to"
+    },
+    {
+      "id": 19,
+      "start": 107.64,
+      "end": 113.64,
+      "text": "match the person that you're calling. There's a lot of data here and there, but it does improve"
+    },
+    {
+      "id": 20,
+      "start": 113.64,
+      "end": 118.62,
+      "text": "your connect rate because people are more inclined to answer a number. So if you're calling from a"
+    },
+    {
+      "id": 21,
+      "start": 118.64,
+      "end": 122.92,
+      "text": "number, you know, 973 is my hometown. I live in Florida now. But if someone's calling from a 973,"
+    },
+    {
+      "id": 22,
+      "start": 124.16,
+      "end": 127.58,
+      "text": "could be a family doctor, could be for someone from my hometown, my family member, whatever that"
+    },
+    {
+      "id": 23,
+      "start": 127.58,
+      "end": 131.62,
+      "text": "might be, there's a more likelihood, increased likelihood that I would actually answer that"
+    },
+    {
+      "id": 24,
+      "start": 131.62,
+      "end": 138.14,
+      "text": "phone. So that's what a dedicated dialer allows you to do. We personally use AloeWare. It just"
+    },
+    {
+      "id": 25,
+      "start": 138.14,
+      "end": 143.82,
+      "text": "allows you to do a little bit of extra things, sequences, reports. They also have direct"
+    },
+    {
+      "id": 26,
+      "start": 143.82,
+      "end": 148.62,
+      "text": "integrations built in to like a HubSpot, a high level, whatever that is. So that's a great way to"
+    },
+    {
+      "id": 27,
+      "start": 148.64,
+      "end": 155.85999999999999,
+      "text": "do that. You also can do texting, webhooks, Zapier, all through here. We personally like the"
+    },
+    {
+      "id": 28,
+      "start": 155.85999999999999,
+      "end": 162.48,
+      "text": "AloeWare because it just gives you a little bit of a better results than if you're using just a"
+    },
+    {
+      "id": 29,
+      "start": 162.48,
+      "end": 167.94,
+      "text": "dedicated dialer through your CRM. There's just less functionality. It's essentially just click"
+    },
+    {
+      "id": 30,
+      "start": 167.94,
+      "end": 172.06,
+      "text": "to call. Where a dedicated dialer, like I said, you can get local presence, you can do power"
+    },
+    {
+      "id": 31,
+      "start": 172.06,
+      "end": 178.0,
+      "text": "dialing, which means you can call like 10 numbers. And if one person picks up, it'll just connect you"
+    },
+    {
+      "id": 32,
+      "start": 178.0,
+      "end": 178.61999999999998,
+      "text": "and route you. So that's a great way to do that. So that's a great way to do that."
+    },
+    {
+      "id": 33,
+      "start": 178.64,
+      "end": 185.61999999999998,
+      "text": "So you're able to call more people. That's like a very much like a high volume call situation."
+    },
+    {
+      "id": 34,
+      "start": 185.61999999999998,
+      "end": 192.2,
+      "text": "And then most importantly with cold calling or phone sales in general is just the data,"
+    },
+    {
+      "id": 35,
+      "start": 192.39999999999998,
+      "end": 198.23999999999998,
+      "text": "right? So we use a tool called the ClearOut Phone. And essentially what ClearOut Phone allows you to"
+    },
+    {
+      "id": 36,
+      "start": 198.23999999999998,
+      "end": 208.39999999999998,
+      "text": "do is you can upload a list, a CSV list, and then it's essentially going to validate the numbers"
+    },
+    {
+      "id": 37,
+      "start": 208.64,
+      "end": 217.29999999999998,
+      "text": "based on their carrier. So it's going to tell you if it's a fixed line versus a mobile number,"
+    },
+    {
+      "id": 38,
+      "start": 217.48,
+      "end": 222.5,
+      "text": "right? Because just because I pull something from like a Zoom info or an Apollo and it says"
+    },
+    {
+      "id": 39,
+      "start": 222.5,
+      "end": 228.7,
+      "text": "there's a quote unquote mobile number doesn't mean that I should trust that 110%, right?"
+    },
+    {
+      "id": 40,
+      "start": 228.88,
+      "end": 233.79999999999998,
+      "text": "With ListKit, it's a little bit better, much more validated. They go through this type of process."
+    },
+    {
+      "id": 41,
+      "start": 233.79999999999998,
+      "end": 236.88,
+      "text": "So you're kind of good there. But if you're doing anything outside of ListKit,"
+    },
+    {
+      "id": 42,
+      "start": 238.64,
+      "end": 245.29999999999998,
+      "text": "don't always take it as 100% truth. So I upload, right? So if I just put my number in here, right?"
+    },
+    {
+      "id": 43,
+      "start": 248.07999999999998,
+      "end": 252.5,
+      "text": "And I hit validate. It's a mobile number, right? Through Verizon."
+    },
+    {
+      "id": 44,
+      "start": 253.23999999999998,
+      "end": 259.15999999999997,
+      "text": "So you can pull an entire list and then I would just call mobiles, right? Don't call landlines."
+    },
+    {
+      "id": 45,
+      "start": 259.28,
+      "end": 264.44,
+      "text": "It's just not going to give you the best results. But that's really the biggest recommendations."
+    },
+    {
+      "id": 46,
+      "start": 264.44,
+      "end": 268.62,
+      "text": "You can choose either of these. Obviously, they have their pros and cons. And then make"
+    },
+    {
+      "id": 47,
+      "start": 268.62,
+      "end": 270.98,
+      "text": "sure that you're just calling the correct number."
+    }
+  ]
+}

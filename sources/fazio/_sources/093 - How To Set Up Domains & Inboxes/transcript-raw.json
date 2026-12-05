@@ -1,0 +1,2840 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1941.3,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.56,
+      "end": 1.8800000000000001,
+      "text": "What's going on guys?"
+    },
+    {
+      "id": 1,
+      "start": 1.8800000000000001,
+      "end": 7.08,
+      "text": "In this video, I'm going to talk about the first step to starting cold email, which is"
+    },
+    {
+      "id": 2,
+      "start": 7.08,
+      "end": 10.32,
+      "text": "purchasing domains and inboxes."
+    },
+    {
+      "id": 3,
+      "start": 10.32,
+      "end": 17.12,
+      "text": "Now you guys watching this video are an extremely lucky and fortunate group because the way"
+    },
+    {
+      "id": 4,
+      "start": 17.12,
+      "end": 23.52,
+      "text": "of buying domains and inboxes now compared to what it was when I first got started in"
+    },
+    {
+      "id": 5,
+      "start": 23.52,
+      "end": 29.92,
+      "text": "the cold email space and even up to just recently is dramatically different."
+    },
+    {
+      "id": 6,
+      "start": 29.92,
+      "end": 34.6,
+      "text": "I mean, true innovation has really happened in this area of the cold email industry."
+    },
+    {
+      "id": 7,
+      "start": 34.6,
+      "end": 45.42,
+      "text": "So just for context, when I was running my cold email agency three years ago, we had to"
+    },
+    {
+      "id": 8,
+      "start": 45.42,
+      "end": 52.980000000000004,
+      "text": "go and purchase our domains first from a place called Forkbun and that's still where some"
+    },
+    {
+      "id": 9,
+      "start": 52.980000000000004,
+      "end": 55.18000000000001,
+      "text": "people purchase their domains."
+    },
+    {
+      "id": 10,
+      "start": 55.18000000000001,
+      "end": 59.52,
+      "text": "And then we'd have to purchase inboxes through Google."
+    },
+    {
+      "id": 11,
+      "start": 59.52,
+      "end": 59.72,
+      "text": "Like what?"
+    },
+    {
+      "id": 12,
+      "start": 59.72,
+      "end": 59.74,
+      "text": "What?"
+    },
+    {
+      "id": 13,
+      "start": 59.74,
+      "end": 59.760000000000005,
+      "text": "What?"
+    },
+    {
+      "id": 14,
+      "start": 59.760000000000005,
+      "end": 59.86,
+      "text": "What?"
+    },
+    {
+      "id": 15,
+      "start": 59.86,
+      "end": 59.900000000000006,
+      "text": "What?"
+    },
+    {
+      "id": 16,
+      "start": 59.9,
+      "end": 60.32,
+      "text": "What?"
+    },
+    {
+      "id": 17,
+      "start": 60.32,
+      "end": 60.48,
+      "text": "What?"
+    },
+    {
+      "id": 18,
+      "start": 60.48,
+      "end": 60.559999999999995,
+      "text": "What?"
+    },
+    {
+      "id": 19,
+      "start": 60.559999999999995,
+      "end": 60.62,
+      "text": "What?"
+    },
+    {
+      "id": 20,
+      "start": 60.62,
+      "end": 62.94,
+      "text": "Google.com or admin.google.com."
+    },
+    {
+      "id": 21,
+      "start": 63.04,
+      "end": 67.14,
+      "text": "We'd have to go through the process of purchasing individual inboxes through them or through"
+    },
+    {
+      "id": 22,
+      "start": 67.14,
+      "end": 68.24,
+      "text": "Microsoft Outlook."
+    },
+    {
+      "id": 23,
+      "start": 68.86,
+      "end": 73.14,
+      "text": "Now you can just go through a tool and there's plenty of them out there."
+    },
+    {
+      "id": 24,
+      "start": 73.25999999999999,
+      "end": 77.88,
+      "text": "There's the ones that I've seen the most in the client ascension community by name are"
+    },
+    {
+      "id": 25,
+      "start": 77.88,
+      "end": 83.38,
+      "text": "scale mail, which was actually started by a former client ascension student named Dean."
+    },
+    {
+      "id": 26,
+      "start": 83.9,
+      "end": 85.4,
+      "text": "There's inbox kit."
+    },
+    {
+      "id": 27,
+      "start": 86.06,
+      "end": 88.24,
+      "text": "There's mail doso."
+    },
+    {
+      "id": 28,
+      "start": 88.64,
+      "end": 89.74,
+      "text": "And then there's the one that I'm going to show you in a minute."
+    },
+    {
+      "id": 29,
+      "start": 89.74,
+      "end": 93.5,
+      "text": "I'm going to be covering in today's video, which is the one I've had the most success"
+    },
+    {
+      "id": 30,
+      "start": 93.5,
+      "end": 94.5,
+      "text": "with that scale."
+    },
+    {
+      "id": 31,
+      "start": 94.5,
+      "end": 100.6,
+      "text": "And it's also one of the lesser known ones, which I always love because these guys kind"
+    },
+    {
+      "id": 32,
+      "start": 100.6,
+      "end": 105.36,
+      "text": "of fly under the radar and it almost becomes your competitive advantage using them."
+    },
+    {
+      "id": 33,
+      "start": 105.36,
+      "end": 107.36,
+      "text": "And that's peeker, peeker.ai."
+    },
+    {
+      "id": 34,
+      "start": 107.36,
+      "end": 112.24,
+      "text": "And this is run by a guy named Conrad who lives here in the States."
+    },
+    {
+      "id": 35,
+      "start": 112.24,
+      "end": 116.67999999999999,
+      "text": "And he was at our event in Tampa not too long ago, like two or three months ago."
+    },
+    {
+      "id": 36,
+      "start": 116.67999999999999,
+      "end": 119.67999999999999,
+      "text": "And he's telling me about this platform that he was building."
+    },
+    {
+      "id": 37,
+      "start": 119.68,
+      "end": 121.18,
+      "text": "And I immediately jumped on."
+    },
+    {
+      "id": 38,
+      "start": 121.18,
+      "end": 129.44,
+      "text": "I paid him right away $15,000 a month for enough inboxes to send 150,000 emails per day."
+    },
+    {
+      "id": 39,
+      "start": 129.44,
+      "end": 135.18,
+      "text": "And they are absolutely crushing going all the way back since April."
+    },
+    {
+      "id": 40,
+      "start": 135.18,
+      "end": 139.36,
+      "text": "So since April, we bought a bunch of dot info domains, by the way, which I know a lot of"
+    },
+    {
+      "id": 41,
+      "start": 139.36,
+      "end": 140.92000000000002,
+      "text": "people say those don't work anymore."
+    },
+    {
+      "id": 42,
+      "start": 140.92000000000002,
+      "end": 144.14000000000001,
+      "text": "And maybe for some people they don't, but for us, they've still been performing really"
+    },
+    {
+      "id": 43,
+      "start": 144.14000000000001,
+      "end": 145.14000000000001,
+      "text": "well."
+    },
+    {
+      "id": 44,
+      "start": 145.14000000000001,
+      "end": 148.44,
+      "text": "But we bought a bunch of dot info domains and basically spent $15,000 a month."
+    },
+    {
+      "id": 45,
+      "start": 148.44,
+      "end": 149.44,
+      "text": "And that's a lot of money."
+    },
+    {
+      "id": 46,
+      "start": 149.44,
+      "end": 154.42,
+      "text": "So we've been getting about $15,000 a month on peeker to send 150,000 emails per day."
+    },
+    {
+      "id": 47,
+      "start": 154.42,
+      "end": 158.6,
+      "text": "And this is really, you know, the results have been great."
+    },
+    {
+      "id": 48,
+      "start": 158.6,
+      "end": 162.64,
+      "text": "It's been consistently like a one and a half to 2% reply rate."
+    },
+    {
+      "id": 49,
+      "start": 162.64,
+      "end": 168.98,
+      "text": "And then the positive reply rate from there has been, it obviously varies because we run"
+    },
+    {
+      "id": 50,
+      "start": 168.98,
+      "end": 173.34,
+      "text": "it across 200 some customers."
+    },
+    {
+      "id": 51,
+      "start": 173.34,
+      "end": 176.06,
+      "text": "But there are some really strong performing ones in there."
+    },
+    {
+      "id": 52,
+      "start": 176.06,
+      "end": 178.28,
+      "text": "And we've tested all the other providers."
+    },
+    {
+      "id": 53,
+      "start": 178.28,
+      "end": 179.28,
+      "text": "Yeah."
+    },
+    {
+      "id": 54,
+      "start": 179.44,
+      "end": 184.56,
+      "text": "and have seen not as good of results as we've seen with peeker not as good and not as consistent"
+    },
+    {
+      "id": 55,
+      "start": 185.2,
+      "end": 189.76,
+      "text": "and so i definitely recommend uh peaker but anyways before we had to do this whole process"
+    },
+    {
+      "id": 56,
+      "start": 189.76,
+      "end": 194.96,
+      "text": "manually and it took forever now you can go through a platform like peaker and it takes you"
+    },
+    {
+      "id": 57,
+      "start": 194.96,
+      "end": 199.44,
+      "text": "just a couple of minutes to get things set up the important thing to know first off why do you need"
+    },
+    {
+      "id": 58,
+      "start": 199.44,
+      "end": 205.28,
+      "text": "domains and inboxes to do cold email outreach well obviously to send cold emails you need to send it"
+    },
+    {
+      "id": 59,
+      "start": 205.28,
+      "end": 210.0,
+      "text": "from an email account we don't want to use your primary email account that you use for your"
+    },
+    {
+      "id": 60,
+      "start": 210.56,
+      "end": 215.76,
+      "text": "website because there's the potential that that could hurt your deliverability and that it can"
+    },
+    {
+      "id": 61,
+      "start": 215.76,
+      "end": 221.04,
+      "text": "burn your domain reputation which you don't want for your main domain so if i'm conrad and my"
+    },
+    {
+      "id": 62,
+      "start": 221.04,
+      "end": 227.12,
+      "text": "business is peaker i'm not sending cold emails from conrad peaker.ai it's too risky and so what"
+    },
+    {
+      "id": 63,
+      "start": 227.12,
+      "end": 232.16,
+      "text": "i'm doing is i'm purchasing additional domains similar to peaker.ai so maybe something like"
+    },
+    {
+      "id": 64,
+      "start": 232.16,
+      "end": 235.12,
+      "text": "getpeaker.com or getpeaker.info"
+    },
+    {
+      "id": 65,
+      "start": 235.52,
+      "end": 238.0,
+      "text": "go ahead with options image caption drop jacket"
+    },
+    {
+      "id": 66,
+      "start": 240.56,
+      "end": 262.34000000000003,
+      "text": "portal \u0426\u0435"
+    },
+    {
+      "id": 67,
+      "start": 262.38,
+      "end": 265.02,
+      "text": "\ub0b4"
+    },
+    {
+      "id": 68,
+      "start": 265.02,
+      "end": 268.78,
+      "text": "on each inbox how many email sends should you have per day."
+    },
+    {
+      "id": 69,
+      "start": 268.88,
+      "end": 272.47999999999996,
+      "text": "But a platform like Peeker does all of the math for you, and you just work backwards"
+    },
+    {
+      "id": 70,
+      "start": 272.47999999999996,
+      "end": 276.64,
+      "text": "from how many email sends you want to go out every single day."
+    },
+    {
+      "id": 71,
+      "start": 276.94,
+      "end": 282.0,
+      "text": "So again, it makes it incredibly easy, much, much easier than when we had to do this before"
+    },
+    {
+      "id": 72,
+      "start": 282.0,
+      "end": 282.5,
+      "text": "manually."
+    },
+    {
+      "id": 73,
+      "start": 283.35999999999996,
+      "end": 288.74,
+      "text": "So shout out to Peeker and really all the other platforms that provide inboxes and domains"
+    },
+    {
+      "id": 74,
+      "start": 288.74,
+      "end": 290.41999999999996,
+      "text": "without even having to pay more."
+    },
+    {
+      "id": 75,
+      "start": 290.52,
+      "end": 294.4,
+      "text": "A lot of times you can pay less than if you were to go direct through Google Workspace"
+    },
+    {
+      "id": 76,
+      "start": 294.4,
+      "end": 300.23999999999995,
+      "text": "because Google Workspace charges, I think it's $6 or $7 per month per inbox, which is"
+    },
+    {
+      "id": 77,
+      "start": 300.23999999999995,
+      "end": 303.96,
+      "text": "a lot more expensive than you'll pay through a platform like Peeker."
+    },
+    {
+      "id": 78,
+      "start": 304.09999999999997,
+      "end": 309.64,
+      "text": "So not only do you pay less, but you also get the entire setup process done for you,"
+    },
+    {
+      "id": 79,
+      "start": 309.97999999999996,
+      "end": 311.5,
+      "text": "and you'll see that in just a minute."
+    },
+    {
+      "id": 80,
+      "start": 311.64,
+      "end": 314.88,
+      "text": "So that's why you need to set up additional domains and inboxes."
+    },
+    {
+      "id": 81,
+      "start": 315.29999999999995,
+      "end": 319.59999999999997,
+      "text": "And then to determine how many of those you need to set up, you just reverse engineer"
+    },
+    {
+      "id": 82,
+      "start": 319.59999999999997,
+      "end": 324.02,
+      "text": "based on how many email sends you want to go for every single day."
+    },
+    {
+      "id": 83,
+      "start": 324.02,
+      "end": 324.08,
+      "text": "Okay."
+    },
+    {
+      "id": 84,
+      "start": 324.79999999999995,
+      "end": 330.58,
+      "text": "So again, at our agency, I say our agency, but at our cold email company list kit, where"
+    },
+    {
+      "id": 85,
+      "start": 330.58,
+      "end": 337.35999999999996,
+      "text": "we have an agency department, we're sending with Peeker 150,000 emails per day, which"
+    },
+    {
+      "id": 86,
+      "start": 337.35999999999996,
+      "end": 340.67999999999995,
+      "text": "is very expensive, obviously, $15,000 a month."
+    },
+    {
+      "id": 87,
+      "start": 341.02,
+      "end": 345.2,
+      "text": "But that's the volume that we currently need and subscribe to."
+    },
+    {
+      "id": 88,
+      "start": 345.2,
+      "end": 350.73999999999995,
+      "text": "For you guys, typically you're starting at around 1,000 email sends per day and working"
+    },
+    {
+      "id": 89,
+      "start": 350.73999999999995,
+      "end": 353.7,
+      "text": "your way up to 10,000 email sends per day."
+    },
+    {
+      "id": 90,
+      "start": 353.85999999999996,
+      "end": 354.38,
+      "text": "So much."
+    },
+    {
+      "id": 91,
+      "start": 354.4,
+      "end": 357.5,
+      "text": "So much lower scale because it's just for you and your business."
+    },
+    {
+      "id": 92,
+      "start": 357.64,
+      "end": 362.23999999999995,
+      "text": "If you're a cold email agency, then you would look to have separate Peeker subscriptions"
+    },
+    {
+      "id": 93,
+      "start": 362.23999999999995,
+      "end": 363.64,
+      "text": "for each of your clients."
+    },
+    {
+      "id": 94,
+      "start": 363.78,
+      "end": 367.78,
+      "text": "So Peeker would be a great platform for you to manage all of your clients on as well and"
+    },
+    {
+      "id": 95,
+      "start": 367.78,
+      "end": 371.06,
+      "text": "get their inboxes and domains set up by going through this process."
+    },
+    {
+      "id": 96,
+      "start": 372.41999999999996,
+      "end": 377.76,
+      "text": "So anyways, there's a lot of different advice out there about domains and inboxes, but what"
+    },
+    {
+      "id": 97,
+      "start": 377.76,
+      "end": 382.5,
+      "text": "you have to know is it's the first step because once you set up domains and inboxes, you have"
+    },
+    {
+      "id": 98,
+      "start": 382.5,
+      "end": 384.34,
+      "text": "to put them through what's called a warmup."
+    },
+    {
+      "id": 99,
+      "start": 384.4,
+      "end": 386.47999999999996,
+      "text": "So you have to put them through a warmup process."
+    },
+    {
+      "id": 100,
+      "start": 386.47999999999996,
+      "end": 390.64,
+      "text": "Warmup meaning because these are brand new domains and brand new inboxes, there's no"
+    },
+    {
+      "id": 101,
+      "start": 390.64,
+      "end": 391.64,
+      "text": "history."
+    },
+    {
+      "id": 102,
+      "start": 391.64,
+      "end": 395.64,
+      "text": "History means there's not been email sends through these accounts yet because they're"
+    },
+    {
+      "id": 103,
+      "start": 395.64,
+      "end": 396.64,
+      "text": "brand new."
+    },
+    {
+      "id": 104,
+      "start": 396.64,
+      "end": 402.64,
+      "text": "So we don't send cold emails through these inboxes until we warm them up, meaning we"
+    },
+    {
+      "id": 105,
+      "start": 402.64,
+      "end": 408.7,
+      "text": "do fake engagement on the inboxes automatically through our sending tool, which we recommend"
+    },
+    {
+      "id": 106,
+      "start": 408.7,
+      "end": 411.15999999999997,
+      "text": "smartly and we'll get into that in a later video."
+    },
+    {
+      "id": 107,
+      "start": 411.15999999999997,
+      "end": 413.64,
+      "text": "We do fake engagement, which is cold warmup."
+    },
+    {
+      "id": 108,
+      "start": 413.64,
+      "end": 420.88,
+      "text": "But if you want to start setting up your own inbox and inboxes, then we recommend that"
+    },
+    {
+      "id": 109,
+      "start": 420.88,
+      "end": 424.88,
+      "text": "you start setting up your own inbox at least two weeks."
+    },
+    {
+      "id": 110,
+      "start": 424.88,
+      "end": 430.88,
+      "text": "I strongly recommend that you extend that out to a full three weeks if you're willing"
+    },
+    {
+      "id": 111,
+      "start": 430.88,
+      "end": 434.88,
+      "text": "and if you're able to just wait longer."
+    },
+    {
+      "id": 112,
+      "start": 434.88,
+      "end": 440.0,
+      "text": "I know a lot of people are just so anxious and adamant about getting their first client"
+    },
+    {
+      "id": 113,
+      "start": 440.0,
+      "end": 442.96,
+      "text": "that they want to start immediately or even right at the end of the two weeks."
+    },
+    {
+      "id": 114,
+      "start": 442.96,
+      "end": 442.96,
+      "text": ""
+    },
+    {
+      "id": 115,
+      "start": 442.96,
+      "end": 443.2,
+      "text": "There's benefits to warming up longer."
+    },
+    {
+      "id": 116,
+      "start": 443.2,
+      "end": 443.44,
+      "text": "There's benefits to warming up longer."
+    },
+    {
+      "id": 117,
+      "start": 443.44,
+      "end": 443.62,
+      "text": "There's benefits to warming up longer."
+    },
+    {
+      "id": 118,
+      "start": 443.64,
+      "end": 446.62,
+      "text": "If you warm up for seven days, it's probably not going to go so well."
+    },
+    {
+      "id": 119,
+      "start": 446.68,
+      "end": 448.82,
+      "text": "If you warm up for 14 days, you'll probably be fine."
+    },
+    {
+      "id": 120,
+      "start": 449.14,
+      "end": 453.96,
+      "text": "If you warm up for 21 days, you're going to be better off than seven days or 14 days."
+    },
+    {
+      "id": 121,
+      "start": 454.06,
+      "end": 459.12,
+      "text": "And then past 21 days, I mean, I haven't seen too much of an increase in benefit for if"
+    },
+    {
+      "id": 122,
+      "start": 459.12,
+      "end": 461.8,
+      "text": "you warm up for four weeks or a month or two months."
+    },
+    {
+      "id": 123,
+      "start": 462.24,
+      "end": 467.15999999999997,
+      "text": "And so three weeks is what I like to always do on newly registered domains and inboxes."
+    },
+    {
+      "id": 124,
+      "start": 467.62,
+      "end": 471.26,
+      "text": "And so the reason we set these up first is because we want to start that process immediately"
+    },
+    {
+      "id": 125,
+      "start": 471.26,
+      "end": 473.44,
+      "text": "before we go in and we build leads lists."
+    },
+    {
+      "id": 126,
+      "start": 473.44,
+      "end": 476.16,
+      "text": "And we write our scripts and set up our cold email sending tool."
+    },
+    {
+      "id": 127,
+      "start": 476.64,
+      "end": 482.24,
+      "text": "We want to make sure that we are warming up our inboxes and our domains immediately because"
+    },
+    {
+      "id": 128,
+      "start": 482.24,
+      "end": 486.94,
+      "text": "until we start that process, we can't send for two weeks."
+    },
+    {
+      "id": 129,
+      "start": 487.0,
+      "end": 488.82,
+      "text": "And ideally, like I said, three weeks."
+    },
+    {
+      "id": 130,
+      "start": 488.82,
+      "end": 492.6,
+      "text": "So this is why I recommend domains and inboxes as your first step."
+    },
+    {
+      "id": 131,
+      "start": 493.44,
+      "end": 497.62,
+      "text": "And so anyways, the other thing people will always tell you is you should use this provider"
+    },
+    {
+      "id": 132,
+      "start": 497.62,
+      "end": 498.48,
+      "text": "like Scaled Mailer."
+    },
+    {
+      "id": 133,
+      "start": 498.54,
+      "end": 502.15999999999997,
+      "text": "You should use InboxKit or you should use Meldoso or I found this other provider."
+    },
+    {
+      "id": 134,
+      "start": 502.16,
+      "end": 505.78000000000003,
+      "text": "And really what I have to say is for the most part, they're all the same."
+    },
+    {
+      "id": 135,
+      "start": 506.3,
+      "end": 509.34000000000003,
+      "text": "They're all buying from the same inbox resellers."
+    },
+    {
+      "id": 136,
+      "start": 509.58000000000004,
+      "end": 511.8,
+      "text": "They're all built in a really similar way."
+    },
+    {
+      "id": 137,
+      "start": 512.28,
+      "end": 516.5600000000001,
+      "text": "And so there's not a whole lot of benefit to diversifying where you buy your domains"
+    },
+    {
+      "id": 138,
+      "start": 516.5600000000001,
+      "end": 517.64,
+      "text": "and your inboxes from."
+    },
+    {
+      "id": 139,
+      "start": 519.08,
+      "end": 523.9200000000001,
+      "text": "I've had a lot of success just going all in on one inbox reseller."
+    },
+    {
+      "id": 140,
+      "start": 524.12,
+      "end": 529.12,
+      "text": "And then where I diversify is in the actual makeup of the email accounts that I purchased."
+    },
+    {
+      "id": 141,
+      "start": 529.46,
+      "end": 532.12,
+      "text": "So you'll hear a couple different."
+    },
+    {
+      "id": 142,
+      "start": 532.16,
+      "end": 534.52,
+      "text": "Opinions on how long do you warm up for?"
+    },
+    {
+      "id": 143,
+      "start": 535.2199999999999,
+      "end": 538.02,
+      "text": "Who do you actually purchase your domains and your inboxes from?"
+    },
+    {
+      "id": 144,
+      "start": 538.64,
+      "end": 544.38,
+      "text": "And then the next layer of it is, do you get Google inboxes, Microsoft inboxes, both?"
+    },
+    {
+      "id": 145,
+      "start": 544.5799999999999,
+      "end": 546.86,
+      "text": "If it's both, what percentage each?"
+    },
+    {
+      "id": 146,
+      "start": 547.38,
+      "end": 548.8199999999999,
+      "text": "Do you do SMTP at all?"
+    },
+    {
+      "id": 147,
+      "start": 548.9,
+      "end": 551.24,
+      "text": "Again, if it's all three, what percentage each?"
+    },
+    {
+      "id": 148,
+      "start": 551.92,
+      "end": 553.52,
+      "text": "Or do you just go all in on one?"
+    },
+    {
+      "id": 149,
+      "start": 554.12,
+      "end": 556.98,
+      "text": "And then once you decide, let's just say I want to do only Google."
+    },
+    {
+      "id": 150,
+      "start": 556.98,
+      "end": 557.62,
+      "text": "Well, okay."
+    },
+    {
+      "id": 151,
+      "start": 558.3,
+      "end": 562.14,
+      "text": "For every one domain, how many Google inboxes should you set up?"
+    },
+    {
+      "id": 152,
+      "start": 562.16,
+      "end": 563.24,
+      "text": "On that domain?"
+    },
+    {
+      "id": 153,
+      "start": 563.24,
+      "end": 565.5799999999999,
+      "text": "Some people will tell you two, some people will tell you three."
+    },
+    {
+      "id": 154,
+      "start": 565.5799999999999,
+      "end": 567.2199999999999,
+      "text": "Some people will say you can do up to four."
+    },
+    {
+      "id": 155,
+      "start": 567.68,
+      "end": 572.0,
+      "text": "And then the next layer is, well, how many email sends should you cap out at?"
+    },
+    {
+      "id": 156,
+      "start": 573.5,
+      "end": 574.88,
+      "text": "Once you get to that point."
+    },
+    {
+      "id": 157,
+      "start": 575.3399999999999,
+      "end": 578.16,
+      "text": "And some people will tell you 10 or some people will tell you 15."
+    },
+    {
+      "id": 158,
+      "start": 578.16,
+      "end": 579.1999999999999,
+      "text": "Some people will tell you 20."
+    },
+    {
+      "id": 159,
+      "start": 579.1999999999999,
+      "end": 585.54,
+      "text": "I'm going to make it super simple for you guys and just show you the most default way of doing this."
+    },
+    {
+      "id": 160,
+      "start": 585.54,
+      "end": 586.4599999999999,
+      "text": "That just works."
+    },
+    {
+      "id": 161,
+      "start": 587.78,
+      "end": 591.74,
+      "text": "And you heard me mentioned at the beginning of this video that I've purchased"
+    },
+    {
+      "id": 162,
+      "start": 591.74,
+      "end": 592.14,
+      "text": ".com."
+    },
+    {
+      "id": 163,
+      "start": 592.16,
+      "end": 593.16,
+      "text": "I bought a bunch of .info domains."
+    },
+    {
+      "id": 164,
+      "start": 593.16,
+      "end": 596.8399999999999,
+      "text": "The reason I did that is because they're much cheaper than .com domains."
+    },
+    {
+      "id": 165,
+      "start": 597.04,
+      "end": 603.1,
+      "text": "But as you can imagine, when you sacrifice cost in business, you take on a greater risk."
+    },
+    {
+      "id": 166,
+      "start": 603.48,
+      "end": 604.8399999999999,
+      "text": "And so that's exactly what I did."
+    },
+    {
+      "id": 167,
+      "start": 604.9399999999999,
+      "end": 606.9599999999999,
+      "text": "I bought a bunch of .info domains."
+    },
+    {
+      "id": 168,
+      "start": 607.56,
+      "end": 609.12,
+      "text": "The .info meaning the TLD."
+    },
+    {
+      "id": 169,
+      "start": 609.3,
+      "end": 613.0,
+      "text": "So that would be like peeker.info rather than .com."
+    },
+    {
+      "id": 170,
+      "start": 613.1,
+      "end": 620.16,
+      "text": "Now .com is like the primary TLD or way a domain name is written for all the internet."
+    },
+    {
+      "id": 171,
+      "start": 621.16,
+      "end": 621.64,
+      "text": ".info."
+    },
+    {
+      "id": 172,
+      "start": 621.64,
+      "end": 624.58,
+      "text": "You probably have never been to a website that's .info."
+    },
+    {
+      "id": 173,
+      "start": 624.78,
+      "end": 630.28,
+      "text": "And that's why they're cheaper because they're just not in high demand the same way .com domains are."
+    },
+    {
+      "id": 174,
+      "start": 631.28,
+      "end": 633.3199999999999,
+      "text": "But anyways, I took on a greater risk."
+    },
+    {
+      "id": 175,
+      "start": 633.42,
+      "end": 639.52,
+      "text": "If you're just getting started with cold email, I'd say make it simple for yourself and just purchase .com domains because they work."
+    },
+    {
+      "id": 176,
+      "start": 639.54,
+      "end": 644.6,
+      "text": "If you buy .com domains, you never have to worry about, wait a second, are these going to work?"
+    },
+    {
+      "id": 177,
+      "start": 644.92,
+      "end": 651.4399999999999,
+      "text": "If you buy something like a .info domain, you should probably be thinking and looking to make sure that these work."
+    },
+    {
+      "id": 178,
+      "start": 651.44,
+      "end": 652.08,
+      "text": "Consistently."
+    },
+    {
+      "id": 179,
+      "start": 652.08,
+      "end": 662.72,
+      "text": "And maybe at some point in the future, the cold email spam algorithms will start to catch .info domains only being used or primarily being used for cold outreach."
+    },
+    {
+      "id": 180,
+      "start": 662.86,
+      "end": 666.98,
+      "text": "And then they'll be harder to get through to the inboxes and they'll perform worse."
+    },
+    {
+      "id": 181,
+      "start": 667.1800000000001,
+      "end": 674.08,
+      "text": "And so therefore, it doesn't make sense saving however much you save on the domain's cost just to get crappier domains."
+    },
+    {
+      "id": 182,
+      "start": 675.1400000000001,
+      "end": 676.44,
+      "text": "So just buy .com domains."
+    },
+    {
+      "id": 183,
+      "start": 676.5400000000001,
+      "end": 680.24,
+      "text": "But there's a lot of different opinions you'll hear when it comes to domains and inboxes."
+    },
+    {
+      "id": 184,
+      "start": 680.3000000000001,
+      "end": 681.32,
+      "text": "I'm going to make it super simple."
+    },
+    {
+      "id": 185,
+      "start": 681.32,
+      "end": 681.4200000000001,
+      "text": ".com."
+    },
+    {
+      "id": 186,
+      "start": 681.44,
+      "end": 685.3800000000001,
+      "text": "For you guys by saying, get your inboxes and domains through Peeker."
+    },
+    {
+      "id": 187,
+      "start": 685.7600000000001,
+      "end": 692.1,
+      "text": "Only use .com domains and then do a 50-50 split between Google and Microsoft."
+    },
+    {
+      "id": 188,
+      "start": 692.3000000000001,
+      "end": 700.72,
+      "text": "And I'm actually going to go through the process in Peeker to show you guys how easy it actually is to get your inboxes and your domain set up."
+    },
+    {
+      "id": 189,
+      "start": 700.82,
+      "end": 703.4200000000001,
+      "text": "So they're actually pushing a huge update right now."
+    },
+    {
+      "id": 190,
+      "start": 703.48,
+      "end": 707.34,
+      "text": "I just got off the phone with Conrad and they're pushing a massive update."
+    },
+    {
+      "id": 191,
+      "start": 707.34,
+      "end": 710.22,
+      "text": "So the UX is going to change."
+    },
+    {
+      "id": 192,
+      "start": 710.6,
+      "end": 711.36,
+      "text": "So I'm actually not going to."
+    },
+    {
+      "id": 193,
+      "start": 711.36,
+      "end": 712.88,
+      "text": "I'm going to go through the main signup process."
+    },
+    {
+      "id": 194,
+      "start": 713.02,
+      "end": 719.54,
+      "text": "But for you, when you're going on to Peeker.ai, by the time you go on to it, all this will be updated."
+    },
+    {
+      "id": 195,
+      "start": 719.6800000000001,
+      "end": 720.62,
+      "text": "So you don't have to worry about it."
+    },
+    {
+      "id": 196,
+      "start": 720.64,
+      "end": 721.78,
+      "text": "So just go to Peeker.ai."
+    },
+    {
+      "id": 197,
+      "start": 722.12,
+      "end": 725.78,
+      "text": "We'll probably have an affiliate link because that would be smart for us to do, right?"
+    },
+    {
+      "id": 198,
+      "start": 726.32,
+      "end": 729.0600000000001,
+      "text": "But we'll probably have an affiliate link."
+    },
+    {
+      "id": 199,
+      "start": 729.14,
+      "end": 736.5,
+      "text": "And then from there, you can just get started and then follow the same process that you're going to see me follow here, which is signing up."
+    },
+    {
+      "id": 200,
+      "start": 736.5,
+      "end": 739.5,
+      "text": "So I'm going to create an account under my client ascension email."
+    },
+    {
+      "id": 201,
+      "start": 740.28,
+      "end": 741.34,
+      "text": "And then I'm just going to."
+    },
+    {
+      "id": 202,
+      "start": 741.36,
+      "end": 744.1800000000001,
+      "text": "I'm going to have it generate a password."
+    },
+    {
+      "id": 203,
+      "start": 744.1800000000001,
+      "end": 745.32,
+      "text": "I'm just going to pause real quick."
+    },
+    {
+      "id": 204,
+      "start": 745.98,
+      "end": 746.48,
+      "text": "Okay."
+    },
+    {
+      "id": 205,
+      "start": 746.48,
+      "end": 748.7,
+      "text": "And then we can continue to sign up a password."
+    },
+    {
+      "id": 206,
+      "start": 751.14,
+      "end": 752.94,
+      "text": "So I'm just creating a Peeker account."
+    },
+    {
+      "id": 207,
+      "start": 753.24,
+      "end": 759.54,
+      "text": "And then once I'm in Peeker, it's just going to ask me for information."
+    },
+    {
+      "id": 208,
+      "start": 759.96,
+      "end": 763.2,
+      "text": "And I'm going to say, okay, phone number."
+    },
+    {
+      "id": 209,
+      "start": 763.2,
+      "end": 764.42,
+      "text": "You can put in this information."
+    },
+    {
+      "id": 210,
+      "start": 764.42,
+      "end": 766.36,
+      "text": "Do you already use a cold email sending platform?"
+    },
+    {
+      "id": 211,
+      "start": 766.38,
+      "end": 766.98,
+      "text": "Yes."
+    },
+    {
+      "id": 212,
+      "start": 767.64,
+      "end": 769.9,
+      "text": "And then I guess I do need this information."
+    },
+    {
+      "id": 213,
+      "start": 769.9,
+      "end": 770.9,
+      "text": "That's my phone number now."
+    },
+    {
+      "id": 214,
+      "start": 770.9,
+      "end": 771.36,
+      "text": "Everyone has it."
+    },
+    {
+      "id": 215,
+      "start": 771.36,
+      "end": 772.24,
+      "text": "Everyone has access to it."
+    },
+    {
+      "id": 216,
+      "start": 772.24,
+      "end": 772.74,
+      "text": "Great."
+    },
+    {
+      "id": 217,
+      "start": 774.12,
+      "end": 775.12,
+      "text": "Don't text me, please."
+    },
+    {
+      "id": 218,
+      "start": 775.98,
+      "end": 777.0,
+      "text": "You can Slack me."
+    },
+    {
+      "id": 219,
+      "start": 777.0,
+      "end": 778.32,
+      "text": "You can message me on Slack."
+    },
+    {
+      "id": 220,
+      "start": 779.36,
+      "end": 780.48,
+      "text": "I think that's our website."
+    },
+    {
+      "id": 221,
+      "start": 780.48,
+      "end": 780.98,
+      "text": "Yep."
+    },
+    {
+      "id": 222,
+      "start": 781.32,
+      "end": 781.82,
+      "text": "Okay."
+    },
+    {
+      "id": 223,
+      "start": 781.82,
+      "end": 782.82,
+      "text": "And then continue to dashboard."
+    },
+    {
+      "id": 224,
+      "start": 782.82,
+      "end": 783.54,
+      "text": "Doesn't even matter."
+    },
+    {
+      "id": 225,
+      "start": 783.54,
+      "end": 784.04,
+      "text": "But okay."
+    },
+    {
+      "id": 226,
+      "start": 784.74,
+      "end": 788.82,
+      "text": "The first thing that you'll want to do once you're inside of Peeker is connect your sending platform."
+    },
+    {
+      "id": 227,
+      "start": 788.82,
+      "end": 796.6800000000001,
+      "text": "Now, this is the next thing you'll hear a lot of different opinions on is like, what sending platform do I use?"
+    },
+    {
+      "id": 228,
+      "start": 796.6800000000001,
+      "end": 801.14,
+      "text": "We for the entire history of doing cold email."
+    },
+    {
+      "id": 229,
+      "start": 801.14,
+      "end": 806.14,
+      "text": "And same for Nick Abraham, who is the other cold email coach in client Ascension."
+    },
+    {
+      "id": 230,
+      "start": 806.14,
+      "end": 807.52,
+      "text": "We've always used Smartly."
+    },
+    {
+      "id": 231,
+      "start": 807.52,
+      "end": 808.9399999999999,
+      "text": "And so we just use Smartly."
+    },
+    {
+      "id": 232,
+      "start": 808.9399999999999,
+      "end": 810.76,
+      "text": "There's other platforms out there."
+    },
+    {
+      "id": 233,
+      "start": 810.76,
+      "end": 813.1,
+      "text": "Some people will say, you know, email Bison is better."
+    },
+    {
+      "id": 234,
+      "start": 813.1,
+      "end": 813.9,
+      "text": "Insulin is better."
+    },
+    {
+      "id": 235,
+      "start": 813.9,
+      "end": 814.9,
+      "text": "Plus five is better."
+    },
+    {
+      "id": 236,
+      "start": 814.9,
+      "end": 819.64,
+      "text": "We've always used Smartly and we've always had a great experience using Smartly."
+    },
+    {
+      "id": 237,
+      "start": 819.64,
+      "end": 824.9,
+      "text": "So in Smartly, you can go through the signup process for this if you have not already."
+    },
+    {
+      "id": 238,
+      "start": 824.9,
+      "end": 827.9,
+      "text": "But in Smartly, all you're going to do is go to your settings."
+    },
+    {
+      "id": 239,
+      "start": 827.9,
+      "end": 829.9,
+      "text": "And again, like Smartly is just Smartly."
+    },
+    {
+      "id": 240,
+      "start": 829.9,
+      "end": 830.9399999999999,
+      "text": "Not a smart lead."
+    },
+    {
+      "id": 241,
+      "start": 830.9399999999999,
+      "end": 830.9399999999999,
+      "text": ""
+    },
+    {
+      "id": 242,
+      "start": 830.9399999999999,
+      "end": 831.1,
+      "text": "Okay."
+    },
+    {
+      "id": 243,
+      "start": 831.14,
+      "end": 833.4399999999999,
+      "text": "I you can do a free trial."
+    },
+    {
+      "id": 244,
+      "start": 833.4399999999999,
+      "end": 835.98,
+      "text": "And then from there, you can decide if you want to upgrade."
+    },
+    {
+      "id": 245,
+      "start": 835.98,
+      "end": 841.98,
+      "text": "But the package that you need on Smartly is just a monthly package of ninety four dollars a month."
+    },
+    {
+      "id": 246,
+      "start": 841.98,
+      "end": 848.9,
+      "text": "There is going to be a separate video on Smartly and just like how to get everything set up in the sending tool."
+    },
+    {
+      "id": 247,
+      "start": 848.9,
+      "end": 851.64,
+      "text": "The sending tool when you hear us reference the sending tool Smartly."
+    },
+    {
+      "id": 248,
+      "start": 851.64,
+      "end": 856.38,
+      "text": "It's just a tool that actually sends the emails from the inboxes that we're about to purchase."
+    },
+    {
+      "id": 249,
+      "start": 856.38,
+      "end": 860.9399999999999,
+      "text": "And then there's going to be another video buying the email addresses that are verified."
+    },
+    {
+      "id": 250,
+      "start": 860.94,
+      "end": 865.2800000000001,
+      "text": "Meaning that they're active and they exist to send to that's building a leads list."
+    },
+    {
+      "id": 251,
+      "start": 865.2800000000001,
+      "end": 866.44,
+      "text": "So those are all the steps."
+    },
+    {
+      "id": 252,
+      "start": 866.44,
+      "end": 873.94,
+      "text": "But anyways, at least the sending tool set that Smartly and you just buy a subscription at least to start for ninety four dollars a month."
+    },
+    {
+      "id": 253,
+      "start": 873.94,
+      "end": 878.94,
+      "text": "And you can do it as it looks like a free trial to start if you don't already have a smartly account."
+    },
+    {
+      "id": 254,
+      "start": 878.94,
+      "end": 884.94,
+      "text": "But anyways, once you're in smartly, you can just create your workspace name and say client ascension."
+    },
+    {
+      "id": 255,
+      "start": 884.94,
+      "end": 888.94,
+      "text": "And this helps if you have like clients and you want to create different workspace names for your clients."
+    },
+    {
+      "id": 256,
+      "start": 888.94,
+      "end": 889.94,
+      "text": "Okay."
+    },
+    {
+      "id": 257,
+      "start": 889.94,
+      "end": 890.94,
+      "text": "Okay."
+    },
+    {
+      "id": 258,
+      "start": 890.94,
+      "end": 895.94,
+      "text": "So you can create your client if you're using peeker for like your cold email agency."
+    },
+    {
+      "id": 259,
+      "start": 895.94,
+      "end": 899.94,
+      "text": "But anyways, you go into smartly and you get your API key, which is right here."
+    },
+    {
+      "id": 260,
+      "start": 899.94,
+      "end": 901.94,
+      "text": "She's going to copy that."
+    },
+    {
+      "id": 261,
+      "start": 901.94,
+      "end": 905.94,
+      "text": "And I'm going to put it here and I'm going to confirm."
+    },
+    {
+      "id": 262,
+      "start": 905.94,
+      "end": 911.94,
+      "text": "That's weird."
+    },
+    {
+      "id": 263,
+      "start": 911.94,
+      "end": 919.94,
+      "text": "Why is that?"
+    },
+    {
+      "id": 264,
+      "start": 919.94,
+      "end": 922.94,
+      "text": "Let me just try one more."
+    },
+    {
+      "id": 265,
+      "start": 922.94,
+      "end": 930.94,
+      "text": "I'm just going to create an API key specifically for peeker."
+    },
+    {
+      "id": 266,
+      "start": 930.94,
+      "end": 939.94,
+      "text": "I don't know why I assume that."
+    },
+    {
+      "id": 267,
+      "start": 939.94,
+      "end": 942.94,
+      "text": "Use API key."
+    },
+    {
+      "id": 268,
+      "start": 942.94,
+      "end": 946.94,
+      "text": "That is the admin key."
+    },
+    {
+      "id": 269,
+      "start": 946.94,
+      "end": 947.94,
+      "text": "Huh?"
+    },
+    {
+      "id": 270,
+      "start": 947.94,
+      "end": 948.94,
+      "text": "Okay."
+    },
+    {
+      "id": 271,
+      "start": 948.94,
+      "end": 951.94,
+      "text": "So I'm going to just do this."
+    },
+    {
+      "id": 272,
+      "start": 951.94,
+      "end": 952.94,
+      "text": "Maybe it's the way I named it."
+    },
+    {
+      "id": 273,
+      "start": 952.94,
+      "end": 953.94,
+      "text": "I don't know."
+    },
+    {
+      "id": 274,
+      "start": 953.94,
+      "end": 954.94,
+      "text": "But that worked."
+    },
+    {
+      "id": 275,
+      "start": 954.94,
+      "end": 955.94,
+      "text": "Okay."
+    },
+    {
+      "id": 276,
+      "start": 955.94,
+      "end": 956.94,
+      "text": "So there we go."
+    },
+    {
+      "id": 277,
+      "start": 956.94,
+      "end": 959.94,
+      "text": "And I also know I'm on their dev environment and just means that this is not like the actual live version."
+    },
+    {
+      "id": 278,
+      "start": 959.94,
+      "end": 960.94,
+      "text": "So I'm not surprised that some things are a little bit buggy."
+    },
+    {
+      "id": 279,
+      "start": 960.94,
+      "end": 961.94,
+      "text": "But by the time you guys go through this video, it's going to be fully updated."
+    },
+    {
+      "id": 280,
+      "start": 961.94,
+      "end": 962.94,
+      "text": "Just meaning that, like I said earlier, I was on the phone with Conrad and they're pushing a video."
+    },
+    {
+      "id": 281,
+      "start": 962.94,
+      "end": 963.94,
+      "text": "So I'm going to go ahead and do that."
+    },
+    {
+      "id": 282,
+      "start": 963.94,
+      "end": 964.94,
+      "text": "And I'm going to go ahead and do that."
+    },
+    {
+      "id": 283,
+      "start": 964.94,
+      "end": 965.94,
+      "text": "And I'm going to go ahead and do that."
+    },
+    {
+      "id": 284,
+      "start": 965.94,
+      "end": 966.94,
+      "text": "And I'm going to go ahead and do that."
+    },
+    {
+      "id": 285,
+      "start": 966.94,
+      "end": 967.94,
+      "text": "And I'm going to go ahead and do that."
+    },
+    {
+      "id": 286,
+      "start": 967.94,
+      "end": 968.94,
+      "text": "And I'm going to go ahead and do that."
+    },
+    {
+      "id": 287,
+      "start": 968.94,
+      "end": 969.94,
+      "text": "Okay."
+    },
+    {
+      "id": 288,
+      "start": 969.94,
+      "end": 970.94,
+      "text": "Yeah."
+    },
+    {
+      "id": 289,
+      "start": 970.94,
+      "end": 971.94,
+      "text": "Great."
+    },
+    {
+      "id": 290,
+      "start": 971.94,
+      "end": 972.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 291,
+      "start": 972.94,
+      "end": 973.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 292,
+      "start": 973.94,
+      "end": 974.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 293,
+      "start": 974.94,
+      "end": 975.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 294,
+      "start": 975.94,
+      "end": 976.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 295,
+      "start": 976.94,
+      "end": 977.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 296,
+      "start": 977.94,
+      "end": 978.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 297,
+      "start": 978.94,
+      "end": 979.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 298,
+      "start": 979.94,
+      "end": 980.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 299,
+      "start": 980.94,
+      "end": 981.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 300,
+      "start": 981.94,
+      "end": 982.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 301,
+      "start": 982.94,
+      "end": 983.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 302,
+      "start": 983.94,
+      "end": 984.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 303,
+      "start": 984.94,
+      "end": 985.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 304,
+      "start": 985.94,
+      "end": 986.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 305,
+      "start": 986.94,
+      "end": 987.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 306,
+      "start": 987.94,
+      "end": 988.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 307,
+      "start": 988.94,
+      "end": 989.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 308,
+      "start": 989.94,
+      "end": 990.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 309,
+      "start": 990.94,
+      "end": 991.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 310,
+      "start": 991.94,
+      "end": 992.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 311,
+      "start": 992.94,
+      "end": 993.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 312,
+      "start": 993.94,
+      "end": 994.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 313,
+      "start": 994.94,
+      "end": 995.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 314,
+      "start": 995.94,
+      "end": 996.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 315,
+      "start": 996.94,
+      "end": 997.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 316,
+      "start": 997.94,
+      "end": 998.94,
+      "text": "Awesome."
+    },
+    {
+      "id": 317,
+      "start": 998.94,
+      "end": 1004.1,
+      "text": "to record videos and I wanted to take advantage of that and record this video for you guys."
+    },
+    {
+      "id": 318,
+      "start": 1004.1600000000001,
+      "end": 1008.8800000000001,
+      "text": "So once you're in the platform, it can be very overwhelming. The only thing that you need to"
+    },
+    {
+      "id": 319,
+      "start": 1008.8800000000001,
+      "end": 1014.5200000000001,
+      "text": "focus on to start is buy inboxes. Okay. And they have a great process. Like I was saying,"
+    },
+    {
+      "id": 320,
+      "start": 1014.62,
+      "end": 1021.4000000000001,
+      "text": "when it comes to buying inboxes, domains and inboxes. So first step is you determine your"
+    },
+    {
+      "id": 321,
+      "start": 1021.4000000000001,
+      "end": 1026.04,
+      "text": "daily sending volume. You can do a thousand per day, two and a half thousand per day,"
+    },
+    {
+      "id": 322,
+      "start": 1026.04,
+      "end": 1032.5,
+      "text": "5,000, seven and a half, 10,000, or you can do custom. Obviously, the way it goes with cold"
+    },
+    {
+      "id": 323,
+      "start": 1032.5,
+      "end": 1037.8799999999999,
+      "text": "email is the more volume you send, the more results you're going to get. But at minimum,"
+    },
+    {
+      "id": 324,
+      "start": 1038.04,
+      "end": 1042.1,
+      "text": "you got to start with at least 1,000 email sends per day. So let's just go forward with that"
+    },
+    {
+      "id": 325,
+      "start": 1042.1,
+      "end": 1048.94,
+      "text": "for today's example. And then the provider mix. They have a really nice info page here that talks"
+    },
+    {
+      "id": 326,
+      "start": 1048.94,
+      "end": 1053.22,
+      "text": "about the different providers and what you should expect with Google, what you should expect with"
+    },
+    {
+      "id": 327,
+      "start": 1053.22,
+      "end": 1056.02,
+      "text": "Microsoft and their strong recommendations."
+    },
+    {
+      "id": 328,
+      "start": 1056.34,
+      "end": 1064.3999999999999,
+      "text": "Which is our strong recommendation as well is to do a mix of both. And don't think so much about"
+    },
+    {
+      "id": 329,
+      "start": 1064.3999999999999,
+      "end": 1071.08,
+      "text": "the percentage, just literally do a 50% mix of Google and a 50% mix of Microsoft. That's it."
+    },
+    {
+      "id": 330,
+      "start": 1071.3,
+      "end": 1076.8999999999999,
+      "text": "Don't think about this decision any further because that's simply from our experience,"
+    },
+    {
+      "id": 331,
+      "start": 1077.3,
+      "end": 1083.0,
+      "text": "what works. And then you go in and you choose your workspace that you want these added to,"
+    },
+    {
+      "id": 332,
+      "start": 1083.0,
+      "end": 1085.36,
+      "text": "and it'll kind of give you the full scope."
+    },
+    {
+      "id": 333,
+      "start": 1086.7,
+      "end": 1109.5,
+      "text": "Google Trends"
+    },
+    {
+      "id": 334,
+      "start": 1110.8,
+      "end": 1112.5,
+      "text": "CR\u4f1a"
+    },
+    {
+      "id": 335,
+      "start": 1113.3799999999999,
+      "end": 1115.04,
+      "text": "admire"
+    },
+    {
+      "id": 336,
+      "start": 1115.04,
+      "end": 1115.6599999999999,
+      "text": "google"
+    },
+    {
+      "id": 337,
+      "start": 1115.6599999999999,
+      "end": 1116.02,
+      "text": "Resident conversions"
+    },
+    {
+      "id": 338,
+      "start": 1116.02,
+      "end": 1121.72,
+      "text": "13 on Google, that's not 50-50. Well, the way it works on Microsoft is you can have a lot more"
+    },
+    {
+      "id": 339,
+      "start": 1121.72,
+      "end": 1128.08,
+      "text": "inboxes on a domain than you can on Google. So even though the domains don't split 50-50,"
+    },
+    {
+      "id": 340,
+      "start": 1128.22,
+      "end": 1134.04,
+      "text": "the amount of sends, so if you send a thousand emails per day, the amount of sends are going"
+    },
+    {
+      "id": 341,
+      "start": 1134.04,
+      "end": 1141.22,
+      "text": "to split 500 on Google and 500 on Microsoft or as close to that as possible. And so that's what"
+    },
+    {
+      "id": 342,
+      "start": 1141.22,
+      "end": 1147.52,
+      "text": "you're seeing here. Again, you can go super granular with all of this, but I caution against"
+    },
+    {
+      "id": 343,
+      "start": 1147.52,
+      "end": 1153.72,
+      "text": "doing that because this is what works. Determine your sending volume, do a 50-50 split between"
+    },
+    {
+      "id": 344,
+      "start": 1153.72,
+      "end": 1160.66,
+      "text": "Microsoft and Google and follow exactly what Peeker then default recommends for you, which is"
+    },
+    {
+      "id": 345,
+      "start": 1160.66,
+      "end": 1165.06,
+      "text": "what we're going to do. If you wanted to toggle this on your own because you think you know better,"
+    },
+    {
+      "id": 346,
+      "start": 1165.06,
+      "end": 1170.6000000000001,
+      "text": "you saw some sort of stat or you have reason to believe shifting this"
+    },
+    {
+      "id": 347,
+      "start": 1170.6000000000001,
+      "end": 1171.2,
+      "text": "one-to-one, you can do that. But if you want to toggle this on your own because you think you"
+    },
+    {
+      "id": 348,
+      "start": 1171.2,
+      "end": 1178.72,
+      "text": "one way or another is going to really turn the results to your benefit more than the default,"
+    },
+    {
+      "id": 349,
+      "start": 1178.8600000000001,
+      "end": 1183.92,
+      "text": "then you can change the inboxes per domain and you can change the sending mode. So these are"
+    },
+    {
+      "id": 350,
+      "start": 1183.92,
+      "end": 1188.06,
+      "text": "two things. So inboxes per domain is 50 for Microsoft. That's just what's recommended."
+    },
+    {
+      "id": 351,
+      "start": 1188.42,
+      "end": 1192.8400000000001,
+      "text": "And then two for Google. You can increase this to three for Google or you can increase this or"
+    },
+    {
+      "id": 352,
+      "start": 1192.8400000000001,
+      "end": 1197.92,
+      "text": "decrease this to 25 for Microsoft. But again, I would not touch these settings at all."
+    },
+    {
+      "id": 353,
+      "start": 1198.32,
+      "end": 1200.5800000000002,
+      "text": "And don't ask me about these settings either because I'm not going to touch these settings at"
+    },
+    {
+      "id": 354,
+      "start": 1200.5800000000002,
+      "end": 1201.18,
+      "text": "all. So if you want to change these settings at all, then you can change these settings at all."
+    },
+    {
+      "id": 355,
+      "start": 1201.18,
+      "end": 1204.78,
+      "text": "I'm not going to have an answer for you other than just do what I told you to do in the video,"
+    },
+    {
+      "id": 356,
+      "start": 1204.9,
+      "end": 1209.92,
+      "text": "which is exactly what Peeker defaults us to do. And then in terms of sending mode, you have safe,"
+    },
+    {
+      "id": 357,
+      "start": 1210.04,
+      "end": 1215.18,
+      "text": "which means two email sends per day for Microsoft, 12 email sends per day for Google. Balance,"
+    },
+    {
+      "id": 358,
+      "start": 1215.3,
+      "end": 1220.5800000000002,
+      "text": "which is basically moderate in the middle, four per Microsoft, 20 per Google. And then large"
+    },
+    {
+      "id": 359,
+      "start": 1220.5800000000002,
+      "end": 1225.8600000000001,
+      "text": "volume, which is just maximizing the volume per inbox per day at six for Microsoft and 25 for"
+    },
+    {
+      "id": 360,
+      "start": 1225.8600000000001,
+      "end": 1231.16,
+      "text": "Google. Again, I recommend doing in the middle. The reason you wouldn't do large is because"
+    },
+    {
+      "id": 361,
+      "start": 1231.16,
+      "end": 1235.92,
+      "text": "it's a little too aggressive and it increases the likelihood that your domains and inboxes stop"
+    },
+    {
+      "id": 362,
+      "start": 1235.92,
+      "end": 1241.1000000000001,
+      "text": "performing and they need to be replaced. So even though you're saving money by sending more emails"
+    },
+    {
+      "id": 363,
+      "start": 1241.1000000000001,
+      "end": 1245.76,
+      "text": "per day per inbox, you're increasing the risk that you're going to have to start from scratch."
+    },
+    {
+      "id": 364,
+      "start": 1246.3200000000002,
+      "end": 1250.0800000000002,
+      "text": "If you do balance, it's right in the middle. If you do safe, then it just becomes a little"
+    },
+    {
+      "id": 365,
+      "start": 1250.0800000000002,
+      "end": 1255.4,
+      "text": "too expensive. And again, it's one of those things where we haven't seen really any benefit from"
+    },
+    {
+      "id": 366,
+      "start": 1255.4,
+      "end": 1260.5400000000002,
+      "text": "sending only two versus only four. But when you send six, we saw a decrease in performance and"
+    },
+    {
+      "id": 367,
+      "start": 1260.54,
+      "end": 1269.72,
+      "text": "then an increase in the need to replace the entire domains and inboxes. So anyways, long story"
+    },
+    {
+      "id": 368,
+      "start": 1269.72,
+      "end": 1275.8,
+      "text": "short, determine how many inboxes you want to send per day. Use a 50-50 split between Google and"
+    },
+    {
+      "id": 369,
+      "start": 1275.8,
+      "end": 1284.94,
+      "text": "Microsoft and then hit continue. Now, what it's going to prompt you to do is buy your domains."
+    },
+    {
+      "id": 370,
+      "start": 1285.58,
+      "end": 1290.52,
+      "text": "If you bought your domains elsewhere, you can import them. I'd imagine you haven't bought"
+    },
+    {
+      "id": 371,
+      "start": 1290.54,
+      "end": 1296.68,
+      "text": "your domains yet. And so it's no problem. You can buy your domains right here in Peeker."
+    },
+    {
+      "id": 372,
+      "start": 1297.24,
+      "end": 1303.18,
+      "text": "There's different things you can toggle for. Like again, I recommend you just want to use"
+    },
+    {
+      "id": 373,
+      "start": 1303.18,
+      "end": 1310.28,
+      "text": ".com domains and nothing else. And then keyword direction, I wouldn't really do anything here."
+    },
+    {
+      "id": 374,
+      "start": 1310.6399999999999,
+      "end": 1315.6599999999999,
+      "text": "You can do an AI search. You can do a bulk search if you have like a copy paste list,"
+    },
+    {
+      "id": 375,
+      "start": 1316.02,
+      "end": 1318.3999999999999,
+      "text": "but I'm just going to type in client Ascension. Whoops."
+    },
+    {
+      "id": 376,
+      "start": 1320.54,
+      "end": 1326.12,
+      "text": "And then I'm only going to get, like you see, .com domains."
+    },
+    {
+      "id": 377,
+      "start": 1327.1399999999999,
+      "end": 1332.52,
+      "text": "Whoops. So I actually have to do the AI search so I can come up with domain ideas"
+    },
+    {
+      "id": 378,
+      "start": 1332.52,
+      "end": 1335.68,
+      "text": "just with .com."
+    },
+    {
+      "id": 379,
+      "start": 1342.94,
+      "end": 1350.12,
+      "text": "So let's see what ideas it gives me. And I'm just going to pick the ideas. A lot of people"
+    },
+    {
+      "id": 380,
+      "start": 1350.54,
+      "end": 1350.8799999999999,
+      "text": "polyavas marginalizing ADCs before flows comes through Google Approfl\u7d50"
+    },
+    {
+      "id": 381,
+      "start": 1380.54,
+      "end": 1386.58,
+      "text": "like clientascensionsell.com better. Like, no, I'm just going to select like literally the,"
+    },
+    {
+      "id": 382,
+      "start": 1386.78,
+      "end": 1393.7,
+      "text": "like all of these. Whoops. Okay. So it gave me a bunch of errors because I only need three domains"
+    },
+    {
+      "id": 383,
+      "start": 1393.7,
+      "end": 1399.1,
+      "text": "for Microsoft. Now I need to go into Google and I'm just going to select all 13. Okay, cool."
+    },
+    {
+      "id": 384,
+      "start": 1399.6,
+      "end": 1405.2,
+      "text": "So I selected all of my .com domains. I didn't, I'm not even going to look at this list because"
+    },
+    {
+      "id": 385,
+      "start": 1405.2,
+      "end": 1410.24,
+      "text": "it doesn't matter. All of them have clientascension in it and then some random word after. That's"
+    },
+    {
+      "id": 386,
+      "start": 1410.24,
+      "end": 1414.6200000000001,
+      "text": "fine for me. Even if it didn't have clientascension in it, I don't really care. The domain names"
+    },
+    {
+      "id": 387,
+      "start": 1414.6200000000001,
+      "end": 1422.56,
+      "text": "for cold email do not matter. Do not waste time on this step in the process. Okay. I'm telling you,"
+    },
+    {
+      "id": 388,
+      "start": 1422.6,
+      "end": 1426.1200000000001,
+      "text": "they do not matter. I've been doing cold email for the longest time. And this is one thing that"
+    },
+    {
+      "id": 389,
+      "start": 1426.1200000000001,
+      "end": 1432.36,
+      "text": "people obsess over picking like domains that are so, so, so similar to their main domain name."
+    },
+    {
+      "id": 390,
+      "start": 1432.36,
+      "end": 1439.14,
+      "text": "It does not matter. The only thing to make sure you do is pick .com as a TLD."
+    },
+    {
+      "id": 391,
+      "start": 1440.24,
+      "end": 1446.3,
+      "text": "Don't mess with any of the others, especially if this is your first go around. Now that you have"
+    },
+    {
+      "id": 392,
+      "start": 1446.3,
+      "end": 1451.6,
+      "text": "your domains selected, it'll tell you how many you need for Microsoft and Google. Don't worry"
+    },
+    {
+      "id": 393,
+      "start": 1451.6,
+      "end": 1455.86,
+      "text": "about like, what's the difference and what do I got to do? Just, just follow the steps."
+    },
+    {
+      "id": 394,
+      "start": 1456.48,
+      "end": 1460.54,
+      "text": "Peeker makes it extremely simple. Follow the steps. Just continue the configuration."
+    },
+    {
+      "id": 395,
+      "start": 1460.92,
+      "end": 1466.56,
+      "text": "Now the configuration is really just coming down to"
+    },
+    {
+      "id": 396,
+      "start": 1470.24,
+      "end": 1478.92,
+      "text": "what we call the, the personas. So first off, it's asking me to put in my sending account"
+    },
+    {
+      "id": 397,
+      "start": 1478.92,
+      "end": 1485.2,
+      "text": "login information. So I'll do that. But then it's asking me forwarding. Forwarding meaning"
+    },
+    {
+      "id": 398,
+      "start": 1485.2,
+      "end": 1492.82,
+      "text": "because I've picked the domains that I've picked, where do I want that domain to go? So when I have"
+    },
+    {
+      "id": 399,
+      "start": 1492.82,
+      "end": 1499.86,
+      "text": "a domain clientascensionsell.com, if I click this, it doesn't go anywhere. So I want to make sure that"
+    },
+    {
+      "id": 400,
+      "start": 1500.24,
+      "end": 1507.6,
+      "text": "redirects, let's just say to clientascension.com. Perfect. So when someone goes to clientascensionsell.com,"
+    },
+    {
+      "id": 401,
+      "start": 1507.6,
+      "end": 1513.68,
+      "text": "it's going to redirect them automatically to clientascension.com. So it doesn't matter the"
+    },
+    {
+      "id": 402,
+      "start": 1513.68,
+      "end": 1518.36,
+      "text": "name of the domain. If someone were to type it in, it just brings them to my main website anyway."
+    },
+    {
+      "id": 403,
+      "start": 1518.5,
+      "end": 1527.1200000000001,
+      "text": "So you put here your main website homepage URL to forward them to. Okay. And then the sender personas."
+    },
+    {
+      "id": 404,
+      "start": 1527.42,
+      "end": 1529.78,
+      "text": "So you can generate random names if you want, or"
+    },
+    {
+      "id": 405,
+      "start": 1530.24,
+      "end": 1537.02,
+      "text": "you can use your own names. I recommend having two personas. So I'm going to put Andre Haeckel."
+    },
+    {
+      "id": 406,
+      "start": 1538.64,
+      "end": 1543.84,
+      "text": "And then I recommend having another persona. Like if you have a business partner or a team member,"
+    },
+    {
+      "id": 407,
+      "start": 1544.36,
+      "end": 1549.26,
+      "text": "right? If not, you can just do one persona. I think it helps to have two personas. So like for"
+    },
+    {
+      "id": 408,
+      "start": 1549.26,
+      "end": 1555.44,
+      "text": "me, I just put like Christian Bonnier, my business partner. I could even add more like Daniel Fazio,"
+    },
+    {
+      "id": 409,
+      "start": 1555.6200000000001,
+      "end": 1560.22,
+      "text": "but honestly, like two at most. And one, if you don't have,"
+    },
+    {
+      "id": 410,
+      "start": 1560.24,
+      "end": 1566.68,
+      "text": "like a legitimate second person that you can make a persona for, it just helps diversification wise."
+    },
+    {
+      "id": 411,
+      "start": 1567.22,
+      "end": 1573.0,
+      "text": "But don't make up people's names. Don't use someone else's name that doesn't actually have"
+    },
+    {
+      "id": 412,
+      "start": 1573.0,
+      "end": 1578.6200000000001,
+      "text": "anything to do with your company. And you can see here, it's going to come up with a bunch of"
+    },
+    {
+      "id": 413,
+      "start": 1578.6200000000001,
+      "end": 1589.92,
+      "text": "different inbox, like personas to use for your name. So Andre at clientascensionsell.com. Andre,"
+    },
+    {
+      "id": 414,
+      "start": 1589.92,
+      "end": 1590.1200000000001,
+      "text": "hey,"
+    },
+    {
+      "id": 415,
+      "start": 1590.12,
+      "end": 1597.12,
+      "text": "go at clientascensionsell.com. Andre.Heckel at clientascension.com. Hey, go Andre at clientascensionsell.com."
+    },
+    {
+      "id": 416,
+      "start": 1597.5,
+      "end": 1602.0,
+      "text": "Hey, go.Andre at clientascensionsell.com. And you can come in and edit any of these if you"
+    },
+    {
+      "id": 417,
+      "start": 1602.0,
+      "end": 1607.6599999999999,
+      "text": "like, but again, don't mess with this stuff. And then for Google, because remember,"
+    },
+    {
+      "id": 418,
+      "start": 1607.8,
+      "end": 1613.12,
+      "text": "Microsoft has 50 inboxes attached to each domain. That's why I'd only need three domains."
+    },
+    {
+      "id": 419,
+      "start": 1613.6399999999999,
+      "end": 1619.56,
+      "text": "Google has two inboxes attached to each domain, which is why it doesn't require"
+    },
+    {
+      "id": 420,
+      "start": 1620.12,
+      "end": 1629.0,
+      "text": "as many personas, if you will. It just requires two. Andre at, and then Andre H at. And that's it."
+    },
+    {
+      "id": 421,
+      "start": 1629.86,
+      "end": 1633.9799999999998,
+      "text": "So again, you can see inboxes per domain for Google, it's two per domain. And for Microsoft,"
+    },
+    {
+      "id": 422,
+      "start": 1634.2199999999998,
+      "end": 1641.3799999999999,
+      "text": "it's 50 per domain. So that's that. And then your SmartLead account settings."
+    },
+    {
+      "id": 423,
+      "start": 1643.54,
+      "end": 1647.6999999999998,
+      "text": "I have to figure out what my password is for SmartLead. I'll be right back."
+    },
+    {
+      "id": 424,
+      "start": 1648.6,
+      "end": 1650.04,
+      "text": "Okay, let's see if that works."
+    },
+    {
+      "id": 425,
+      "start": 1650.9199999999998,
+      "end": 1651.9599999999998,
+      "text": "All right."
+    },
+    {
+      "id": 426,
+      "start": 1654.1999999999998,
+      "end": 1660.54,
+      "text": "And then it looks like the only other thing on Google specifically, you can add an image,"
+    },
+    {
+      "id": 427,
+      "start": 1660.86,
+      "end": 1665.7199999999998,
+      "text": "like a profile image. And I would recommend doing that for Google. You can even have it generate"
+    },
+    {
+      "id": 428,
+      "start": 1665.7199999999998,
+      "end": 1670.9399999999998,
+      "text": "a profile pic, which is pretty cool. But if you have a picture of yourself, if that's the name or"
+    },
+    {
+      "id": 429,
+      "start": 1670.9399999999998,
+      "end": 1677.9599999999998,
+      "text": "the persona that you're sending emails from, then just use one of yourself obviously. Or use your"
+    },
+    {
+      "id": 430,
+      "start": 1677.9599999999998,
+      "end": 1679.54,
+      "text": "company logo is fine."
+    },
+    {
+      "id": 431,
+      "start": 1679.54,
+      "end": 1686.5,
+      "text": "This is like an you can see it's like literally an AI generated profile picture, which is pretty scary. But it works. It's"
+    },
+    {
+      "id": 432,
+      "start": 1686.5,
+      "end": 1687.0,
+      "text": "effective."
+    },
+    {
+      "id": 433,
+      "start": 1688.22,
+      "end": 1691.0,
+      "text": "And so then you just continue to payment and then"
+    },
+    {
+      "id": 434,
+      "start": 1692.72,
+      "end": 1704.08,
+      "text": "it'll tell you the fee. So the fee is $271 per month. And you can see the breakdown on Microsoft and then on Google."
+    },
+    {
+      "id": 435,
+      "start": 1704.3799999999999,
+      "end": 1709.32,
+      "text": "And then you have the domain registration, which is a one time bill for $268."
+    },
+    {
+      "id": 436,
+      "start": 1709.54,
+      "end": 1712.8,
+      "text": "So it's actually pretty low. It's around $277."
+    },
+    {
+      "id": 437,
+      "start": 1713.1399999999999,
+      "end": 1723.92,
+      "text": "And then you can decide if you want to auto renew. I turn them all off. I never auto renew my domains because if I use these domains for 12 months, I want to replace them by then anyways."
+    },
+    {
+      "id": 438,
+      "start": 1723.92,
+      "end": 1736.2,
+      "text": "Like I've never really seen cold email domains last 12 months and still perform really well. It's best practice and we'll get into that later. You have nothing to worry about right now because 12 months is a far time into the future from right now."
+    },
+    {
+      "id": 439,
+      "start": 1736.2,
+      "end": 1737.96,
+      "text": "But it's really simple."
+    },
+    {
+      "id": 440,
+      "start": 1737.96,
+      "end": 1739.34,
+      "text": "And Peeker as a platform makes it really simple."
+    },
+    {
+      "id": 441,
+      "start": 1739.34,
+      "end": 1746.8,
+      "text": "simple to replace your domains at any point in the future without causing a disruption to anything"
+    },
+    {
+      "id": 442,
+      "start": 1746.8,
+      "end": 1751.9199999999998,
+      "text": "that we've set up here today. And so you have the full breakdown, but really the only numbers you"
+    },
+    {
+      "id": 443,
+      "start": 1751.9199999999998,
+      "end": 1760.98,
+      "text": "have to look at is every month to send 1000 emails per day. With this breakdown, 50% of the emails"
+    },
+    {
+      "id": 444,
+      "start": 1760.98,
+      "end": 1768.26,
+      "text": "being sent from Microsoft and 50% of the emails being sent from Google, even though all these"
+    },
+    {
+      "id": 445,
+      "start": 1768.26,
+      "end": 1774.28,
+      "text": "numbers look different, at the end of the day, if you're sending 1000 emails per day, 500 of those"
+    },
+    {
+      "id": 446,
+      "start": 1774.28,
+      "end": 1779.02,
+      "text": "are very close to that number will come from Google and 500 of those are very close to that"
+    },
+    {
+      "id": 447,
+      "start": 1779.02,
+      "end": 1787.0,
+      "text": "number will come from Microsoft. You're paying $271 per month for that. And then you're paying"
+    },
+    {
+      "id": 448,
+      "start": 1787.0,
+      "end": 1798.12,
+      "text": "one time upfront $207.84 to register the domains. Other than that, there's no additional cost,"
+    },
+    {
+      "id": 449,
+      "start": 1798.26,
+      "end": 1805.82,
+      "text": "and you complete the checkout process. And once you complete the checkout process, you then have all"
+    },
+    {
+      "id": 450,
+      "start": 1805.82,
+      "end": 1814.58,
+      "text": "of these added for you in your sending tool, which we'll go through in another video. And then let me"
+    },
+    {
+      "id": 451,
+      "start": 1814.58,
+      "end": 1826.1,
+      "text": "just put this. What is it missing? Okay."
+    },
+    {
+      "id": 452,
+      "start": 1828.26,
+      "end": 1856.26,
+      "text": "Sam\u5fae"
+    },
+    {
+      "id": 453,
+      "start": 1856.3,
+      "end": 1857.82,
+      "text": "daughters\ufffd Ze"
+    },
+    {
+      "id": 454,
+      "start": 1857.82,
+      "end": 1862.98,
+      "text": "order and see it here and you can see all the domains you can see invoices you"
+    },
+    {
+      "id": 455,
+      "start": 1862.98,
+      "end": 1866.76,
+      "text": "can see when your renewal is you can see how many mailboxes you can cancel your"
+    },
+    {
+      "id": 456,
+      "start": 1866.76,
+      "end": 1872.6,
+      "text": "subscription if you need to but once peter completes their part of the"
+    },
+    {
+      "id": 457,
+      "start": 1872.6,
+      "end": 1879.48,
+      "text": "process you'll see that everything is in your smart lead account and so peter"
+    },
+    {
+      "id": 458,
+      "start": 1879.48,
+      "end": 1884.6799999999998,
+      "text": "will take care of the process from there and then once our inboxes are in smart"
+    },
+    {
+      "id": 459,
+      "start": 1884.68,
+      "end": 1890.68,
+      "text": "lead which would show up in this specific section here one second let me"
+    },
+    {
+      "id": 460,
+      "start": 1890.68,
+      "end": 1896.68,
+      "text": "find it which would be email accounts you'll see them appear in email accounts"
+    },
+    {
+      "id": 461,
+      "start": 1896.68,
+      "end": 1899.94,
+      "text": "so you don't have to worry about like connecting your mailbox or purchasing"
+    },
+    {
+      "id": 462,
+      "start": 1899.94,
+      "end": 1905.0800000000002,
+      "text": "mailbox from here in smart lead peter is gonna take care of all that for us now"
+    },
+    {
+      "id": 463,
+      "start": 1905.0800000000002,
+      "end": 1909.64,
+      "text": "that we just went through the checkout process and you should see exactly what"
+    },
+    {
+      "id": 464,
+      "start": 1909.64,
+      "end": 1914.3600000000001,
+      "text": "it says here sixteen domains in 176 mailboxes and you can see all the"
+    },
+    {
+      "id": 465,
+      "start": 1914.3600000000001,
+      "end": 1914.68,
+      "text": "specific"
+    },
+    {
+      "id": 466,
+      "start": 1914.68,
+      "end": 1920.8600000000001,
+      "text": "here super super simple so that's the process that's the process for setting"
+    },
+    {
+      "id": 467,
+      "start": 1920.8600000000001,
+      "end": 1925.8400000000001,
+      "text": "up domains and inboxes specifically for cold email and stay tuned for these next"
+    },
+    {
+      "id": 468,
+      "start": 1925.8400000000001,
+      "end": 1930.64,
+      "text": "videos as we go through all the steps to start sending cold emails that actually"
+    },
+    {
+      "id": 469,
+      "start": 1930.64,
+      "end": 1934.6000000000001,
+      "text": "get results thanks so much for watching if you have any questions on this video"
+    },
+    {
+      "id": 470,
+      "start": 1934.6000000000001,
+      "end": 1938.92,
+      "text": "you can find me in slack or on my weekly coaching call thanks so much see you in"
+    },
+    {
+      "id": 471,
+      "start": 1938.92,
+      "end": 1941.3,
+      "text": "the next one"
+    }
+  ]
+}

@@ -1,0 +1,1370 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1051.7,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.16,
+      "text": "Okay, so at the beginning I said that one of the most important things is figuring out your TAM."
+    },
+    {
+      "id": 1,
+      "start": 7.16,
+      "end": 13.72,
+      "text": "So whoever it is that we're going to reach out to, that is your ICP. That's your ideal"
+    },
+    {
+      "id": 2,
+      "start": 13.72,
+      "end": 21.0,
+      "text": "customer profile. And in the first video I kind of just glossed over that, but now we're going"
+    },
+    {
+      "id": 3,
+      "start": 21.0,
+      "end": 27.52,
+      "text": "to dive a little bit deeper into your ICP and what that means in terms of building a list and"
+    },
+    {
+      "id": 4,
+      "start": 27.52,
+      "end": 38.86,
+      "text": "targeting. And so, you know, the big databases and, you know, all the B2B data is broken down by all"
+    },
+    {
+      "id": 5,
+      "start": 38.86,
+      "end": 46.7,
+      "text": "these different filters and you need to understand how your ICP fits into all those different filters"
+    },
+    {
+      "id": 6,
+      "start": 46.7,
+      "end": 56.379999999999995,
+      "text": "in order to be able to get the information on them and pull that data. So this is understanding"
+    },
+    {
+      "id": 7,
+      "start": 56.379999999999995,
+      "end": 57.34,
+      "text": "your ICP and filtering."
+    },
+    {
+      "id": 8,
+      "start": 57.52,
+      "end": 64.44,
+      "text": "So there's a million different filters out there. There's so many different signals that you can do."
+    },
+    {
+      "id": 9,
+      "start": 64.44,
+      "end": 72.5,
+      "text": "So this is not a completely exhaustive list. This is, these are filters that when I do a list,"
+    },
+    {
+      "id": 10,
+      "start": 72.64,
+      "end": 78.88,
+      "text": "these are filters that I use pretty much every single time I do a list with a couple of exceptions"
+    },
+    {
+      "id": 11,
+      "start": 78.88,
+      "end": 87.2,
+      "text": "in here. So backing up, the first thing that you want to do is, first of all,"
+    },
+    {
+      "id": 12,
+      "start": 87.52,
+      "end": 93.44,
+      "text": "you should always be using AI. You should either be using Clay or Codex or Manus or whatever it is,"
+    },
+    {
+      "id": 13,
+      "start": 93.44,
+      "end": 99.52,
+      "text": "but you should always be using some sort of a AI agent to help you because that will speed up the"
+    },
+    {
+      "id": 14,
+      "start": 99.52,
+      "end": 110.56,
+      "text": "process immensely. So for me, for my own outreach, I have a MD file that explains exactly who I'm"
+    },
+    {
+      "id": 15,
+      "start": 110.56,
+      "end": 115.96,
+      "text": "looking to reach out to. So a minimum LTV of 15K."
+    },
+    {
+      "id": 16,
+      "start": 117.52,
+      "end": 122.97999999999999,
+      "text": "Of course so far there doesn't exist anything physical without collectionsright past\u8457\u73edvik"
+    },
+    {
+      "id": 17,
+      "start": 122.97999999999999,
+      "end": 136.72,
+      "text": "Age \u041f\u0435\u0440 anv\u00e4nd indispens invented dados"
+    },
+    {
+      "id": 18,
+      "start": 136.74,
+      "end": 137.32,
+      "text": "directory"
+    },
+    {
+      "id": 19,
+      "start": 137.74,
+      "end": 143.76,
+      "text": "Summer"
+    },
+    {
+      "id": 20,
+      "start": 144.6,
+      "end": 146.85999999999999,
+      "text": "aroo"
+    },
+    {
+      "id": 21,
+      "start": 147.16,
+      "end": 147.51999999999998,
+      "text": "Podcast"
+    },
+    {
+      "id": 22,
+      "start": 147.52,
+      "end": 153.04000000000002,
+      "text": "as you're going through this and you're pulling down lists you can instantly upload that list and"
+    },
+    {
+      "id": 23,
+      "start": 153.04000000000002,
+      "end": 159.76000000000002,
+      "text": "you can say do these do these match the criteria and please remove the ones that don't the way that"
+    },
+    {
+      "id": 24,
+      "start": 159.76000000000002,
+      "end": 168.08,
+      "text": "it understands what the criteria is is referencing that file that explains exactly who your icp is or"
+    },
+    {
+      "id": 25,
+      "start": 168.08,
+      "end": 175.68,
+      "text": "who your client's icp is and once you have clients an easy way to do this is to have the onboarding"
+    },
+    {
+      "id": 26,
+      "start": 175.68,
+      "end": 183.36,
+      "text": "call and your onboarding questionnaire form in the same thing in the same like folder and your"
+    },
+    {
+      "id": 27,
+      "start": 183.36,
+      "end": 190.8,
+      "text": "ai can reference that very quickly and then that is that's coming from your client's mouth so you"
+    },
+    {
+      "id": 28,
+      "start": 190.8,
+      "end": 199.60000000000002,
+      "text": "know exactly who your client is is targeting so let's get into how exactly to think about this"
+    },
+    {
+      "id": 29,
+      "start": 199.60000000000002,
+      "end": 204.96,
+      "text": "so there's there's two parts to this there's the company level and then there's the"
+    },
+    {
+      "id": 30,
+      "start": 205.68,
+      "end": 213.28,
+      "text": "people level so the company level is where you start that's this is b2b data so business to"
+    },
+    {
+      "id": 31,
+      "start": 213.28,
+      "end": 219.68,
+      "text": "business so we need to understand and i think about this in a top-down way there's people that"
+    },
+    {
+      "id": 32,
+      "start": 219.68,
+      "end": 227.28,
+      "text": "could do it from a bottom up but i just this is how i think about it at the very top you have the"
+    },
+    {
+      "id": 33,
+      "start": 227.28,
+      "end": 234.16,
+      "text": "industry filters and these are pre-made filters that you see on linkedin and these are these were"
+    },
+    {
+      "id": 34,
+      "start": 234.16,
+      "end": 235.36,
+      "text": "decided by whoever created the filters and then you can see that the filters are pre-made filters"
+    },
+    {
+      "id": 35,
+      "start": 235.36,
+      "end": 235.60000000000002,
+      "text": "and these are pre-made filters that you see on linkedin and these are these were decided by whoever"
+    },
+    {
+      "id": 36,
+      "start": 235.6,
+      "end": 245.6,
+      "text": "created these databases and for your particular industry some of these filters may not make sense"
+    },
+    {
+      "id": 37,
+      "start": 245.6,
+      "end": 252.56,
+      "text": "or you may not have the exact filter so let's say that you are targeting you know ads and funnels"
+    },
+    {
+      "id": 38,
+      "start": 252.56,
+      "end": 258.96,
+      "text": "agencies and you go on the you go on ai arc or listkit or whatever and you you try to search for"
+    },
+    {
+      "id": 39,
+      "start": 258.96,
+      "end": 265.28,
+      "text": "that and it nothing comes up and then you go back and you say oh okay like i have to use one of"
+    },
+    {
+      "id": 40,
+      "start": 265.28,
+      "end": 272.4,
+      "text": "those presets keywords so it's probably under advertising services um or there might be another"
+    },
+    {
+      "id": 41,
+      "start": 272.4,
+      "end": 281.03999999999996,
+      "text": "one that's that's similar um and this is a lot of trial trial and error as well so this all goes back"
+    },
+    {
+      "id": 42,
+      "start": 281.03999999999996,
+      "end": 286.32,
+      "text": "to the issue of people self-report what their company is so these big databases just take"
+    },
+    {
+      "id": 43,
+      "start": 286.32,
+      "end": 292.08,
+      "text": "what people self-report and so a lot of companies consider themselves in a different industry of"
+    },
+    {
+      "id": 44,
+      "start": 292.08,
+      "end": 295.2,
+      "text": "what you would consider them in so you know you could do things like this where you could use one"
+    },
+    {
+      "id": 45,
+      "start": 295.2,
+      "end": 299.84,
+      "text": "of these filters and then you could use another one that's different but they could be reaching out"
+    },
+    {
+      "id": 46,
+      "start": 299.84,
+      "end": 304.32,
+      "text": "to an ads and funnels agency and they could be under business services instead of advertising"
+    },
+    {
+      "id": 47,
+      "start": 304.32,
+      "end": 311.76,
+      "text": "agencies so a lot of times you want to take the industry filter keyword and you want to try to"
+    },
+    {
+      "id": 48,
+      "start": 311.76,
+      "end": 320.15999999999997,
+      "text": "find other keywords that also might have that underneath of them underneath them and at first"
+    },
+    {
+      "id": 49,
+      "start": 320.15999999999997,
+      "end": 325.12,
+      "text": "it it might seem counterintuitive but you want to start as big as possible and then just"
+    },
+    {
+      "id": 50,
+      "start": 325.2,
+      "end": 336.02,
+      "text": "so for industry um for all of these you want to start asking claude uh chat gpt whatever it is"
+    },
+    {
+      "id": 51,
+      "start": 336.02,
+      "end": 340.28,
+      "text": "i ask it okay what are the what are the industry keywords and it'll give you some and a lot of"
+    },
+    {
+      "id": 52,
+      "start": 340.28,
+      "end": 345.76,
+      "text": "times it'll give you the wrong ones um in ai arc you can just paste the industry that you think"
+    },
+    {
+      "id": 53,
+      "start": 345.76,
+      "end": 353.41999999999996,
+      "text": "the keywords but be careful with that because that can cut your list way down to size i would"
+    },
+    {
+      "id": 54,
+      "start": 353.42,
+      "end": 360.84000000000003,
+      "text": "check i would use the check boxes of the actual industries uh because those will bring in all of"
+    },
+    {
+      "id": 55,
+      "start": 360.84000000000003,
+      "end": 367.20000000000005,
+      "text": "the companies that are under that like predetermined industry if you're just putting very specific"
+    },
+    {
+      "id": 56,
+      "start": 367.20000000000005,
+      "end": 374.02000000000004,
+      "text": "keywords um if they don't have that particular keyword they won't get pulled up so your list"
+    },
+    {
+      "id": 57,
+      "start": 374.02000000000004,
+      "end": 382.36,
+      "text": "might be tiny um so start with industry the next thing i look at is company size now you can look"
+    },
+    {
+      "id": 58,
+      "start": 382.36,
+      "end": 383.16,
+      "text": "at company size"
+    },
+    {
+      "id": 59,
+      "start": 383.42,
+      "end": 390.54,
+      "text": "as headcount you can look at it as revenue i tend to not look at revenue because it's"
+    },
+    {
+      "id": 60,
+      "start": 390.54,
+      "end": 399.52000000000004,
+      "text": "it's a less accurate number and a lot of times they don't have revenue for certain companies"
+    },
+    {
+      "id": 61,
+      "start": 399.52000000000004,
+      "end": 406.02000000000004,
+      "text": "and if they don't have that number then it won't get pulled in so databases"
+    },
+    {
+      "id": 62,
+      "start": 406.02000000000004,
+      "end": 413.18,
+      "text": "databases pretty much have headcount for for the majority of companies so you want to make"
+    },
+    {
+      "id": 63,
+      "start": 413.18,
+      "end": 413.40000000000003,
+      "text": "sure"
+    },
+    {
+      "id": 64,
+      "start": 413.42,
+      "end": 423.02000000000004,
+      "text": "that you are using a search filter that they have good coverage of data on so for this"
+    },
+    {
+      "id": 65,
+      "start": 424.3,
+      "end": 430.3,
+      "text": "there's certain databases where you can put an exact amount of revenue and that just cuts your"
+    },
+    {
+      "id": 66,
+      "start": 430.3,
+      "end": 436.54,
+      "text": "list way down to size and that's because they don't have that exact number they have like a"
+    },
+    {
+      "id": 67,
+      "start": 436.54,
+      "end": 443.18,
+      "text": "range so for company size i would you know you just pick the ranges that they give you and"
+    },
+    {
+      "id": 68,
+      "start": 443.18,
+      "end": 471.02,
+      "text": "select individual\u3088\u3046\u306b sig temp universal validation quindi"
+    },
+    {
+      "id": 69,
+      "start": 471.58,
+      "end": 472.32,
+      "text": "faces revenue"
+    },
+    {
+      "id": 70,
+      "start": 472.32,
+      "end": 472.86,
+      "text": "currency \uc5d0\ufffd\u0631\u06cc"
+    },
+    {
+      "id": 71,
+      "start": 472.86,
+      "end": 470.5,
+      "text": "\u0432\u0441\u043f"
+    },
+    {
+      "id": 72,
+      "start": 470.5,
+      "end": 471.36,
+      "text": "\u0131\u011f\u0131m\u0131z"
+    },
+    {
+      "id": 73,
+      "start": 471.36,
+      "end": 472.18,
+      "text": "azzi"
+    },
+    {
+      "id": 74,
+      "start": 472.18,
+      "end": 473.1,
+      "text": "sic Breakfast"
+    },
+    {
+      "id": 75,
+      "start": 473.1,
+      "end": 478.46000000000004,
+      "text": "So headcount is the cleanest way to get to where you want to be."
+    },
+    {
+      "id": 76,
+      "start": 478.86,
+      "end": 482.16,
+      "text": "So you should have a good, after you start and you've searched a few times,"
+    },
+    {
+      "id": 77,
+      "start": 482.20000000000005,
+      "end": 486.22,
+      "text": "you should have a good indication of what company size you're looking for."
+    },
+    {
+      "id": 78,
+      "start": 486.28000000000003,
+      "end": 488.38,
+      "text": "And when you get clients, they're going to tell you."
+    },
+    {
+      "id": 79,
+      "start": 488.44,
+      "end": 491.1,
+      "text": "They're going to say, like, look, our ICP are enterprises."
+    },
+    {
+      "id": 80,
+      "start": 491.56,
+      "end": 494.96000000000004,
+      "text": "So you're going to reach out to companies a thousand employees and above."
+    },
+    {
+      "id": 81,
+      "start": 496.44,
+      "end": 499.5,
+      "text": "So this is what guides your search."
+    },
+    {
+      "id": 82,
+      "start": 500.06,
+      "end": 501.20000000000005,
+      "text": "Next thing is location."
+    },
+    {
+      "id": 83,
+      "start": 501.42,
+      "end": 502.40000000000003,
+      "text": "This should be very obvious."
+    },
+    {
+      "id": 84,
+      "start": 503.52000000000004,
+      "end": 513.1800000000001,
+      "text": "You want to, if most of you will probably stick to the, you know, the US, UK,"
+    },
+    {
+      "id": 85,
+      "start": 513.88,
+      "end": 516.6,
+      "text": "you know, like Western English speaking countries,"
+    },
+    {
+      "id": 86,
+      "start": 516.6,
+      "end": 518.88,
+      "text": "just because they have the most amount of businesses."
+    },
+    {
+      "id": 87,
+      "start": 519.7,
+      "end": 524.12,
+      "text": "And it's just the biggest markets out there that we have data on."
+    },
+    {
+      "id": 88,
+      "start": 524.12,
+      "end": 529.46,
+      "text": "So if you have, if your ICP is in like a really small country,"
+    },
+    {
+      "id": 89,
+      "start": 529.6600000000001,
+      "end": 532.4,
+      "text": "it's much harder to get that B2B data."
+    },
+    {
+      "id": 90,
+      "start": 532.4,
+      "end": 537.02,
+      "text": "You can try to find like local sources."
+    },
+    {
+      "id": 91,
+      "start": 537.1999999999999,
+      "end": 541.04,
+      "text": "A lot of times there'll be kind of niche B2B data providers"
+    },
+    {
+      "id": 92,
+      "start": 541.04,
+      "end": 543.52,
+      "text": "that will have it for that particular market."
+    },
+    {
+      "id": 93,
+      "start": 543.76,
+      "end": 546.22,
+      "text": "So if you're in a smaller country, I would just,"
+    },
+    {
+      "id": 94,
+      "start": 546.3199999999999,
+      "end": 552.9,
+      "text": "I would try to find if there's some sort of niche kind of data provider."
+    },
+    {
+      "id": 95,
+      "start": 556.02,
+      "end": 561.72,
+      "text": "And yeah, this should be fairly self-explanatory type."
+    },
+    {
+      "id": 96,
+      "start": 562.4,
+      "end": 565.3,
+      "text": "I usually exclude government nonprofit and self-employed."
+    },
+    {
+      "id": 97,
+      "start": 567.4599999999999,
+      "end": 571.56,
+      "text": "Unless you're specifically targeting like government entities."
+    },
+    {
+      "id": 98,
+      "start": 572.64,
+      "end": 580.0,
+      "text": "Nonprofit is I've never really heard of anyone running a nonprofit cold email or,"
+    },
+    {
+      "id": 99,
+      "start": 580.64,
+      "end": 583.4,
+      "text": "you know, there could be other offers that maybe it'll work for nonprofit,"
+    },
+    {
+      "id": 100,
+      "start": 583.4,
+      "end": 587.68,
+      "text": "but usually they don't have budget and they don't think about ROI the same way"
+    },
+    {
+      "id": 101,
+      "start": 587.68,
+      "end": 591.9,
+      "text": "that for profit entities do and self-employed that's generally self-employed people are just not gonna make money."
+    },
+    {
+      "id": 102,
+      "start": 591.9,
+      "end": 592.4,
+      "text": "Okay."
+    },
+    {
+      "id": 103,
+      "start": 592.4,
+      "end": 594.3,
+      "text": "They're not gonna be able to pay you enough."
+    },
+    {
+      "id": 104,
+      "start": 596.8,
+      "end": 598.0,
+      "text": "Depending on your offer."
+    },
+    {
+      "id": 105,
+      "start": 598.4,
+      "end": 600.6999999999999,
+      "text": "So keywords."
+    },
+    {
+      "id": 106,
+      "start": 601.1,
+      "end": 608.8,
+      "text": "This is a module in itself because it's a lot of trial and error."
+    },
+    {
+      "id": 107,
+      "start": 609.3,
+      "end": 616.1999999999999,
+      "text": "Understanding what keywords to use and also what exclusionary keywords is a super trial and error process."
+    },
+    {
+      "id": 108,
+      "start": 616.1999999999999,
+      "end": 618.4,
+      "text": "Even if you're using AI is trial and error."
+    },
+    {
+      "id": 109,
+      "start": 618.4,
+      "end": 621.8,
+      "text": "So I've been using I've been testing AIs."
+    },
+    {
+      "id": 110,
+      "start": 622.1,
+      "end": 622.4,
+      "text": "Are."
+    },
+    {
+      "id": 111,
+      "start": 622.6,
+      "end": 626.5,
+      "text": "I arcs MCP and it's very trial and error."
+    },
+    {
+      "id": 112,
+      "start": 629.6999999999999,
+      "end": 634.9,
+      "text": "So first step is always to Claude understands what your ICP is."
+    },
+    {
+      "id": 113,
+      "start": 634.9,
+      "end": 637.1999999999999,
+      "text": "Ask them for keywords."
+    },
+    {
+      "id": 114,
+      "start": 637.6,
+      "end": 646.5,
+      "text": "Put them in see what comes up iterate do that a few times and then you check the results and you see if the results are,"
+    },
+    {
+      "id": 115,
+      "start": 647.8,
+      "end": 648.1,
+      "text": "you know,"
+    },
+    {
+      "id": 116,
+      "start": 648.1,
+      "end": 652.1,
+      "text": "if this is if this falling under your ICP if a lot of the results are not under your ICP."
+    },
+    {
+      "id": 117,
+      "start": 652.1,
+      "end": 660.4,
+      "text": "You have to keep iterating on the on your keywords or your exclusionary keywords and then one layer down is products and services."
+    },
+    {
+      "id": 118,
+      "start": 660.4,
+      "end": 673.5,
+      "text": "So this is one that I hadn't really used in the past but I'm starting to use more recently and it does help it helps if you've done this big search and you've done these keywords and you're like man,"
+    },
+    {
+      "id": 119,
+      "start": 673.5,
+      "end": 674.9,
+      "text": "there's still a lot of noise."
+    },
+    {
+      "id": 120,
+      "start": 675.2,
+      "end": 682.0,
+      "text": "I would go into the products and services and try different variants of keywords there and then see what comes up."
+    },
+    {
+      "id": 121,
+      "start": 682.5,
+      "end": 683.6,
+      "text": "This last one."
+    },
+    {
+      "id": 122,
+      "start": 684.6,
+      "end": 687.6,
+      "text": "This I don't use this every single time."
+    },
+    {
+      "id": 123,
+      "start": 687.9,
+      "end": 692.1,
+      "text": "It's it can be very specific but like I have a you know,"
+    },
+    {
+      "id": 124,
+      "start": 692.1,
+      "end": 707.0,
+      "text": "a client in the Salesforce ecosystem and I had to use this because I was able to find every single company that uses Salesforce because there's companies out there that will show you who's using what tech stack."
+    },
+    {
+      "id": 125,
+      "start": 707.6,
+      "end": 712.0,
+      "text": "So this can be really helpful if you're in a particular ecosystem."
+    },
+    {
+      "id": 126,
+      "start": 712.2,
+      "end": 715.1,
+      "text": "Like or yeah,"
+    },
+    {
+      "id": 127,
+      "start": 715.1,
+      "end": 723.5,
+      "text": "it just really helps to find out what people are using behind the hood and you can use that as a signal but this tends to be more expensive."
+    },
+    {
+      "id": 128,
+      "start": 723.5,
+      "end": 733.6,
+      "text": "So there is a company called built with and that that gives that is kind of like the primary provider of technographic,"
+    },
+    {
+      "id": 129,
+      "start": 734.1,
+      "end": 734.6,
+      "text": "you know,"
+    },
+    {
+      "id": 130,
+      "start": 735.1,
+      "end": 736.0,
+      "text": "b2b data,"
+    },
+    {
+      "id": 131,
+      "start": 736.3000000000001,
+      "end": 737.2,
+      "text": "but it's expensive."
+    },
+    {
+      "id": 132,
+      "start": 737.2,
+      "end": 741.2,
+      "text": "I think it's 500 a month for just one seat and for many seats."
+    },
+    {
+      "id": 133,
+      "start": 741.2,
+      "end": 742.0,
+      "text": "It's like a thousand a month."
+    },
+    {
+      "id": 134,
+      "start": 742.1,
+      "end": 744.3000000000001,
+      "text": "So just keep that in mind."
+    },
+    {
+      "id": 135,
+      "start": 744.3000000000001,
+      "end": 752.1,
+      "text": "One other thing you can do is you can find some of the Apollo scrapers that have technographics and so you can get them cheap like on a per list basis."
+    },
+    {
+      "id": 136,
+      "start": 752.1,
+      "end": 758.7,
+      "text": "So so those are there are many other different filters for company."
+    },
+    {
+      "id": 137,
+      "start": 758.7,
+      "end": 763.1,
+      "text": "These are just like the most important in my experience."
+    },
+    {
+      "id": 138,
+      "start": 763.1,
+      "end": 768.8000000000001,
+      "text": "These are the ones that you're almost always going to do for almost every single list except technographics."
+    },
+    {
+      "id": 139,
+      "start": 769.5,
+      "end": 772.0,
+      "text": "Then you're going to go to the people level."
+    },
+    {
+      "id": 140,
+      "start": 772.1,
+      "end": 776.3000000000001,
+      "text": "And I talked about this in another module,"
+    },
+    {
+      "id": 141,
+      "start": 776.3000000000001,
+      "end": 783.4,
+      "text": "but you can start searching at the company level and then find people at those companies or you can just start searching at the people level,"
+    },
+    {
+      "id": 142,
+      "start": 784.4,
+      "end": 784.8000000000001,
+      "text": "you know,"
+    },
+    {
+      "id": 143,
+      "start": 785.1,
+      "end": 785.8000000000001,
+      "text": "you can test,"
+    },
+    {
+      "id": 144,
+      "start": 786.2,
+      "end": 786.4,
+      "text": "you know,"
+    },
+    {
+      "id": 145,
+      "start": 786.4,
+      "end": 787.4,
+      "text": "each way to do it,"
+    },
+    {
+      "id": 146,
+      "start": 788.5,
+      "end": 795.1,
+      "text": "but you're always going to need to have some company of phone and some people info in order to find your ICP."
+    },
+    {
+      "id": 147,
+      "start": 796.5,
+      "end": 798.8000000000001,
+      "text": "So job title."
+    },
+    {
+      "id": 148,
+      "start": 799.9,
+      "end": 801.9,
+      "text": "This one is also a little bit more complicated."
+    },
+    {
+      "id": 149,
+      "start": 802.1,
+      "end": 803.4,
+      "text": "It's a little bit of trial and error."
+    },
+    {
+      "id": 150,
+      "start": 803.4,
+      "end": 804.1,
+      "text": "So generally,"
+    },
+    {
+      "id": 151,
+      "start": 804.1,
+      "end": 806.9,
+      "text": "I try to use as many job title keywords as possible."
+    },
+    {
+      "id": 152,
+      "start": 806.9,
+      "end": 812.2,
+      "text": "And the reason is is because people get really creative with their job title and they just create a new one."
+    },
+    {
+      "id": 153,
+      "start": 812.2,
+      "end": 816.9,
+      "text": "And so you might search like head of growth."
+    },
+    {
+      "id": 154,
+      "start": 816.9,
+      "end": 817.8000000000001,
+      "text": "Whereas,"
+    },
+    {
+      "id": 155,
+      "start": 817.8000000000001,
+      "end": 818.2,
+      "text": "you know,"
+    },
+    {
+      "id": 156,
+      "start": 818.2,
+      "end": 826.5,
+      "text": "someone came up with the job title as like head of super fantastic growth or whatever you want to call it and that one won't get pulled in."
+    },
+    {
+      "id": 157,
+      "start": 826.5,
+      "end": 831.5,
+      "text": "And so there might be there could end up being a significant number of people that don't get pulled in."
+    },
+    {
+      "id": 158,
+      "start": 831.5,
+      "end": 834.5,
+      "text": "Because they're not under that job title."
+    },
+    {
+      "id": 159,
+      "start": 834.5,
+      "end": 835.0,
+      "text": "Now,"
+    },
+    {
+      "id": 160,
+      "start": 835.0,
+      "end": 847.1,
+      "text": "there are certain search filters where you can say the job title is similar to or the job title contains that word or the job title is exact and that can like filter it down."
+    },
+    {
+      "id": 161,
+      "start": 848.8,
+      "end": 857.2,
+      "text": "But this is going back to the original premise of like you always want to start big and then you whittle it down."
+    },
+    {
+      "id": 162,
+      "start": 858.6,
+      "end": 859.1,
+      "text": "So,"
+    },
+    {
+      "id": 163,
+      "start": 861.5,
+      "end": 873.1,
+      "text": "this like for me is when you're building a list like the job title that you reach out to has one of the biggest effects on whether you're whether or not your your list is going to be accurate."
+    },
+    {
+      "id": 164,
+      "start": 873.1,
+      "end": 878.8,
+      "text": "So I've had lists where I thought the copy was great."
+    },
+    {
+      "id": 165,
+      "start": 879.3,
+      "end": 879.6,
+      "text": "You know,"
+    },
+    {
+      "id": 166,
+      "start": 879.6,
+      "end": 881.5,
+      "text": "we sent it out and you know,"
+    },
+    {
+      "id": 167,
+      "start": 881.5,
+      "end": 883.7,
+      "text": "it definitely wasn't a deliverability issue,"
+    },
+    {
+      "id": 168,
+      "start": 884.1,
+      "end": 887.7,
+      "text": "but the replies were just like very low or almost zero."
+    },
+    {
+      "id": 169,
+      "start": 888.3,
+      "end": 889.0,
+      "text": "And I was like,"
+    },
+    {
+      "id": 170,
+      "start": 889.0,
+      "end": 889.6,
+      "text": "what's going on?"
+    },
+    {
+      "id": 171,
+      "start": 889.6,
+      "end": 891.1,
+      "text": "And then you go back."
+    },
+    {
+      "id": 172,
+      "start": 891.5,
+      "end": 897.1,
+      "text": "You download who you're reaching out to you upload it into the cloud or Codex or whatever you say."
+    },
+    {
+      "id": 173,
+      "start": 897.1,
+      "end": 899.8,
+      "text": "This is what I'm reaching out to reply rate is really low."
+    },
+    {
+      "id": 174,
+      "start": 900.0,
+      "end": 900.6,
+      "text": "What's going on?"
+    },
+    {
+      "id": 175,
+      "start": 900.6,
+      "end": 902.3,
+      "text": "Why what's happening?"
+    },
+    {
+      "id": 176,
+      "start": 902.9,
+      "end": 904.7,
+      "text": "And there's been times where it's come back and said,"
+    },
+    {
+      "id": 177,
+      "start": 904.7,
+      "end": 904.9,
+      "text": "okay,"
+    },
+    {
+      "id": 178,
+      "start": 904.9,
+      "end": 907.2,
+      "text": "this is this is not the exact right person."
+    },
+    {
+      "id": 179,
+      "start": 907.2,
+      "end": 910.9,
+      "text": "You should be reaching out to it's like someone that's like adjacent to this person."
+    },
+    {
+      "id": 180,
+      "start": 910.9,
+      "end": 912.9,
+      "text": "It's like it's slightly different."
+    },
+    {
+      "id": 181,
+      "start": 913.9,
+      "end": 916.7,
+      "text": "And then when you change that job title,"
+    },
+    {
+      "id": 182,
+      "start": 917.9,
+      "end": 919.8,
+      "text": "and you start working at reaching out to the right person,"
+    },
+    {
+      "id": 183,
+      "start": 919.8,
+      "end": 921.4,
+      "text": "assuming you have a good offer and you have good,"
+    },
+    {
+      "id": 184,
+      "start": 921.5,
+      "end": 925.1,
+      "text": "copy that can change instantly."
+    },
+    {
+      "id": 185,
+      "start": 925.5,
+      "end": 937.5,
+      "text": "So job title is super important in terms of like diagnosing whether or not your list is accurate and you're reaching out to the right people."
+    },
+    {
+      "id": 186,
+      "start": 939.9,
+      "end": 941.2,
+      "text": "But there's always like a lot of factors."
+    },
+    {
+      "id": 187,
+      "start": 941.2,
+      "end": 941.8,
+      "text": "It could be like,"
+    },
+    {
+      "id": 188,
+      "start": 941.8,
+      "end": 942.6,
+      "text": "could it be the copy?"
+    },
+    {
+      "id": 189,
+      "start": 942.6,
+      "end": 943.4,
+      "text": "Could it be the offer?"
+    },
+    {
+      "id": 190,
+      "start": 943.4,
+      "end": 945.0,
+      "text": "There's could it be deliverability?"
+    },
+    {
+      "id": 191,
+      "start": 945.0,
+      "end": 948.7,
+      "text": "So it isn't only that it can be there's a lot of different factors."
+    },
+    {
+      "id": 192,
+      "start": 948.7,
+      "end": 950.9,
+      "text": "It can be experienced."
+    },
+    {
+      "id": 193,
+      "start": 951.5,
+      "end": 953.6,
+      "text": "So this one is interesting for timing."
+    },
+    {
+      "id": 194,
+      "start": 953.6,
+      "end": 958.8,
+      "text": "So I like to reach out to recent recent hires for head of sales."
+    },
+    {
+      "id": 195,
+      "start": 958.8,
+      "end": 960.1,
+      "text": "So these people are,"
+    },
+    {
+      "id": 196,
+      "start": 960.4,
+      "end": 960.6,
+      "text": "you know,"
+    },
+    {
+      "id": 197,
+      "start": 960.6,
+      "end": 967.7,
+      "text": "heading up the sales team and they're recently hired and they're open to new new options."
+    },
+    {
+      "id": 198,
+      "start": 967.7,
+      "end": 968.8,
+      "text": "So you'll reach out to them say,"
+    },
+    {
+      "id": 199,
+      "start": 968.8,
+      "end": 969.0,
+      "text": "hey,"
+    },
+    {
+      "id": 200,
+      "start": 969.0,
+      "end": 970.3,
+      "text": "I saw you just got hired."
+    },
+    {
+      "id": 201,
+      "start": 970.5,
+      "end": 972.2,
+      "text": "And are you looking to,"
+    },
+    {
+      "id": 202,
+      "start": 973.2,
+      "end": 973.6,
+      "text": "you know,"
+    },
+    {
+      "id": 203,
+      "start": 973.6,
+      "end": 976.8,
+      "text": "most people in here are running an agency where you're selling growth."
+    },
+    {
+      "id": 204,
+      "start": 976.8,
+      "end": 977.3,
+      "text": "So it's like,"
+    },
+    {
+      "id": 205,
+      "start": 977.3,
+      "end": 978.6,
+      "text": "are you looking to get,"
+    },
+    {
+      "id": 206,
+      "start": 978.7,
+      "end": 978.9,
+      "text": "you know,"
+    },
+    {
+      "id": 207,
+      "start": 978.9,
+      "end": 981.1,
+      "text": "XYZ meetings a month like we can do XYZ."
+    },
+    {
+      "id": 208,
+      "start": 981.5,
+      "end": 985.5,
+      "text": "And so this really helps in in that regard."
+    },
+    {
+      "id": 209,
+      "start": 985.5,
+      "end": 990.6,
+      "text": "So you can see like how long they've been on the job and then you can tailor it to that."
+    },
+    {
+      "id": 210,
+      "start": 992.4,
+      "end": 996.2,
+      "text": "And you can also do it the opposite where you can exclude people that have like,"
+    },
+    {
+      "id": 211,
+      "start": 996.2,
+      "end": 996.4,
+      "text": "you know,"
+    },
+    {
+      "id": 212,
+      "start": 996.4,
+      "end": 998.7,
+      "text": "someone that's been on the job for like 15 years."
+    },
+    {
+      "id": 213,
+      "start": 999.0,
+      "end": 1002.2,
+      "text": "It's like maybe less open to change."
+    },
+    {
+      "id": 214,
+      "start": 1003.1,
+      "end": 1006.5,
+      "text": "And then also this one should be obvious like location."
+    },
+    {
+      "id": 215,
+      "start": 1007.9,
+      "end": 1011.4,
+      "text": "If you're targeting people in the US or you targeting companies in the US,"
+    },
+    {
+      "id": 216,
+      "start": 1011.4,
+      "end": 1012.6,
+      "text": "and you know,"
+    },
+    {
+      "id": 217,
+      "start": 1012.6,
+      "end": 1019.4,
+      "text": "a bunch of people are coming up in like Vietnam or something like that may not be the right."
+    },
+    {
+      "id": 218,
+      "start": 1020.1999999999999,
+      "end": 1021.5,
+      "text": "Those may not be the right people."
+    },
+    {
+      "id": 219,
+      "start": 1021.5,
+      "end": 1024.1,
+      "text": "They might be because today everyone's working remote,"
+    },
+    {
+      "id": 220,
+      "start": 1024.3,
+      "end": 1028.5,
+      "text": "but like there's a good chance that that that may not be the right person."
+    },
+    {
+      "id": 221,
+      "start": 1029.6,
+      "end": 1030.3,
+      "text": "So,"
+    },
+    {
+      "id": 222,
+      "start": 1031.3,
+      "end": 1032.7,
+      "text": "so this is,"
+    },
+    {
+      "id": 223,
+      "start": 1034.0,
+      "end": 1040.2,
+      "text": "this is understanding your ICP from a B2B search filter."
+    },
+    {
+      "id": 224,
+      "start": 1041.4,
+      "end": 1042.6000000000001,
+      "text": "Standpoint."
+    },
+    {
+      "id": 225,
+      "start": 1042.8000000000002,
+      "end": 1044.9,
+      "text": "So I hope this was helpful."
+    },
+    {
+      "id": 226,
+      "start": 1045.7,
+      "end": 1051.7,
+      "text": "If it's not send me questions and we'll go on to the next module."
+    }
+  ]
+}

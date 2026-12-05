@@ -1,0 +1,752 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 652.68,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.56,
+      "end": 5.4,
+      "text": "Okay so in this video we're gonna continue talking about list building"
+    },
+    {
+      "id": 1,
+      "start": 5.4,
+      "end": 11.0,
+      "text": "we're going to talk about cleaning your lists so after you downloaded you know"
+    },
+    {
+      "id": 2,
+      "start": 11.0,
+      "end": 16.56,
+      "text": "whatever contacts from clay or from you know one of the databases after that you"
+    },
+    {
+      "id": 3,
+      "start": 16.56,
+      "end": 24.84,
+      "text": "need to verify the emails so you should always always verify emails even if the"
+    },
+    {
+      "id": 4,
+      "start": 24.84,
+      "end": 31.2,
+      "text": "provider says that they're verified it's best practice to verify them"
+    },
+    {
+      "id": 5,
+      "start": 31.2,
+      "end": 35.34,
+      "text": "yourself run it through a verifier because you're not really sure when they"
+    },
+    {
+      "id": 6,
+      "start": 35.34,
+      "end": 42.66,
+      "text": "last verified it it could be a long time ago so I've had times where I've worked"
+    },
+    {
+      "id": 7,
+      "start": 42.66,
+      "end": 48.120000000000005,
+      "text": "with providers and they'll tell me that it's verified and then I'll put it into"
+    },
+    {
+      "id": 8,
+      "start": 48.120000000000005,
+      "end": 54.2,
+      "text": "a campaign and I'll get like a 10% bounce rate or something ridiculous so"
+    },
+    {
+      "id": 9,
+      "start": 54.84,
+      "end": 60.36000000000001,
+      "text": "I learned early on that you should always just use a verifier there's lots"
+    },
+    {
+      "id": 10,
+      "start": 60.36000000000001,
+      "end": 65.12,
+      "text": "of different verifiers out there all the other big data providers like Prospeo"
+    },
+    {
+      "id": 11,
+      "start": 65.12,
+      "end": 71.46000000000001,
+      "text": "and find email and you know lead magic they all have verifiers in my experience"
+    },
+    {
+      "id": 12,
+      "start": 71.46000000000001,
+      "end": 76.32000000000001,
+      "text": "million verifier is the most accurate so that's what I use and that's what I"
+    },
+    {
+      "id": 13,
+      "start": 76.32000000000001,
+      "end": 83.64,
+      "text": "recommend you know everyone else use uses I would stick with valid emails I"
+    },
+    {
+      "id": 14,
+      "start": 83.64,
+      "end": 84.82000000000001,
+      "text": "would not include"
+    },
+    {
+      "id": 15,
+      "start": 84.84,
+      "end": 91.5,
+      "text": "catch-alls just because it's simpler but if you are you know don't have enough"
+    },
+    {
+      "id": 16,
+      "start": 91.5,
+      "end": 95.02000000000001,
+      "text": "numbers and you want to expand your TAM and you just want to get every single"
+    },
+    {
+      "id": 17,
+      "start": 95.02000000000001,
+      "end": 99.66,
+      "text": "email that you can you can do catch-alls but I would segment them out and then I"
+    },
+    {
+      "id": 18,
+      "start": 99.66,
+      "end": 104.26,
+      "text": "would use bounce ban to further enrich because bounce ban can actually verify"
+    },
+    {
+      "id": 19,
+      "start": 104.26,
+      "end": 111.18,
+      "text": "catch-alls so in terms of million verifier if you're downloading a CSV and"
+    },
+    {
+      "id": 20,
+      "start": 111.18,
+      "end": 114.36,
+      "text": "then uploading a CSV to million verifier"
+    },
+    {
+      "id": 21,
+      "start": 114.84,
+      "end": 120.74000000000001,
+      "text": "it's gonna come back with like good emails like kind of risky and then like"
+    },
+    {
+      "id": 22,
+      "start": 120.74000000000001,
+      "end": 125.84,
+      "text": "very risky like just stick with a good emails so if they're like kind of risky"
+    },
+    {
+      "id": 23,
+      "start": 125.84,
+      "end": 134.28,
+      "text": "you probably don't do those so the reason you don't do that is because your"
+    },
+    {
+      "id": 24,
+      "start": 134.28,
+      "end": 141.0,
+      "text": "infra will get burned faster if you have more bounces so in terms of bounces like"
+    },
+    {
+      "id": 25,
+      "start": 141.0,
+      "end": 144.62,
+      "text": "what is a good bounce rate I try to"
+    },
+    {
+      "id": 26,
+      "start": 144.84,
+      "end": 155.14000000000001,
+      "text": "stick under stick to under 1% bounce rate but like don't get really scared or"
+    },
+    {
+      "id": 27,
+      "start": 155.14000000000001,
+      "end": 160.14000000000001,
+      "text": "upset if you have like a if you have a campaign that has like a two or three"
+    },
+    {
+      "id": 28,
+      "start": 160.14000000000001,
+      "end": 164.84,
+      "text": "percent bounce rate like like one of those campaigns is not gonna like they"
+    },
+    {
+      "id": 29,
+      "start": 164.84,
+      "end": 169.24,
+      "text": "kill your your infra just try to keep it you know try to keep it as low as"
+    },
+    {
+      "id": 30,
+      "start": 169.24,
+      "end": 173.68,
+      "text": "possible I try to keep it below 1% if you're using Million Verifier you should"
+    },
+    {
+      "id": 31,
+      "start": 173.68,
+      "end": 172.84,
+      "text": "be you should be okay generally please avoid Wam trif crashed\u0435\u043b\u043e caption traffic"
+    },
+    {
+      "id": 32,
+      "start": 172.84,
+      "end": 174.64000000000001,
+      "text": "\u00f6hkell\u9054"
+    },
+    {
+      "id": 33,
+      "start": 174.64,
+      "end": 183.44,
+      "text": "so that's the verifying in terms of verifying in clay it's much easier it's a much faster process"
+    },
+    {
+      "id": 34,
+      "start": 183.44,
+      "end": 189.55999999999997,
+      "text": "so you're just you know you're using an enrichment tool in clay which is million verifier and so"
+    },
+    {
+      "id": 35,
+      "start": 189.55999999999997,
+      "end": 197.73999999999998,
+      "text": "you're verifying every single row and yeah that's pretty straightforward"
+    },
+    {
+      "id": 36,
+      "start": 197.74,
+      "end": 208.24,
+      "text": "segmenting so generally i i don't do a lot of segmenting i kind of do my segmenting like"
+    },
+    {
+      "id": 37,
+      "start": 208.24,
+      "end": 215.4,
+      "text": "at the beginning when i'm coming up with lists and you know maybe i'll i'll i'll think of a"
+    },
+    {
+      "id": 38,
+      "start": 215.4,
+      "end": 219.02,
+      "text": "certain type of list and i'll and i'll segment that and then i'll like come up with another"
+    },
+    {
+      "id": 39,
+      "start": 219.02,
+      "end": 223.74,
+      "text": "list and do that but you can segment on the back end if you wanted to if you pulled like"
+    },
+    {
+      "id": 40,
+      "start": 223.74,
+      "end": 227.52,
+      "text": "a really big list and then at the end you want to segment it out"
+    },
+    {
+      "id": 41,
+      "start": 227.74,
+      "end": 233.20000000000002,
+      "text": "i would create separate campaigns for different segments it will just make it easier to track"
+    },
+    {
+      "id": 42,
+      "start": 233.20000000000002,
+      "end": 239.32000000000002,
+      "text": "it's much harder to track what's working if you have like multiple segments in one campaign"
+    },
+    {
+      "id": 43,
+      "start": 239.32000000000002,
+      "end": 247.60000000000002,
+      "text": "and so you can segment in a million different ways there's a ton of different ways to segment so"
+    },
+    {
+      "id": 44,
+      "start": 247.60000000000002,
+      "end": 253.92000000000002,
+      "text": "what i go over in here is not the only way it's just that's the way that that i would do it"
+    },
+    {
+      "id": 45,
+      "start": 254.0,
+      "end": 257.6,
+      "text": "that's the way i do do it and it's also like as someone who's doing"
+    },
+    {
+      "id": 46,
+      "start": 257.6,
+      "end": 257.72,
+      "text": "activities like i'm doing like a community project or something like that i would do it"
+    },
+    {
+      "id": 47,
+      "start": 257.72,
+      "end": 257.72,
+      "text": ""
+    },
+    {
+      "id": 48,
+      "start": 257.72,
+      "end": 262.64000000000004,
+      "text": "outreach and you're going to be reaching out to people, if you're doing cold email or any type of"
+    },
+    {
+      "id": 49,
+      "start": 262.64000000000004,
+      "end": 270.38000000000005,
+      "text": "agency where you're trying to help a company grow, the most straightforward way in my mind and the"
+    },
+    {
+      "id": 50,
+      "start": 270.38000000000005,
+      "end": 278.5,
+      "text": "way that I've done it is segmenting by company size. So when you first start and you're reaching"
+    },
+    {
+      "id": 51,
+      "start": 278.5,
+      "end": 287.78,
+      "text": "out to B2B, anything, you know, one to 50 employees is going to be pretty much the same segment."
+    },
+    {
+      "id": 52,
+      "start": 288.56,
+      "end": 293.02,
+      "text": "You know, there's exceptions, but like you're going to be reaching out to C-suite, founder,"
+    },
+    {
+      "id": 53,
+      "start": 293.4,
+      "end": 299.0,
+      "text": "co-founder, maybe there's like a growth guy, like head of growth. I even do up to 200 headcount"
+    },
+    {
+      "id": 54,
+      "start": 299.0,
+      "end": 305.74,
+      "text": "just because, you know, you get more companies in there. And, you know, even at 100, 200,"
+    },
+    {
+      "id": 55,
+      "start": 306.52,
+      "end": 308.48,
+      "text": "you know, the CEO is, if you're reaching out to B2B, you're going to be reaching out to B2B."
+    },
+    {
+      "id": 56,
+      "start": 308.5,
+      "end": 314.3,
+      "text": "If you're reaching out to the CEO, he'll probably still, you know, I've had like CEOs like forward"
+    },
+    {
+      "id": 57,
+      "start": 314.3,
+      "end": 323.16,
+      "text": "that to their growth guy, like, hey, look at this. Anything above 200, it's, you know, if you're"
+    },
+    {
+      "id": 58,
+      "start": 323.16,
+      "end": 327.64,
+      "text": "reaching out to C-suite, they're probably like, there's too many layers below them for them to"
+    },
+    {
+      "id": 59,
+      "start": 327.64,
+      "end": 337.12,
+      "text": "really care. So like it says in here, there's many exceptions, so don't take this as an absolute rule."
+    },
+    {
+      "id": 60,
+      "start": 338.5,
+      "end": 345.64,
+      "text": "But I've had clients where I had a gaming client where they were doing like backends and we were"
+    },
+    {
+      "id": 61,
+      "start": 345.64,
+      "end": 351.22,
+      "text": "reaching out to, at first we just started reaching out to a list. And then after a while, I started"
+    },
+    {
+      "id": 62,
+      "start": 351.22,
+      "end": 356.76,
+      "text": "talking to the client and we realized, or they told me, they explained to me that, you know,"
+    },
+    {
+      "id": 63,
+      "start": 357.44,
+      "end": 361.98,
+      "text": "the CEO is like the money guy. And then you have the CTO that is like in charge of like,"
+    },
+    {
+      "id": 64,
+      "start": 362.12,
+      "end": 366.12,
+      "text": "you know, the technical aspect. And the two are very different. The two care about two very"
+    },
+    {
+      "id": 65,
+      "start": 366.12,
+      "end": 368.48,
+      "text": "different things. So the CEO cares about the money guy and the CTO cares about the CTO."
+    },
+    {
+      "id": 66,
+      "start": 368.5,
+      "end": 375.98,
+      "text": "And the CFO cares about money. He's the money man. Whereas like the CTO, all he cares about is like"
+    },
+    {
+      "id": 67,
+      "start": 375.98,
+      "end": 381.42,
+      "text": "making sure the game works and the technicals are correct. And like, you know, making sure he doesn't"
+    },
+    {
+      "id": 68,
+      "start": 381.42,
+      "end": 389.02,
+      "text": "have to debug this thing for like fucking forever. So you might have clients or, you know, certain"
+    },
+    {
+      "id": 69,
+      "start": 389.02,
+      "end": 394.02,
+      "text": "campaigns where it makes, it's a completely different buyer profile. Like you need to talk"
+    },
+    {
+      "id": 70,
+      "start": 394.02,
+      "end": 398.48,
+      "text": "to people differently. And in that respect, like, yes, you should definitely, you know,"
+    },
+    {
+      "id": 71,
+      "start": 398.5,
+      "end": 405.66,
+      "text": "at least segment for different buyer profiles, like messaging a CFO versus like messaging,"
+    },
+    {
+      "id": 72,
+      "start": 405.66,
+      "end": 412.6,
+      "text": "like an ops guy is probably going to be different messaging. So really like when it comes down to"
+    },
+    {
+      "id": 73,
+      "start": 412.6,
+      "end": 418.72,
+      "text": "segmenting, like you need to think about who you're reaching out to and like how you need to"
+    },
+    {
+      "id": 74,
+      "start": 418.72,
+      "end": 423.24,
+      "text": "talk to them. What do they care about? If you're working for a client, like this should all be"
+    },
+    {
+      "id": 75,
+      "start": 423.24,
+      "end": 427.98,
+      "text": "covered in the onboarding call. Like you should be asking questions specifically about this."
+    },
+    {
+      "id": 76,
+      "start": 428.5,
+      "end": 434.24,
+      "text": "But the way I think about this is I'm thinking about this as like, you know, you guys are trying"
+    },
+    {
+      "id": 77,
+      "start": 434.24,
+      "end": 441.0,
+      "text": "to build up your agency. So you're doing, when you start, you're doing your own to start with."
+    },
+    {
+      "id": 78,
+      "start": 441.0,
+      "end": 445.06,
+      "text": "And that's what you care about at the beginning. And that's what you should care about all the time."
+    },
+    {
+      "id": 79,
+      "start": 445.82,
+      "end": 451.22,
+      "text": "You should always focus on your own list before you focus on your client lists because your clients"
+    },
+    {
+      "id": 80,
+      "start": 451.22,
+      "end": 457.74,
+      "text": "could churn, but you're still going to be here. So you need to always do your own list. And the"
+    },
+    {
+      "id": 81,
+      "start": 457.74,
+      "end": 458.48,
+      "text": "reason I say that is,"
+    },
+    {
+      "id": 82,
+      "start": 458.5,
+      "end": 464.36,
+      "text": "you know, when I first started, I didn't do that. I got overwhelmed with client work and then,"
+    },
+    {
+      "id": 83,
+      "start": 464.48,
+      "end": 470.32,
+      "text": "you know, I didn't do some of my own lists and then later churn those clients and I didn't have"
+    },
+    {
+      "id": 84,
+      "start": 470.32,
+      "end": 476.9,
+      "text": "this backlog. So you, so that's like cardinal sin number one of, you know, running an agency. And"
+    },
+    {
+      "id": 85,
+      "start": 476.9,
+      "end": 486.32,
+      "text": "I'm getting off on a tangent here, but segmenting, that's segmenting. Security email gateway. So"
+    },
+    {
+      "id": 86,
+      "start": 486.58,
+      "end": 487.14,
+      "text": "this,"
+    },
+    {
+      "id": 87,
+      "start": 488.5,
+      "end": 493.54,
+      "text": "this is something that I didn't pay attention to for a long time. But it's just, you want to do it"
+    },
+    {
+      "id": 88,
+      "start": 493.54,
+      "end": 501.7,
+      "text": "to just protect your you want to do it to protect your infra. So security email gateways are"
+    },
+    {
+      "id": 89,
+      "start": 501.7,
+      "end": 510.98,
+      "text": "companies that basically you know, they protect a, you know, email addresses their servers that run"
+    },
+    {
+      "id": 90,
+      "start": 510.98,
+      "end": 516.82,
+      "text": "that, you know, filter emails coming in and out. The big names are called Barracuda proofpoint and"
+    },
+    {
+      "id": 91,
+      "start": 516.82,
+      "end": 517.54,
+      "text": "minecast."
+    },
+    {
+      "id": 92,
+      "start": 517.98,
+      "end": 518.48,
+      "text": "And"
+    },
+    {
+      "id": 93,
+      "start": 518.5,
+      "end": 531.18,
+      "text": "\u9b3c"
+    },
+    {
+      "id": 94,
+      "start": 531.18,
+      "end": 532.14,
+      "text": "And"
+    },
+    {
+      "id": 95,
+      "start": 532.14,
+      "end": 540.08,
+      "text": "then they'll email to them on a separate campaign, which you can do because you know, this excluding"
+    },
+    {
+      "id": 96,
+      "start": 540.08,
+      "end": 546.12,
+      "text": "SCGs does reduce your list. So when you start with this big list, and then you start reducing your"
+    },
+    {
+      "id": 97,
+      "start": 546.12,
+      "end": 547.98,
+      "text": "list, it's like it's painful to see like,"
+    },
+    {
+      "id": 98,
+      "start": 547.98,
+      "end": 553.86,
+      "text": "maybe another 5% to 10% of your list just disappear because they have SDGs."
+    },
+    {
+      "id": 99,
+      "start": 555.0,
+      "end": 556.12,
+      "text": "You can do it."
+    },
+    {
+      "id": 100,
+      "start": 556.26,
+      "end": 557.46,
+      "text": "It's totally up to you."
+    },
+    {
+      "id": 101,
+      "start": 559.0,
+      "end": 560.5600000000001,
+      "text": "How much do you want to roll the dice?"
+    },
+    {
+      "id": 102,
+      "start": 561.46,
+      "end": 566.52,
+      "text": "But yeah, the way that you do this is, you know, in clay,"
+    },
+    {
+      "id": 103,
+      "start": 566.52,
+      "end": 572.36,
+      "text": "it's very easy to pull the MX records as an enrichment."
+    },
+    {
+      "id": 104,
+      "start": 573.1,
+      "end": 576.54,
+      "text": "And then whatever comes up from those MX records,"
+    },
+    {
+      "id": 105,
+      "start": 576.54,
+      "end": 581.52,
+      "text": "you just create a prompt and, you know, clay and, you know,"
+    },
+    {
+      "id": 106,
+      "start": 581.62,
+      "end": 586.0,
+      "text": "I mean, Claude and Codex and they all understand what SDGs are."
+    },
+    {
+      "id": 107,
+      "start": 586.0799999999999,
+      "end": 588.56,
+      "text": "And so they'll have a list of who the SDGs are."
+    },
+    {
+      "id": 108,
+      "start": 588.8399999999999,
+      "end": 593.2199999999999,
+      "text": "So you put that into the prompt and it just says exclude any that,"
+    },
+    {
+      "id": 109,
+      "start": 593.2199999999999,
+      "end": 597.62,
+      "text": "you know, their MX records show these SDGs."
+    },
+    {
+      "id": 110,
+      "start": 598.5799999999999,
+      "end": 602.3,
+      "text": "And yeah, if you're running your list through Claude Code,"
+    },
+    {
+      "id": 111,
+      "start": 602.92,
+      "end": 604.9399999999999,
+      "text": "just put that prompt in."
+    },
+    {
+      "id": 112,
+      "start": 606.3199999999999,
+      "end": 606.52,
+      "text": "And."
+    },
+    {
+      "id": 113,
+      "start": 606.54,
+      "end": 608.3,
+      "text": "Going back to this MX record."
+    },
+    {
+      "id": 114,
+      "start": 608.3,
+      "end": 614.9599999999999,
+      "text": "So a lot of the big databases will actually have that as a column as like a data point."
+    },
+    {
+      "id": 115,
+      "start": 614.9599999999999,
+      "end": 616.92,
+      "text": "So I know AI Arc has it."
+    },
+    {
+      "id": 116,
+      "start": 617.4,
+      "end": 618.8399999999999,
+      "text": "Some of the other guys will have it."
+    },
+    {
+      "id": 117,
+      "start": 619.42,
+      "end": 623.98,
+      "text": "So that's information that you can pull that you'll have and you'll know what to exclude."
+    },
+    {
+      "id": 118,
+      "start": 625.0999999999999,
+      "end": 630.14,
+      "text": "So this is how to clean up your list."
+    },
+    {
+      "id": 119,
+      "start": 630.14,
+      "end": 633.66,
+      "text": "So after you, you know, you've come up with your big list."
+    },
+    {
+      "id": 120,
+      "start": 633.9599999999999,
+      "end": 636.5,
+      "text": "Now you need to clean it up, which means it's going to be."
+    },
+    {
+      "id": 121,
+      "start": 636.54,
+      "end": 637.92,
+      "text": "Cut down to size."
+    },
+    {
+      "id": 122,
+      "start": 638.3,
+      "end": 643.1999999999999,
+      "text": "And once you have it all cleaned up,"
+    },
+    {
+      "id": 123,
+      "start": 643.78,
+      "end": 652.68,
+      "text": "then you're almost ready to get it into your campaign and put it out into the wild."
+    }
+  ]
+}

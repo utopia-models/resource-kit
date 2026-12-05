@@ -1,0 +1,386 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 260.68,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 12.64,
+      "text": "Okay, so you have a big enough TAM, you've worked that out, you understand what the company sells, you know, you've checked all these boxes, and you're ready to actually like start building a list."
+    },
+    {
+      "id": 1,
+      "start": 12.64,
+      "end": 27.26,
+      "text": "So in my mind, there's two different types of lists. So there's the big databases. So almost all the B2B data comes from, you know, LinkedIn or Apollo, and then some of the other big databases."
+    },
+    {
+      "id": 2,
+      "start": 27.26,
+      "end": 44.260000000000005,
+      "text": "And the big databases are great, because it's easy to get started. You can just subscribe to one of these providers, like ListKit, Clay, Sales Navigator, which is LinkedIn, Apollo, AI Arc, etc."
+    },
+    {
+      "id": 3,
+      "start": 44.480000000000004,
+      "end": 56.8,
+      "text": "So these are, you know, you just sign up, and you can start getting the data. So the good news is they're easy to get started. The bad news is there's more competition."
+    },
+    {
+      "id": 4,
+      "start": 56.8,
+      "end": 57.08,
+      "text": "Yeah."
+    },
+    {
+      "id": 5,
+      "start": 57.08,
+      "end": 57.120000000000005,
+      "text": "Yeah."
+    },
+    {
+      "id": 6,
+      "start": 57.120000000000005,
+      "end": 57.22,
+      "text": "Yeah."
+    },
+    {
+      "id": 7,
+      "start": 57.22,
+      "end": 57.24,
+      "text": "Yeah."
+    },
+    {
+      "id": 8,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 9,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 10,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 11,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 12,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 13,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 14,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 15,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 16,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 17,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 18,
+      "start": 57.24,
+      "end": 57.24,
+      "text": ""
+    },
+    {
+      "id": 19,
+      "start": 57.24,
+      "end": 45.3,
+      "text": "Yeah."
+    },
+    {
+      "id": 20,
+      "start": 45.3,
+      "end": 45.44,
+      "text": "Yeah."
+    },
+    {
+      "id": 21,
+      "start": 45.44,
+      "end": 45.44,
+      "text": ""
+    },
+    {
+      "id": 22,
+      "start": 45.44,
+      "end": 45.44,
+      "text": ""
+    },
+    {
+      "id": 23,
+      "start": 45.44,
+      "end": 45.46,
+      "text": "Yeah."
+    },
+    {
+      "id": 24,
+      "start": 45.46,
+      "end": 45.480000000000004,
+      "text": "Yeah."
+    },
+    {
+      "id": 25,
+      "start": 45.480000000000004,
+      "end": 45.480000000000004,
+      "text": ""
+    },
+    {
+      "id": 26,
+      "start": 45.480000000000004,
+      "end": 45.52,
+      "text": "Yeah."
+    },
+    {
+      "id": 27,
+      "start": 45.52,
+      "end": 45.52,
+      "text": ""
+    },
+    {
+      "id": 28,
+      "start": 45.52,
+      "end": 45.540000000000006,
+      "text": "Yeah."
+    },
+    {
+      "id": 29,
+      "start": 45.540000000000006,
+      "end": 45.56,
+      "text": "Yeah."
+    },
+    {
+      "id": 30,
+      "start": 45.56,
+      "end": 45.56,
+      "text": ""
+    },
+    {
+      "id": 31,
+      "start": 45.56,
+      "end": 45.56,
+      "text": ""
+    },
+    {
+      "id": 32,
+      "start": 45.56,
+      "end": 45.58,
+      "text": "Yeah."
+    },
+    {
+      "id": 33,
+      "start": 57.26,
+      "end": 83.97999999999999,
+      "text": "No worries about jamming vision boards if there are\u043d\u044c bots taste Ahora Create Mental \uac00\uc6b4\ub370\u0443\u0433 quier a\u00fan stanie\u0430\u043a\u0430 perlu\u0435\u043d\u043d\u0430\u044f keh sided platinum"
+    },
+    {
+      "id": 34,
+      "start": 85.36,
+      "end": 86.1,
+      "text": "databases weeks"
+    },
+    {
+      "id": 35,
+      "start": 86.1,
+      "end": 87.22,
+      "text": "notifications"
+    },
+    {
+      "id": 36,
+      "start": 87.22,
+      "end": 92.88,
+      "text": "you can use cloud code to help you with that. Disco like is really good for helping you like"
+    },
+    {
+      "id": 37,
+      "start": 92.88,
+      "end": 100.03999999999999,
+      "text": "map out your TAM. Store leads is for e-comm guys. And there's, you know, a lot of other kind of"
+    },
+    {
+      "id": 38,
+      "start": 100.03999999999999,
+      "end": 107.16,
+      "text": "niche sources where they're not, it's not an obvious play like, like some of these big databases."
+    },
+    {
+      "id": 39,
+      "start": 107.44,
+      "end": 115.02,
+      "text": "So the downside is, you know, it takes more steps to get started. You have to work a little bit"
+    },
+    {
+      "id": 40,
+      "start": 115.02,
+      "end": 121.56,
+      "text": "harder. But the upside is there's less competition since it's, it's more work to get started. Like"
+    },
+    {
+      "id": 41,
+      "start": 121.56,
+      "end": 126.1,
+      "text": "people are lazy, you know, like when I first started, I never scraped Google maps because"
+    },
+    {
+      "id": 42,
+      "start": 126.1,
+      "end": 132.96,
+      "text": "like one, I didn't really know how. And then two, I was just like, this is, this is a pain in the ass."
+    },
+    {
+      "id": 43,
+      "start": 133.51999999999998,
+      "end": 138.56,
+      "text": "You can go either one on these. You know, when you first start, you probably want to test out"
+    },
+    {
+      "id": 44,
+      "start": 138.56,
+      "end": 143.2,
+      "text": "the big databases just because it's easier. But you know, these are not super difficult to"
+    },
+    {
+      "id": 45,
+      "start": 143.2,
+      "end": 145.0,
+      "text": "understand. So even when you're just starting,"
+    },
+    {
+      "id": 46,
+      "start": 145.02,
+      "end": 149.52,
+      "text": "you can, you know, go down a rabbit hole on, on Appify and you can be scraping Google maps"
+    },
+    {
+      "id": 47,
+      "start": 149.52,
+      "end": 157.08,
+      "text": "very quickly. So a couple of considerations. When you're starting out, when you're starting out,"
+    },
+    {
+      "id": 48,
+      "start": 157.14000000000001,
+      "end": 161.70000000000002,
+      "text": "data can get expensive really fast. So if you're, if you're subscribing to like"
+    },
+    {
+      "id": 49,
+      "start": 161.70000000000002,
+      "end": 169.5,
+      "text": "sales navigator and also Disco like, and then also list kit, like that can be like 600 bucks a month."
+    },
+    {
+      "id": 50,
+      "start": 171.86,
+      "end": 175.0,
+      "text": "So at the beginning, you might want to use scrapers that,"
+    },
+    {
+      "id": 51,
+      "start": 175.02,
+      "end": 183.64000000000001,
+      "text": "resell data for cheap. So just Google Apollo scrapers. Other kind of cheap option is smart lead"
+    },
+    {
+      "id": 52,
+      "start": 183.64000000000001,
+      "end": 188.62,
+      "text": "has data that kind of comes with your plan. I think it's an extra like 59 bucks a month."
+    },
+    {
+      "id": 53,
+      "start": 189.26000000000002,
+      "end": 197.04000000000002,
+      "text": "And you can get a lot of data from it. The filters are not as good as you might find in like Apollo"
+    },
+    {
+      "id": 54,
+      "start": 197.04000000000002,
+      "end": 202.8,
+      "text": "or list kit. But it's, it's super cheap. And it's something that you could begin testing like"
+    },
+    {
+      "id": 55,
+      "start": 202.8,
+      "end": 203.52,
+      "text": "right away."
+    },
+    {
+      "id": 56,
+      "start": 205.02,
+      "end": 231.82000000000002,
+      "text": "And then another consideration is always charge your clients correctly for infra. So you're going to be spending more money than you think on infra. So at the beginning, you have to, and I still do this, you have to test out like a bunch of different platforms. And that means you have to spend a lot to figure out like, what is your right platform? And then after a while, you're like, okay, I like this platform, I'm only going to spend on this. And so"
+    },
+    {
+      "id": 57,
+      "start": 231.82000000000002,
+      "end": 235.0,
+      "text": "So you want to,"
+    },
+    {
+      "id": 58,
+      "start": 235.02,
+      "end": 239.32000000000002,
+      "text": "you want to make sure you charge your clients correctly for infra."
+    },
+    {
+      "id": 59,
+      "start": 239.9,
+      "end": 245.24,
+      "text": "Okay, so that is kind of the two different types of lists."
+    },
+    {
+      "id": 60,
+      "start": 245.36,
+      "end": 250.0,
+      "text": "Now we're going to go into examples of building out actual lists using a big database."
+    },
+    {
+      "id": 61,
+      "start": 250.0,
+      "end": 254.72,
+      "text": "And then we're going to go through kind of some custom scraping like slash niche sources,"
+    },
+    {
+      "id": 62,
+      "start": 254.72,
+      "end": 260.68,
+      "text": "because I think the best way is to actually like see it and go through examples."
+    }
+  ]
+}

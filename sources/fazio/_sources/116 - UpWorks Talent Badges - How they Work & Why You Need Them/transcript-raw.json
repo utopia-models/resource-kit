@@ -1,0 +1,992 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 526.24,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.8200000000000003,
+      "text": "All right, let's talk about Upwork's talent badges."
+    },
+    {
+      "id": 1,
+      "start": 4.0200000000000005,
+      "end": 9.5,
+      "text": "It is very important to understand what these are because first and foremost, you can really"
+    },
+    {
+      "id": 2,
+      "start": 9.5,
+      "end": 10.32,
+      "text": "easily get these."
+    },
+    {
+      "id": 3,
+      "start": 11.52,
+      "end": 12.36,
+      "text": "It's not difficult."
+    },
+    {
+      "id": 4,
+      "start": 12.52,
+      "end": 13.74,
+      "text": "It just takes some consistency."
+    },
+    {
+      "id": 5,
+      "start": 14.48,
+      "end": 18.36,
+      "text": "And second of all, it is really important that you get these because they are further"
+    },
+    {
+      "id": 6,
+      "start": 18.36,
+      "end": 23.400000000000002,
+      "text": "proof that you are a good profile that people should be looking at to hire you."
+    },
+    {
+      "id": 7,
+      "start": 23.68,
+      "end": 27.36,
+      "text": "So looking at Upwork's talent badges, we kind of have three main ones."
+    },
+    {
+      "id": 8,
+      "start": 27.36,
+      "end": 30.16,
+      "text": "So number one is rising talent."
+    },
+    {
+      "id": 9,
+      "start": 30.3,
+      "end": 35.14,
+      "text": "So when you're new to Upwork, the rising talent badge lets client know that you are among"
+    },
+    {
+      "id": 10,
+      "start": 35.14,
+      "end": 38.34,
+      "text": "the best new freelancers in the Upwork marketplace."
+    },
+    {
+      "id": 11,
+      "start": 38.56,
+      "end": 44.519999999999996,
+      "text": "The criteria here is that you should, let's see, to be eligible for rising talent badge,"
+    },
+    {
+      "id": 12,
+      "start": 44.58,
+      "end": 49.2,
+      "text": "you must be invited by us, have an average of a 4.8 or above, and earn at least $250"
+    },
+    {
+      "id": 13,
+      "start": 49.2,
+      "end": 50.34,
+      "text": "in the past 12 months."
+    },
+    {
+      "id": 14,
+      "start": 50.54,
+      "end": 56.6,
+      "text": "So going back to my last video, which is like the 20-minute video on filling out your profile,"
+    },
+    {
+      "id": 15,
+      "start": 56.6,
+      "end": 62.160000000000004,
+      "text": "the reason that it's important to have a 100% complete profile is because this is part"
+    },
+    {
+      "id": 16,
+      "start": 62.160000000000004,
+      "end": 62.84,
+      "text": "of earning the badges."
+    },
+    {
+      "id": 17,
+      "start": 62.980000000000004,
+      "end": 65.76,
+      "text": "In order to earn the badges, you have to have a 100% complete profile."
+    },
+    {
+      "id": 18,
+      "start": 66.3,
+      "end": 68.68,
+      "text": "So there's other requirements here."
+    },
+    {
+      "id": 19,
+      "start": 68.7,
+      "end": 72.18,
+      "text": "I'm not going to go through every single one, but essentially maintain a 100% complete profile,"
+    },
+    {
+      "id": 20,
+      "start": 72.6,
+      "end": 74.96000000000001,
+      "text": "have submitted a profile or worked within the last 90 days."
+    },
+    {
+      "id": 21,
+      "start": 75.04,
+      "end": 77.88,
+      "text": "That's also why being consistent on the platform and using it is important."
+    },
+    {
+      "id": 22,
+      "start": 78.18,
+      "end": 80.4,
+      "text": "Having a job success score of 90% or higher."
+    },
+    {
+      "id": 23,
+      "start": 80.76,
+      "end": 85.14,
+      "text": "So what this means is whenever you go ahead and start projects, once you're done with"
+    },
+    {
+      "id": 24,
+      "start": 85.14,
+      "end": 86.58,
+      "text": "the project, a client."
+    },
+    {
+      "id": 25,
+      "start": 86.61999999999999,
+      "end": 89.8,
+      "text": "It's going to be able to leave you a rating and that will affect your job success score."
+    },
+    {
+      "id": 26,
+      "start": 89.8,
+      "end": 94.24,
+      "text": "So you want to make sure you do great work because these first few reviews that you get"
+    },
+    {
+      "id": 27,
+      "start": 94.24,
+      "end": 97.22,
+      "text": "are so, so important to get high ratings."
+    },
+    {
+      "id": 28,
+      "start": 97.32,
+      "end": 101.19999999999999,
+      "text": "Because if you get a really bad rating from the jump, it's going to put your profile in"
+    },
+    {
+      "id": 29,
+      "start": 101.19999999999999,
+      "end": 103.0,
+      "text": "a bad place and you're not going to be able to earn these badges."
+    },
+    {
+      "id": 30,
+      "start": 103.39999999999999,
+      "end": 106.72,
+      "text": "So you want to have a job success score of 90% or higher."
+    },
+    {
+      "id": 31,
+      "start": 106.74,
+      "end": 110.22,
+      "text": "If you've earned one, you can still qualify for a rising talent badge before earning a"
+    },
+    {
+      "id": 32,
+      "start": 110.22,
+      "end": 110.97999999999999,
+      "text": "job success score."
+    },
+    {
+      "id": 33,
+      "start": 111.17999999999999,
+      "end": 115.67999999999999,
+      "text": "So the point is, is like you want to be applying for jobs, getting jobs, and that is covered"
+    },
+    {
+      "id": 34,
+      "start": 115.67999999999999,
+      "end": 116.32,
+      "text": "again later."
+    },
+    {
+      "id": 35,
+      "start": 116.6,
+      "end": 119.41999999999999,
+      "text": "In the later modules, not have any account holds."
+    },
+    {
+      "id": 36,
+      "start": 119.47999999999999,
+      "end": 122.02,
+      "text": "That means they're not holding like any money back from you."
+    },
+    {
+      "id": 37,
+      "start": 122.03999999999999,
+      "end": 125.66,
+      "text": "Not having negative feedback from clients, having the identification verified badge."
+    },
+    {
+      "id": 38,
+      "start": 125.66,
+      "end": 127.02,
+      "text": "That's going to happen."
+    },
+    {
+      "id": 39,
+      "start": 127.11999999999999,
+      "end": 130.38,
+      "text": "Whatever you get your account set up, they're going to want to verify your identity."
+    },
+    {
+      "id": 40,
+      "start": 130.38,
+      "end": 131.79999999999998,
+      "text": "You will have to do that."
+    },
+    {
+      "id": 41,
+      "start": 132.32,
+      "end": 136.88,
+      "text": "And then all these different ones, follow terms of service, et cetera, et cetera."
+    },
+    {
+      "id": 42,
+      "start": 137.04,
+      "end": 138.42,
+      "text": "So that one's pretty simple."
+    },
+    {
+      "id": 43,
+      "start": 138.62,
+      "end": 144.24,
+      "text": "What this really comes down to is like you want to go ahead and get rolling in the platform"
+    },
+    {
+      "id": 44,
+      "start": 144.24,
+      "end": 144.57999999999998,
+      "text": "quick."
+    },
+    {
+      "id": 45,
+      "start": 144.68,
+      "end": 146.04,
+      "text": "You want to get your profile built out."
+    },
+    {
+      "id": 46,
+      "start": 146.04,
+      "end": 147.57999999999998,
+      "text": "You want to make sure it's 100% done."
+    },
+    {
+      "id": 47,
+      "start": 147.95999999999998,
+      "end": 149.57999999999998,
+      "text": "Then you want to start applying for jobs."
+    },
+    {
+      "id": 48,
+      "start": 149.73999999999998,
+      "end": 153.57999999999998,
+      "text": "You want to get a good review and you want to make sure those jobs have earned you at"
+    },
+    {
+      "id": 49,
+      "start": 153.57999999999998,
+      "end": 154.45999999999998,
+      "text": "least $250."
+    },
+    {
+      "id": 50,
+      "start": 155.38,
+      "end": 156.23999999999998,
+      "text": "That's pretty much it."
+    },
+    {
+      "id": 51,
+      "start": 157.28,
+      "end": 161.22,
+      "text": "And by the way, if you literally just search up Upworks talent badges, you can learn more"
+    },
+    {
+      "id": 52,
+      "start": 161.22,
+      "end": 161.94,
+      "text": "about these yourself."
+    },
+    {
+      "id": 53,
+      "start": 162.35999999999999,
+      "end": 163.62,
+      "text": "And then the benefits here."
+    },
+    {
+      "id": 54,
+      "start": 163.78,
+      "end": 167.66,
+      "text": "So a rising talent badge is going to display on your profile and project."
+    },
+    {
+      "id": 55,
+      "start": 167.7,
+      "end": 171.85999999999999,
+      "text": "This will automatically add more authority to you just because it's like, hey, he has"
+    },
+    {
+      "id": 56,
+      "start": 171.85999999999999,
+      "end": 172.22,
+      "text": "a badge."
+    },
+    {
+      "id": 57,
+      "start": 172.82,
+      "end": 175.98,
+      "text": "And then we have a one-time bonus of 30 free connects that help grow your business."
+    },
+    {
+      "id": 58,
+      "start": 175.98,
+      "end": 176.01999999999998,
+      "text": "So that's pretty much it."
+    },
+    {
+      "id": 59,
+      "start": 176.04,
+      "end": 179.04,
+      "text": "Now, you will also be able to offer consultations."
+    },
+    {
+      "id": 60,
+      "start": 179.95999999999998,
+      "end": 184.12,
+      "text": "So if we go over back to my profile, something that I'm able to activate is something called"
+    },
+    {
+      "id": 61,
+      "start": 184.12,
+      "end": 184.62,
+      "text": "a consultation."
+    },
+    {
+      "id": 62,
+      "start": 185.01999999999998,
+      "end": 189.84,
+      "text": "I always have this turned on just because, again, it's more signal to Upwork that I am"
+    },
+    {
+      "id": 63,
+      "start": 189.84,
+      "end": 190.64,
+      "text": "using the platform."
+    },
+    {
+      "id": 64,
+      "start": 191.18,
+      "end": 192.56,
+      "text": "So that is very important."
+    },
+    {
+      "id": 65,
+      "start": 192.66,
+      "end": 195.85999999999999,
+      "text": "You will be able to set that up once you have a rising talent badge."
+    },
+    {
+      "id": 66,
+      "start": 196.1,
+      "end": 199.44,
+      "text": "Now, let's go into top rated, which is this is the badge that I currently have."
+    },
+    {
+      "id": 67,
+      "start": 199.51999999999998,
+      "end": 203.01999999999998,
+      "text": "And what it says here is if you earn a top rated badge, you build a strong reputation"
+    },
+    {
+      "id": 68,
+      "start": 203.01999999999998,
+      "end": 205.98,
+      "text": "on Upwork by getting consistent, positive feedback from your clients."
+    },
+    {
+      "id": 69,
+      "start": 205.98,
+      "end": 209.56,
+      "text": "If you become top rated, you will represent the top 10% talent on Upwork."
+    },
+    {
+      "id": 70,
+      "start": 210.01999999999998,
+      "end": 213.89999999999998,
+      "text": "We update eligibility every two weeks to be sure to recognize the most current outstanding"
+    },
+    {
+      "id": 71,
+      "start": 213.89999999999998,
+      "end": 214.83999999999997,
+      "text": "members on our marketplace."
+    },
+    {
+      "id": 72,
+      "start": 215.29999999999998,
+      "end": 216.89999999999998,
+      "text": "And then the criteria here is the following."
+    },
+    {
+      "id": 73,
+      "start": 217.33999999999997,
+      "end": 220.64,
+      "text": "So you have to have a job success score of 90% or higher."
+    },
+    {
+      "id": 74,
+      "start": 220.79999999999998,
+      "end": 224.06,
+      "text": "You had your first project on Upwork more than 90 days ago."
+    },
+    {
+      "id": 75,
+      "start": 224.14,
+      "end": 226.6,
+      "text": "So that means you have to be on the platform for a little while to get this badge."
+    },
+    {
+      "id": 76,
+      "start": 227.0,
+      "end": 231.95999999999998,
+      "text": "You maintained a rising talent status or job success score of at least 90% for at least"
+    },
+    {
+      "id": 77,
+      "start": 231.95999999999998,
+      "end": 233.32,
+      "text": "13 of the last 16 weeks."
+    },
+    {
+      "id": 78,
+      "start": 233.32,
+      "end": 235.92,
+      "text": "So you have to make sure you have a good job."
+    },
+    {
+      "id": 79,
+      "start": 235.92,
+      "end": 239.48,
+      "text": "Success score, that just comes down to doing great work for your clients and having really"
+    },
+    {
+      "id": 80,
+      "start": 239.48,
+      "end": 241.55999999999997,
+      "text": "strong communication with those clients on the platform."
+    },
+    {
+      "id": 81,
+      "start": 242.48,
+      "end": 246.88,
+      "text": "Then we have 100% complete profile, 90% for those who have bought, who have brought their"
+    },
+    {
+      "id": 82,
+      "start": 246.88,
+      "end": 247.95999999999998,
+      "text": "profiles over from Elance."
+    },
+    {
+      "id": 83,
+      "start": 248.04,
+      "end": 250.17999999999998,
+      "text": "I don't even know what, what is Elance?"
+    },
+    {
+      "id": 84,
+      "start": 250.27999999999997,
+      "end": 251.29999999999998,
+      "text": "I forgot even what that was."
+    },
+    {
+      "id": 85,
+      "start": 251.51999999999998,
+      "end": 253.48,
+      "text": "The point is you need 100% complete profile."
+    },
+    {
+      "id": 86,
+      "start": 253.85999999999999,
+      "end": 257.86,
+      "text": "You need to have earned at least $1,000 USD on the platform in the last 12 months."
+    },
+    {
+      "id": 87,
+      "start": 257.91999999999996,
+      "end": 259.03999999999996,
+      "text": "You need up-to-date availability."
+    },
+    {
+      "id": 88,
+      "start": 259.3,
+      "end": 261.18,
+      "text": "If unavailable now, set a date estimate."
+    },
+    {
+      "id": 89,
+      "start": 261.52,
+      "end": 262.84,
+      "text": "So that goes again into here."
+    },
+    {
+      "id": 90,
+      "start": 262.94,
+      "end": 265.46,
+      "text": "You'll want to make sure your availability badge is turned on."
+    },
+    {
+      "id": 91,
+      "start": 265.92,
+      "end": 268.92,
+      "text": "Then we have an account in good standing."
+    },
+    {
+      "id": 92,
+      "start": 269.14000000000004,
+      "end": 273.0,
+      "text": "So with no recent holds and then activity on the platform, you want to make sure you"
+    },
+    {
+      "id": 93,
+      "start": 273.0,
+      "end": 274.68,
+      "text": "are sending proposals."
+    },
+    {
+      "id": 94,
+      "start": 274.88,
+      "end": 278.48,
+      "text": "So applying for jobs within the last 90 days."
+    },
+    {
+      "id": 95,
+      "start": 278.52000000000004,
+      "end": 279.44,
+      "text": "So it's very, very important."
+    },
+    {
+      "id": 96,
+      "start": 279.64000000000004,
+      "end": 281.68,
+      "text": "Ultimately, again, that just comes down to using the platform."
+    },
+    {
+      "id": 97,
+      "start": 281.92,
+      "end": 285.40000000000003,
+      "text": "Later on in this course, we're going to go into applying for jobs and what that entails"
+    },
+    {
+      "id": 98,
+      "start": 285.40000000000003,
+      "end": 286.24,
+      "text": "and everything around that."
+    },
+    {
+      "id": 99,
+      "start": 286.88,
+      "end": 290.52000000000004,
+      "text": "And then the benefits here, you're going to get a top rated badge that displays on your"
+    },
+    {
+      "id": 100,
+      "start": 290.52000000000004,
+      "end": 290.8,
+      "text": "profile."
+    },
+    {
+      "id": 101,
+      "start": 290.88,
+      "end": 295.22,
+      "text": "So if we go here, it literally says top rated, literally just the title of that makes people"
+    },
+    {
+      "id": 102,
+      "start": 295.22,
+      "end": 295.64,
+      "text": "understand."
+    },
+    {
+      "id": 103,
+      "start": 295.64,
+      "end": 298.0,
+      "text": "Like that I'm legit."
+    },
+    {
+      "id": 104,
+      "start": 299.36,
+      "end": 303.14,
+      "text": "So going back over here, we have, let's see."
+    },
+    {
+      "id": 105,
+      "start": 303.62,
+      "end": 304.02,
+      "text": "Yeah."
+    },
+    {
+      "id": 106,
+      "start": 304.09999999999997,
+      "end": 304.74,
+      "text": "Top rated badge."
+    },
+    {
+      "id": 107,
+      "start": 304.82,
+      "end": 306.8,
+      "text": "That's really, that's pretty much the biggest thing."
+    },
+    {
+      "id": 108,
+      "start": 306.97999999999996,
+      "end": 309.32,
+      "text": "It says fasterly payments on hourly contracts."
+    },
+    {
+      "id": 109,
+      "start": 309.41999999999996,
+      "end": 310.78,
+      "text": "I've never even done an hourly contract."
+    },
+    {
+      "id": 110,
+      "start": 310.86,
+      "end": 315.32,
+      "text": "I always work on a per project basis and then ability to offer consultations to share expertise"
+    },
+    {
+      "id": 111,
+      "start": 315.32,
+      "end": 315.84,
+      "text": "with clients."
+    },
+    {
+      "id": 112,
+      "start": 315.84,
+      "end": 318.64,
+      "text": "But I think that is also here in the benefits as well."
+    },
+    {
+      "id": 113,
+      "start": 318.9,
+      "end": 319.06,
+      "text": "Yeah."
+    },
+    {
+      "id": 114,
+      "start": 319.12,
+      "end": 323.15999999999997,
+      "text": "So the benefits of rising talent in terms of the ability to offer consultations, it's"
+    },
+    {
+      "id": 115,
+      "start": 323.15999999999997,
+      "end": 324.94,
+      "text": "the same, whether you're rising talent or top rated."
+    },
+    {
+      "id": 116,
+      "start": 324.94,
+      "end": 325.34,
+      "text": "Yeah."
+    },
+    {
+      "id": 117,
+      "start": 325.64,
+      "end": 327.14,
+      "text": "I'm going to go over the last two."
+    },
+    {
+      "id": 118,
+      "start": 327.52,
+      "end": 332.32,
+      "text": "I've never had top rated plus, but here is essentially the, the, you know, the criteria"
+    },
+    {
+      "id": 119,
+      "start": 332.32,
+      "end": 333.44,
+      "text": "and the benefits."
+    },
+    {
+      "id": 120,
+      "start": 333.44,
+      "end": 339.86,
+      "text": "So ultimately this comes down to having a strong reputation and having worked on longer"
+    },
+    {
+      "id": 121,
+      "start": 339.86,
+      "end": 340.62,
+      "text": "term contracts."
+    },
+    {
+      "id": 122,
+      "start": 340.71999999999997,
+      "end": 344.18,
+      "text": "So the criteria here is you've demonstrated consistent, high quality work with multiple"
+    },
+    {
+      "id": 123,
+      "start": 344.18,
+      "end": 344.53999999999996,
+      "text": "clients."
+    },
+    {
+      "id": 124,
+      "start": 344.88,
+      "end": 349.0,
+      "text": "You have an outstanding job success score of at least 90% and maintain top rated status."
+    },
+    {
+      "id": 125,
+      "start": 349.14,
+      "end": 352.24,
+      "text": "You have an up-to-date and complete freelancer or agency profile."
+    },
+    {
+      "id": 126,
+      "start": 352.59999999999997,
+      "end": 355.24,
+      "text": "You've accurately listed your current availability for new jobs."
+    },
+    {
+      "id": 127,
+      "start": 355.26,
+      "end": 355.62,
+      "text": "And it comes down to the benefits."
+    },
+    {
+      "id": 128,
+      "start": 355.62,
+      "end": 357.32,
+      "text": "So it's really important to start off with the top rated plus badge."
+    },
+    {
+      "id": 129,
+      "start": 357.32,
+      "end": 371.52,
+      "text": "So for me personally, I would have to work on a contract that's at least $10,000, which"
+    },
+    {
+      "id": 130,
+      "start": 371.52,
+      "end": 374.58,
+      "text": "I haven't done yet, which is why I don't have the top rated plus badge."
+    },
+    {
+      "id": 131,
+      "start": 374.82,
+      "end": 379.26,
+      "text": "I do have a, uh, a bold opinion on the top rated plus badge."
+    },
+    {
+      "id": 132,
+      "start": 379.36,
+      "end": 383.8,
+      "text": "Now this isn't necessarily factual, but I'm just putting this out here to, to make you"
+    },
+    {
+      "id": 133,
+      "start": 383.8,
+      "end": 384.5,
+      "text": "think about it."
+    },
+    {
+      "id": 134,
+      "start": 384.5,
+      "end": 385.5,
+      "text": "So I've heard that the top rated plus badge is a great idea."
+    },
+    {
+      "id": 135,
+      "start": 385.5,
+      "end": 391.06,
+      "text": "that top rated or just having the top rated badge might actually be better because top rated means"
+    },
+    {
+      "id": 136,
+      "start": 391.06,
+      "end": 395.02,
+      "text": "that you're still kind of within reach for whatever client wants to reach out to you."
+    },
+    {
+      "id": 137,
+      "start": 395.02,
+      "end": 399.44,
+      "text": "Whereas top rated plus, it might be the situation where a lot of people are just like, I don't"
+    },
+    {
+      "id": 138,
+      "start": 399.44,
+      "end": 403.48,
+      "text": "want top rated plus because they're almost too good for my project. I just want somebody top"
+    },
+    {
+      "id": 139,
+      "start": 403.48,
+      "end": 407.96,
+      "text": "rated. So hopefully that makes sense. But that's like what somebody had told me. Again, I'm not"
+    },
+    {
+      "id": 140,
+      "start": 407.96,
+      "end": 413.0,
+      "text": "saying that's factual. I'm just telling you what I've heard. So a top rated plus badge on your"
+    },
+    {
+      "id": 141,
+      "start": 413.0,
+      "end": 417.74,
+      "text": "profile and project, or here's the benefits. You get a top rated plus badge. So I can literally go,"
+    },
+    {
+      "id": 142,
+      "start": 417.86,
+      "end": 422.42,
+      "text": "and if I search a freelancer, let's just search in my same niche. So I'd go to freelancers and"
+    },
+    {
+      "id": 143,
+      "start": 422.42,
+      "end": 430.1,
+      "text": "then I can go to Klaviyo and let's wait until it loads. Give me one second. So if I search my niche"
+    },
+    {
+      "id": 144,
+      "start": 430.1,
+      "end": 438.46,
+      "text": "and then I go to top rated plus, it's going to show top rated plus profiles that are on the"
+    },
+    {
+      "id": 145,
+      "start": 438.46,
+      "end": 442.6,
+      "text": "platform. So you'll have this little like pink badge right here. And if I go into like this"
+    },
+    {
+      "id": 146,
+      "start": 442.6,
+      "end": 442.98,
+      "text": "profile for example, I'm going to go to top rated plus. So I'm going to go to top rated plus."
+    },
+    {
+      "id": 147,
+      "start": 443.0,
+      "end": 450.4,
+      "text": "It also says top rated plus right here. So that is that. And then last but not least, we have"
+    },
+    {
+      "id": 148,
+      "start": 450.4,
+      "end": 455.02,
+      "text": "expert vetted. So one second, I gotta get some water. My throat is like all itchy."
+    },
+    {
+      "id": 149,
+      "start": 457.24,
+      "end": 464.54,
+      "text": "So we have top or sorry, expert vetted. So after top rated plus, the final, the final, I guess,"
+    },
+    {
+      "id": 150,
+      "start": 464.86,
+      "end": 472.06,
+      "text": "you know, best badge, if you want to say best badge is expert vetted. So what this means,"
+    },
+    {
+      "id": 151,
+      "start": 472.06,
+      "end": 472.98,
+      "text": "and again, I don't have the exact number, but I do have the exact number of people that have"
+    },
+    {
+      "id": 152,
+      "start": 473.0,
+      "end": 477.16,
+      "text": "this badge. So I don't know too much about it. But you're going to go through a pre-screening"
+    },
+    {
+      "id": 153,
+      "start": 477.16,
+      "end": 481.44,
+      "text": "process with talent managers. If you become expert vetted, you will represent the top 1%"
+    },
+    {
+      "id": 154,
+      "start": 481.44,
+      "end": 485.02,
+      "text": "of talent on Upwork. If you're here, you're among the elite on Upwork and we want to let"
+    },
+    {
+      "id": 155,
+      "start": 485.02,
+      "end": 489.98,
+      "text": "prospective clients know about it. So I'm assuming there's some massive benefits to this."
+    },
+    {
+      "id": 156,
+      "start": 490.24,
+      "end": 493.88,
+      "text": "Under the criteria here, it says possess exceptional expertise in your field,"
+    },
+    {
+      "id": 157,
+      "start": 494.2,
+      "end": 498.42,
+      "text": "pass a screening process by talent managers, possess soft, strong, soft skills, including"
+    },
+    {
+      "id": 158,
+      "start": 498.42,
+      "end": 502.76,
+      "text": "excellent communication. And then here, here's some of the different benefits."
+    },
+    {
+      "id": 159,
+      "start": 503.0,
+      "end": 506.94,
+      "text": "I don't think anybody here is really going after this. So I'm not going to go over it too much."
+    },
+    {
+      "id": 160,
+      "start": 507.1,
+      "end": 511.14,
+      "text": "Again, if you want to search up Upwork talent badges and go through all the information and"
+    },
+    {
+      "id": 161,
+      "start": 511.14,
+      "end": 516.46,
+      "text": "then watch this video on the page, you can do that. But again, I don't think that's necessarily"
+    },
+    {
+      "id": 162,
+      "start": 516.46,
+      "end": 521.36,
+      "text": "important for you to, you to go after right now. I think the main thing is go after rising talent"
+    },
+    {
+      "id": 163,
+      "start": 521.36,
+      "end": 526.24,
+      "text": "and go after top rated. So that is everything on badges. Let's go into the next video."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 85.06,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.68,
+      "text": "Okay if you're a Poppy user you're gonna want to click below and download the"
+    },
+    {
+      "id": 1,
+      "start": 4.68,
+      "end": 10.02,
+      "text": "Seed Dance 2.0 skill for Poppy. This is it as a prompt and then you also want to"
+    },
+    {
+      "id": 2,
+      "start": 10.02,
+      "end": 14.76,
+      "text": "download your UGC script that you have example down below and then you're gonna"
+    },
+    {
+      "id": 3,
+      "start": 14.76,
+      "end": 19.48,
+      "text": "click chat. You're gonna connect both of these to Poppy and then here where it"
+    },
+    {
+      "id": 4,
+      "start": 19.48,
+      "end": 24.36,
+      "text": "says the actual model you want to make sure you're on cloud opus 4.7 it's"
+    },
+    {
+      "id": 5,
+      "start": 24.36,
+      "end": 29.080000000000002,
+      "text": "gonna get you the best results. Then you're gonna say execute the skill for"
+    },
+    {
+      "id": 6,
+      "start": 29.08,
+      "end": 34.519999999999996,
+      "text": "this UGC script and then what it's gonna do is follow the same principles"
+    },
+    {
+      "id": 7,
+      "start": 34.519999999999996,
+      "end": 39.36,
+      "text": "as the other one so it's gonna give you the directors brief it's gonna find the"
+    },
+    {
+      "id": 8,
+      "start": 39.36,
+      "end": 49.480000000000004,
+      "text": "Pinterest references so for example this video is kitchen counter woman"
+    },
+    {
+      "id": 9,
+      "start": 49.480000000000004,
+      "end": 54.7,
+      "text": "sipping wine like let's look at this one if I click here on Pinterest it's going"
+    },
+    {
+      "id": 10,
+      "start": 54.7,
+      "end": 58.959999999999994,
+      "text": "to give me yeah the reference of wine it's also gonna give me the"
+    },
+    {
+      "id": 11,
+      "start": 58.959999999999994,
+      "end": 59.06,
+      "text": "reference of wine so if you click here on Pinterest it's gonna give me the"
+    },
+    {
+      "id": 12,
+      "start": 59.06,
+      "end": 66.5,
+      "text": "references of the woman sipping the wine so for example you can find the"
+    },
+    {
+      "id": 13,
+      "start": 66.5,
+      "end": 70.9,
+      "text": "different shots here I'll begin with finding the creator first you just lock"
+    },
+    {
+      "id": 14,
+      "start": 70.9,
+      "end": 76.94,
+      "text": "in that creator and we're looking for like realistic UGC so there you can just"
+    },
+    {
+      "id": 15,
+      "start": 76.94,
+      "end": 80.84,
+      "text": "like the other one you can find that realistic creator it's shown on an iPhone"
+    },
+    {
+      "id": 16,
+      "start": 80.84,
+      "end": 85.06,
+      "text": "it looks like an iPhone and it works perfectly"
+    }
+  ]
+}

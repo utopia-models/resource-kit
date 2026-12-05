@@ -1,0 +1,558 @@
+# Resource kit pass 3: compute + finance + ops practice, and a structure/coverage audit (fleet#3378 ARCHITECT UPGRADES)
+# Checked 2026-11-28 against (fleet repo) map.yaml (113 entries, 16 domains) and control/filing/copymap.py.
+# Evidence tags: read = primary page fetched this pass; verify = URL answers 200 (curl -L) but page text not read.
+# Every pointer below answered HTTP 200 on 2026-11-28 (the 3 URLs that returned 404 were dropped: google/sre-book,
+# openrouter .../guides/features/limits, ovhcloud /en/startup/). Entry keys follow the CURRENT schema (`copy`, `how`, `status`)
+# so they can be pasted into map.yaml; the new fields from `structure.schema` are shown on add entries as a preview.
+
+summary:
+  counts: {add: 22, change: 11, merge_or_fix: 5}
+  critical_findings:
+    - "copymap.py line 94 prints e.get('what_we_copy') but map.yaml's key is `copy`: every prior-art suggestion shipped to a plan prints an EMPTY description. Fix: read e.get('copy'). (control/filing/copymap.py)"
+    - "copymap.load() overwrites the entry's own `id` with '<domain>/<slug-of-target>' (e.g. engine/kubernetes-job), so a card citing 'Prior art: engine-k8s-job' (the README rule) never matches what the tool prints. Fix: keep e['id'] when present."
+    - "Daytona: github.com/daytonaio/daytona is ARCHIVED (README: 'As of June 2026 core development moved to a private codebase'). The README of the kit lists Daytona under RUN as self-hostable; it is hosted-only now. Entry below says run the hosted service, never self-host the frozen repo."
+    - "Daytona startup page now says 'up to $100k' with $10K immediately (our note of 11-28 said to $50K). Eligibility is still unstated on the page."
+    - "Netflix/Dispatch (archived 2025-09) and Grafana OnCall OSS (archived 2026-03, moved to grafana-cold-storage) were candidates for incident tooling and are NOT added."
+    - "README says 78 entries / 4 statuses; map.yaml holds 113 entries and a 5th status 'proposed' (3 entries), plus undocumented keys `implement_in` and `note`."
+
+add:
+  # ---------------- compute (today remote_compute) ----------------
+  - id: compute-daytona
+    domain: compute
+    target: Daytona sandboxes (hosted)
+    kind: company
+    status: candidate
+    ring: assess
+    evidence: read
+    how: run
+    pointers:
+      docs: [https://docs.daytona.io/, https://www.daytona.io/pricing]
+      pricing: https://www.daytona.io/startups
+      repo: https://github.com/daytonaio/daytona   # ARCHIVED June 2026: reference only, do not self-host
+    copy: "Per-second billed sandboxes match one-shot job shape (2 vCPU, 4 GiB, 12 min = about $0.033/job at $0.0504/vCPU-h + $0.0162/GiB-h, our arithmetic from the 11-28 note). $200 signup credit without a card; startup program $10K on acceptance, page says up to $100K, reply 'in an hour, or a few'. Apply as the Eagle Eye product, not as an agency. Repo is archived: hosted service only, and keep the job spec provider-neutral (see compute-skypilot) so a Daytona change cannot strand us."
+    decided_where: RN/Hardware for 30 minute campaigns/remote_compute_v3_free.md section 0.1; fleet#2075
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    license: archived-proprietary-after-2026-06
+    cost: {free: "$200 signup, no card", paid: "$0.0504/vCPU-h"}
+    beaten_by: []
+    beats: [compute-aws-runners]   # for burst one-shots only; runners stay for CI
+  - id: compute-e2b
+    domain: compute
+    target: E2B sandboxes and startup program
+    kind: company
+    status: candidate
+    ring: assess
+    evidence: read
+    how: run
+    pointers:
+      repo: https://github.com/e2b-dev/E2B
+      docs: https://e2b.dev/docs
+      pricing: [https://e2b.dev/pricing, https://e2b.dev/startups]
+    copy: "One-time $20,000 credit + Pro for startups that raised under $5M, founded under 3 years ago, first-time E2B user (capacity limited; rejected can reapply after 3 months). Pro: up to 100 concurrent sandboxes (1,100 with add-on), sessions to 24 h, free pause/resume. Hobby: 1 h, 10 concurrent, $100 credit. SDK is Apache-2.0, so the sandbox API is a copyable interface even if the credit lapses."
+    decided_where: RN/Hardware for 30 minute campaigns/remote_compute_v3_free.md section 0.2; fleet#2075
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    license: Apache-2.0
+    cost: {free: "$100 Hobby credit; $20K startup"}
+  - id: compute-modal
+    domain: compute
+    target: Modal (Starter plan)
+    kind: company
+    status: chosen
+    ring: trial
+    evidence: read
+    how: run
+    pointers:
+      docs: https://modal.com/docs/guide/sandbox
+      repo: https://github.com/modal-labs/modal-client
+      pricing: [https://modal.com/pricing, https://modal.com/startups]
+    copy: "Modal-first stays the standing decision. Money we can actually get is the Starter $30/month compute credit (250 containers, 10 GPU concurrency); the startup credit program is closed to us (needs over $1M VC raised or partner network, per 11-28 read of /startups). CPU sandbox price $0.00003942 per physical core-second + $0.00000667 per GiB-second. Client is Apache-2.0 but the platform is not self-hostable."
+    decided_where: Tyler card (Modal first, fleet#2075); RN/Hardware for 30 minute campaigns/remote_compute_v3_free.md
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    license: client Apache-2.0, platform proprietary
+    cost: {free: "$30/month", paid: "per second"}
+  - id: compute-fly-machines
+    domain: compute
+    target: Fly.io Machines
+    kind: company
+    status: reference
+    ring: assess
+    evidence: read
+    how: run
+    pointers:
+      docs: [https://docs.fly.io/about/pricing, https://fly.io/docs/machines/api/]
+      repo: https://github.com/superfly/flyctl
+    copy: "Free plan: $1 credit with no card, then $5/month of usage once a card is on file, capped at 3 Machines, personal org only. Machines bill per second while running; a stopped Machine costs only $0.15/GB-month of rootfs. Copy the start-on-demand/stop-when-done Machines API for bursty jobs; too small a free allowance to carry a campaign (3 Machines). Earlier note: Fly startup credits gate on venture funding."
+    decided_where: this pass; RN/Remote build servers and credits/other_credits.md
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    license: flyctl Apache-2.0
+    cost: {free: "$1 then $5/month", paid: "per second"}
+  - id: compute-runpod
+    domain: compute
+    target: RunPod (serverless and pods)
+    kind: company
+    status: reference
+    ring: hold
+    evidence: read
+    how: run
+    pointers:
+      docs: https://docs.runpod.io/serverless/overview
+      pricing: [https://www.runpod.io/pricing, https://www.runpod.io/startup-program]
+      repo: https://github.com/runpod/runpod-python
+    copy: "GPU only. Startup program: Starter $1K for companies that raised under $1M, but the workload must be a real AI/ML product with real GPU needs and credits expire in 1 year. Our one-shots are CPU jobs and run `claude -p` on seats, so there is nothing to put on a GPU: hold until the fleet hosts its own model (fleet#2076). Reconsider only if free-model inference moves in-house."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2076
+    license: python SDK MIT (verify)
+    cost: {free: "$1K Starter credit (needs GPU workload)"}
+  - id: compute-github-codespaces
+    domain: compute
+    target: GitHub Codespaces (free monthly quota)
+    kind: system
+    status: reference
+    ring: assess
+    evidence: read
+    how: run
+    pointers:
+      docs: https://docs.github.com/en/billing/concepts/product-billing/github-codespaces
+      pricing: https://github.com/features/codespaces
+    copy: "Personal accounts get 120 core-hours/month on Free, 180 on Pro (a 2-core machine burns 2 core-hours per hour, so 60 or 90 real hours), 15/20 GB-month storage; without a payment method usage stops at the quota. A dev-environment quota, not a batch runner: use only as an overflow sandbox for PR checks that need a clean full environment (gh codespace create). Do not plan capacity on it."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    license: proprietary
+    cost: {free: "120 core-h/month (Free)"}
+  - id: compute-skypilot
+    domain: compute
+    target: SkyPilot
+    kind: repo
+    status: candidate
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      repo: https://github.com/skypilot-org/skypilot
+      docs: https://docs.skypilot.co/en/latest/
+    copy: "One task YAML (resources + setup + run) launched on any cloud or Kubernetes, with spot recovery and cheapest-region pick. Copy the provider-neutral job spec shape so a burst job is not welded to Modal or Daytona; run it only if two or more credit programs land at once (Apache-2.0, pushed 2026-11-28)."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    license: Apache-2.0
+  - id: compute-microsoft-startups
+    domain: compute
+    target: Microsoft for Startups (self-service Azure credits)
+    kind: doc
+    status: candidate
+    ring: assess
+    evidence: read
+    how: copy
+    pointers:
+      docs: https://learn.microsoft.com/en-us/startups/standard-benefits/unlock-more-benefits
+    copy: "Self-service route: $200 after LinkedIn verify, $5,000 after business verification (cancelled if not done within 90 days of signup), $25,000 after 5 Azure workloads running 60 days, up to $150K. Consultancy/agency excluded, so apply as the Eagle Eye product. Replaces the stale '$1,000 + $4,000' figure in other_credits.md. Needs an Azure card."
+    decided_where: RN/Hardware for 30 minute campaigns/remote_compute_v3_free.md section 0.4
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    cost: {free: "$200 to $5,000 to $150K by milestones"}
+  - id: compute-oracle-always-free
+    domain: compute
+    target: Oracle Cloud Always Free (Arm A1)
+    kind: doc
+    status: reference
+    ring: assess
+    evidence: read
+    how: run
+    pointers:
+      docs: https://docs.oracle.com/en-us/iaas/Content/FreeTier/resourceref.htm
+      pricing: https://www.oracle.com/cloud/free/
+    copy: "Always Free Arm A1: 1,500 OCPU-hours + 9,000 GB-hours/month (2 OCPU / 12 GB), home region only; idle instances are reclaimed if p95 CPU, network and memory all stay under 20% for 7 days. Free standing runner for CI overflow; the reclaim rule means it must run something real daily. Older notes cite 4 OCPU / 24 GB: per-user reports only."
+    decided_where: RN/Hardware for 30 minute campaigns/remote_compute_v3_free.md section 0.5
+    last_checked: 2026-11-28
+    owner: ops
+    feature: 2075
+    cost: {free: "2 OCPU / 12 GB always"}
+  # ---------------- finance (today domain_finance_spend) ----------------
+  - id: fin-litellm-budgets
+    domain: finance
+    target: LiteLLM proxy budgets (team / key)
+    kind: repo
+    status: candidate
+    ring: assess
+    evidence: read
+    how: run
+    pointers:
+      repo: https://github.com/BerriAI/litellm
+      docs: [https://docs.litellm.ai/docs/proxy/team_budgets, https://docs.litellm.ai/docs/proxy/virtual_keys, https://docs.litellm.ai/docs/proxy/users]
+    copy: "A team gets max_budget + budget_duration (1s to 30d); every key under the team shares it; over budget the gateway rejects BEFORE the call (budget_exceeded, HTTP 422, or 429 via budget_exceeded_status_code); Prometheus gauge litellm_remaining_team_budget_metric exposes headroom. That is the pre-commit check Paperclip's recorded-usage cap lacks. Only for pay-per-token or free-tier model calls routed in fleet#2076 (Claude runs on seats, no per-call spend). Repo license reads NOASSERTION in GitHub's API; core proxy is MIT, SSO/audit/multi-team are Enterprise: confirm which budget features are free before adopting."
+    decided_where: this pass; fleet#2076, fleet#1998
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+    license: MIT core + enterprise (verify)
+    beats: [fin-portkey-budgets]
+  - id: fin-portkey-budgets
+    domain: finance
+    target: Portkey gateway budget limits
+    kind: company
+    status: reference
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      docs: https://portkey.ai/docs/product/ai-gateway/virtual-keys/budget-limits
+    copy: "Budget limits attached to a virtual key (cost or token cap, alert threshold, periodic reset). Same control vocabulary as LiteLLM; keep as the commercial comparison only."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+    beaten_by: [fin-litellm-budgets]
+  - id: fin-stripe-issuing-controls
+    domain: finance
+    target: Stripe Issuing spending controls
+    kind: doc
+    status: candidate
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      docs: https://docs.stripe.com/issuing/controls/spending-controls
+    copy: "Per-card and per-cardholder spending limits (amount per interval, allowed or blocked merchant categories) enforced at authorization time, so the decline happens before money moves. This is the hard stop an agent company needs at the card, below any software cap. Copy as the design for purser virtual cards (one card per job class, limit per interval, category allow-list). Fleet does not hold an Issuing account: check cred find before assuming."
+    decided_where: this pass; fleet#1998
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+  - id: fin-anthropic-usage-cost-api
+    domain: finance
+    target: Anthropic Usage and Cost API
+    kind: doc
+    status: reference
+    ring: assess
+    evidence: verify
+    how: run
+    pointers:
+      docs: https://platform.claude.com/docs/en/build-with-claude/usage-cost-api
+    copy: "Programmatic usage and cost reports by model and workspace for the first-party API. Fleet runs Claude on subscription seats (no pay-per-use key), so this is relevant only if an API key is ever added; seat capacity is tracked in compute-seat-capacity instead."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+  - id: fin-langfuse-cost
+    domain: finance
+    target: Langfuse cost tracking per trace
+    kind: repo
+    status: reference
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      repo: https://github.com/langfuse/langfuse
+    copy: "Cost and token attribution per trace/session/user, so spend rolls up per job and per agent. Copy the attribution keys (job id, agent, model) into the spend ledger rows; do not run another service while the ledger already carries job id. Repo license reads NOASSERTION (MIT core plus enterprise dirs)."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+  - id: fin-finops-framework
+    domain: finance
+    target: FinOps Foundation framework (Inform, Optimize, Operate)
+    kind: doc
+    status: reference
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      docs: https://www.finops.org/framework/
+    copy: "Loop vocabulary only: allocate cost to an owner (Inform), cut waste (Optimize), set budgets and anomaly alerts (Operate). Use it to name the weekly spend job's three outputs: cost per job class, idle credits expiring, anomalies over 2x trailing week."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+  - id: fin-opencost
+    domain: finance
+    target: OpenCost
+    kind: repo
+    status: reference
+    ring: hold
+    evidence: verify
+    how: copy
+    pointers:
+      repo: https://github.com/opencost/opencost
+    copy: "Kubernetes cost allocation by namespace/label (Apache-2.0, CNCF). Hold: we run two owned boxes and no metered cluster; copy only the 'allocate by label' idea if jobs ever run on a metered Kubernetes cluster."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 1998
+  # ---------------- org practice -> ops_practice ----------------
+  - id: ops-google-sre-incident-response
+    domain: ops_practice
+    target: Google SRE Workbook (incident response, on-call)
+    kind: doc
+    status: candidate
+    ring: trial
+    evidence: verify
+    how: copy
+    pointers:
+      docs: [https://sre.google/workbook/incident-response/, https://sre.google/workbook/on-call/, https://sre.google/sre-book/emergency-response/]
+    copy: "Named incident roles (commander, ops, comms, planning) and a hand-off rule. For the fleet: every red run gets ONE owner issue and a state line; the Architect is commander, the master that owns the lane is ops. Not yet used: promote to adopt when the first incident issue follows it."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 3378
+  - id: ops-google-sre-postmortem
+    domain: ops_practice
+    target: Google SRE Workbook postmortem culture
+    kind: doc
+    status: candidate
+    ring: trial
+    evidence: read
+    how: copy
+    pointers:
+      docs: https://sre.google/workbook/postmortem-culture/
+    copy: "Blameless, factual wording; one owner; written within about a week of closing the incident; sections: summary (impact, root cause, duration), timeline, what went well / poorly / got lucky, action items. Every user-affecting outage gets at least one P0/P1 tracking issue; every action item has owner, priority, measurable end state and an issue number. Reward closing action items. Copy as the template for fault_audit-style notes, filed as a board issue, never a loose note."
+    decided_where: this pass; RN/Fleet v2 overnight/fault_audit.md
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 3378
+  - id: ops-pagerduty-incident-response
+    domain: ops_practice
+    target: PagerDuty incident response docs (open source)
+    kind: doc
+    status: candidate
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      docs: https://docs.pagerduty.com/ops-guides/incident-response-guide
+      repo: https://github.com/PagerDuty/incident-response-docs
+    copy: "Apache-2.0 runbook set: severity levels, who does what before / during / after, the commander's scripted phrases. Copy the severity table and the 'before an incident' training checklist for the runbook index; the old response.pagerduty.com address now redirects here."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 3378
+    license: Apache-2.0
+  - id: ops-runbook-as-alert-annotation
+    domain: ops_practice
+    target: Prometheus Operator runbooks
+    kind: repo
+    status: reference
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      docs: https://runbooks.prometheus-operator.dev/
+      repo: https://github.com/kubernetes-monitoring/kubernetes-mixin
+    copy: "One runbook page per alert, linked from the alert itself as runbook_url, each with: meaning, impact, diagnosis, mitigation. Copy: every fleet-events breaker or red-run event carries a runbook link; no event ships without one."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 3378
+  - id: ops-postmortem-corpus
+    domain: ops_practice
+    target: danluu/post-mortems, dastergon/postmortem-templates, upgundecha/howtheysre
+    kind: repo
+    status: reference
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      repo: [https://github.com/danluu/post-mortems, https://github.com/dastergon/postmortem-templates, https://github.com/upgundecha/howtheysre]
+    copy: "Corpora to search for prior art on a specific failure (agent loops, queue stalls, credential leaks) before writing our own postmortem. Template repo is last pushed 2023-07: use the Google template instead and keep this only as a lookup."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 3378
+    license: CC0-1.0 (two of three)
+  - id: ops-atlassian-incident-handbook
+    domain: ops_practice
+    target: Atlassian incident management handbook
+    kind: doc
+    status: reference
+    ring: assess
+    evidence: verify
+    how: copy
+    pointers:
+      docs: [https://www.atlassian.com/incident-management/handbook, https://www.atlassian.com/incident-management/postmortem/blameless]
+    copy: "Second opinion on severity and the blameless review; nothing here that Google SRE plus PagerDuty lack. Keep as tiebreaker."
+    decided_where: this pass
+    last_checked: 2026-11-28
+    owner: architect
+    feature: 3378
+    beaten_by: [ops-google-sre-incident-response]
+
+change:
+  - id: compute-credits
+    set:
+      target: AWS Activate and Cloudflare startup credit programs
+      pointers: {docs: [https://aws.amazon.com/startups/credits, https://www.cloudflare.com/forstartups/, https://aws.amazon.com/activate/]}
+      copy: "AWS Activate Founders: $1,000, up to $5,000, needs a Paid-plan AWS account, 5-10 business days; Stripe Atlas route exists (Org ID 1gFg3, per 11-28 note). Cloudflare Tier 3 $10K for bootstrapped under $1M, review up to 48 h, credits valid 1 year, Workers AI NOT covered for new startups from Dec 1, AI Gateway not covered, agencies and consultancies excluded, Containers not listed as covered. Playbook: apply as the Eagle Eye product. Other programs split into their own entries (Microsoft, Oracle); Google for Startups declined; DigitalOcean Hatch paused until early 2027."
+    why: "Old pointer https://www.cloudflare.com/startups/ replaced by /forstartups/ (the 11-28 read); conditions that change eligibility were missing."
+  - id: compute-offload-pattern
+    set:
+      copy: "Reasoning on the vendor API or seat, tool execution in a sandbox: the model call never runs inside the sandbox. Sandbox choice is compute-modal / compute-daytona / compute-e2b behind one job spec. Factory BYOK, Devin and OpenHands are the pattern sources only."
+    why: "Now points at concrete sandboxes instead of leaving them implicit."
+  - id: compute-aws-runners
+    set: {status: candidate, ring: assess, beaten_by: [compute-oracle-always-free]}
+    why: "Owned boxes plus Oracle free A1 cover CI overflow at $0; keep only as the scale-to-zero spot design."
+  - id: compute-seat-capacity
+    set: {ring: adopt, license: subscription}
+    why: "In production use; the only entry here that is."
+  - id: org-sre-verification
+    set:
+      target: Google SRE Book release engineering (canary and soak)
+      pointers: {docs: https://sre.google/sre-book/release-engineering/}
+      status: reference
+    why: "Old pointer was the book's index page, not the canary chapter. Also overlaps engine-google-sre (same book): that entry covers overload retries, this one covers release verification; names now say so."
+  - id: engine-google-sre
+    set: "target: Google SRE book (Handling Overload: retry budgets), see also org-sre-verification"
+    why: "Disambiguate from org-sre-verification."
+  - id: erpnext-budget-plus-paperclip-caps
+    set:
+      status: chosen
+      ring: trial
+      copy_append: " Add: put a pre-commit gate in front (see fin-litellm-budgets for model calls, fin-stripe-issuing-controls for card spend); caps on recorded usage are the second layer, not the first."
+    why: "The existing caveat (in-flight work overshoots) now has named designs that close it."
+  - id: project-vend
+    set: {status: reference, note: "lesson shared with agents-anthropic-project-vend; keep the price floor / discount ceiling rule here only"}
+    why: "Same two Anthropic pages are cited twice (agents-anthropic-project-vend, chosen, and this)."
+  - id: akaunting
+    set: {how: null, ring: hold}
+    why: "how: copy is wrong for an entry whose copy line says 'no reason to switch'. Merge with bigcapital (below)."
+  - id: bigcapital
+    set: {how: null, ring: hold}
+    why: "same"
+  - id: brex
+    set: {ring: hold, beaten_by: [ramp]}
+    why: "Copy line says 'same vocabulary as Ramp; reference only'."
+
+demote_or_merge:
+  - {id: akaunting, action: merge_into, into: fin-ledger-alternatives, reason: "two entries with the identical copy line 'no reason to switch'; one entry, two repo pointers"}
+  - {id: bigcapital, action: merge_into, into: fin-ledger-alternatives, reason: "as above"}
+  - {id: brex, action: merge_into, into: ramp, reason: "Brex copy line defers to Ramp; one entry 'Ramp and Brex spend management' with both pointers"}
+  - {id: agents-anthropic-project-vend, action: keep_but_cross_link, to: project-vend, reason: "agents entry keeps the procedure lesson, finance entry keeps the price-floor lesson; add `see:` both ways"}
+  - {id: org-agency-playbooks, action: fix_pointer, reason: "both pointers are private github.com/utopia-models URLs (checked via API only); mark `private: true` so the check treats an outage as unchecked, not failed"}
+
+structure:
+  domains:
+    problem: "16 domains with 3 naming styles: bare (engine), prefixed (domain_sales_pipeline_crm, domain_finance_spend), and verb-ish (outbound_copy, org_practice). copymap.norm_domain strips 'domain_' only at lookup, so the file and the tool disagree. Domain 'desks' holds 4 and 'eagle' holds 2 and 'org_practice' holds 2; 'agents' holds 35 (31% of the kit)."
+    proposed_list:   # 18 domains, lowercase snake, singular noun for the area; matches a FLEET-V2 feature or a build concern
+      - {name: engine, was: engine, feature: 1976, note: "jobs, queues, retries, claim files"}
+      - {name: agents, was: agents, feature: "4119, 3378", note: "harness, skills, hooks, plugins, multi-agent; split if over 25: see split_rule"}
+      - {name: models, was: NEW, feature: 2076, note: "free/open models, tiers, routers (opencode, LiteLLM routing, OpenRouter limits). NO domain today although fleet#2076 is a whole feature"}
+      - {name: ci_cd, was: ci_cd, feature: "1976 CI lane", note: "runners, merge queue, checker"}
+      - {name: board, was: board_tracking, feature: 2018, note: "task contract, ADR, feeds"}
+      - {name: desks, was: desks, feature: 2461, note: "computer-use drivers, human pacing"}
+      - {name: devices, was: NEW, feature: 2007, note: "phones, browsers, signed-in desks, 2FA, tailnet; nothing in the kit covers fleet#2007 (access pattern sources: Tailscale, Neko/Selkies are in desks)"}
+      - {name: eagle, was: eagle, feature: 2097, note: "Eagle Eye, Vizier, laptop presence"}
+      - {name: inbound, was: inbound, feature: 2608, note: "one inbox, contact lock"}
+      - {name: roosts, was: roosts, feature: 2486, note: "friend help, OpenClaw, owner model"}
+      - {name: outbound, was: outbound_copy, feature: "2022, 2060", note: "cold copy, sequences, personalization; rename drops 'copy' which every entry would otherwise claim"}
+      - {name: vsl, was: vsl, feature: "2022, 2060", note: "video sales letters, founder video"}
+      - {name: one_shot, was: one_shot, feature: "2022, 2060", note: "build-and-demo per job"}
+      - {name: voice, was: voice, feature: "agents-to-jobs voice", note: "calls, gateway"}
+      - {name: sales_crm, was: domain_sales_pipeline_crm, feature: 1998, note: "stage model, follow-up rules, CRM"}
+      - {name: finance, was: domain_finance_spend, feature: 1998, note: "ledger, spend gates, credits, funding"}
+      - {name: compute, was: remote_compute, feature: "2075, 4121", note: "sandboxes, credits, runners, own hardware (absorbs hardware feature fleet#4121)"}
+      - {name: ops_practice, was: org_practice, feature: "3378, 2085", note: "SRE, incidents, postmortems, retiring legacy, publishing (open-source release practice fleet#4120)"}
+    renames: {remote_compute: compute, org_practice: ops_practice, outbound_copy: outbound, board_tracking: board, domain_sales_pipeline_crm: sales_crm, domain_finance_spend: finance}
+    rename_cost: "copymap.norm_domain already maps domain_x to x, so lookups keep working; a one-time sed on map.yaml and the README line. The Eagle one-line domain list in README must change in the same PR."
+    not_added: ["goals (fleet#1998 first half): fold into finance + board; goals->work has no outside source worth a domain yet", "cleanup (fleet#2085, #4295): practice, goes to ops_practice", "hardware (#4121): fold into compute", "open_source publishing (#4120): fold into ops_practice"]
+
+  coverage_gaps:   # FLEET-V2 #1970 sub-issues listed 2026-11-28 (gh api repos/utopia-models/fleet/issues/1970/sub_issues?per_page=100): 22 rows, 3 closed/overflow
+    - {feature: 2007, title: "DEVICES + ACCESS", domain_today: none, action: "new domain devices"}
+    - {feature: 2076, title: "FREE AI USAGE", domain_today: none (fragments in agents and compute-seat-capacity), action: "new domain models; seed from RN/Free AI usage/ and RN/AI usage funding and credits/free_model_alternatives.md"}
+    - {feature: 1998, title: "GOALS + MONEY", domain_today: finance only (money half), action: "sales_crm and finance cover it; goals half has no entry"}
+    - {feature: 4121, title: "HARDWARE", domain_today: none, action: "fold into compute"}
+    - {feature: 4120, title: "OPEN SOURCE", domain_today: none, action: "ops_practice: seed with how proven projects publish (CONTRIBUTING, release notes, license choice)"}
+    - {feature: "2085, 4295", title: "CLEANUP / KNOWLEDGE RETIRE", domain_today: none, action: "ops_practice entry: strangler-fig / deprecation-policy sources"}
+    - {feature: 1991, title: "CUTOVER: Paperclip", domain_today: engine (engine-paperclip, -deepen), action: "covered"}
+    - {feature: "2018", title: "BOARD", domain_today: board_tracking, action: covered}
+    - {feature: "2002, 2077", title: "YOUR ASKS", domain_today: none directly (it is the ask-to-job contract), action: "board entry board-task-contract covers it; add owner_feature 2002 to it"}
+    - {feature: "2022, 2060, 4210", title: "ONE-SHOTS", domain_today: one_shot, vsl, outbound_copy, action: covered}
+    - {feature: 2075, title: "REMOTE COMPUTE", domain_today: remote_compute, action: "this pass deepens it from 4 to 12 entries"}
+    - {feature: "2097", title: "EAGLE UPGRADES", domain_today: eagle (2), action: "thin: 2 candidates only"}
+    - {feature: 2461, title: "HUMAN DESKS", domain_today: desks (4), action: covered but thin"}
+    - {feature: 2486, title: "ROOSTS", domain_today: roosts, action: covered}
+    - {feature: 2608, title: "INBOUND", domain_today: inbound, action: covered}
+    - {feature: 3378, title: "ARCHITECT UPGRADES", domain_today: board_tracking + org_practice, action: "covered; this kit is its own deliverable"}
+    - {feature: 4119, title: "AGENTS TO JOBS", domain_today: agents + engine, action: covered}
+    - {feature: "1976, 2080, 3022, 4122", title: "ENGINE and overflow", domain_today: engine, ci_cd, action: covered}
+    - note: "Overflow features (#2080, #3022, #4122, #4210, #2077) are continuations, not separate topics: map them to their parent's domain."
+
+  schema:
+    keep: [id, domain, target, kind, status, evidence, pointers, copy, decided_where, last_checked, owner, how, refs]
+    document_or_delete: ["implement_in (used by 1+ sales entry, undocumented)", "note (used, undocumented)", "status 'proposed' (3 entries, undocumented): fold into ring: assess"]
+    add:
+      - {field: ring, values: "adopt | trial | assess | hold", replaces: status, see: radar_verdict}
+      - {field: role, values: "runs | copied_design | prior_art", why: "Radar has no non-recommendation ring; 'reference' entries (lessons, corpora) are neither adopted nor rejected, so say what the entry is for instead of overloading status"}
+      - {field: feature, values: "FLEET-V2 feature issue number (int or list)", why: "owner_feature; one lookup from card to board; the 22 sub-issues of #1970 are the closed list"}
+      - {field: license, values: "SPDX id, 'proprietary', 'subscription', or 'archived-<why>'", why: "decides FORK vs RUN vs COPY: AGPL (Daytona was, Grafana OnCall, Lago, build-your-own-radar) cannot be forked into a proprietary product; GitHub's API reports NOASSERTION for litellm and langfuse (mixed trees), so write it by hand"}
+      - {field: cost, values: "{free: '<what>', paid: '<unit price>'}", why: "free-first is a standing decision; today the number sits inside the copy prose"}
+      - {field: beats, values: "list of entry ids", why: "supersession; weekly job prunes the beaten one after 2 checks"}
+      - {field: beaten_by, values: "list of entry ids", why: "inverse of beats; either side is enough, the job fills the other"}
+      - {field: see, values: "list of entry ids", why: "cross-link duplicates (project-vend pair, google-sre pair)"}
+      - {field: private, values: bool, why: "pointers under github.com/utopia-models are API-checked; unchecked is not a failure"}
+    id_rule: "id is `<domain>-<slug>`, kebab, unique, never renamed (rename = new id + beaten_by on the old). copymap must use it, not recompute it."
+    code_fixes_required:
+      - "copymap.py:94 `what_we_copy` -> `copy`  (all suggestions print empty text today)"
+      - "copymap.load(): keep e['id'] if present; derive only as a fallback"
+      - "copymap.py docstring says `what_we_copy`; the kit key is `copy`: pick one (recommend `copy`, already 113 entries)"
+      - "check_pointers.py: add a lint for unknown keys, duplicate ids, unknown domain, `beats` ids that do not exist, and `feature` not in the #1970 sub-issue list"
+
+  feature_links:
+    recommendation: "Link by issue number, not by path. Only 4 of 22 features have a docs/features/<slug>/ folder (architect-upgrades, eagle-upgrades, roosts, upwork-oneshot), so a path link would be empty for 18."
+    mechanism:
+      - "entry.feature: 2075 (issue number, always present)"
+      - "check_pointers resolves it to docs/features/*/README.md when a README names that number in its first heading (`fleet#NNNN`) and writes the path into a generated column; no stored path to drift"
+      - "when a feature home folder is created, its README gets a generated 'Prior art' section listing `entries where feature == N` (one script, rebuilt by the weekly job): the kit stays the single source, the feature page is a view"
+      - "Backstage does the same with a relation instead of a copied field: `spec.system` and `dependsOn` on the entity, back-references computed by the catalog (backstage.io descriptor-format, read 2026-11-28)"
+
+  size_and_quality_bar:
+    entries_per_domain: {target: "5 to 15", split_above: 25, merge_below: 3, now: "agents 35 (split), engine 13, ci_cd 10, finance 7 -> 13, compute 4 -> 12, desks 4, eagle 2, ops_practice 2 -> 9"}
+    kit_total: "soft cap 150; at 113 now plus about 21 here = 134"
+    reference_ratio: "at most 40% of a domain may be ring none/prior_art; today agents is 7 reference + 5 candidate + 21 chosen, fine; finance is 6 of 7 reference (86%), which is the problem this pass fixes"
+    admit_rule: "An entry needs: one primary pointer that answered 200 this check; a `copy` line that names the specific thing taken (a number, a field, a rule), not the product; an owner; a feature number. Entries with `copy` shorter than 12 words (akaunting, bigcapital, brex, frappe-books-stack) are merged or deleted."
+    prune_rule:
+      - "weekly job opens ONE pr: dead pointer 2 weeks in a row -> status hold + `pointer_dead: date`; hold for 60 days with no `beats` activity -> delete (history stays in git)"
+      - "archived or relicensed source repo (Daytona, Dispatch, OnCall found today) -> ring drops one step at once and `license` is rewritten; the weekly job reads repo.archived from the GitHub API"
+      - "assess for 90 days with no card citing it -> hold; trial for 90 days without a merged PR that used it -> assess"
+      - "adopt requires production use named in decided_where (PR or run id): same bar Thoughtworks uses for Trial"
+    reasoning: "Radar culls blips when the list gets crowded (FAQ: 'tries to limit how many blips'); awesome-lists reject unmaintained or archived items; CNCF landscape keeps one box per product and requires 300+ stars. We combine: one box per product, no archived items at admission, cap per domain."
+
+  comparison:   # primary sources read 2026-11-28
+    backstage_software_catalog:
+      source: https://backstage.io/docs/features/software-catalog/descriptor-format
+      shape: "YAML entity: apiVersion, kind, metadata {name, namespace, title, description, labels, annotations, tags, links}, spec {type, lifecycle, owner, system, dependsOn}; relations are computed by processors, not written"
+      take: ["required owner and lifecycle (we have owner; our `ring` plays lifecycle)", "computed back-references (beats/beaten_by, feature page 'Prior art')", "kind taxonomy (Component, Resource, System, Domain): our `domain` is Backstage's Domain; we do not need kinds beyond ours"]
+      leave: ["namespaces, apiVersion, Location kind: overkill for 134 entries in one file"]
+    thoughtworks_tech_radar:
+      source: https://www.thoughtworks.com/radar/faq
+      shape: "4 quadrants (Techniques, Platforms, Tools, Languages and Frameworks) x 4 rings; twice-yearly; about 18-person board decides; blip enters Trial only after production use; fourth ring now named 'Caution' on the FAQ (older editions and tooling say Hold)"
+      take: ["ring is a recommendation with an evidence bar", "periodic cull", "build-your-own-radar (AGPL-3.0, 2,598 stars) renders a CSV/JSON of name, ring, quadrant, isNew, description: a free render of our map"]
+      leave: ["quadrants: our domains are the axis", "closed nomination: Tyler and the job add entries by one line"]
+    awesome_lists:
+      source: https://github.com/sindresorhus/awesome/blob/main/pull_request_template.md
+      take: ["admission is a checklist", "no unmaintained / archived / deprecated / missing-docs items; unmaintained go to a separate file", "one-line description per entry", "curation of the best, not everything"]
+      leave: ["CC0 requirement, badges, contents section: for public lists; ours is private"]
+    cncf_landscape:
+      source: https://github.com/cncf/landscape
+      take: ["flat landscape.yml of items, alphabetical, PR-edited, regenerated daily", "one category per product", "objective admission bar (300+ stars, clear fit)", "TAG derived from a category map instead of typed per item (our `domain -> owner` could be derived the same way)"]
+      leave: ["no documented pruning process: do not copy; use the awesome and Radar rules for removal"]
+
+  radar_verdict:
+    answer: "Yes, adopt the Radar rings in place of `status`, with one addition."
+    why:
+      - "Our status mixes two things: a decision (chosen / rejected) and a relationship (reference = we read it, took nothing). Radar rings are one axis, a recommendation with a stated evidence bar, and give a promote and demote rule our statuses lack."
+      - "Mapping is mechanical: chosen -> adopt; candidate -> assess, or trial once a PR used it; proposed -> assess; rejected -> hold; reference -> assess with role: prior_art (or ring omitted)."
+      - "Radar's rule that Trial needs production use is the missing bar: today 'chosen' is set by a Tyler card before anything runs (erpnext budget caps are 'chosen' with decided_where 'pending Tyler card')."
+      - "build-your-own-radar can render the kit as a radar page for the open-source feature (fleet#4120) with no code of ours."
+    addition: "Keep `role` (runs | copied_design | prior_art) because Radar has no ring for 'a lesson we read'. Use ring: hold for rejected and for 'beaten' entries; note the Thoughtworks FAQ now says Caution, we keep Hold (older, widely known, matches build-your-own-radar's default sheet)."
+    migration: "One scripted PR rewriting 113 status values; keep `status` readable by copymap for one release (copymap prints ring when present, else status). No gate depends on it (copymap only prints it)."

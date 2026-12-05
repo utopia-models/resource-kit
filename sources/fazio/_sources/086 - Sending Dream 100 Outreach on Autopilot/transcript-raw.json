@@ -1,0 +1,896 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 572.42,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.76,
+      "text": "Recording perfect. Hey guys, I hope everyone's doing okay. So this video"
+    },
+    {
+      "id": 1,
+      "start": 4.76,
+      "end": 11.120000000000001,
+      "text": "essentially breaks down how you can create an email sequence so that your"
+    },
+    {
+      "id": 2,
+      "start": 11.120000000000001,
+      "end": 15.040000000000001,
+      "text": "follow-ups are done automatically and you're able to do Dream100 okay."
+    },
+    {
+      "id": 3,
+      "start": 15.040000000000001,
+      "end": 19.28,
+      "text": "Awesome. So I've got obviously my account and I've got an account, I've just"
+    },
+    {
+      "id": 4,
+      "start": 19.28,
+      "end": 22.68,
+      "text": "created an account from scratch. I'm just gonna walk you through it okay. Cool."
+    },
+    {
+      "id": 5,
+      "start": 22.68,
+      "end": 29.28,
+      "text": "So we go log in. Amazing. So we got a new account from scratch. So first and"
+    },
+    {
+      "id": 6,
+      "start": 29.28,
+      "end": 36.160000000000004,
+      "text": "foremost everything that I'm about to outline you can do with Smart Lead. You"
+    },
+    {
+      "id": 7,
+      "start": 36.160000000000004,
+      "end": 41.7,
+      "text": "can do it with Instantly. You can do it with any of these cold email platforms."
+    },
+    {
+      "id": 8,
+      "start": 41.7,
+      "end": 48.120000000000005,
+      "text": "I'm sure you guys will know more. Now I just used this one because the founder"
+    },
+    {
+      "id": 9,
+      "start": 48.120000000000005,
+      "end": 53.7,
+      "text": "of this company DM'd me on LinkedIn like a year ago and was like hey I'm launching"
+    },
+    {
+      "id": 10,
+      "start": 53.7,
+      "end": 59.28,
+      "text": "this SaaS for cold email I'd love for you to test it out etc and he was kind of"
+    },
+    {
+      "id": 11,
+      "start": 59.28,
+      "end": 64.16,
+      "text": "pissed off when he walked through his Spotify profile while marketing social"
+    },
+    {
+      "id": 12,
+      "start": 64.16,
+      "end": 67.74000000000001,
+      "text": "networks where his \u00fcst contagious messages switch acrossOP\u89c1kea"
+    },
+    {
+      "id": 13,
+      "start": 67.74000000000001,
+      "end": 83.46000000000001,
+      "text": "rupeesANGIND FOUND\u30ba"
+    },
+    {
+      "id": 14,
+      "start": 83.48,
+      "end": 87.22,
+      "text": "AFTER"
+    },
+    {
+      "id": 15,
+      "start": 87.24000000000001,
+      "end": 87.44,
+      "text": "TIME"
+    },
+    {
+      "id": 16,
+      "start": 87.46000000000001,
+      "end": 87.92,
+      "text": "toothbrush"
+    },
+    {
+      "id": 17,
+      "start": 87.94,
+      "end": 88.42,
+      "text": "aroo"
+    },
+    {
+      "id": 18,
+      "start": 88.46000000000001,
+      "end": 89.14,
+      "text": "wand"
+    },
+    {
+      "id": 19,
+      "start": 89.14,
+      "end": 89.28,
+      "text": "\u00f3t"
+    },
+    {
+      "id": 20,
+      "start": 89.28,
+      "end": 94.36,
+      "text": "nice little save there cool cool cool cool cool hopefully that helps amazing so let's get into it"
+    },
+    {
+      "id": 21,
+      "start": 94.36,
+      "end": 100.56,
+      "text": "now i think what i'll do is i'll just use my actual one so um you need to have a bunch of"
+    },
+    {
+      "id": 22,
+      "start": 100.56,
+      "end": 108.74000000000001,
+      "text": "domains so very simply you go on to go daddy or pork bun cloudflare i don't know you guys are far"
+    },
+    {
+      "id": 23,
+      "start": 108.74000000000001,
+      "end": 113.14,
+      "text": "more technical than i am and you buy a bunch of domains and then you've got then you can have it"
+    },
+    {
+      "id": 24,
+      "start": 113.14,
+      "end": 117.5,
+      "text": "via google workspace or you can use premium inboxes but just get a bunch of domains okay cool"
+    },
+    {
+      "id": 25,
+      "start": 117.5,
+      "end": 126.02,
+      "text": "then you you can warn them up here um and very simply you then um and then very simply you"
+    },
+    {
+      "id": 26,
+      "start": 126.02,
+      "end": 132.72,
+      "text": "you can um put all your put all your um emails in here and just attach the inboxes so like"
+    },
+    {
+      "id": 27,
+      "start": 132.72,
+      "end": 139.72,
+      "text": "if we go here inboxes you see you just add the inbox it's very easy just it's explanatory um"
+    },
+    {
+      "id": 28,
+      "start": 139.86,
+      "end": 144.68,
+      "text": "there's a darn few set up google workspace like you know the drill like you can do this or like"
+    },
+    {
+      "id": 29,
+      "start": 144.68,
+      "end": 147.4,
+      "text": "just just work through it like it's it's i'm not going to walk through that like"
+    },
+    {
+      "id": 30,
+      "start": 147.5,
+      "end": 153.34,
+      "text": "that's super easy excuse me dashboard okay cool so then from here what we're going to do is is we're"
+    },
+    {
+      "id": 31,
+      "start": 153.34,
+      "end": 158.72,
+      "text": "going to start the campaigns so the campaigns is really easy so you go new campaign we're going to"
+    },
+    {
+      "id": 32,
+      "start": 158.72,
+      "end": 166.36,
+      "text": "go test campaign okay cool create campaign now what you can do is you can add the leads manually"
+    },
+    {
+      "id": 33,
+      "start": 166.36,
+      "end": 171.44,
+      "text": "or like no one wants to add the leads manually or you can add it via csv so import from csv so"
+    },
+    {
+      "id": 34,
+      "start": 171.44,
+      "end": 177.34,
+      "text": "i use atio so um i'm just going to try and pull up my"
+    },
+    {
+      "id": 35,
+      "start": 177.5,
+      "end": 187.4,
+      "text": "atio here so um very simply what you can do is is um you can um so if you look at my atio here what"
+    },
+    {
+      "id": 36,
+      "start": 187.4,
+      "end": 195.52,
+      "text": "you can do is you can do export via csv okay export view as csv and you can upload it into here"
+    },
+    {
+      "id": 37,
+      "start": 195.52,
+      "end": 198.62,
+      "text": "um the only thing is is that um"
+    },
+    {
+      "id": 38,
+      "start": 199.38,
+      "end": 207.38,
+      "text": "the when you export a csv if you don't have like first name and last name separated then like"
+    },
+    {
+      "id": 39,
+      "start": 207.5,
+      "end": 211.34,
+      "text": "when you import it in here it will be the first name and the second name it'll just look weird"
+    },
+    {
+      "id": 40,
+      "start": 211.34,
+      "end": 217.26,
+      "text": "that would be good so there's another uh site called pipekit.dev slash dashboard again there's"
+    },
+    {
+      "id": 41,
+      "start": 217.26,
+      "end": 220.14,
+      "text": "probably there might be more efficient ways there's definitely more efficient ways to do this"
+    },
+    {
+      "id": 42,
+      "start": 220.14,
+      "end": 227.26,
+      "text": "i just this is just my workflow it's just very easy um see a workflow and then you can go create"
+    },
+    {
+      "id": 43,
+      "start": 229.82,
+      "end": 232.38,
+      "text": "and then you can go and just pull this up and then you can go uh"
+    },
+    {
+      "id": 44,
+      "start": 233.26,
+      "end": 237.26,
+      "text": "i'm uploading it oh no that's downloading it uploading it in"
+    },
+    {
+      "id": 45,
+      "start": 237.5,
+      "end": 246.3,
+      "text": "the download ca workflow this said this file's empty excuse me there we go cool now we've got a"
+    },
+    {
+      "id": 46,
+      "start": 246.3,
+      "end": 252.94,
+      "text": "bunch of people but we got their first and second names then i do this and then i go to record and"
+    },
+    {
+      "id": 47,
+      "start": 252.94,
+      "end": 259.42,
+      "text": "then i go to there and i just plug this formula in um let me just grab this formula so if you have"
+    },
+    {
+      "id": 48,
+      "start": 259.42,
+      "end": 264.7,
+      "text": "200 people then you don't you want to be uh removing it manually so let me just grab this"
+    },
+    {
+      "id": 49,
+      "start": 264.7,
+      "end": 266.78,
+      "text": "formula one sec cool got the formula"
+    },
+    {
+      "id": 50,
+      "start": 267.82,
+      "end": 276.14,
+      "text": "a little bit javascript just like the old days um oh no that's not it sorry oh my bad my bad my bad"
+    },
+    {
+      "id": 51,
+      "start": 276.14,
+      "end": 282.86,
+      "text": "my bad you can tell you're getting you're getting a one take here why are we doing this excuse me"
+    },
+    {
+      "id": 52,
+      "start": 282.86,
+      "end": 296.62,
+      "text": "let me just refresh this real quick oh is it sorry let me go here and then see you see i'm getting"
+    },
+    {
+      "id": 53,
+      "start": 296.62,
+      "end": 297.34,
+      "text": "the actual names"
+    },
+    {
+      "id": 54,
+      "start": 297.9,
+      "end": 301.34,
+      "text": "perfect give it a second and then it'll give me that it'll give me the names"
+    },
+    {
+      "id": 55,
+      "start": 301.34,
+      "end": 303.5,
+      "text": "where is it where are the names where are the names where are the names"
+    },
+    {
+      "id": 56,
+      "start": 305.5,
+      "end": 309.5,
+      "text": "so doing correctly save there we go perfect so now we've got all the names"
+    },
+    {
+      "id": 57,
+      "start": 310.06,
+      "end": 314.3,
+      "text": "perfect we've got the gamma doc the names um the email itself"
+    },
+    {
+      "id": 58,
+      "start": 315.58,
+      "end": 320.06,
+      "text": "and a person who will not be named already already responded to one of my super looms and told me to"
+    },
+    {
+      "id": 59,
+      "start": 320.06,
+      "end": 325.66,
+      "text": "it wasn't super loom he told me to get lost um in not those words and then download perfect then"
+    },
+    {
+      "id": 60,
+      "start": 326.46,
+      "end": 327.18,
+      "text": "you can simply"
+    },
+    {
+      "id": 61,
+      "start": 327.5,
+      "end": 329.26,
+      "text": "go import from csv"
+    },
+    {
+      "id": 62,
+      "start": 333.82,
+      "end": 338.46,
+      "text": "perfect then from here we obviously want that emails and then we got the link"
+    },
+    {
+      "id": 63,
+      "start": 339.02,
+      "end": 342.14,
+      "text": "custom variable and that's pretty much all we need"
+    },
+    {
+      "id": 64,
+      "start": 344.14,
+      "end": 347.02,
+      "text": "we need their name where's their name their name"
+    },
+    {
+      "id": 65,
+      "start": 348.86,
+      "end": 356.3,
+      "text": "oh and the name first name so we've got first name email gamma link import leads um"
+    },
+    {
+      "id": 66,
+      "start": 358.3,
+      "end": 379.24,
+      "text": "cool import documents imported flipping imported Je\u017celi"
+    },
+    {
+      "id": 67,
+      "start": 381.24,
+      "end": 383.64,
+      "text": "regions"
+    },
+    {
+      "id": 68,
+      "start": 383.64,
+      "end": 385.8,
+      "text": "surely"
+    },
+    {
+      "id": 69,
+      "start": 385.8,
+      "end": 386.84,
+      "text": "enforcement"
+    },
+    {
+      "id": 70,
+      "start": 386.84,
+      "end": 357.9,
+      "text": "BUT"
+    },
+    {
+      "id": 71,
+      "start": 386.56,
+      "end": 387.32,
+      "text": "OR"
+    },
+    {
+      "id": 72,
+      "start": 387.32,
+      "end": 393.12,
+      "text": "do is you just create the campaign."
+    },
+    {
+      "id": 73,
+      "start": 393.12,
+      "end": 399.8,
+      "text": "Simple as that. So you just have blah, blah, blah, blah, blah,"
+    },
+    {
+      "id": 74,
+      "start": 399.8,
+      "end": 405.58,
+      "text": "and then open Gamma,"
+    },
+    {
+      "id": 75,
+      "start": 405.58,
+      "end": 408.32,
+      "text": "and then you add the variable."
+    },
+    {
+      "id": 76,
+      "start": 408.32,
+      "end": 411.62,
+      "text": "So here the variable will be Gamma link."
+    },
+    {
+      "id": 77,
+      "start": 411.62,
+      "end": 413.34,
+      "text": "So we're looking to get them open."
+    },
+    {
+      "id": 78,
+      "start": 413.34,
+      "end": 415.7,
+      "text": "And then let's say we add their name,"
+    },
+    {
+      "id": 79,
+      "start": 415.7,
+      "end": 418.56,
+      "text": "and the variable would be first name."
+    },
+    {
+      "id": 80,
+      "start": 418.56,
+      "end": 420.71999999999997,
+      "text": "So you saw Nick was in there,"
+    },
+    {
+      "id": 81,
+      "start": 420.71999999999997,
+      "end": 422.38,
+      "text": "so it'd be like, you wouldn't send this,"
+    },
+    {
+      "id": 82,
+      "start": 422.38,
+      "end": 424.52,
+      "text": "but blah, blah, blah, Nick, and then open Gamma."
+    },
+    {
+      "id": 83,
+      "start": 424.52,
+      "end": 427.59999999999997,
+      "text": "And if you go preview, look."
+    },
+    {
+      "id": 84,
+      "start": 427.59999999999997,
+      "end": 430.68,
+      "text": "Show me the preview. Don't be silly."
+    },
+    {
+      "id": 85,
+      "start": 431.5,
+      "end": 439.82,
+      "text": "Dog. Open this email."
+    },
+    {
+      "id": 86,
+      "start": 440.08,
+      "end": 445.02,
+      "text": "First name, open Gamma doc."
+    },
+    {
+      "id": 87,
+      "start": 445.02,
+      "end": 445.41999999999996,
+      "text": "Yeah."
+    },
+    {
+      "id": 88,
+      "start": 445.42,
+      "end": 449.54,
+      "text": "Please do not send this email."
+    },
+    {
+      "id": 89,
+      "start": 449.54,
+      "end": 451.92,
+      "text": "This is just me trying to show it to you guys."
+    },
+    {
+      "id": 90,
+      "start": 451.92,
+      "end": 452.92,
+      "text": "Oh, save changes."
+    },
+    {
+      "id": 91,
+      "start": 454.76,
+      "end": 455.6,
+      "text": "Save changes."
+    },
+    {
+      "id": 92,
+      "start": 455.6,
+      "end": 456.36,
+      "text": "There you go."
+    },
+    {
+      "id": 93,
+      "start": 456.36,
+      "end": 457.52000000000004,
+      "text": "Some steps have empty content."
+    },
+    {
+      "id": 94,
+      "start": 459.58000000000004,
+      "end": 461.06,
+      "text": "Nothing has empty content."
+    },
+    {
+      "id": 95,
+      "start": 461.06,
+      "end": 461.56,
+      "text": "Preview."
+    },
+    {
+      "id": 96,
+      "start": 463.70000000000005,
+      "end": 466.02000000000004,
+      "text": "Well, normally it would let you preview, so I don't know why it's doing it,"
+    },
+    {
+      "id": 97,
+      "start": 466.02000000000004,
+      "end": 467.48,
+      "text": "because it's being funky now, but whatever."
+    },
+    {
+      "id": 98,
+      "start": 467.48,
+      "end": 470.16,
+      "text": "It previewed, and then it would show it, and then you add all the steps."
+    },
+    {
+      "id": 99,
+      "start": 470.16,
+      "end": 472.36,
+      "text": "Then you very simply press launch."
+    },
+    {
+      "id": 100,
+      "start": 472.36,
+      "end": 473.32,
+      "text": "That's it."
+    },
+    {
+      "id": 101,
+      "start": 473.32,
+      "end": 474.54,
+      "text": "And then options."
+    },
+    {
+      "id": 102,
+      "start": 474.54,
+      "end": 475.24,
+      "text": "You can do that."
+    },
+    {
+      "id": 103,
+      "start": 475.24,
+      "end": 477.14,
+      "text": "You can change this to zero."
+    },
+    {
+      "id": 104,
+      "start": 477.14,
+      "end": 478.0,
+      "text": "Stop on reply."
+    },
+    {
+      "id": 105,
+      "start": 478.0,
+      "end": 478.68,
+      "text": "I'd keep that."
+    },
+    {
+      "id": 106,
+      "start": 478.68,
+      "end": 479.68,
+      "text": "Then I'd save the changes."
+    },
+    {
+      "id": 107,
+      "start": 479.68,
+      "end": 480.46000000000004,
+      "text": "What else?"
+    },
+    {
+      "id": 108,
+      "start": 480.46000000000004,
+      "end": 481.74,
+      "text": "Schedule."
+    },
+    {
+      "id": 109,
+      "start": 481.74,
+      "end": 482.24,
+      "text": "Nine to five."
+    },
+    {
+      "id": 110,
+      "start": 482.24,
+      "end": 482.84000000000003,
+      "text": "Central time."
+    },
+    {
+      "id": 111,
+      "start": 482.84000000000003,
+      "end": 484.24,
+      "text": "Central time."
+    },
+    {
+      "id": 112,
+      "start": 484.24,
+      "end": 484.64,
+      "text": "Eastern time."
+    },
+    {
+      "id": 113,
+      "start": 484.64,
+      "end": 485.18,
+      "text": "Don't worry about this."
+    },
+    {
+      "id": 114,
+      "start": 485.18,
+      "end": 485.74,
+      "text": "Fine."
+    },
+    {
+      "id": 115,
+      "start": 485.74,
+      "end": 486.22,
+      "text": "Central time."
+    },
+    {
+      "id": 116,
+      "start": 486.22,
+      "end": 487.98,
+      "text": "Eastern time."
+    },
+    {
+      "id": 117,
+      "start": 487.98,
+      "end": 488.7,
+      "text": "Sequences."
+    },
+    {
+      "id": 118,
+      "start": 488.7,
+      "end": 490.34000000000003,
+      "text": "You obviously add more sequences."
+    },
+    {
+      "id": 119,
+      "start": 490.34000000000003,
+      "end": 493.14,
+      "text": "The leads are the leads themselves."
+    },
+    {
+      "id": 120,
+      "start": 493.14,
+      "end": 495.58,
+      "text": "And then you've got all the analytics."
+    },
+    {
+      "id": 121,
+      "start": 495.58,
+      "end": 496.5,
+      "text": "And that's it."
+    },
+    {
+      "id": 122,
+      "start": 496.5,
+      "end": 499.12,
+      "text": "And it sends all of your emails for you."
+    },
+    {
+      "id": 123,
+      "start": 499.12,
+      "end": 505.12,
+      "text": "The very last thing I'll say is this is more like the copy, but with each email I send, I'll typically,"
+    },
+    {
+      "id": 124,
+      "start": 505.12,
+      "end": 510.62,
+      "text": "I'll actually keep sending the actual link itself."
+    },
+    {
+      "id": 125,
+      "start": 510.62,
+      "end": 511.62,
+      "text": "It's fine."
+    },
+    {
+      "id": 126,
+      "start": 511.62,
+      "end": 513.62,
+      "text": "As long as you have enough inboxes, just get more inboxes."
+    },
+    {
+      "id": 127,
+      "start": 513.62,
+      "end": 516.68,
+      "text": "If you're like, oh, deliverability, just get more inboxes."
+    },
+    {
+      "id": 128,
+      "start": 516.68,
+      "end": 522.62,
+      "text": "More inboxes will solve all of your deliverability problems."
+    },
+    {
+      "id": 129,
+      "start": 522.62,
+      "end": 523.62,
+      "text": "And that's pretty much it."
+    },
+    {
+      "id": 130,
+      "start": 523.62,
+      "end": 524.78,
+      "text": "Hopefully this helps."
+    },
+    {
+      "id": 131,
+      "start": 524.78,
+      "end": 528.58,
+      "text": "This is how I send emails on autopilot."
+    },
+    {
+      "id": 132,
+      "start": 528.58,
+      "end": 531.8,
+      "text": "So I won't be sitting there sending the emails."
+    },
+    {
+      "id": 133,
+      "start": 531.8,
+      "end": 534.42,
+      "text": "Because obviously I live in Asia, so I'm ahead."
+    },
+    {
+      "id": 134,
+      "start": 534.42,
+      "end": 540.92,
+      "text": "But sometimes I'll wake up and I'll just have like loom, gamma, loom, gamma, loom, gamma, because they're watching."
+    },
+    {
+      "id": 135,
+      "start": 540.92,
+      "end": 542.92,
+      "text": "They're going through it and they're receiving the emails."
+    },
+    {
+      "id": 136,
+      "start": 542.92,
+      "end": 544.92,
+      "text": "So this has worked very, very well for me."
+    },
+    {
+      "id": 137,
+      "start": 544.92,
+      "end": 548.92,
+      "text": "And I've been able to use the system to get responses from some big people."
+    },
+    {
+      "id": 138,
+      "start": 548.92,
+      "end": 555.92,
+      "text": "Like I got a response from this guy."
+    },
+    {
+      "id": 139,
+      "start": 555.92,
+      "end": 557.92,
+      "text": "This guy, Dickie Bush."
+    },
+    {
+      "id": 140,
+      "start": 557.92,
+      "end": 561.92,
+      "text": "Got a response from him like two weeks ago."
+    },
+    {
+      "id": 141,
+      "start": 561.92,
+      "end": 563.92,
+      "text": "Looking to open a call with him."
+    },
+    {
+      "id": 142,
+      "start": 563.92,
+      "end": 565.42,
+      "text": "And this is all from this system."
+    },
+    {
+      "id": 143,
+      "start": 565.42,
+      "end": 566.42,
+      "text": "So it absolutely works."
+    },
+    {
+      "id": 144,
+      "start": 566.42,
+      "end": 567.42,
+      "text": "The deliverability is there."
+    },
+    {
+      "id": 145,
+      "start": 567.42,
+      "end": 570.42,
+      "text": "And yeah, if you have any questions, you know where to find me."
+    },
+    {
+      "id": 146,
+      "start": 570.42,
+      "end": 571.42,
+      "text": "Hope this helps."
+    },
+    {
+      "id": 147,
+      "start": 571.42,
+      "end": 572.42,
+      "text": "Bye now."
+    }
+  ]
+}

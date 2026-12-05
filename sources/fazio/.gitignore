@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------------------
+# Raw media — heavy, immutable, regenerable from _system/manifest.json.
+# These stay on local disk (the operator watches the video offline); they are
+# simply never committed.
+# ---------------------------------------------------------------------------
+_sources/*/video.mp4
+_sources/*/video.mkv
+_sources/*/video.webm
+_sources/*/video.mov
+_sources/*/audio.m4a
+_sources/*/audio.mp3
+_sources/*/audio.wav
+_sources/*/audio.opus
+
+# Page snapshots kept locally for debugging extraction, not worth versioning
+_sources/*/page-snapshot.html
+
+# Deliberately NOT ignored — small, and they are the ground truth that makes
+# re-synthesis cheap:
+#   _sources/*/captions.vtt          (host-provided captions, when available)
+#   _sources/*/transcript-raw.json   (speech-to-text output, when captions were not)
+
+# Downloaded course resources (Phase H, deferred) — licensed third-party
+# material; indexed in resources/core-resources-to-localize.md, never committed.
+resources/localized/
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Whisper / MLX model caches if they land in-tree
+models/
+*.bin.tmp
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor noise
+.vscode/
+.idea/
+*.swp

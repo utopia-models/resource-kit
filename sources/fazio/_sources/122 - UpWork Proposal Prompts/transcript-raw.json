@@ -1,0 +1,950 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 311.5,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.44,
+      "text": "Okay, I know in the previous video I said I didn't have a prompt for you, but I decided I would take the time to make one."
+    },
+    {
+      "id": 1,
+      "start": 5.9,
+      "end": 8.540000000000001,
+      "text": "And this is to be used with extreme caution."
+    },
+    {
+      "id": 2,
+      "start": 8.88,
+      "end": 13.84,
+      "text": "The big key principle governing all this is that you guys have figure-it-the-fuck-out ability."
+    },
+    {
+      "id": 3,
+      "start": 14.08,
+      "end": 19.92,
+      "text": "So I'm going to go through these scripts and break down possible areas where things might kind of glitch."
+    },
+    {
+      "id": 4,
+      "start": 20.580000000000002,
+      "end": 25.42,
+      "text": "I also want to say with this that these scripts, they may not be written verbatim, right?"
+    },
+    {
+      "id": 5,
+      "start": 25.46,
+      "end": 28.8,
+      "text": "I don't expect you guys to have a teleprompter or anything like that."
+    },
+    {
+      "id": 6,
+      "start": 28.8,
+      "end": 36.52,
+      "text": "Really, these are supposed to turn into somewhat of a bulleted list in which you two have a format or a flow to follow."
+    },
+    {
+      "id": 7,
+      "start": 36.82,
+      "end": 41.760000000000005,
+      "text": "And this is built with the intention in mind that you're freestyling this and it comes across as natural."
+    },
+    {
+      "id": 8,
+      "start": 42.04,
+      "end": 49.1,
+      "text": "The reason being for it is that it portrays more confidence and it makes it look like you just pressed record,"
+    },
+    {
+      "id": 9,
+      "start": 49.480000000000004,
+      "end": 55.040000000000006,
+      "text": "you outlined what it's going to take for them to get results, or you're outlining your results in a very quick manner."
+    },
+    {
+      "id": 10,
+      "start": 55.040000000000006,
+      "end": 58.64,
+      "text": "So it should have a natural feel, not like you're reading from a script."
+    },
+    {
+      "id": 11,
+      "start": 58.8,
+      "end": 61.48,
+      "text": "So take that into consideration."
+    },
+    {
+      "id": 12,
+      "start": 61.739999999999995,
+      "end": 66.44,
+      "text": "You might have to, after you run this prompt, be like, okay, now just make me a bulleted list of talking points"
+    },
+    {
+      "id": 13,
+      "start": 66.44,
+      "end": 69.52,
+      "text": "and then do your best to remember the talking points as you go over it."
+    },
+    {
+      "id": 14,
+      "start": 69.58,
+      "end": 73.38,
+      "text": "Everything in brackets is information you need to fill in."
+    },
+    {
+      "id": 15,
+      "start": 73.5,
+      "end": 75.78,
+      "text": "So clearly this is going to come from Upwork."
+    },
+    {
+      "id": 16,
+      "start": 75.88,
+      "end": 77.02,
+      "text": "You're going to paste that in here, right?"
+    },
+    {
+      "id": 17,
+      "start": 77.02,
+      "end": 84.44,
+      "text": "Then it's going to have your strong opening and then it's going to research traits for you that are going to get tied to your opening."
+    },
+    {
+      "id": 18,
+      "start": 84.75999999999999,
+      "end": 88.56,
+      "text": "And, you know, of course, this will be updated to be in black to make it easier."
+    },
+    {
+      "id": 19,
+      "start": 88.8,
+      "end": 90.44,
+      "text": "So you're going to have to be very careful with that."
+    },
+    {
+      "id": 20,
+      "start": 90.44,
+      "end": 91.56,
+      "text": "So you're going to have to be very careful with that."
+    },
+    {
+      "id": 21,
+      "start": 91.56,
+      "end": 92.52,
+      "text": "So you're going to have to be very careful with that."
+    },
+    {
+      "id": 22,
+      "start": 92.52,
+      "end": 94.22,
+      "text": "Next, it's going to weave in the credibility, right?"
+    },
+    {
+      "id": 23,
+      "start": 94.7,
+      "end": 95.62,
+      "text": "Who'd you work for?"
+    },
+    {
+      "id": 24,
+      "start": 95.8,
+      "end": 96.53999999999999,
+      "text": "Things like that."
+    },
+    {
+      "id": 25,
+      "start": 96.86,
+      "end": 102.92,
+      "text": "And with this section, like if you actually worked for Google, you should say that in the intro right here."
+    },
+    {
+      "id": 26,
+      "start": 103.32,
+      "end": 104.16,
+      "text": "Hey, I'm Casey."
+    },
+    {
+      "id": 27,
+      "start": 104.3,
+      "end": 108.86,
+      "text": "I'm an ex-Google employee and I'm applying for this gig because, you know, I'm proactive."
+    },
+    {
+      "id": 28,
+      "start": 109.25999999999999,
+      "end": 110.78,
+      "text": "I'm obsessed about the results."
+    },
+    {
+      "id": 29,
+      "start": 111.22,
+      "end": 113.66,
+      "text": "You know, the AI is going to give you some things to talk about there."
+    },
+    {
+      "id": 30,
+      "start": 113.74,
+      "end": 116.8,
+      "text": "But name drop that earlier and then you can always weave it back in here."
+    },
+    {
+      "id": 31,
+      "start": 116.8,
+      "end": 118.66,
+      "text": "So this is what I mean about figure it out."
+    },
+    {
+      "id": 32,
+      "start": 118.66,
+      "end": 119.7,
+      "text": "Fuck out ability, right?"
+    },
+    {
+      "id": 33,
+      "start": 119.7,
+      "end": 123.84,
+      "text": "You guys are here in client ascension, which is teaching you how to run a marketing agency."
+    },
+    {
+      "id": 34,
+      "start": 124.1,
+      "end": 129.7,
+      "text": "So please, for the love of God, think like a marketer while you're using this and think in terms of persuasion."
+    },
+    {
+      "id": 35,
+      "start": 129.94,
+      "end": 133.84,
+      "text": "So then next, you're going to list all your past experience, blah, blah, blah."
+    },
+    {
+      "id": 36,
+      "start": 134.0,
+      "end": 138.51999999999998,
+      "text": "Next page, you can see this is now going over your process."
+    },
+    {
+      "id": 37,
+      "start": 138.66,
+      "end": 140.18,
+      "text": "So outlining your process here."
+    },
+    {
+      "id": 38,
+      "start": 140.3,
+      "end": 141.44,
+      "text": "Here's some examples for that."
+    },
+    {
+      "id": 39,
+      "start": 141.46,
+      "end": 144.7,
+      "text": "But this is for you to describe your process given your business model."
+    },
+    {
+      "id": 40,
+      "start": 144.88,
+      "end": 148.51999999999998,
+      "text": "Ideally, this is a template that you use once and then you refine this template."
+    },
+    {
+      "id": 41,
+      "start": 148.52,
+      "end": 151.44,
+      "text": "To be more specific for your business model, right?"
+    },
+    {
+      "id": 42,
+      "start": 151.44,
+      "end": 155.32000000000002,
+      "text": "This part likely shouldn't change if you're just applying for cold email jobs."
+    },
+    {
+      "id": 43,
+      "start": 155.44,
+      "end": 163.78,
+      "text": "I don't expect you to be writing new cold email processes every single time unless you've gotten more efficient and better at your cold email process."
+    },
+    {
+      "id": 44,
+      "start": 163.9,
+      "end": 165.58,
+      "text": "And then ending with the CTA, this."
+    },
+    {
+      "id": 45,
+      "start": 166.06,
+      "end": 166.88,
+      "text": "Here's another example."
+    },
+    {
+      "id": 46,
+      "start": 166.88,
+      "end": 173.3,
+      "text": "If you don't have past experiences and you only have spec projects, the big difference right here is number four."
+    },
+    {
+      "id": 47,
+      "start": 173.52,
+      "end": 175.84,
+      "text": "You have a transition line and then it goes to number four, right?"
+    },
+    {
+      "id": 48,
+      "start": 175.86,
+      "end": 177.48000000000002,
+      "text": "You're going to showcase some spec projects."
+    },
+    {
+      "id": 49,
+      "start": 177.8,
+      "end": 178.28,
+      "text": "Ideally."
+    },
+    {
+      "id": 50,
+      "start": 178.28,
+      "end": 179.52,
+      "text": "These should be flowcharts."
+    },
+    {
+      "id": 51,
+      "start": 179.52,
+      "end": 183.86,
+      "text": "So if you're an e-commerce email marketer, you might show them one of the sequences you built out."
+    },
+    {
+      "id": 52,
+      "start": 184.04,
+      "end": 187.1,
+      "text": "If you're cold email, you might have a flow chart breaking down."
+    },
+    {
+      "id": 53,
+      "start": 187.28,
+      "end": 188.32,
+      "text": "This is how we do it."
+    },
+    {
+      "id": 54,
+      "start": 188.32,
+      "end": 192.02,
+      "text": "We scrape, we do this, we do that, which has a lot of overlap to your process."
+    },
+    {
+      "id": 55,
+      "start": 192.16,
+      "end": 197.06,
+      "text": "So you might get rid of this entirely and then just talk about your process through a flowchart."
+    },
+    {
+      "id": 56,
+      "start": 197.3,
+      "end": 201.1,
+      "text": "So that's all I'm saying is this is not retard proof."
+    },
+    {
+      "id": 57,
+      "start": 201.14,
+      "end": 203.46,
+      "text": "You have to use your brain to use these prompts."
+    },
+    {
+      "id": 58,
+      "start": 203.48,
+      "end": 205.28,
+      "text": "This is why I was hesitant to give it to you guys."
+    },
+    {
+      "id": 59,
+      "start": 205.28,
+      "end": 208.28,
+      "text": "But I think with this explainer video, this should help you."
+    },
+    {
+      "id": 60,
+      "start": 208.28,
+      "end": 209.98,
+      "text": "Be on the right track right here."
+    },
+    {
+      "id": 61,
+      "start": 210.04,
+      "end": 211.46,
+      "text": "This is just ending the second one."
+    },
+    {
+      "id": 62,
+      "start": 211.46,
+      "end": 213.12,
+      "text": "It's the exact same all the way through."
+    },
+    {
+      "id": 63,
+      "start": 213.34,
+      "end": 216.04,
+      "text": "The only difference in these scripts is the spec project, right?"
+    },
+    {
+      "id": 64,
+      "start": 216.08,
+      "end": 223.6,
+      "text": "And like I said, these scripts might be turned into just bulleted list at the end, which gives you most of your talking points that you need to hit on."
+    },
+    {
+      "id": 65,
+      "start": 223.78,
+      "end": 230.8,
+      "text": "And now going from this script to that image that I talked through online, right?"
+    },
+    {
+      "id": 66,
+      "start": 230.82,
+      "end": 232.92000000000002,
+      "text": "Then you're just going to have the conversation."
+    },
+    {
+      "id": 67,
+      "start": 232.92000000000002,
+      "end": 237.16,
+      "text": "Once you have your script, you like, you're going to copy your script, just the script."
+    },
+    {
+      "id": 68,
+      "start": 237.18,
+      "end": 238.12,
+      "text": "You're going to open a new chat."
+    },
+    {
+      "id": 69,
+      "start": 238.12,
+      "end": 240.18,
+      "text": "You're going to open a new chat window and whatever LLM you like."
+    },
+    {
+      "id": 70,
+      "start": 240.44,
+      "end": 244.06,
+      "text": "And then you're going to say, Hey, I need an image prompt that touches on all these things, right?"
+    },
+    {
+      "id": 71,
+      "start": 244.3,
+      "end": 246.68,
+      "text": "These are the main columns that should be in the infograph."
+    },
+    {
+      "id": 72,
+      "start": 246.70000000000002,
+      "end": 250.94,
+      "text": "You can give it as little or as much direction as you want."
+    },
+    {
+      "id": 73,
+      "start": 250.96,
+      "end": 253.9,
+      "text": "This is something for you to split test to try to get the best result."
+    },
+    {
+      "id": 74,
+      "start": 253.92000000000002,
+      "end": 257.14,
+      "text": "This is a process of figure it the fuck out ability."
+    },
+    {
+      "id": 75,
+      "start": 257.3,
+      "end": 258.66,
+      "text": "That's going to lead to your success."
+    },
+    {
+      "id": 76,
+      "start": 258.7,
+      "end": 260.8,
+      "text": "There's not just a silver bullet I can give you here."
+    },
+    {
+      "id": 77,
+      "start": 261.0,
+      "end": 267.88,
+      "text": "This is a refinement process, but I believe this resource and you'll have access to this PDF down below should be helpful."
+    },
+    {
+      "id": 78,
+      "start": 267.88,
+      "end": 271.65999999999997,
+      "text": "And helping you guys have quick turnaround time with your proposals."
+    },
+    {
+      "id": 79,
+      "start": 271.7,
+      "end": 278.06,
+      "text": "And this is what I mean when I was talking about your speed of your proposals will get quicker because this will be dialed in for you, right?"
+    },
+    {
+      "id": 80,
+      "start": 278.1,
+      "end": 280.1,
+      "text": "You'll know the flow of your video."
+    },
+    {
+      "id": 81,
+      "start": 280.14,
+      "end": 281.78,
+      "text": "You'll get better at freestyling it."
+    },
+    {
+      "id": 82,
+      "start": 281.82,
+      "end": 288.98,
+      "text": "And so you'll be able to just run a few prompts, get the assets you need, press record on LLM, sprint through it, send the video."
+    },
+    {
+      "id": 83,
+      "start": 289.02,
+      "end": 294.21999999999997,
+      "text": "Or then after that, upload the video, run this prompt, take your script at the end of this, right?"
+    },
+    {
+      "id": 84,
+      "start": 294.26,
+      "end": 297.26,
+      "text": "Open up a new window and then say, Hey, make this into a cover letter."
+    },
+    {
+      "id": 85,
+      "start": 297.26,
+      "end": 297.26,
+      "text": ""
+    },
+    {
+      "id": 86,
+      "start": 297.26,
+      "end": 297.34,
+      "text": "Yeah."
+    },
+    {
+      "id": 87,
+      "start": 297.34,
+      "end": 297.4,
+      "text": "Yeah."
+    },
+    {
+      "id": 88,
+      "start": 297.4,
+      "end": 297.44,
+      "text": "Yeah."
+    },
+    {
+      "id": 89,
+      "start": 297.46,
+      "end": 297.48,
+      "text": "Yeah."
+    },
+    {
+      "id": 90,
+      "start": 297.48,
+      "end": 297.5,
+      "text": "Yeah."
+    },
+    {
+      "id": 91,
+      "start": 297.5,
+      "end": 297.52,
+      "text": "Yeah."
+    },
+    {
+      "id": 92,
+      "start": 297.54,
+      "end": 297.58,
+      "text": "Yeah."
+    },
+    {
+      "id": 93,
+      "start": 297.58,
+      "end": 297.6,
+      "text": "Yeah."
+    },
+    {
+      "id": 94,
+      "start": 297.6,
+      "end": 297.64,
+      "text": "Yeah."
+    },
+    {
+      "id": 95,
+      "start": 297.64,
+      "end": 297.65999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 96,
+      "start": 297.65999999999997,
+      "end": 297.7,
+      "text": "Yeah."
+    },
+    {
+      "id": 97,
+      "start": 297.7,
+      "end": 297.71999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 98,
+      "start": 297.74,
+      "end": 297.76,
+      "text": "Yeah."
+    },
+    {
+      "id": 99,
+      "start": 297.78,
+      "end": 297.8,
+      "text": "Yeah."
+    },
+    {
+      "id": 100,
+      "start": 297.82,
+      "end": 297.84,
+      "text": "Yeah."
+    },
+    {
+      "id": 101,
+      "start": 297.88,
+      "end": 297.96,
+      "text": "Yeah."
+    },
+    {
+      "id": 102,
+      "start": 297.96,
+      "end": 298.0,
+      "text": "Yeah."
+    },
+    {
+      "id": 103,
+      "start": 298.0,
+      "end": 298.02,
+      "text": "Yeah."
+    },
+    {
+      "id": 104,
+      "start": 298.02,
+      "end": 298.04,
+      "text": "Yeah."
+    },
+    {
+      "id": 105,
+      "start": 298.04,
+      "end": 298.06,
+      "text": "Yeah."
+    },
+    {
+      "id": 106,
+      "start": 298.06,
+      "end": 298.08,
+      "text": "Yeah."
+    },
+    {
+      "id": 107,
+      "start": 298.08,
+      "end": 298.12,
+      "text": "Yeah."
+    },
+    {
+      "id": 108,
+      "start": 298.12,
+      "end": 298.15999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 109,
+      "start": 298.15999999999997,
+      "end": 298.18,
+      "text": "Yeah."
+    },
+    {
+      "id": 110,
+      "start": 298.18,
+      "end": 298.21999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 111,
+      "start": 298.21999999999997,
+      "end": 298.24,
+      "text": "Yeah."
+    },
+    {
+      "id": 112,
+      "start": 298.24,
+      "end": 298.26,
+      "text": "Yeah."
+    },
+    {
+      "id": 113,
+      "start": 298.26,
+      "end": 298.28,
+      "text": "Yeah."
+    },
+    {
+      "id": 114,
+      "start": 298.28,
+      "end": 298.32,
+      "text": "Yeah."
+    },
+    {
+      "id": 115,
+      "start": 298.32,
+      "end": 298.36,
+      "text": "Yeah."
+    },
+    {
+      "id": 116,
+      "start": 298.36,
+      "end": 298.4,
+      "text": "Yeah."
+    },
+    {
+      "id": 117,
+      "start": 298.4,
+      "end": 298.44,
+      "text": "Yeah."
+    },
+    {
+      "id": 118,
+      "start": 298.44,
+      "end": 298.5,
+      "text": "Yeah."
+    },
+    {
+      "id": 119,
+      "start": 298.5,
+      "end": 298.54,
+      "text": "Yeah."
+    },
+    {
+      "id": 120,
+      "start": 298.54,
+      "end": 298.56,
+      "text": "Yeah."
+    },
+    {
+      "id": 121,
+      "start": 298.56,
+      "end": 298.6,
+      "text": "Yeah."
+    },
+    {
+      "id": 122,
+      "start": 298.6,
+      "end": 298.64,
+      "text": "Yeah."
+    },
+    {
+      "id": 123,
+      "start": 298.64,
+      "end": 298.65999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 124,
+      "start": 298.65999999999997,
+      "end": 298.7,
+      "text": "Yeah."
+    },
+    {
+      "id": 125,
+      "start": 298.7,
+      "end": 298.74,
+      "text": "Yeah."
+    },
+    {
+      "id": 126,
+      "start": 298.74,
+      "end": 298.8,
+      "text": "Yeah."
+    },
+    {
+      "id": 127,
+      "start": 298.8,
+      "end": 298.84,
+      "text": "Yeah."
+    },
+    {
+      "id": 128,
+      "start": 298.84,
+      "end": 298.9,
+      "text": "Yeah."
+    },
+    {
+      "id": 129,
+      "start": 298.9,
+      "end": 298.92,
+      "text": "Yeah."
+    },
+    {
+      "id": 130,
+      "start": 298.92,
+      "end": 298.96,
+      "text": "Yeah."
+    },
+    {
+      "id": 131,
+      "start": 298.96,
+      "end": 298.98,
+      "text": "Yeah."
+    },
+    {
+      "id": 132,
+      "start": 298.98,
+      "end": 299.04,
+      "text": "Yeah."
+    },
+    {
+      "id": 133,
+      "start": 299.04,
+      "end": 299.1,
+      "text": "Yeah."
+    },
+    {
+      "id": 134,
+      "start": 299.1,
+      "end": 299.14,
+      "text": "Yeah."
+    },
+    {
+      "id": 135,
+      "start": 299.14,
+      "end": 299.18,
+      "text": "Yeah."
+    },
+    {
+      "id": 136,
+      "start": 299.18,
+      "end": 299.24,
+      "text": "Yeah."
+    },
+    {
+      "id": 137,
+      "start": 299.24,
+      "end": 299.34,
+      "text": "Yeah."
+    },
+    {
+      "id": 138,
+      "start": 299.34,
+      "end": 299.38,
+      "text": "Yeah."
+    },
+    {
+      "id": 139,
+      "start": 299.38,
+      "end": 299.42,
+      "text": "Yeah."
+    },
+    {
+      "id": 140,
+      "start": 299.42,
+      "end": 299.5,
+      "text": "Yeah."
+    },
+    {
+      "id": 141,
+      "start": 299.5,
+      "end": 299.56,
+      "text": "Yeah."
+    },
+    {
+      "id": 142,
+      "start": 299.56,
+      "end": 299.74,
+      "text": "Yeah."
+    },
+    {
+      "id": 143,
+      "start": 299.74,
+      "end": 299.9,
+      "text": "Yeah."
+    },
+    {
+      "id": 144,
+      "start": 299.9,
+      "end": 299.96,
+      "text": "Yeah."
+    },
+    {
+      "id": 145,
+      "start": 303.1,
+      "end": 303.98,
+      "text": "Yeah."
+    },
+    {
+      "id": 146,
+      "start": 304.06,
+      "end": 304.46,
+      "text": "Yeah."
+    },
+    {
+      "id": 147,
+      "start": 305.18,
+      "end": 306.18,
+      "text": "Yeah."
+    },
+    {
+      "id": 148,
+      "start": 306.18,
+      "end": 306.46,
+      "text": "Yeah."
+    },
+    {
+      "id": 149,
+      "start": 306.46,
+      "end": 306.65999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 150,
+      "start": 306.65999999999997,
+      "end": 307.3,
+      "text": "Yeah."
+    },
+    {
+      "id": 151,
+      "start": 307.3,
+      "end": 307.52,
+      "text": "Yeah."
+    },
+    {
+      "id": 152,
+      "start": 307.56,
+      "end": 308.34,
+      "text": "Yeah."
+    },
+    {
+      "id": 153,
+      "start": 308.34,
+      "end": 308.78,
+      "text": "Yeah."
+    },
+    {
+      "id": 154,
+      "start": 309.52,
+      "end": 310.4,
+      "text": "Yeah."
+    },
+    {
+      "id": 155,
+      "start": 320.58,
+      "end": 311.46,
+      "text": "Yeah."
+    },
+    {
+      "id": 156,
+      "start": 311.46,
+      "end": 311.5,
+      "text": "Thank you."
+    }
+  ]
+}

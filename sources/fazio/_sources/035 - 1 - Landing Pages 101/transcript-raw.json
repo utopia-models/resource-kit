@@ -1,0 +1,980 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 776.92,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.56,
+      "end": 4.5600000000000005,
+      "text": "Hi, I'm Lucas. I'm the landing page coach inside of Client Ascension and the founder of Copyline"
+    },
+    {
+      "id": 1,
+      "start": 4.5600000000000005,
+      "end": 8.88,
+      "text": "Media. I've been building landing pages for years and today we're going to discuss why you need a"
+    },
+    {
+      "id": 2,
+      "start": 8.88,
+      "end": 13.92,
+      "text": "landing page, the three best landing page builders to use, and an overview of the features of each of"
+    },
+    {
+      "id": 3,
+      "start": 13.92,
+      "end": 18.88,
+      "text": "these page builders so you can decide which works best for you. Future modules are going to include"
+    },
+    {
+      "id": 4,
+      "start": 18.88,
+      "end": 23.84,
+      "text": "how to format a landing page, how to write effective headlines and CTAs, and video tutorials"
+    },
+    {
+      "id": 5,
+      "start": 23.84,
+      "end": 27.84,
+      "text": "on how to build a landing page from scratch in each of the page builders we're going to be looking at"
+    },
+    {
+      "id": 6,
+      "start": 27.84,
+      "end": 32.24,
+      "text": "today. If you have any questions please book a one-on-one with me and if you want me to review"
+    },
+    {
+      "id": 7,
+      "start": 32.24,
+      "end": 36.72,
+      "text": "your current landing page you can submit that via our Typeform submission form. So let's get started."
+    },
+    {
+      "id": 8,
+      "start": 37.519999999999996,
+      "end": 40.8,
+      "text": "As I mentioned I'm the landing page coach inside of Client Ascension. Today we're going to be going"
+    },
+    {
+      "id": 9,
+      "start": 40.8,
+      "end": 44.879999999999995,
+      "text": "over the basics of why you need a landing page and three of the best page builders you can use."
+    },
+    {
+      "id": 10,
+      "start": 45.6,
+      "end": 49.92,
+      "text": "I'm also the founder of Copyline Media where we build high converting webflow landing pages and"
+    },
+    {
+      "id": 11,
+      "start": 49.92,
+      "end": 54.0,
+      "text": "video sales letters using the exact same methods I'm going to be teaching you in this course."
+    },
+    {
+      "id": 12,
+      "start": 55.36,
+      "end": 57.760000000000005,
+      "text": "So today we're going to be discussing why you need a landing page,"
+    },
+    {
+      "id": 13,
+      "start": 57.760000000000005,
+      "end": 57.84,
+      "text": "and why you need a landing page."
+    },
+    {
+      "id": 14,
+      "start": 57.84,
+      "end": 62.0,
+      "text": "A landing page is an overview of card, webflow, and click funnels, the pros and cons of each"
+    },
+    {
+      "id": 15,
+      "start": 62.0,
+      "end": 66.80000000000001,
+      "text": "platform, the pricing for each platform, and then my personal recommendations on what you should"
+    },
+    {
+      "id": 16,
+      "start": 66.80000000000001,
+      "end": 72.72,
+      "text": "use based on your current circumstances. So let's start with why you need a landing page."
+    },
+    {
+      "id": 17,
+      "start": 73.28,
+      "end": 79.04,
+      "text": "Number one, it explains your service and process. It puts detailed information about what you do"
+    },
+    {
+      "id": 18,
+      "start": 79.04,
+      "end": 84.16,
+      "text": "and how you do it all in one place. This makes the sales process a lot easier as your prospect"
+    },
+    {
+      "id": 19,
+      "start": 84.16,
+      "end": 87.76,
+      "text": "has already likely gained an idea of what you're offering and how you do it. You should"
+    },
+    {
+      "id": 20,
+      "start": 87.76,
+      "end": 92.88000000000001,
+      "text": "make some easier to close. Number two, it pre-sells your business before you even get on the phone"
+    },
+    {
+      "id": 21,
+      "start": 92.88000000000001,
+      "end": 96.96000000000001,
+      "text": "with the prospect. Landing pages add authority to your service. They put all the information"
+    },
+    {
+      "id": 22,
+      "start": 96.96000000000001,
+      "end": 101.52000000000001,
+      "text": "and results that you've had in an easy to read format. They're structured to bring your prospect"
+    },
+    {
+      "id": 23,
+      "start": 101.52000000000001,
+      "end": 105.84,
+      "text": "on a journey that increases trust and especially works if you have a VSL."
+    },
+    {
+      "id": 24,
+      "start": 105.84,
+      "end": 111.44,
+      "text": "Steven has talked like at length about why VSL is so important. He's completely correct. It's one of"
+    },
+    {
+      "id": 25,
+      "start": 111.44,
+      "end": 117.68,
+      "text": "the like highest ROI things you can do, and he will tell you exactly how to do it. But a landing page,"
+    },
+    {
+      "id": 26,
+      "start": 117.68,
+      "end": 121.92,
+      "text": "the VSL means by the time you actually speak with the prospect on the phone, they should already be"
+    },
+    {
+      "id": 27,
+      "start": 121.92,
+      "end": 125.36000000000001,
+      "text": "inclined to want to deal with you as they've already seen what you do and how you do it."
+    },
+    {
+      "id": 28,
+      "start": 125.36000000000001,
+      "end": 128.48000000000002,
+      "text": "And I've clearly been impressed because, you know, they decided to get on the call."
+    },
+    {
+      "id": 29,
+      "start": 129.6,
+      "end": 135.04000000000002,
+      "text": "Number three, provide social proof of metrics. Landing pages make it easy to put all of your"
+    },
+    {
+      "id": 30,
+      "start": 135.04000000000002,
+      "end": 140.4,
+      "text": "social proof and client results in one place. This makes it an extremely effective tool to convince"
+    },
+    {
+      "id": 31,
+      "start": 140.4,
+      "end": 144.72,
+      "text": "people to work with you. No one wants to work with you if they don't know you can get results."
+    },
+    {
+      "id": 32,
+      "start": 144.72,
+      "end": 147.20000000000002,
+      "text": "And how are they going to know you can get results if you haven't put them anywhere?"
+    },
+    {
+      "id": 33,
+      "start": 147.68,
+      "end": 151.92000000000002,
+      "text": "Landing pages help you prove that you can do what you promise and helps to increase trust"
+    },
+    {
+      "id": 34,
+      "start": 151.92000000000002,
+      "end": 158.08,
+      "text": "with your prospects. And number four, book calls and collect emails. A key element of a landing"
+    },
+    {
+      "id": 35,
+      "start": 158.08,
+      "end": 163.36,
+      "text": "page is your calendar embed. This makes it easy for prospects to book a call. If you imagine like"
+    },
+    {
+      "id": 36,
+      "start": 163.36,
+      "end": 166.96,
+      "text": "say you're doing outreach, right? You cold email someone that they've never heard of you in their"
+    },
+    {
+      "id": 37,
+      "start": 166.96,
+      "end": 171.12,
+      "text": "life. They don't know what you offer. So they Google your name, they find your landing page."
+    },
+    {
+      "id": 38,
+      "start": 171.12,
+      "end": 176.96,
+      "text": "This describes your process and shows your results. They see multiple CTAs saying book a call."
+    },
+    {
+      "id": 39,
+      "start": 176.96,
+      "end": 180.56,
+      "text": "They see a big embed at the bottom and they can book a call straight away. They don't even have"
+    },
+    {
+      "id": 40,
+      "start": 180.56,
+      "end": 184.48000000000002,
+      "text": "to speak to you again or reply to your email if they don't want to. So this is one of the"
+    },
+    {
+      "id": 41,
+      "start": 184.48000000000002,
+      "end": 192.64000000000001,
+      "text": "many advantages of having a well laid out landing page and a calendar embed. So page builders compared."
+    },
+    {
+      "id": 42,
+      "start": 194.88,
+      "end": 202.48000000000002,
+      "text": "First one, card. Card is the simplest of all of these. Card is like, if you can build a,"
+    },
+    {
+      "id": 43,
+      "start": 202.48000000000002,
+      "end": 206.96,
+      "text": "if you make a PowerPoint, you can make a card page. The, the, the, the actual page builder,"
+    },
+    {
+      "id": 44,
+      "start": 206.96,
+      "end": 211.12,
+      "text": "it's completely drag and drop. Uh, it kind of basically walks you through everything. There's"
+    },
+    {
+      "id": 45,
+      "start": 211.12,
+      "end": 216.24,
+      "text": "templates you can use. The templates in card aren't the best, but they will kind of get you started at"
+    },
+    {
+      "id": 46,
+      "start": 216.24,
+      "end": 220.64000000000001,
+      "text": "least. And even you follow the information that I'm going to be giving you and the, uh, format's"
+    },
+    {
+      "id": 47,
+      "start": 220.64000000000001,
+      "end": 225.20000000000002,
+      "text": "going to be giving you card is perfect for your very first landing page. Uh, it's responsive,"
+    },
+    {
+      "id": 48,
+      "start": 225.20000000000002,
+      "end": 229.20000000000002,
+      "text": "which means that it works on both mobile and desktop. You may have to go into the mobile"
+    },
+    {
+      "id": 49,
+      "start": 229.20000000000002,
+      "end": 234.48000000000002,
+      "text": "section and tweak a few things after you finish the page, but overall, uh, it's pretty plug and"
+    },
+    {
+      "id": 50,
+      "start": 234.48000000000002,
+      "end": 236.94,
+      "text": "play. It should be very easy to do. Uh, and then the last one is the, the, the, the, the, the, the,"
+    },
+    {
+      "id": 51,
+      "start": 236.96,
+      "end": 242.64000000000001,
+      "text": "the downside of card is, is limited. It's very simple in, in building it, but because of that,"
+    },
+    {
+      "id": 52,
+      "start": 242.64000000000001,
+      "end": 248.08,
+      "text": "it's very limited in what you can actually do. You can do basic animations. You can do, you know, uh,"
+    },
+    {
+      "id": 53,
+      "start": 248.08,
+      "end": 254.48000000000002,
+      "text": "basic code embeds, but you're not going to get a super nice looking, uh, landing page using card,"
+    },
+    {
+      "id": 54,
+      "start": 254.48000000000002,
+      "end": 258.56,
+      "text": "but it will get you up and running and you can start for free with card, get access to like"
+    },
+    {
+      "id": 55,
+      "start": 258.56,
+      "end": 264.32,
+      "text": "almost all the features completely free. Uh, and if you do want to, uh, to pay for the long-term"
+    },
+    {
+      "id": 56,
+      "start": 264.32,
+      "end": 266.94,
+      "text": "plan, it's a, the, the cheapest of all of these. It is, it's a, it's a, it's a, it's a, it's a,"
+    },
+    {
+      "id": 57,
+      "start": 266.94,
+      "end": 271.04,
+      "text": "it's like the perfect starting site to use when you're just trying to try to build your first"
+    },
+    {
+      "id": 58,
+      "start": 271.04,
+      "end": 279.7,
+      "text": "landing page. Webflow fully admit. This is my go-to. This is my favorite. I love Webflow. Uh,"
+    },
+    {
+      "id": 59,
+      "start": 279.92,
+      "end": 286.02,
+      "text": "it's extremely flexible in the sort of designs you can make. There is a massive community of"
+    },
+    {
+      "id": 60,
+      "start": 286.02,
+      "end": 292.65999999999997,
+      "text": "people constantly sharing information, templates, modules. Uh, you can do basically anything you"
+    },
+    {
+      "id": 61,
+      "start": 292.65999999999997,
+      "end": 296.78,
+      "text": "want to do. I've seen Webflow sites that look like basic landing pages. I've seen"
+    },
+    {
+      "id": 62,
+      "start": 296.78,
+      "end": 296.92,
+      "text": "Webflow sites that look like basic landing pages. I've seen Webflow sites that look like basic"
+    },
+    {
+      "id": 63,
+      "start": 296.92,
+      "end": 303.74,
+      "text": "websites that are like these, you know, super artsy, like, creative agency sort of pages with"
+    },
+    {
+      "id": 64,
+      "start": 303.74,
+      "end": 307.76,
+      "text": "all sorts of slideshows. And it's like, it's, you can do basically anything with Webflow."
+    },
+    {
+      "id": 65,
+      "start": 308.66,
+      "end": 314.34000000000003,
+      "text": "It's got a ton of templates and design plugins. You can even like design a website in an app like"
+    },
+    {
+      "id": 66,
+      "start": 314.34000000000003,
+      "end": 320.12,
+      "text": "Figma, which is like a design tool, and import it into Webflow using a plugin. As I mentioned,"
+    },
+    {
+      "id": 67,
+      "start": 320.12,
+      "end": 324.0,
+      "text": "there's like a whole community that's constantly bringing out new templates, new sections and"
+    },
+    {
+      "id": 68,
+      "start": 324.0,
+      "end": 329.9,
+      "text": "modules you can import. If you use Webflow, my biggest suggestion, and it's an added cost,"
+    },
+    {
+      "id": 69,
+      "start": 330.0,
+      "end": 336.08,
+      "text": "but I do think it's incredibly powerful, is Flowbase. So Flowbase is literally copy and"
+    },
+    {
+      "id": 70,
+      "start": 336.08,
+      "end": 341.74,
+      "text": "paste modules for Webflow. It's got a whole library of different elements of a page,"
+    },
+    {
+      "id": 71,
+      "start": 341.9,
+      "end": 347.26,
+      "text": "you select the element you want, you copy it, you paste it into your Webflow page, it just shows up,"
+    },
+    {
+      "id": 72,
+      "start": 347.26,
+      "end": 352.8,
+      "text": "it works, you customize and edit it, it is it makes page building a million times faster."
+    },
+    {
+      "id": 73,
+      "start": 352.8,
+      "end": 358.96000000000004,
+      "text": "So the downsides of Webflow, it's got a very steep learning curve, it's definitely more advanced"
+    },
+    {
+      "id": 74,
+      "start": 358.96000000000004,
+      "end": 364.86,
+      "text": "than card, you're gonna run into problems, you're gonna have issues with like mobile"
+    },
+    {
+      "id": 75,
+      "start": 364.86,
+      "end": 370.6,
+      "text": "responsiveness the first time around, you're gonna open it on your say, desktop, and it'll"
+    },
+    {
+      "id": 76,
+      "start": 370.6,
+      "end": 374.18,
+      "text": "look great. And then you open the same page on your laptop, and it's gonna, someone's gonna be"
+    },
+    {
+      "id": 77,
+      "start": 374.18,
+      "end": 379.68,
+      "text": "wrong, it's gonna look terrible. It's, there's gonna be like a good bit of work put in here in"
+    },
+    {
+      "id": 78,
+      "start": 379.68,
+      "end": 382.78000000000003,
+      "text": "order to make a good Webflow page. But as I said, the the, the, the, the, the, the, the, the, the, the,"
+    },
+    {
+      "id": 79,
+      "start": 382.8,
+      "end": 387.18,
+      "text": "the long term benefits are, it just looks fantastic. It's extremely flexible, and you can do"
+    },
+    {
+      "id": 80,
+      "start": 387.18,
+      "end": 391.58,
+      "text": "basically anything you want with it. Another downside, it is more expensive than card, I'm"
+    },
+    {
+      "id": 81,
+      "start": 391.58,
+      "end": 396.2,
+      "text": "going to go over the pricing in the next section, but it is a decent bit more expensive than card,"
+    },
+    {
+      "id": 82,
+      "start": 396.2,
+      "end": 400.92,
+      "text": "but you get what you pay for card is pretty simple. So you know, that's why it's cheaper."
+    },
+    {
+      "id": 83,
+      "start": 402.76,
+      "end": 411.0,
+      "text": "ClickFunnels. ClickFunnels is very complicated, and also very simple. The page building section"
+    },
+    {
+      "id": 84,
+      "start": 411.04,
+      "end": 411.84000000000003,
+      "text": "very easy."
+    },
+    {
+      "id": 85,
+      "start": 412.8,
+      "end": 417.3,
+      "text": "The page building section works very similar to card, it's literally drag and drop, adding"
+    },
+    {
+      "id": 86,
+      "start": 417.3,
+      "end": 421.44,
+      "text": "sections, not really a big problem. Like it's you can figure out ClickFunnels on how to actually"
+    },
+    {
+      "id": 87,
+      "start": 421.44,
+      "end": 427.44,
+      "text": "build a page and add elements very, very quickly. Figuring out the full power of ClickFunnels, which"
+    },
+    {
+      "id": 88,
+      "start": 427.44,
+      "end": 434.86,
+      "text": "includes app connections and automations and email connections and a multitude of things you can do"
+    },
+    {
+      "id": 89,
+      "start": 434.86,
+      "end": 440.16,
+      "text": "with it. That's the more complicated part that's going to take you longer. Now, like with Webflow,"
+    },
+    {
+      "id": 90,
+      "start": 440.16,
+      "end": 442.12,
+      "text": "there's a big community out there for ClickFunnels."
+    },
+    {
+      "id": 91,
+      "start": 442.16,
+      "end": 442.62,
+      "text": "There's"
+    },
+    {
+      "id": 92,
+      "start": 442.8,
+      "end": 447.12,
+      "text": "tons of people using it tons of people that rely on it, you can find basically any answer to any"
+    },
+    {
+      "id": 93,
+      "start": 447.12,
+      "end": 451.26,
+      "text": "question you may have for it is one of the longest running sort of like sales focused landing page"
+    },
+    {
+      "id": 94,
+      "start": 451.26,
+      "end": 459.32,
+      "text": "builders. In my personal opinion, I think that it looks a little bit outdated. It has there's a lot"
+    },
+    {
+      "id": 95,
+      "start": 459.32,
+      "end": 463.32,
+      "text": "of templates out there for ClickFunnels. Some of them look great ClickFunnels pages can look good."
+    },
+    {
+      "id": 96,
+      "start": 464.46000000000004,
+      "end": 469.8,
+      "text": "But overall, there's a lot of ClickFunnels pages out there that kind of look just a little basic"
+    },
+    {
+      "id": 97,
+      "start": 469.8,
+      "end": 471.16,
+      "text": "and kind of scammy. But if you were to put the time in your budget."
+    },
+    {
+      "id": 98,
+      "start": 472.8,
+      "end": 479.72,
+      "text": "in and you were to research this um put a you know look a lot of tutorials uh get a course here and"
+    },
+    {
+      "id": 99,
+      "start": 479.72,
+      "end": 484.90000000000003,
+      "text": "there maybe you take full advantage of click funnels it's extremely powerful especially as i"
+    },
+    {
+      "id": 100,
+      "start": 484.90000000000003,
+      "end": 490.40000000000003,
+      "text": "said for the automations of follow-up and things like collecting emails things like that um as i"
+    },
+    {
+      "id": 101,
+      "start": 490.40000000000003,
+      "end": 495.1,
+      "text": "said in uh just a second ago it's a bit outdated it's one of the older ones it can be a bit clunky"
+    },
+    {
+      "id": 102,
+      "start": 495.1,
+      "end": 500.14,
+      "text": "they have released click funnels 2.0 i have not used 2.0 i don't personally know anyone that's"
+    },
+    {
+      "id": 103,
+      "start": 500.14,
+      "end": 507.38,
+      "text": "used 2.0 i believe it is more similar to uh like an updated version of card but uh i can't really"
+    },
+    {
+      "id": 104,
+      "start": 507.38,
+      "end": 512.12,
+      "text": "speak to that yet your design options are going to be limited you're going to find it a bit harder to"
+    },
+    {
+      "id": 105,
+      "start": 512.12,
+      "end": 518.42,
+      "text": "uh to do things that you could do easier in say webflow or card it's just a little bit slower"
+    },
+    {
+      "id": 106,
+      "start": 518.42,
+      "end": 524.42,
+      "text": "uh in general images i find tend to load a bit slower but you know it's as i said there's it's"
+    },
+    {
+      "id": 107,
+      "start": 524.42,
+      "end": 527.96,
+      "text": "not really you're not looking to build a beautiful website really with click funnels you're looking"
+    },
+    {
+      "id": 108,
+      "start": 527.96,
+      "end": 530.12,
+      "text": "to build something that sells and click funnels 2.0 is a really good way to do that and i think"
+    },
+    {
+      "id": 109,
+      "start": 530.12,
+      "end": 534.76,
+      "text": "click funnels is very good at that it's great if you want to sell a single product or a course or"
+    },
+    {
+      "id": 110,
+      "start": 534.76,
+      "end": 538.36,
+      "text": "something like that it's absolutely fantastic you can use it to build an agency landing page"
+    },
+    {
+      "id": 111,
+      "start": 538.36,
+      "end": 543.5600000000001,
+      "text": "it's just not my preferred method it's also the most expensive by quite a wide margin"
+    },
+    {
+      "id": 112,
+      "start": 543.5600000000001,
+      "end": 548.66,
+      "text": "so here's the pricing i'm going to leave this section on the screen for a little bit here"
+    },
+    {
+      "id": 113,
+      "start": 548.66,
+      "end": 551.96,
+      "text": "uh i'm also going to turn off my camera as you can see the bottom right section there"
+    },
+    {
+      "id": 114,
+      "start": 551.96,
+      "end": 559.78,
+      "text": "as you can see these are the what each of these plans gives you uh card is the cheapest"
+    },
+    {
+      "id": 115,
+      "start": 560.12,
+      "end": 565.04,
+      "text": "appver level this is an lesbo playbook what's on the side is the based appver okay so this is"
+    },
+    {
+      "id": 116,
+      "start": 565.04,
+      "end": 569.18,
+      "text": "an appver see this is the top part of the appver so this is in this list is on the top"
+    },
+    {
+      "id": 117,
+      "start": 569.18,
+      "end": 573.5,
+      "text": "this is in the top right an appver so this is on the top right of the appver so this is"
+    },
+    {
+      "id": 118,
+      "start": 573.5,
+      "end": 578.16,
+      "text": "on the top right of the appver so this is on the top right of the appver so this is on the top"
+    },
+    {
+      "id": 119,
+      "start": 578.16,
+      "end": 582.02,
+      "text": "right of the appver so this is on the top right of the appver so this is on the top right of the"
+    },
+    {
+      "id": 120,
+      "start": 582.02,
+      "end": 585.76,
+      "text": "appver so this is on the top right of the appver so this is on the top right of the appver so this"
+    },
+    {
+      "id": 121,
+      "start": 585.76,
+      "end": 588.72,
+      "text": "is on the top right of the appver so this is on the top right of the appver so this is on the top"
+    },
+    {
+      "id": 122,
+      "start": 588.72,
+      "end": 595.1800000000001,
+      "text": "high quality images, a 50 gigabyte bandwidth limit, 250,000 monthly visits. You can add 100 pages. So"
+    },
+    {
+      "id": 123,
+      "start": 595.1800000000001,
+      "end": 599.24,
+      "text": "you can have like, you know, if you wanted to build out your landing page into more of a website"
+    },
+    {
+      "id": 124,
+      "start": 599.24,
+      "end": 604.4,
+      "text": "with an about page, a services page, you can do that. You can have 500 form submissions, although"
+    },
+    {
+      "id": 125,
+      "start": 604.4,
+      "end": 609.0,
+      "text": "I would suggest not using a form if you really don't have to. I'm just putting a Calendly embed"
+    },
+    {
+      "id": 126,
+      "start": 609.0,
+      "end": 617.22,
+      "text": "in there. And finally, ClickFunnels at a whopping $147 a month. This gives you one site but allows"
+    },
+    {
+      "id": 127,
+      "start": 617.22,
+      "end": 623.02,
+      "text": "you to build 20 funnels, which are essentially just pages. They can be used to create a landing"
+    },
+    {
+      "id": 128,
+      "start": 623.02,
+      "end": 629.5,
+      "text": "page very easily. One domain, you do get access to courses, you can add courses to your page,"
+    },
+    {
+      "id": 129,
+      "start": 629.5400000000001,
+      "end": 633.78,
+      "text": "you can add students to your page, you can add contacts. As I said, ClickFunnels is very focused"
+    },
+    {
+      "id": 130,
+      "start": 633.78,
+      "end": 641.14,
+      "text": "on collecting emails, phone numbers, follow ups, things like that. So what are the best choices?"
+    },
+    {
+      "id": 131,
+      "start": 641.9,
+      "end": 646.6,
+      "text": "Quick and cheap card without a doubt. You can have a card site open running, I'd say with about"
+    },
+    {
+      "id": 132,
+      "start": 646.6,
+      "end": 647.2,
+      "text": "two hours of work. So if you're looking for a good card site, you can have a card site open"
+    },
+    {
+      "id": 133,
+      "start": 647.2,
+      "end": 647.2,
+      "text": ""
+    },
+    {
+      "id": 134,
+      "start": 647.2,
+      "end": 652.12,
+      "text": "with two hours of work if you've never touched a website builder before. Card is easily the way to"
+    },
+    {
+      "id": 135,
+      "start": 652.12,
+      "end": 657.84,
+      "text": "go if you're worried about costs, it's $10 a year. If you can afford client essentially, you can"
+    },
+    {
+      "id": 136,
+      "start": 657.84,
+      "end": 662.62,
+      "text": "afford card without a doubt. It's the way to go if you just want to get started, but you're going to"
+    },
+    {
+      "id": 137,
+      "start": 662.62,
+      "end": 667.58,
+      "text": "be limited in the long run, you may have to spend some time figuring out how to do exactly what you"
+    },
+    {
+      "id": 138,
+      "start": 667.58,
+      "end": 671.58,
+      "text": "want to do. I'm working around cards limitations. But I do believe that it's the best way to get"
+    },
+    {
+      "id": 139,
+      "start": 671.58,
+      "end": 676.88,
+      "text": "started. If you want something more advanced, you want more features, you want better design,"
+    },
+    {
+      "id": 140,
+      "start": 677.2,
+      "end": 681.1400000000001,
+      "text": "you want to import those modules I talked about from flow base, web flow, web flow is the way to"
+    },
+    {
+      "id": 141,
+      "start": 681.1400000000001,
+      "end": 686.84,
+      "text": "go for as far as I'm concerned, I think it's the best one. But it will take some more study, you"
+    },
+    {
+      "id": 142,
+      "start": 686.84,
+      "end": 691.32,
+      "text": "will have to put in the work to get good at it. Funnels and automation, click funnels without a"
+    },
+    {
+      "id": 143,
+      "start": 691.32,
+      "end": 697.1,
+      "text": "doubt. If you want to do multi steps, if you want to do an opt in followed by a sales page followed"
+    },
+    {
+      "id": 144,
+      "start": 697.1,
+      "end": 702.0600000000001,
+      "text": "by a thank you page with a lead magnet, you're like like there's there's if you want to have"
+    },
+    {
+      "id": 145,
+      "start": 702.0600000000001,
+      "end": 707.1,
+      "text": "multiple steps, click funnels is the way to go. It is extremely powerful in terms of automation,"
+    },
+    {
+      "id": 146,
+      "start": 707.2,
+      "end": 713.08,
+      "text": "follow up emails, contacting people, things like that. Absolutely, without a doubt, you should go"
+    },
+    {
+      "id": 147,
+      "start": 713.08,
+      "end": 716.86,
+      "text": "click funnels, but it's going to cost you, you know, it is the most expensive of all of them."
+    },
+    {
+      "id": 148,
+      "start": 717.1800000000001,
+      "end": 720.5,
+      "text": "But if you know what you're doing, and you know exactly that your product will work well with"
+    },
+    {
+      "id": 149,
+      "start": 720.5,
+      "end": 726.5600000000001,
+      "text": "something like click funnels, then definitely go with it. So those are the landing page basics."
+    },
+    {
+      "id": 150,
+      "start": 726.8000000000001,
+      "end": 731.5,
+      "text": "As I mentioned, I'll be doing more modules very soon. The first one is going to be on how to"
+    },
+    {
+      "id": 151,
+      "start": 731.5,
+      "end": 736.12,
+      "text": "structure your landing page, I have a template that you can follow along with. The next module"
+    },
+    {
+      "id": 152,
+      "start": 736.12,
+      "end": 741.82,
+      "text": "will be on headlines and CTAs, how to write them how to make them effective. And finally, I will be"
+    },
+    {
+      "id": 153,
+      "start": 741.82,
+      "end": 746.6,
+      "text": "doing individual videos where you can watch me step by step, build a landing page in each of"
+    },
+    {
+      "id": 154,
+      "start": 746.6,
+      "end": 751.08,
+      "text": "these page builders I've mentioned here today. So if you have anything you don't understand anything"
+    },
+    {
+      "id": 155,
+      "start": 751.08,
+      "end": 754.94,
+      "text": "you don't know how to do, just follow along with that it should answer most of your questions. If"
+    },
+    {
+      "id": 156,
+      "start": 754.94,
+      "end": 759.0600000000001,
+      "text": "it doesn't book a one on one call with me, I am more than happy to get on and talk to you about"
+    },
+    {
+      "id": 157,
+      "start": 759.0600000000001,
+      "end": 764.16,
+      "text": "your issues and help you out. And if you have a landing page currently that you would like me to"
+    },
+    {
+      "id": 158,
+      "start": 764.16,
+      "end": 766.08,
+      "text": "review, just put it in the type form."
+    },
+    {
+      "id": 159,
+      "start": 766.12,
+      "end": 770.92,
+      "text": "I'll be happy to help you out. And if you have any questions, just let me know in the comments"
+    },
+    {
+      "id": 160,
+      "start": 770.92,
+      "end": 775.42,
+      "text": "below. And I'll be happy to answer any questions that you have. So that's it for today. I hope you"
+    },
+    {
+      "id": 161,
+      "start": 775.42,
+      "end": 776.92,
+      "text": "enjoyed the video. Bye"
+    }
+  ]
+}

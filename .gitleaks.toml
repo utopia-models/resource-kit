@@ -1,0 +1,6 @@
+title = "Fleet resource kit gitleaks config"
+# Default gitleaks rules: the default rules, nothing allowlisted yet.
+# An allowlist entry names the file and the reason, the way knowledge's does.
+
+[extend]
+useDefault = true

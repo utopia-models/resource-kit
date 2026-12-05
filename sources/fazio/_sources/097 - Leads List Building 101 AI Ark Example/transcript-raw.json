@@ -1,0 +1,2132 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1478.74,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.22,
+      "text": "Okay, so here's AI Arc, here's the UI, very similar to Apollo."
+    },
+    {
+      "id": 1,
+      "start": 7.9,
+      "end": 12.26,
+      "text": "A lot of the other big databases have similar search filters."
+    },
+    {
+      "id": 2,
+      "start": 13.44,
+      "end": 17.6,
+      "text": "So there's company search and then there's people search."
+    },
+    {
+      "id": 3,
+      "start": 18.32,
+      "end": 22.740000000000002,
+      "text": "Company search is if you're kind of thinking more of like account-based marketing."
+    },
+    {
+      "id": 4,
+      "start": 22.74,
+      "end": 31.479999999999997,
+      "text": "You want to filter by like specifically what types of company first."
+    },
+    {
+      "id": 5,
+      "start": 31.72,
+      "end": 36.2,
+      "text": "And then from there, you can find people within that list of companies."
+    },
+    {
+      "id": 6,
+      "start": 37.42,
+      "end": 38.980000000000004,
+      "text": "And then you have people search."
+    },
+    {
+      "id": 7,
+      "start": 39.14,
+      "end": 44.54,
+      "text": "So people search is more, it's like casting your net a little bit wider."
+    },
+    {
+      "id": 8,
+      "start": 45.58,
+      "end": 49.04,
+      "text": "And so generally, I would start with people search."
+    },
+    {
+      "id": 9,
+      "start": 50.34,
+      "end": 52.72,
+      "text": "But I want to go through an experiment here."
+    },
+    {
+      "id": 10,
+      "start": 52.74,
+      "end": 54.42,
+      "text": "Because I think it'll be interesting."
+    },
+    {
+      "id": 11,
+      "start": 55.0,
+      "end": 57.74,
+      "text": "Because I haven't actually done this on my own."
+    },
+    {
+      "id": 12,
+      "start": 57.900000000000006,
+      "end": 59.54,
+      "text": "But we're going to figure it out together."
+    },
+    {
+      "id": 13,
+      "start": 60.300000000000004,
+      "end": 65.0,
+      "text": "Is I want to go through a company search first."
+    },
+    {
+      "id": 14,
+      "start": 65.32000000000001,
+      "end": 66.98,
+      "text": "We'll see what kind of results come up."
+    },
+    {
+      "id": 15,
+      "start": 67.18,
+      "end": 72.6,
+      "text": "And then we'll do another search based on just people search in the same industry."
+    },
+    {
+      "id": 16,
+      "start": 73.44,
+      "end": 78.1,
+      "text": "And we'll see kind of how the results come up."
+    },
+    {
+      "id": 17,
+      "start": 78.92,
+      "end": 80.24000000000001,
+      "text": "How they compare."
+    },
+    {
+      "id": 18,
+      "start": 81.24000000000001,
+      "end": 82.74000000000001,
+      "text": "So I went."
+    },
+    {
+      "id": 19,
+      "start": 82.94,
+      "end": 85.33999999999999,
+      "text": "On my cloud code."
+    },
+    {
+      "id": 20,
+      "start": 85.6,
+      "end": 86.38,
+      "text": "I typed in TAM."
+    },
+    {
+      "id": 21,
+      "start": 87.0,
+      "end": 92.5,
+      "text": "And I was like, find me AI-related startups in the U.S."
+    },
+    {
+      "id": 22,
+      "start": 92.6,
+      "end": 93.96,
+      "text": "Found it in the last five years."
+    },
+    {
+      "id": 23,
+      "start": 94.39999999999999,
+      "end": 95.83999999999999,
+      "text": "So here's the math."
+    },
+    {
+      "id": 24,
+      "start": 96.75999999999999,
+      "end": 98.8,
+      "text": "Let's say we can do 60% of them."
+    },
+    {
+      "id": 25,
+      "start": 99.19999999999999,
+      "end": 100.36,
+      "text": "Reachability discount."
+    },
+    {
+      "id": 26,
+      "start": 100.6,
+      "end": 101.56,
+      "text": "Reachable companies."
+    },
+    {
+      "id": 27,
+      "start": 101.72,
+      "end": 102.53999999999999,
+      "text": "Three per company."
+    },
+    {
+      "id": 28,
+      "start": 103.25999999999999,
+      "end": 105.06,
+      "text": "23,700."
+    },
+    {
+      "id": 29,
+      "start": 107.06,
+      "end": 109.44,
+      "text": "So I feel like that number is low."
+    },
+    {
+      "id": 30,
+      "start": 109.69999999999999,
+      "end": 110.06,
+      "text": "Just because."
+    },
+    {
+      "id": 31,
+      "start": 112.74,
+      "end": 116.1,
+      "text": "Just because AI is crazy right now."
+    },
+    {
+      "id": 32,
+      "start": 116.19999999999999,
+      "end": 118.75999999999999,
+      "text": "And I feel like every company thinks they're an AI startup."
+    },
+    {
+      "id": 33,
+      "start": 118.75999999999999,
+      "end": 119.1,
+      "text": "But."
+    },
+    {
+      "id": 34,
+      "start": 120.47999999999999,
+      "end": 124.75999999999999,
+      "text": "So it's big enough to where I am comfortable."
+    },
+    {
+      "id": 35,
+      "start": 129.6,
+      "end": 133.66,
+      "text": "Where I'm comfortable starting with it."
+    },
+    {
+      "id": 36,
+      "start": 134.29999999999998,
+      "end": 135.76,
+      "text": "So what I'm going to do is."
+    },
+    {
+      "id": 37,
+      "start": 139.3,
+      "end": 140.82,
+      "text": "Cloud, please give me."
+    },
+    {
+      "id": 38,
+      "start": 140.82,
+      "end": 143.5,
+      "text": "All the keywords."
+    },
+    {
+      "id": 39,
+      "start": 144.72,
+      "end": 145.22,
+      "text": "For."
+    },
+    {
+      "id": 40,
+      "start": 147.64,
+      "end": 150.18,
+      "text": "Creating a list for AI startups."
+    },
+    {
+      "id": 41,
+      "start": 150.62,
+      "end": 151.48,
+      "text": "In the U.S."
+    },
+    {
+      "id": 42,
+      "start": 151.5,
+      "end": 152.57999999999998,
+      "text": "In the past five years."
+    },
+    {
+      "id": 43,
+      "start": 153.4,
+      "end": 154.26,
+      "text": "Please let me."
+    },
+    {
+      "id": 44,
+      "start": 154.44,
+      "end": 157.26,
+      "text": "Please let me know what other information you need from me."
+    },
+    {
+      "id": 45,
+      "start": 157.26,
+      "end": 158.79999999999998,
+      "text": "In order to come up with."
+    },
+    {
+      "id": 46,
+      "start": 159.95999999999998,
+      "end": 161.01999999999998,
+      "text": "Relevant keywords."
+    },
+    {
+      "id": 47,
+      "start": 163.24,
+      "end": 163.7,
+      "text": "Okay."
+    },
+    {
+      "id": 48,
+      "start": 163.95999999999998,
+      "end": 164.98,
+      "text": "So while it's doing that."
+    },
+    {
+      "id": 49,
+      "start": 165.95999999999998,
+      "end": 167.32,
+      "text": "We're going to go over some of these."
+    },
+    {
+      "id": 50,
+      "start": 167.51999999999998,
+      "end": 169.72,
+      "text": "These some of these search filters."
+    },
+    {
+      "id": 51,
+      "start": 170.82,
+      "end": 172.35999999999999,
+      "text": "So there's."
+    },
+    {
+      "id": 52,
+      "start": 172.66,
+      "end": 175.34,
+      "text": "There's very obvious ones that you can go through."
+    },
+    {
+      "id": 53,
+      "start": 175.6,
+      "end": 176.06,
+      "text": "Pretty quickly."
+    },
+    {
+      "id": 54,
+      "start": 176.5,
+      "end": 177.64,
+      "text": "So North America."
+    },
+    {
+      "id": 55,
+      "start": 178.66,
+      "end": 179.22,
+      "text": "U.S."
+    },
+    {
+      "id": 56,
+      "start": 179.23999999999998,
+      "end": 180.54,
+      "text": "Let's just stick with the U.S."
+    },
+    {
+      "id": 57,
+      "start": 180.54,
+      "end": 181.48,
+      "text": "To make this simple."
+    },
+    {
+      "id": 58,
+      "start": 183.72,
+      "end": 185.42,
+      "text": "Let's go company size."
+    },
+    {
+      "id": 59,
+      "start": 185.62,
+      "end": 186.29999999999998,
+      "text": "Employee size."
+    },
+    {
+      "id": 60,
+      "start": 187.22,
+      "end": 187.62,
+      "text": "So."
+    },
+    {
+      "id": 61,
+      "start": 190.78,
+      "end": 192.26,
+      "text": "Maybe you'll get some."
+    },
+    {
+      "id": 62,
+      "start": 192.74,
+      "end": 193.28,
+      "text": "No."
+    },
+    {
+      "id": 63,
+      "start": 193.48,
+      "end": 194.22,
+      "text": "Let's not do that."
+    },
+    {
+      "id": 64,
+      "start": 195.16,
+      "end": 196.18,
+      "text": "Let's do."
+    },
+    {
+      "id": 65,
+      "start": 196.18,
+      "end": 196.34,
+      "text": "So."
+    },
+    {
+      "id": 66,
+      "start": 199.56,
+      "end": 200.29999999999998,
+      "text": "Let's do."
+    },
+    {
+      "id": 67,
+      "start": 200.3,
+      "end": 202.54000000000002,
+      "text": "Eleven to two hundred."
+    },
+    {
+      "id": 68,
+      "start": 202.74,
+      "end": 203.8,
+      "text": "So it could be."
+    },
+    {
+      "id": 69,
+      "start": 205.14000000000001,
+      "end": 207.26000000000002,
+      "text": "You know a small one or it could be a big."
+    },
+    {
+      "id": 70,
+      "start": 209.06,
+      "end": 209.54000000000002,
+      "text": "Startup."
+    },
+    {
+      "id": 71,
+      "start": 211.12,
+      "end": 211.70000000000002,
+      "text": "All right."
+    },
+    {
+      "id": 72,
+      "start": 212.06,
+      "end": 214.8,
+      "text": "So we put those filters in the U.S."
+    },
+    {
+      "id": 73,
+      "start": 215.22,
+      "end": 216.18,
+      "text": "Those amount of companies."
+    },
+    {
+      "id": 74,
+      "start": 216.34,
+      "end": 220.54000000000002,
+      "text": "There's over a million of those companies but we haven't put any of the industry or keywords in."
+    },
+    {
+      "id": 75,
+      "start": 221.74,
+      "end": 222.42000000000002,
+      "text": "So."
+    },
+    {
+      "id": 76,
+      "start": 222.98000000000002,
+      "end": 223.98000000000002,
+      "text": "Let's look at what Claude."
+    },
+    {
+      "id": 77,
+      "start": 225.36,
+      "end": 226.12,
+      "text": "Is asking me."
+    },
+    {
+      "id": 78,
+      "start": 228.64000000000001,
+      "end": 229.48000000000002,
+      "text": "I need to make sure."
+    },
+    {
+      "id": 79,
+      "start": 229.74,
+      "end": 230.02,
+      "text": "But."
+    },
+    {
+      "id": 80,
+      "start": 230.66,
+      "end": 259.02,
+      "text": "Startups building ads box biz Jason steamed kerchief FA Wat\u30ca lending bonusesattend diskut"
+    },
+    {
+      "id": 81,
+      "start": 259.02,
+      "end": 272.56,
+      "text": "So please give me the keywords for industry and then please give me some keywords for just like relevant keywords in terms of like business description."
+    },
+    {
+      "id": 82,
+      "start": 273.44,
+      "end": 278.65999999999997,
+      "text": "And then also let's come up with some exclusionary keywords."
+    },
+    {
+      "id": 83,
+      "start": 279.65999999999997,
+      "end": 286.58,
+      "text": "I don't want actually for now, let's not do any exclusionary keywords."
+    },
+    {
+      "id": 84,
+      "start": 286.58,
+      "end": 305.58,
+      "text": "So exclusionary keywords can be helpful because sometimes you'll find that you'll put in one specific type of keyword and your list will just go from like 50,000 down to like 500 just because of this one keyword."
+    },
+    {
+      "id": 85,
+      "start": 306.36,
+      "end": 311.62,
+      "text": "Because let's say maybe only a certain number of those companies actually use that one keyword."
+    },
+    {
+      "id": 86,
+      "start": 311.62,
+      "end": 316.2,
+      "text": "What actually can help better is if you're like, okay."
+    },
+    {
+      "id": 87,
+      "start": 316.58,
+      "end": 319.84,
+      "text": "I know I don't want these certain types of companies."
+    },
+    {
+      "id": 88,
+      "start": 320.02,
+      "end": 327.74,
+      "text": "And so you'll put in keywords that you don't want and that can actually be more helpful than putting in the exact keywords."
+    },
+    {
+      "id": 89,
+      "start": 328.5,
+      "end": 329.9,
+      "text": "So what does this say?"
+    },
+    {
+      "id": 90,
+      "start": 334.53999999999996,
+      "end": 340.28,
+      "text": "Please give me core AI terms keywords in comma separated."
+    },
+    {
+      "id": 91,
+      "start": 345.09999999999997,
+      "end": 345.86,
+      "text": "All right."
+    },
+    {
+      "id": 92,
+      "start": 346.58,
+      "end": 351.46,
+      "text": "So I don't need to them to be in quotation marks."
+    },
+    {
+      "id": 93,
+      "start": 353.46,
+      "end": 356.46,
+      "text": "I don't know if that matters, but here we go."
+    },
+    {
+      "id": 94,
+      "start": 357.5,
+      "end": 358.0,
+      "text": "Okay."
+    },
+    {
+      "id": 95,
+      "start": 360.86,
+      "end": 363.91999999999996,
+      "text": "So let's go to the keywords."
+    },
+    {
+      "id": 96,
+      "start": 365.21999999999997,
+      "end": 373.76,
+      "text": "We want to include these keywords and let's see what this does to to the list size."
+    },
+    {
+      "id": 97,
+      "start": 376.58,
+      "end": 380.84,
+      "text": "Okay."
+    },
+    {
+      "id": 98,
+      "start": 380.84,
+      "end": 383.09999999999997,
+      "text": "You can see with all those advanced keywords."
+    },
+    {
+      "id": 99,
+      "start": 383.09999999999997,
+      "end": 384.8,
+      "text": "This is no matching result found."
+    },
+    {
+      "id": 100,
+      "start": 384.8,
+      "end": 392.7,
+      "text": "So we probably dad too many keywords or we had too specific ones for it to make sense."
+    },
+    {
+      "id": 101,
+      "start": 392.7,
+      "end": 399.02,
+      "text": "So let's go back and let's play around with the keywords once."
+    },
+    {
+      "id": 102,
+      "start": 399.02,
+      "end": 400.78,
+      "text": "Okay."
+    },
+    {
+      "id": 103,
+      "start": 400.78,
+      "end": 402.46,
+      "text": "We're gonna try to do this a different way."
+    },
+    {
+      "id": 104,
+      "start": 402.46,
+      "end": 404.88,
+      "text": "So we're just gonna do like software."
+    },
+    {
+      "id": 105,
+      "start": 404.88,
+      "end": 405.96,
+      "text": "Okay."
+    },
+    {
+      "id": 106,
+      "start": 405.96,
+      "end": 406.58,
+      "text": "Okay."
+    },
+    {
+      "id": 107,
+      "start": 407.06,
+      "end": 434.47999999999996,
+      "text": "Con reconnaissance shares courses tests tacardan tampoco memo s\u00e4ger roman cumpl\u093f"
+    },
+    {
+      "id": 108,
+      "start": 434.62,
+      "end": 435.62,
+      "text": "\u00e9ment"
+    },
+    {
+      "id": 109,
+      "start": 435.62,
+      "end": 437.62,
+      "text": "That's five years to today"
+    },
+    {
+      "id": 110,
+      "start": 442.5,
+      "end": 445.8,
+      "text": "Okay, so only 9,000 companies"
+    },
+    {
+      "id": 111,
+      "start": 449.84000000000003,
+      "end": 455.88,
+      "text": "Right and my guess is a lot of these are going to be AI related but"
+    },
+    {
+      "id": 112,
+      "start": 459.18,
+      "end": 461.18,
+      "text": "Let's look through some of the"
+    },
+    {
+      "id": 113,
+      "start": 461.78000000000003,
+      "end": 465.06,
+      "text": "These are all software companies, but products and services"
+    },
+    {
+      "id": 114,
+      "start": 465.62,
+      "end": 467.76,
+      "text": "artificial intelligence artificial intelligence or"
+    },
+    {
+      "id": 115,
+      "start": 469.0,
+      "end": 471.0,
+      "text": "talent acquisition etc, etc"
+    },
+    {
+      "id": 116,
+      "start": 473.36,
+      "end": 477.48,
+      "text": "Okay, so let's go the keywords"
+    },
+    {
+      "id": 117,
+      "start": 480.68,
+      "end": 482.68,
+      "text": "Artificial intelligence"
+    },
+    {
+      "id": 118,
+      "start": 488.54,
+      "end": 495.36,
+      "text": "So, let's see what it goes from from 9,000 companies goes under 3,000, okay, so"
+    },
+    {
+      "id": 119,
+      "start": 495.62,
+      "end": 511.64,
+      "text": "From there you can select all of them and then you go to find people"
+    },
+    {
+      "id": 120,
+      "start": 513.3,
+      "end": 520.8,
+      "text": "So let's say that you know, the 3,000 is is accurate and from here you would"
+    },
+    {
+      "id": 121,
+      "start": 521.52,
+      "end": 523.84,
+      "text": "You would search for job role"
+    },
+    {
+      "id": 122,
+      "start": 524.94,
+      "end": 525.5,
+      "text": "so"
+    },
+    {
+      "id": 123,
+      "start": 525.5,
+      "end": 527.5,
+      "text": "Include you can either do this"
+    },
+    {
+      "id": 124,
+      "start": 532.64,
+      "end": 538.26,
+      "text": "Or you can come down here and you can just paste them in like a big long list"
+    },
+    {
+      "id": 125,
+      "start": 538.32,
+      "end": 540.32,
+      "text": "That's usually what I do because it's quicker"
+    },
+    {
+      "id": 126,
+      "start": 542.6,
+      "end": 545.0,
+      "text": "But let's see what we got so"
+    },
+    {
+      "id": 127,
+      "start": 546.26,
+      "end": 548.42,
+      "text": "In this example, we started with company search"
+    },
+    {
+      "id": 128,
+      "start": 549.3,
+      "end": 550.4,
+      "text": "us"
+    },
+    {
+      "id": 129,
+      "start": 550.4,
+      "end": 552.4,
+      "text": "funded in the last five years"
+    },
+    {
+      "id": 130,
+      "start": 552.76,
+      "end": 555.04,
+      "text": "with the keyword artificial intelligence"
+    },
+    {
+      "id": 131,
+      "start": 555.5,
+      "end": 558.18,
+      "text": "So and then here we're you know"
+    },
+    {
+      "id": 132,
+      "start": 559.88,
+      "end": 568.42,
+      "text": "We're doing CTO this this and a few more you could probably have a bigger list which will give you probably I"
+    },
+    {
+      "id": 133,
+      "start": 569.36,
+      "end": 571.78,
+      "text": "Don't know maybe like 50% more"
+    },
+    {
+      "id": 134,
+      "start": 572.96,
+      "end": 574.96,
+      "text": "so"
+    },
+    {
+      "id": 135,
+      "start": 574.96,
+      "end": 579.06,
+      "text": "Let's say like 5,000 people. That's not terrible size list. That's not bad"
+    },
+    {
+      "id": 136,
+      "start": 579.92,
+      "end": 585.24,
+      "text": "You'll probably get some percentage of this actually verified in terms of emails"
+    },
+    {
+      "id": 137,
+      "start": 586.06,
+      "end": 588.06,
+      "text": "Let's see if we can get"
+    },
+    {
+      "id": 138,
+      "start": 591.4,
+      "end": 597.36,
+      "text": "Please give me all the job titles for AI startups that are relevant so like CEOs"
+    },
+    {
+      "id": 139,
+      "start": 599.22,
+      "end": 602.4,
+      "text": "Founder co-founder anyone that's like head of growth that"
+    },
+    {
+      "id": 140,
+      "start": 603.54,
+      "end": 605.94,
+      "text": "Would be a relevant prospect for"
+    },
+    {
+      "id": 141,
+      "start": 608.34,
+      "end": 611.36,
+      "text": "For me to pitch outreach to"
+    },
+    {
+      "id": 142,
+      "start": 613.18,
+      "end": 615.18,
+      "text": "So like I care about people"
+    },
+    {
+      "id": 143,
+      "start": 615.5,
+      "end": 617.5,
+      "text": "That"
+    },
+    {
+      "id": 144,
+      "start": 617.5,
+      "end": 619.74,
+      "text": "Are in charge of growth of the company"
+    },
+    {
+      "id": 145,
+      "start": 621.66,
+      "end": 624.12,
+      "text": "So let's just go here paste them all in"
+    },
+    {
+      "id": 146,
+      "start": 625.74,
+      "end": 629.68,
+      "text": "GTM people all that all that let's see how big that expands the list"
+    },
+    {
+      "id": 147,
+      "start": 632.6,
+      "end": 638.26,
+      "text": "Okay expanded a lot there's probably a lot of people in here that are like not super relevant"
+    },
+    {
+      "id": 148,
+      "start": 638.26,
+      "end": 641.56,
+      "text": "But at the beginning you want as big a list as possible"
+    },
+    {
+      "id": 149,
+      "start": 643.18,
+      "end": 645.48,
+      "text": "So 11,000 that's not bad"
+    },
+    {
+      "id": 150,
+      "start": 645.48,
+      "end": 647.24,
+      "text": "That's pretty good"
+    },
+    {
+      "id": 151,
+      "start": 647.24,
+      "end": 650.24,
+      "text": "to start from there you can"
+    },
+    {
+      "id": 152,
+      "start": 651.4200000000001,
+      "end": 659.66,
+      "text": "Select the max is you can do 10,000 at one time so you'd select 10,000 and you would export them which you know you're getting charged"
+    },
+    {
+      "id": 153,
+      "start": 660.86,
+      "end": 668.6,
+      "text": "You get in charge for every contact that you export but the ones that don't have an email you only get charged half a credit"
+    },
+    {
+      "id": 154,
+      "start": 668.6,
+      "end": 671.66,
+      "text": "I believe so when it exports them"
+    },
+    {
+      "id": 155,
+      "start": 672.1800000000001,
+      "end": 674.1800000000001,
+      "text": "You don't know before the export"
+    },
+    {
+      "id": 156,
+      "start": 674.36,
+      "end": 675.48,
+      "text": "How many are?"
+    },
+    {
+      "id": 157,
+      "start": 675.48,
+      "end": 683.7,
+      "text": "Actually gonna have emails it's usually like usually it's pretty good like 70% ish plus or minus"
+    },
+    {
+      "id": 158,
+      "start": 684.88,
+      "end": 689.9200000000001,
+      "text": "But then later you're gonna need to verify those emails so that that number will will get"
+    },
+    {
+      "id": 159,
+      "start": 690.74,
+      "end": 692.74,
+      "text": "cut down a bit, but"
+    },
+    {
+      "id": 160,
+      "start": 692.78,
+      "end": 694.78,
+      "text": "so that was"
+    },
+    {
+      "id": 161,
+      "start": 695.1800000000001,
+      "end": 698.6,
+      "text": "The first way to do it in terms of starting with the company"
+    },
+    {
+      "id": 162,
+      "start": 699.76,
+      "end": 705.28,
+      "text": "Coming up with keywords of the company and then within that universe of companies you try to find people at"
+    },
+    {
+      "id": 163,
+      "start": 705.48,
+      "end": 707.14,
+      "text": "Those companies"
+    },
+    {
+      "id": 164,
+      "start": 707.14,
+      "end": 714.5600000000001,
+      "text": "Now the second way you can do it is just find people and so we're now going to do that"
+    },
+    {
+      "id": 165,
+      "start": 714.5600000000001,
+      "end": 717.08,
+      "text": "So let me get this set up. Just pause this here"
+    },
+    {
+      "id": 166,
+      "start": 718.5600000000001,
+      "end": 725.84,
+      "text": "Okay, so I've cleared all that all the search filters for that one now we're gonna go to people search so employee size"
+    },
+    {
+      "id": 167,
+      "start": 726.1800000000001,
+      "end": 728.1800000000001,
+      "text": "We're gonna do the same thing"
+    },
+    {
+      "id": 168,
+      "start": 729.24,
+      "end": 731.24,
+      "text": "11 to 200"
+    },
+    {
+      "id": 169,
+      "start": 732.34,
+      "end": 735.08,
+      "text": "Job role we're gonna do"
+    },
+    {
+      "id": 170,
+      "start": 735.48,
+      "end": 738.08,
+      "text": "The same thing let me cut and paste it again"
+    },
+    {
+      "id": 171,
+      "start": 747.12,
+      "end": 749.12,
+      "text": "So we're gonna do that and"
+    },
+    {
+      "id": 172,
+      "start": 751.98,
+      "end": 753.98,
+      "text": "We're going to do"
+    },
+    {
+      "id": 173,
+      "start": 755.14,
+      "end": 756.74,
+      "text": "Location"
+    },
+    {
+      "id": 174,
+      "start": 756.74,
+      "end": 761.32,
+      "text": "Actually, so this is not exactly the same because this is where the people are located not the company"
+    },
+    {
+      "id": 175,
+      "start": 762.54,
+      "end": 764.54,
+      "text": "Industry let's do the same"
+    },
+    {
+      "id": 176,
+      "start": 764.54,
+      "end": 766.54,
+      "text": "software"
+    },
+    {
+      "id": 177,
+      "start": 768.3,
+      "end": 770.3,
+      "text": "Where"
+    },
+    {
+      "id": 178,
+      "start": 770.7199999999999,
+      "end": 772.7199999999999,
+      "text": "And there was a lot of other"
+    },
+    {
+      "id": 179,
+      "start": 774.0799999999999,
+      "end": 775.38,
+      "text": "Software"
+    },
+    {
+      "id": 180,
+      "start": 775.38,
+      "end": 781.12,
+      "text": "Keywords that you can use I just didn't do it because it you know, I'm trying to do a simple example here"
+    },
+    {
+      "id": 181,
+      "start": 782.68,
+      "end": 786.52,
+      "text": "So generally you want to put as many keywords as possible"
+    },
+    {
+      "id": 182,
+      "start": 787.0999999999999,
+      "end": 790.3399999999999,
+      "text": "The idea is always start with as big as you can and then"
+    },
+    {
+      "id": 183,
+      "start": 791.04,
+      "end": 793.04,
+      "text": "Filter it down"
+    },
+    {
+      "id": 184,
+      "start": 793.5,
+      "end": 794.38,
+      "text": "Okay, so"
+    },
+    {
+      "id": 185,
+      "start": 794.38,
+      "end": 796.38,
+      "text": "That is for that"
+    },
+    {
+      "id": 186,
+      "start": 800.48,
+      "end": 802.48,
+      "text": "Funding we're gonna do the same thing"
+    },
+    {
+      "id": 187,
+      "start": 804.3,
+      "end": 806.3,
+      "text": "Funding around"
+    },
+    {
+      "id": 188,
+      "start": 807.42,
+      "end": 809.42,
+      "text": "2021"
+    },
+    {
+      "id": 189,
+      "start": 811.72,
+      "end": 813.72,
+      "text": "To today"
+    },
+    {
+      "id": 190,
+      "start": 816.7,
+      "end": 818.7,
+      "text": "Right"
+    },
+    {
+      "id": 191,
+      "start": 824.38,
+      "end": 828.38,
+      "text": "Schuldering"
+    },
+    {
+      "id": 192,
+      "start": 829.14,
+      "end": 831.58,
+      "text": "Okay, what else did we do?"
+    },
+    {
+      "id": 193,
+      "start": 835.6,
+      "end": 838.12,
+      "text": "Okay, so keywords"
+    },
+    {
+      "id": 194,
+      "start": 840.42,
+      "end": 844.5,
+      "text": "So artificial intelligence"
+    },
+    {
+      "id": 195,
+      "start": 844.5,
+      "end": 846.5,
+      "text": "Okay"
+    },
+    {
+      "id": 196,
+      "start": 853.62,
+      "end": 855.62,
+      "text": "Interesting"
+    },
+    {
+      "id": 197,
+      "start": 856.12,
+      "end": 858.76,
+      "text": "So when we did that search"
+    },
+    {
+      "id": 198,
+      "start": 859.58,
+      "end": 865.06,
+      "text": "Actually is a little bit lower of a number and that is probably because"
+    },
+    {
+      "id": 199,
+      "start": 867.06,
+      "end": 869.06,
+      "text": "Let's see here"
+    },
+    {
+      "id": 200,
+      "start": 870.64,
+      "end": 874.5,
+      "text": "I'm trying to remember if this is the very exact same search"
+    },
+    {
+      "id": 201,
+      "start": 874.74,
+      "end": 876.74,
+      "text": "Okay, so"
+    },
+    {
+      "id": 202,
+      "start": 879.64,
+      "end": 881.64,
+      "text": "So this is interesting how"
+    },
+    {
+      "id": 203,
+      "start": 883.22,
+      "end": 889.68,
+      "text": "We paste it in I think I might have put in more job titles in the last one"
+    },
+    {
+      "id": 204,
+      "start": 890.42,
+      "end": 897.4,
+      "text": "But it's a similar number. It's close the last number the when we search for a company and then people within that company"
+    },
+    {
+      "id": 205,
+      "start": 897.4,
+      "end": 900.02,
+      "text": "It was a little bit more. It was about 11,000"
+    },
+    {
+      "id": 206,
+      "start": 900.44,
+      "end": 902.44,
+      "text": "so"
+    },
+    {
+      "id": 207,
+      "start": 902.44,
+      "end": 904.32,
+      "text": "I"
+    },
+    {
+      "id": 208,
+      "start": 904.32,
+      "end": 906.32,
+      "text": "!"
+    },
+    {
+      "id": 209,
+      "start": 906.32,
+      "end": 908.32,
+      "text": "So this this was kind of like a"
+    },
+    {
+      "id": 210,
+      "start": 908.32,
+      "end": 914.0600000000001,
+      "text": "Experiment in real time in terms of how to go about doing this"
+    },
+    {
+      "id": 211,
+      "start": 914.98,
+      "end": 919.72,
+      "text": "The people search there's definitely ways that you can expand this search"
+    },
+    {
+      "id": 212,
+      "start": 920.58,
+      "end": 923.38,
+      "text": "The way to do it would be include more job roles"
+    },
+    {
+      "id": 213,
+      "start": 924.84,
+      "end": 929.1400000000001,
+      "text": "You could also include you could you could expand the company size"
+    },
+    {
+      "id": 214,
+      "start": 932.0200000000001,
+      "end": 934.22,
+      "text": "You obviously could include more keywords"
+    },
+    {
+      "id": 215,
+      "start": 934.32,
+      "end": 940.0400000000001,
+      "text": "Or you could get rid of this keyword and then you could just have"
+    },
+    {
+      "id": 216,
+      "start": 941.2600000000001,
+      "end": 943.2600000000001,
+      "text": "exclusionary keywords"
+    },
+    {
+      "id": 217,
+      "start": 943.9000000000001,
+      "end": 946.6400000000001,
+      "text": "So you get rid of that keyword it's 79,000"
+    },
+    {
+      "id": 218,
+      "start": 947.5600000000001,
+      "end": 952.4000000000001,
+      "text": "so that's 79,000 people in these roles at startups in the last five years or"
+    },
+    {
+      "id": 219,
+      "start": 953.84,
+      "end": 955.84,
+      "text": "Funded startups I should say"
+    },
+    {
+      "id": 220,
+      "start": 957.1800000000001,
+      "end": 959.1800000000001,
+      "text": "So"
+    },
+    {
+      "id": 221,
+      "start": 960.08,
+      "end": 963.6800000000001,
+      "text": "So this is getting back to"
+    },
+    {
+      "id": 222,
+      "start": 964.32,
+      "end": 966.32,
+      "text": "like"
+    },
+    {
+      "id": 223,
+      "start": 966.6400000000001,
+      "end": 968.6400000000001,
+      "text": "Taking a high-level view of this"
+    },
+    {
+      "id": 224,
+      "start": 970.32,
+      "end": 973.22,
+      "text": "This is how you want to think about"
+    },
+    {
+      "id": 225,
+      "start": 975.24,
+      "end": 983.7800000000001,
+      "text": "The the process you want to start big we start at the industry and then we we start with like the geography and then we"
+    },
+    {
+      "id": 226,
+      "start": 983.88,
+      "end": 991.6400000000001,
+      "text": "Look at like kind of the company size and then we look at the job roles and then we start putting in some keywords"
+    },
+    {
+      "id": 227,
+      "start": 992.5,
+      "end": 994.1,
+      "text": "and"
+    },
+    {
+      "id": 228,
+      "start": 994.1,
+      "end": 996.1,
+      "text": "What I like to do is"
+    },
+    {
+      "id": 229,
+      "start": 996.1,
+      "end": 1004.62,
+      "text": "I like to I'll start with a lot of keywords and then if it's not as big as what I think I will"
+    },
+    {
+      "id": 230,
+      "start": 1005.46,
+      "end": 1007.58,
+      "text": "Get rid of those keywords and then I'll put like"
+    },
+    {
+      "id": 231,
+      "start": 1008.0,
+      "end": 1012.84,
+      "text": "Exclusionary keywords or I'll go back and I'll just do one keyword at a time and try to see kind of what?"
+    },
+    {
+      "id": 232,
+      "start": 1014.26,
+      "end": 1017.34,
+      "text": "What's causing the list to go up and down"
+    },
+    {
+      "id": 233,
+      "start": 1019.38,
+      "end": 1023.72,
+      "text": "So this is like this is the basics you can obviously"
+    },
+    {
+      "id": 234,
+      "start": 1024.1,
+      "end": 1029.76,
+      "text": "Get way more detailed in this you can do education you can do"
+    },
+    {
+      "id": 235,
+      "start": 1031.1599999999999,
+      "end": 1037.6,
+      "text": "Like there was company type in here so you can do like you can exclude like nonprofits you can exclude public companies"
+    },
+    {
+      "id": 236,
+      "start": 1038.54,
+      "end": 1040.86,
+      "text": "and then also there is a"
+    },
+    {
+      "id": 237,
+      "start": 1043.4599999999998,
+      "end": 1051.6799999999998,
+      "text": "So every every record that you save and AI arc and other databases will be saved usually and so"
+    },
+    {
+      "id": 238,
+      "start": 1051.9199999999998,
+      "end": 1053.9199999999998,
+      "text": "they do that and then they do a"
+    },
+    {
+      "id": 239,
+      "start": 1054.48,
+      "end": 1056.48,
+      "text": "They do that so that you're not going to be charged for"
+    },
+    {
+      "id": 240,
+      "start": 1057.3,
+      "end": 1061.6999999999998,
+      "text": "downloading exporting you know the same contact again and again so this"
+    },
+    {
+      "id": 241,
+      "start": 1062.6399999999999,
+      "end": 1067.3,
+      "text": "This tool or other tools become somewhat like your database of people that you've already"
+    },
+    {
+      "id": 242,
+      "start": 1069.08,
+      "end": 1071.08,
+      "text": "That you've already exported"
+    },
+    {
+      "id": 243,
+      "start": 1071.78,
+      "end": 1078.6599999999999,
+      "text": "okay, so let's say that you have a previous list that you've used on a previous campaign and that"
+    },
+    {
+      "id": 244,
+      "start": 1079.36,
+      "end": 1081.36,
+      "text": "Those contacts didn't come from"
+    },
+    {
+      "id": 245,
+      "start": 1082.04,
+      "end": 1084.04,
+      "text": "Ai arc or whatever database you're using"
+    },
+    {
+      "id": 246,
+      "start": 1084.58,
+      "end": 1090.8799999999999,
+      "text": "You want to make sure that you're gonna exclude them in this upload so for AI arc"
+    },
+    {
+      "id": 247,
+      "start": 1091.26,
+      "end": 1095.08,
+      "text": "It's you have to go to people info and you have to go to"
+    },
+    {
+      "id": 248,
+      "start": 1096.52,
+      "end": 1098.52,
+      "text": "bulk include exclude"
+    },
+    {
+      "id": 249,
+      "start": 1099.7,
+      "end": 1107.8999999999999,
+      "text": "So you click on this and you can paste up to 10,000 LinkedIn URLs"
+    },
+    {
+      "id": 250,
+      "start": 1110.58,
+      "end": 1112.58,
+      "text": "So that's how you do it on AI arc so that you're"
+    },
+    {
+      "id": 251,
+      "start": 1112.58,
+      "end": 1114.82,
+      "text": "Making sure you're not duplicating costs"
+    },
+    {
+      "id": 252,
+      "start": 1115.26,
+      "end": 1117.8999999999999,
+      "text": "I can't remember exactly what it was for"
+    },
+    {
+      "id": 253,
+      "start": 1118.72,
+      "end": 1121.32,
+      "text": "Apollo or for list kit. I think it's"
+    },
+    {
+      "id": 254,
+      "start": 1121.98,
+      "end": 1126.4399999999998,
+      "text": "you know when you're using those databases just click on the help button and"
+    },
+    {
+      "id": 255,
+      "start": 1127.1999999999998,
+      "end": 1129.1999999999998,
+      "text": "You can figure it out real quick"
+    },
+    {
+      "id": 256,
+      "start": 1129.22,
+      "end": 1133.28,
+      "text": "How to exclude those are that this is kind of the basics of?"
+    },
+    {
+      "id": 257,
+      "start": 1134.1,
+      "end": 1136.1,
+      "text": "building out a list"
+    },
+    {
+      "id": 258,
+      "start": 1137.9399999999998,
+      "end": 1139.9399999999998,
+      "text": "You know for this one"
+    },
+    {
+      "id": 259,
+      "start": 1140.4199999999998,
+      "end": 1142.4199999999998,
+      "text": "Let's try"
+    },
+    {
+      "id": 260,
+      "start": 1142.42,
+      "end": 1144.42,
+      "text": "something"
+    },
+    {
+      "id": 261,
+      "start": 1147.72,
+      "end": 1149.72,
+      "text": "Machine learning"
+    },
+    {
+      "id": 262,
+      "start": 1150.3000000000002,
+      "end": 1151.98,
+      "text": "Let's see if that"
+    },
+    {
+      "id": 263,
+      "start": 1151.98,
+      "end": 1153.74,
+      "text": "expands our list"
+    },
+    {
+      "id": 264,
+      "start": 1153.74,
+      "end": 1155.74,
+      "text": "Or if it makes it smaller"
+    },
+    {
+      "id": 265,
+      "start": 1156.24,
+      "end": 1159.98,
+      "text": "So a lot of this is just trial and error. Okay. See here we go"
+    },
+    {
+      "id": 266,
+      "start": 1160.46,
+      "end": 1164.66,
+      "text": "So we had our artificial intelligence before right?"
+    },
+    {
+      "id": 267,
+      "start": 1165.26,
+      "end": 1167.26,
+      "text": "That was 9,000 here"
+    },
+    {
+      "id": 268,
+      "start": 1167.88,
+      "end": 1169.88,
+      "text": "machine learning"
+    },
+    {
+      "id": 269,
+      "start": 1170.88,
+      "end": 1172.38,
+      "text": "That's just expanding a list"
+    },
+    {
+      "id": 270,
+      "start": 1172.38,
+      "end": 1174.38,
+      "text": "significantly"
+    },
+    {
+      "id": 271,
+      "start": 1174.38,
+      "end": 1175.22,
+      "text": "I"
+    },
+    {
+      "id": 272,
+      "start": 1175.22,
+      "end": 1177.22,
+      "text": "mean LLM"
+    },
+    {
+      "id": 273,
+      "start": 1177.3600000000001,
+      "end": 1181.3400000000001,
+      "text": "Okay, so you can see here when I put in another keyword LLM"
+    },
+    {
+      "id": 274,
+      "start": 1181.3400000000001,
+      "end": 1187.0200000000002,
+      "text": "It said no matching results. You can see kind of the the limitation some of these"
+    },
+    {
+      "id": 275,
+      "start": 1187.94,
+      "end": 1189.94,
+      "text": "Databases have like if I get rid of that"
+    },
+    {
+      "id": 276,
+      "start": 1191.5600000000002,
+      "end": 1193.5600000000002,
+      "text": "I get rid of LLM"
+    },
+    {
+      "id": 277,
+      "start": 1193.88,
+      "end": 1195.14,
+      "text": "then"
+    },
+    {
+      "id": 278,
+      "start": 1195.14,
+      "end": 1197.5,
+      "text": "You know, you're gonna see 16,000 results"
+    },
+    {
+      "id": 279,
+      "start": 1197.5,
+      "end": 1201.68,
+      "text": "So you really have to you have to be careful which keywords you use?"
+    },
+    {
+      "id": 280,
+      "start": 1201.68,
+      "end": 1205.18,
+      "text": "And you have to it's very like trial and error"
+    },
+    {
+      "id": 281,
+      "start": 1206.52,
+      "end": 1211.98,
+      "text": "So I would start with this as soon as you come up with a list that you think that you like"
+    },
+    {
+      "id": 282,
+      "start": 1211.98,
+      "end": 1215.5600000000002,
+      "text": "I would go through here and I would just spot check so"
+    },
+    {
+      "id": 283,
+      "start": 1216.3600000000001,
+      "end": 1218.0,
+      "text": "like"
+    },
+    {
+      "id": 284,
+      "start": 1218.0,
+      "end": 1223.3200000000002,
+      "text": "Look at this person. It says there, you know, it says their title, but you also want to just be like, okay"
+    },
+    {
+      "id": 285,
+      "start": 1223.3200000000002,
+      "end": 1226.5,
+      "text": "Let's let's click on the company. Let's see what the company actually does"
+    },
+    {
+      "id": 286,
+      "start": 1227.88,
+      "end": 1231.48,
+      "text": "Duh-duh-duh agentic solutions, you know that seems"
+    },
+    {
+      "id": 287,
+      "start": 1231.48,
+      "end": 1233.48,
+      "text": "interesting"
+    },
+    {
+      "id": 288,
+      "start": 1234.8,
+      "end": 1238.6,
+      "text": "Okay, and so for me if I was just building that this list out"
+    },
+    {
+      "id": 289,
+      "start": 1239.44,
+      "end": 1240.58,
+      "text": "I'm"
+    },
+    {
+      "id": 290,
+      "start": 1240.58,
+      "end": 1245.6,
+      "text": "Running a cold email agency. I want to reach out to startups because I know that they need growth"
+    },
+    {
+      "id": 291,
+      "start": 1245.6,
+      "end": 1247.78,
+      "text": "I know that they need to grow they have"
+    },
+    {
+      "id": 292,
+      "start": 1249.1,
+      "end": 1253.26,
+      "text": "Investors that are you know pressuring them to grow and so"
+    },
+    {
+      "id": 293,
+      "start": 1254.3600000000001,
+      "end": 1256.3600000000001,
+      "text": "for something like this"
+    },
+    {
+      "id": 294,
+      "start": 1256.3600000000001,
+      "end": 1258.78,
+      "text": "You don't need to get super"
+    },
+    {
+      "id": 295,
+      "start": 1258.78,
+      "end": 1262.86,
+      "text": "Targeted like, you know that they need growth so"
+    },
+    {
+      "id": 296,
+      "start": 1263.8799999999999,
+      "end": 1265.8799999999999,
+      "text": "people"
+    },
+    {
+      "id": 297,
+      "start": 1265.8799999999999,
+      "end": 1268.02,
+      "text": "There's a lot of people they'll be like, okay"
+    },
+    {
+      "id": 298,
+      "start": 1268.02,
+      "end": 1271.54,
+      "text": "like how should I segment my list like do I need to get really like and"
+    },
+    {
+      "id": 299,
+      "start": 1272.22,
+      "end": 1274.22,
+      "text": "in this"
+    },
+    {
+      "id": 300,
+      "start": 1274.22,
+      "end": 1276.22,
+      "text": "Example, I would just"
+    },
+    {
+      "id": 301,
+      "start": 1276.6399999999999,
+      "end": 1282.1,
+      "text": "Download this list. I would run it one more time through cloud code. I would say"
+    },
+    {
+      "id": 302,
+      "start": 1282.6,
+      "end": 1284.6,
+      "text": "go through all the"
+    },
+    {
+      "id": 303,
+      "start": 1284.6399999999999,
+      "end": 1286.6399999999999,
+      "text": "Go through all the"
+    },
+    {
+      "id": 304,
+      "start": 1286.6399999999999,
+      "end": 1288.74,
+      "text": "injustice and the"
+    },
+    {
+      "id": 305,
+      "start": 1288.74,
+      "end": 1290.74,
+      "text": "!"
+    },
+    {
+      "id": 306,
+      "start": 1288.74,
+      "end": 1292.74,
+      "text": "List go through the"
+    },
+    {
+      "id": 307,
+      "start": 1292.74,
+      "end": 1294.74,
+      "text": "Where is it?"
+    },
+    {
+      "id": 308,
+      "start": 1294.74,
+      "end": 1296.74,
+      "text": "There will be a column that is"
+    },
+    {
+      "id": 309,
+      "start": 1296.74,
+      "end": 1298.74,
+      "text": "company description"
+    },
+    {
+      "id": 310,
+      "start": 1298.74,
+      "end": 1300.74,
+      "text": "Say go through this list go through the company description and"
+    },
+    {
+      "id": 311,
+      "start": 1300.74,
+      "end": 1306.74,
+      "text": "Pull out any that are not relevant and that will be like kind of one more layer of"
+    },
+    {
+      "id": 312,
+      "start": 1306.74,
+      "end": 1308.74,
+      "text": "of"
+    },
+    {
+      "id": 313,
+      "start": 1308.74,
+      "end": 1310.74,
+      "text": "like filtering"
+    },
+    {
+      "id": 314,
+      "start": 1310.74,
+      "end": 1314.74,
+      "text": "So another thing that you can do is you can if you're using clay you can"
+    },
+    {
+      "id": 315,
+      "start": 1314.74,
+      "end": 1316.74,
+      "text": "You could you know export this list straight into clay?"
+    },
+    {
+      "id": 316,
+      "start": 1316.74,
+      "end": 1318.74,
+      "text": "You can you know export this list straight into clay?"
+    },
+    {
+      "id": 317,
+      "start": 1318.74,
+      "end": 1326.74,
+      "text": "And then for clay you can run like clay gent which is their AI to you know verify that each"
+    },
+    {
+      "id": 318,
+      "start": 1327.74,
+      "end": 1331.44,
+      "text": "Company in each prospect is relevant if you're not using clay"
+    },
+    {
+      "id": 319,
+      "start": 1331.74,
+      "end": 1335.86,
+      "text": "What I would do is I would just download this as a CSV and I would run it through cloud code"
+    },
+    {
+      "id": 320,
+      "start": 1337.08,
+      "end": 1339.74,
+      "text": "Real quickly it can do that in"
+    },
+    {
+      "id": 321,
+      "start": 1342.24,
+      "end": 1348.74,
+      "text": "You know can do it like 30 seconds or like a minute and so it will tell you which ones I always ask I say"
+    },
+    {
+      "id": 322,
+      "start": 1348.74,
+      "end": 1356.74,
+      "text": "Please tell me which ones you're removing and why give me your reasoning so it'll you'll download this list"
+    },
+    {
+      "id": 323,
+      "start": 1356.74,
+      "end": 1358.74,
+      "text": "It'll be like 16,000 you'll run it through"
+    },
+    {
+      "id": 324,
+      "start": 1358.74,
+      "end": 1360.74,
+      "text": "Cloud code and"
+    },
+    {
+      "id": 325,
+      "start": 1360.74,
+      "end": 1362.74,
+      "text": "Cloud will say okay. I've removed"
+    },
+    {
+      "id": 326,
+      "start": 1362.74,
+      "end": 1364.74,
+      "text": "2000 because of"
+    },
+    {
+      "id": 327,
+      "start": 1364.74,
+      "end": 1366.74,
+      "text": "XYZ because"
+    },
+    {
+      "id": 328,
+      "start": 1366.74,
+      "end": 1368.74,
+      "text": "And if you explain to"
+    },
+    {
+      "id": 329,
+      "start": 1368.74,
+      "end": 1370.74,
+      "text": "Claude or codex or whatever you're using like, you know"
+    },
+    {
+      "id": 330,
+      "start": 1370.74,
+      "end": 1372.74,
+      "text": "You know, I'm using this"
+    },
+    {
+      "id": 331,
+      "start": 1372.74,
+      "end": 1374.74,
+      "text": "I'm using this"
+    },
+    {
+      "id": 332,
+      "start": 1374.74,
+      "end": 1376.74,
+      "text": "I'm using this"
+    },
+    {
+      "id": 333,
+      "start": 1376.74,
+      "end": 1377.74,
+      "text": "I'm using this"
+    },
+    {
+      "id": 334,
+      "start": 1378.74,
+      "end": 1383.74,
+      "text": "You know if you have the things set up to where it understands what you're looking for"
+    },
+    {
+      "id": 335,
+      "start": 1383.74,
+      "end": 1385.74,
+      "text": "So for me, I would call the email agency"
+    },
+    {
+      "id": 336,
+      "start": 1385.74,
+      "end": 1390.74,
+      "text": "I fed it information as to like who my primary targets are what I'm looking for"
+    },
+    {
+      "id": 337,
+      "start": 1390.74,
+      "end": 1396.74,
+      "text": "Like, you know companies that have an LTV of 15k or more, you know, etc, etc"
+    },
+    {
+      "id": 338,
+      "start": 1396.74,
+      "end": 1403.74,
+      "text": "So you don't have to re-explain this every time if you know if it's already set up in your cloud code workspace"
+    },
+    {
+      "id": 339,
+      "start": 1403.74,
+      "end": 1405.74,
+      "text": "so"
+    },
+    {
+      "id": 340,
+      "start": 1405.74,
+      "end": 1408.74,
+      "text": "So at the beginning of this I talked about"
+    },
+    {
+      "id": 341,
+      "start": 1411.74,
+      "end": 1417.74,
+      "text": "Trying to make sure that you don't waste a lot of time building lists. This is what I mean, so"
+    },
+    {
+      "id": 342,
+      "start": 1418.74,
+      "end": 1425.74,
+      "text": "You can go down a rabbit hole on all these different keywords and"
+    },
+    {
+      "id": 343,
+      "start": 1426.74,
+      "end": 1433.74,
+      "text": "You know you could depending on the niche like you can spend an hour try to go through this and then you end up having like"
+    },
+    {
+      "id": 344,
+      "start": 1433.74,
+      "end": 1435.74,
+      "text": "a thousand contacts"
+    },
+    {
+      "id": 345,
+      "start": 1435.74,
+      "end": 1437.74,
+      "text": "And then you're like well shit, you know"
+    },
+    {
+      "id": 346,
+      "start": 1437.74,
+      "end": 1441.74,
+      "text": "And you keep like iterating trying to get it bigger and bigger and bigger"
+    },
+    {
+      "id": 347,
+      "start": 1441.74,
+      "end": 1443.74,
+      "text": "So"
+    },
+    {
+      "id": 348,
+      "start": 1443.74,
+      "end": 1451.74,
+      "text": "This is something where you want to be as quick as possible to see if it's working if it's not like you need to reassess"
+    },
+    {
+      "id": 349,
+      "start": 1451.74,
+      "end": 1457.74,
+      "text": "You need to either find a different niche. You need to figure out ways to expand the list very quickly"
+    },
+    {
+      "id": 350,
+      "start": 1457.74,
+      "end": 1464.74,
+      "text": "And yeah, so this is a quick overview. I don't know if it was that quick but"
+    },
+    {
+      "id": 351,
+      "start": 1464.74,
+      "end": 1466.74,
+      "text": "This is an overview of AI Arc"
+    },
+    {
+      "id": 352,
+      "start": 1466.74,
+      "end": 1470.74,
+      "text": "There's a lot of different features that probably I didn't go over"
+    },
+    {
+      "id": 353,
+      "start": 1470.74,
+      "end": 1478.74,
+      "text": "But this is the main stuff that you need to think about when pulling a list"
+    }
+  ]
+}

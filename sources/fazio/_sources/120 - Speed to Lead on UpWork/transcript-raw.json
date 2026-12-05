@@ -1,0 +1,182 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 132.16,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.66,
+      "text": "Okay. Let's hop in and go over speed to lead. So speed to lead the number one advantage right here"
+    },
+    {
+      "id": 1,
+      "start": 7.66,
+      "end": 13.14,
+      "text": "in the Upwork game, right? And the attitude that I want you to develop is now not later, right? If"
+    },
+    {
+      "id": 2,
+      "start": 13.14,
+      "end": 18.3,
+      "text": "you procrastinate, you will lose the job. So when this was a mistake I made when I started out,"
+    },
+    {
+      "id": 3,
+      "start": 18.36,
+      "end": 22.46,
+      "text": "right? I would find, I would spend part of the day finding a bunch of jobs I wanted to apply to."
+    },
+    {
+      "id": 4,
+      "start": 22.580000000000002,
+      "end": 27.52,
+      "text": "And I would have 10 tabs of jobs I wanted to apply to. And then later in the day, I would go and I"
+    },
+    {
+      "id": 5,
+      "start": 27.52,
+      "end": 31.92,
+      "text": "apply to do this. Don't do that. Please do not do that. This will save you a bunch of time. If you"
+    },
+    {
+      "id": 6,
+      "start": 31.92,
+      "end": 37.16,
+      "text": "find a job, pause everything and then apply for that job right then and there, right? Because"
+    },
+    {
+      "id": 7,
+      "start": 37.16,
+      "end": 42.5,
+      "text": "people are, the client is most excited during, you know, strike when the iron is hot, right?"
+    },
+    {
+      "id": 8,
+      "start": 42.54,
+      "end": 46.519999999999996,
+      "text": "When they post the job, they're most excited about it, right? In that 15 minute window,"
+    },
+    {
+      "id": 9,
+      "start": 46.519999999999996,
+      "end": 49.760000000000005,
+      "text": "it's likely after they post a job, they're still on their computer, right? So if all of a sudden"
+    },
+    {
+      "id": 10,
+      "start": 49.760000000000005,
+      "end": 54.3,
+      "text": "they get a notification, it's easy for them to click over, see who applied on Upwork. And if you"
+    },
+    {
+      "id": 11,
+      "start": 54.3,
+      "end": 57.5,
+      "text": "hit them with wow factor, you're likely going to be able to book a call then,"
+    },
+    {
+      "id": 12,
+      "start": 57.52,
+      "end": 62.400000000000006,
+      "text": "right? Otherwise that first hour is good because I know when I looked for talent on Upwork,"
+    },
+    {
+      "id": 13,
+      "start": 62.6,
+      "end": 68.44,
+      "text": "I was excited after I posted it. I kept checking on my phone every hour and for the first two,"
+    },
+    {
+      "id": 14,
+      "start": 68.54,
+      "end": 72.0,
+      "text": "three hours. And then after that life kind of happened and I stopped checking in as much."
+    },
+    {
+      "id": 15,
+      "start": 72.04,
+      "end": 75.66,
+      "text": "And then when I logged back in, there's hundreds of proposals and I was a little bit overwhelmed,"
+    },
+    {
+      "id": 16,
+      "start": 75.80000000000001,
+      "end": 82.36,
+      "text": "right? So I know other people looking for jobs feel the exact same way. So speed to lead. We"
+    },
+    {
+      "id": 17,
+      "start": 82.36,
+      "end": 87.5,
+      "text": "want to apply as quick as possible. Next is once we get a reply, right?"
+    },
+    {
+      "id": 18,
+      "start": 87.56,
+      "end": 91.56,
+      "text": "Or once you get someone who replies to your proposal, you want to reply to them in a timely"
+    },
+    {
+      "id": 19,
+      "start": 91.56,
+      "end": 95.69999999999999,
+      "text": "manner, right? So I'd recommend you get the Upwork app on your phone to be able to do this, right?"
+    },
+    {
+      "id": 20,
+      "start": 96.17999999999999,
+      "end": 100.28,
+      "text": "So here's just a caveat. Don't do the AI slop. I'm going to teach you how to have wow factor,"
+    },
+    {
+      "id": 21,
+      "start": 100.42,
+      "end": 105.8,
+      "text": "right? It's your job to then play the part of speed to lead. And that's the winning formula"
+    },
+    {
+      "id": 22,
+      "start": 105.8,
+      "end": 110.25999999999999,
+      "text": "right there, right? And the reason why this is also so huge is on a more subtle level,"
+    },
+    {
+      "id": 23,
+      "start": 110.25999999999999,
+      "end": 114.08,
+      "text": "this gives them a taste of what it's like to work with you. If you're providing quality"
+    },
+    {
+      "id": 24,
+      "start": 114.08,
+      "end": 117.5,
+      "text": "in a timely manner, clients love that. What else do they want, right?"
+    },
+    {
+      "id": 25,
+      "start": 117.52,
+      "end": 121.96,
+      "text": "That's the pinnacle right there. Often this comes down to preparation. So it's normal in"
+    },
+    {
+      "id": 26,
+      "start": 121.96,
+      "end": 125.94,
+      "text": "the beginning if your proposals take longer because you're building out a template and"
+    },
+    {
+      "id": 27,
+      "start": 125.94,
+      "end": 130.26,
+      "text": "you're building that muscle. But we'll talk about what this looks like in stages of your"
+    },
+    {
+      "id": 28,
+      "start": 130.26,
+      "end": 132.16,
+      "text": "development on Upwork."
+    }
+  ]
+}

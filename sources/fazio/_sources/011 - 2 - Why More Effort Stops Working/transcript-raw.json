@@ -1,0 +1,530 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 479.92,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.68,
+      "text": "When you are first building a business, everything depends on you."
+    },
+    {
+      "id": 1,
+      "start": 3.84,
+      "end": 7.94,
+      "text": "You're doing all the work, you're making all the decisions, and you're carrying all the responsibility."
+    },
+    {
+      "id": 2,
+      "start": 8.36,
+      "end": 9.96,
+      "text": "And that's perfectly normal."
+    },
+    {
+      "id": 3,
+      "start": 10.14,
+      "end": 14.58,
+      "text": "That's how, in the beginning, you build traction and you build momentum."
+    },
+    {
+      "id": 4,
+      "start": 15.36,
+      "end": 23.5,
+      "text": "But there comes a point when this stops being an advantage and it starts being something that's holding you back."
+    },
+    {
+      "id": 5,
+      "start": 23.5,
+      "end": 33.64,
+      "text": "Because there's a transition that most founders miss and it creates a huge bottleneck because now you're trying to fix the wrong problem."
+    },
+    {
+      "id": 6,
+      "start": 34.04,
+      "end": 39.14,
+      "text": "What it comes down to is that every business can only grow in two ways."
+    },
+    {
+      "id": 7,
+      "start": 39.58,
+      "end": 45.24,
+      "text": "One is through personal effort of the founder or two is through systems and people."
+    },
+    {
+      "id": 8,
+      "start": 46.04,
+      "end": 48.92,
+      "text": "And each one of them comes with a different bottleneck."
+    },
+    {
+      "id": 9,
+      "start": 49.28,
+      "end": 51.96,
+      "text": "So if you don't know which one you're in,"
+    },
+    {
+      "id": 10,
+      "start": 51.96,
+      "end": 56.02,
+      "text": "you're going to try to keep pushing in the wrong direction."
+    },
+    {
+      "id": 11,
+      "start": 56.32,
+      "end": 57.42,
+      "text": "And that's going to cost you."
+    },
+    {
+      "id": 12,
+      "start": 57.82,
+      "end": 63.980000000000004,
+      "text": "So if you're scaling from effort, it looks like this, where everything depends on you."
+    },
+    {
+      "id": 13,
+      "start": 64.32,
+      "end": 65.88,
+      "text": "You are doing all the work."
+    },
+    {
+      "id": 14,
+      "start": 66.08,
+      "end": 67.5,
+      "text": "You're doing the lead generation."
+    },
+    {
+      "id": 15,
+      "start": 67.54,
+      "end": 68.48,
+      "text": "You're doing the sales."
+    },
+    {
+      "id": 16,
+      "start": 68.86,
+      "end": 70.7,
+      "text": "You're doing the client fulfillment."
+    },
+    {
+      "id": 17,
+      "start": 71.18,
+      "end": 76.78,
+      "text": "You're deciding what the standard is rather than having a defined standard that keeps deciding."
+    },
+    {
+      "id": 18,
+      "start": 76.78,
+      "end": 79.32,
+      "text": "You have to keep remaking those decisions."
+    },
+    {
+      "id": 19,
+      "start": 79.74000000000001,
+      "end": 81.78,
+      "text": "And so everything keeps landing on your platform."
+    },
+    {
+      "id": 20,
+      "start": 82.5,
+      "end": 110.6,
+      "text": "Um, Mike Gordon explained\u043a hairs cheap lateral"
+    },
+    {
+      "id": 21,
+      "start": 111.19999999999999,
+      "end": 111.58,
+      "text": "akers"
+    },
+    {
+      "id": 22,
+      "start": 111.58,
+      "end": 111.94,
+      "text": "opponents"
+    },
+    {
+      "id": 23,
+      "start": 111.94,
+      "end": 120.92,
+      "text": "on that then scaling means you have to expand your capacity but because you can only expand"
+    },
+    {
+      "id": 24,
+      "start": 120.92,
+      "end": 127.16,
+      "text": "your capacity to a certain point because you're a human being at some point you're going to resist"
+    },
+    {
+      "id": 25,
+      "start": 127.16,
+      "end": 133.78,
+      "text": "and sabotage scaling because you can't handle more and so that means you have inconsistent"
+    },
+    {
+      "id": 26,
+      "start": 133.78,
+      "end": 140.24,
+      "text": "revenue you might have inconsistent delivery quality with your clients and you might have a"
+    },
+    {
+      "id": 27,
+      "start": 140.24,
+      "end": 145.88,
+      "text": "lot of churn because even if you're getting people in that help on your team you're going to be"
+    },
+    {
+      "id": 28,
+      "start": 145.88,
+      "end": 150.70000000000002,
+      "text": "under utilizing them you might be micromanaging them and you don't even know that that's happening"
+    },
+    {
+      "id": 29,
+      "start": 150.70000000000002,
+      "end": 156.10000000000002,
+      "text": "because you don't realize hey i'm in a scaling model that uses effort to scale the business"
+    },
+    {
+      "id": 30,
+      "start": 156.10000000000002,
+      "end": 161.54000000000002,
+      "text": "and it's really important to understand that because if you don't know that you're going to"
+    },
+    {
+      "id": 31,
+      "start": 161.54000000000002,
+      "end": 168.36,
+      "text": "think oh i just need a better marketing strategy i just need to pivot my offer i just need to know"
+    },
+    {
+      "id": 32,
+      "start": 168.36,
+      "end": 170.18,
+      "text": "i have another playbook on how"
+    },
+    {
+      "id": 33,
+      "start": 170.18,
+      "end": 170.22,
+      "text": "to"
+    },
+    {
+      "id": 34,
+      "start": 170.22,
+      "end": 175.68,
+      "text": "do this and look these things are important but they're not going to supplement the matter the"
+    },
+    {
+      "id": 35,
+      "start": 175.68,
+      "end": 181.96,
+      "text": "the fact of the matter that when you're using an effort-based model the founder is the central"
+    },
+    {
+      "id": 36,
+      "start": 181.96,
+      "end": 188.6,
+      "text": "bottleneck of the business and systems and people are there to fix that but if you're not willing to"
+    },
+    {
+      "id": 37,
+      "start": 188.6,
+      "end": 194.48,
+      "text": "let go of control of being the one that that everything routes through even the systems and"
+    },
+    {
+      "id": 38,
+      "start": 194.48,
+      "end": 200.16,
+      "text": "the people are not going to help you but of course there are ways to increase your capacity and what"
+    },
+    {
+      "id": 39,
+      "start": 200.16,
+      "end": 206.48,
+      "text": "i would suggest is first and foremost get rid of distractions get rid of everything that isn't"
+    },
+    {
+      "id": 40,
+      "start": 206.48,
+      "end": 213.68,
+      "text": "really supporting you to increase your energy to increase your focus and to have more time"
+    },
+    {
+      "id": 41,
+      "start": 213.68,
+      "end": 221.66,
+      "text": "on what really moves the needle so i'm talking low value tasks i'm talking getting clear on what"
+    },
+    {
+      "id": 42,
+      "start": 221.66,
+      "end": 229.16,
+      "text": "are the the 20 percent of your activities inside your business that move 80 percent of the growth"
+    },
+    {
+      "id": 43,
+      "start": 229.16,
+      "end": 230.14,
+      "text": "and i'm talking about the growth of the business and the growth of the business and the growth of the"
+    },
+    {
+      "id": 44,
+      "start": 230.16,
+      "end": 230.16,
+      "text": ""
+    },
+    {
+      "id": 45,
+      "start": 230.32,
+      "end": 237.0,
+      "text": "that's really really important because it helps you expand your capacity and obviously healthy food"
+    },
+    {
+      "id": 46,
+      "start": 237.0,
+      "end": 242.57999999999998,
+      "text": "healthy workout routines healthy sleep patterns healthy relationships these are really really"
+    },
+    {
+      "id": 47,
+      "start": 242.57999999999998,
+      "end": 248.78,
+      "text": "really important because they do expand your capacity now at some point you're going to have"
+    },
+    {
+      "id": 48,
+      "start": 248.78,
+      "end": 256.06,
+      "text": "to move beyond an effort-based system so now we need people and we need actual systems so you're"
+    },
+    {
+      "id": 49,
+      "start": 256.06,
+      "end": 260.04,
+      "text": "going to hire you're going to delegate you're going to build sops you're going to build"
+    },
+    {
+      "id": 50,
+      "start": 260.16,
+      "end": 267.40000000000003,
+      "text": "structures and standards and that is meant to replace your effort so your business is now longer"
+    },
+    {
+      "id": 51,
+      "start": 267.40000000000003,
+      "end": 273.66,
+      "text": "limited by your capacity but that doesn't mean automatically that your business is going to scale"
+    },
+    {
+      "id": 52,
+      "start": 273.66,
+      "end": 280.56,
+      "text": "because you might see now the growth slows down quality in your delivery starts to get lowered"
+    },
+    {
+      "id": 53,
+      "start": 280.56,
+      "end": 288.84000000000003,
+      "text": "maybe client communication starts to get messy because somehow everything is still evolving"
+    },
+    {
+      "id": 54,
+      "start": 288.84000000000003,
+      "end": 290.14000000000004,
+      "text": "around you and then you're going to have to change your capacity and your capacity is going to change"
+    },
+    {
+      "id": 55,
+      "start": 290.16,
+      "end": 295.92,
+      "text": "and if you have the sense of like your team is not taking ownership they're not stepping up"
+    },
+    {
+      "id": 56,
+      "start": 295.92,
+      "end": 301.6,
+      "text": "or somehow it feels like you're the mommy or the daddy of your business where you know you're"
+    },
+    {
+      "id": 57,
+      "start": 301.6,
+      "end": 306.44000000000005,
+      "text": "micromanaging and you have to constantly be involved you're communicating all day long"
+    },
+    {
+      "id": 58,
+      "start": 306.44000000000005,
+      "end": 312.36,
+      "text": "and you can't really focus without getting distracted then your problem is no longer"
+    },
+    {
+      "id": 59,
+      "start": 312.36,
+      "end": 319.1,
+      "text": "capacity now your problem is dependency and this is really important to understand because a lot of"
+    },
+    {
+      "id": 60,
+      "start": 319.1,
+      "end": 320.14000000000004,
+      "text": "founders get stuck here because they don't have the capacity to do that and they don't have the"
+    },
+    {
+      "id": 61,
+      "start": 320.16,
+      "end": 325.46000000000004,
+      "text": "ability to do that because they didn't think oh i just need better people yeah but the people you"
+    },
+    {
+      "id": 62,
+      "start": 325.46000000000004,
+      "end": 331.96000000000004,
+      "text": "have already not being utilized to their full potential because you're still holding on to too"
+    },
+    {
+      "id": 63,
+      "start": 331.96000000000004,
+      "end": 338.62,
+      "text": "many decisions you're still you're still trying to control too much so hiring another person is"
+    },
+    {
+      "id": 64,
+      "start": 338.62,
+      "end": 344.44000000000005,
+      "text": "not going to fix that and when that happens is the problem that start occurring is usually now"
+    },
+    {
+      "id": 65,
+      "start": 344.44000000000005,
+      "end": 350.0,
+      "text": "you become the chief firefighter now you have a team and you have a system so now you're constantly"
+    },
+    {
+      "id": 66,
+      "start": 350.16,
+      "end": 356.42,
+      "text": "trying to fix the system and fix what happens inside the team and you just keep thinking you"
+    },
+    {
+      "id": 67,
+      "start": 356.42,
+      "end": 363.12,
+      "text": "know my team isn't there my system isn't there but at that stage your job is to identify where inside"
+    },
+    {
+      "id": 68,
+      "start": 363.12,
+      "end": 370.5,
+      "text": "my business does too much still depend on me so the decisions that only you can make the level of"
+    },
+    {
+      "id": 69,
+      "start": 370.5,
+      "end": 377.8,
+      "text": "quality that only you can deliver the level of trust in in sales conversations that only you can"
+    },
+    {
+      "id": 70,
+      "start": 377.8,
+      "end": 380.0,
+      "text": "create that's a problem"
+    },
+    {
+      "id": 71,
+      "start": 380.16,
+      "end": 385.72,
+      "text": "that is a bottleneck that then you have to know how to fix so that's what i want you to do right"
+    },
+    {
+      "id": 72,
+      "start": 385.72,
+      "end": 395.68,
+      "text": "now i want you to reflect where inside my business am i still too involved where does too much depend"
+    },
+    {
+      "id": 73,
+      "start": 395.68,
+      "end": 406.62,
+      "text": "on me being present pick out one area and then make a decision to remove yourself and more than"
+    },
+    {
+      "id": 74,
+      "start": 406.62,
+      "end": 409.82000000000005,
+      "text": "often that means being able to clearly"
+    },
+    {
+      "id": 75,
+      "start": 410.16,
+      "end": 431.04,
+      "text": "navigate access positions upper Zw clothing justification Isabella"
+    },
+    {
+      "id": 76,
+      "start": 431.56,
+      "end": 433.40000000000003,
+      "text": "tickets"
+    },
+    {
+      "id": 77,
+      "start": 435.32000000000005,
+      "end": 439.90000000000003,
+      "text": "DirectVPN"
+    },
+    {
+      "id": 78,
+      "start": 439.90000000000003,
+      "end": 440.12,
+      "text": "aroo"
+    },
+    {
+      "id": 79,
+      "start": 440.12,
+      "end": 447.32,
+      "text": "We no longer want a business scaling process to be dependent on how much and how hard you push."
+    },
+    {
+      "id": 80,
+      "start": 447.52,
+      "end": 451.14,
+      "text": "At that point, we're moving into people and systems."
+    },
+    {
+      "id": 81,
+      "start": 451.7,
+      "end": 456.34000000000003,
+      "text": "But when that's the case, effort should no longer be your primary objective."
+    },
+    {
+      "id": 82,
+      "start": 456.34000000000003,
+      "end": 458.14,
+      "text": "It should be dependency."
+    },
+    {
+      "id": 83,
+      "start": 458.68,
+      "end": 464.7,
+      "text": "Where is the business too dependent on my presence, on my decisions and on my input?"
+    },
+    {
+      "id": 84,
+      "start": 464.7,
+      "end": 466.92,
+      "text": "And then we remove you out of that."
+    },
+    {
+      "id": 85,
+      "start": 466.92,
+      "end": 476.64000000000004,
+      "text": "So remember, if you don't understand how your business is currently growing, you will keep trying to fix the wrong problems."
+    },
+    {
+      "id": 86,
+      "start": 476.64000000000004,
+      "end": 479.92,
+      "text": "I hope this video was helpful and I'll see you in the next one."
+    }
+  ]
+}

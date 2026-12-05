@@ -1,0 +1,813 @@
+domains_covered:
+- agents
+- engine
+- ci_cd
+- board_tracking
+add:
+- id: engine-anthropic-managed-agents-post
+  domain: engine
+  target: 'Scaling Managed Agents: decoupling the brain from the hands (Anthropic, 2026-04-08)'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/managed-agents
+    docs: https://platform.claude.com/docs/en/managed-agents/overview
+  copy: 'Keep the run state in an append-only session event log outside the worker (emitEvent writes, getSession reads); a crashed harness is replaced by calling wake(sessionId) and resuming from the last
+    event; the sandbox is disposable behind one execute(name,input)->string call; git tokens are applied at clone time and MCP OAuth tokens stay in a vault proxy so the worker never holds them. Reported
+    effect: p50 time-to-first-token down about 60 percent, p95 down over 90 percent.'
+  decided_where: RN/rk_agents_engine 2026-11-29; supersedes the object-model-only reading in agents-claude-managed-agents
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-anthropic-components-of-agent-memory
+  domain: agents
+  target: The components of agent memory (Anthropic, 2025-11-06)
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/components-of-agent-memory
+  copy: 'Four layers: session transcripts as searchable ground truth, memory notes written by the agent to a persistent folder, linked-page wikis for navigation, and an injected index capped near 200 lines
+    or 25 KB that points to the deeper layers; an offline pass checks notes against transcripts, merges duplicates and promotes key items up. This is the design check for MEMORY.md and the knowledge index
+    (keep the injected layer an index, consolidate offline).'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-anthropic-advanced-tool-use
+  domain: agents
+  target: Introducing advanced tool use (Anthropic, 2025-11-24)
+  kind: doc
+  status: candidate
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/advanced-tool-use
+  copy: 'Three mechanisms with measured effect: defer_loading:true keeps tool definitions out of context until a search finds them (about 77K to 8.7K tokens, MCP-eval accuracy 49 to 74 percent on Opus 4);
+    programmatic tool calling lets the model write Python that calls tools and returns only the final result (37 percent fewer tokens on research tasks); input_examples on a tool schema raise complex-parameter
+    accuracy from 72 to 90 percent. Apply to fleet-ops and fleet-events tool definitions.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-anthropic-sandboxing
+  domain: agents
+  target: 'Beyond permission prompts: Claude Code sandboxing (Anthropic, 2025-10-20)'
+  kind: doc
+  status: candidate
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/claude-code-sandboxing
+    docs: https://code.claude.com/docs/en/sandboxing
+  copy: OS-level sandbox (Linux bubblewrap, macOS seatbelt) that limits writes to the working directory and sends all network traffic through a proxy that enforces a domain allowlist, which cut permission
+    prompts by 84 percent internally; on the web product credentials stay outside the sandbox and a proxy attaches git auth after checking branch scope. Use it to make unattended masters run without per-command
+    approval.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-anthropic-auto-mode
+  domain: agents
+  target: Claude Code auto mode (Anthropic, 2026-03-25)
+  kind: doc
+  status: candidate
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/claude-code-auto-mode
+    docs:
+    - https://code.claude.com/docs/en/permission-modes
+    - https://code.claude.com/docs/en/auto-mode-config
+  copy: A two-stage transcript classifier (fast filter, then reasoned review) vets each tool call and blocks force-push, data exfiltration and credential hunting; measured 0.4 percent false positives and
+    17 percent false negatives on overeager actions; a denial returns to the agent as a tool result, and after 3 consecutive or 20 total denials the session escalates (headless claude -p terminates). So
+    it narrows risk but is not a security boundary; pair it with the sandbox.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-anthropic-infrastructure-noise
+  domain: agents
+  target: Quantifying infrastructure noise in agentic coding evals (Anthropic, 2026-02-05)
+  kind: doc
+  status: reference
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/infrastructure-noise
+  copy: Set a guaranteed resource allocation plus a separate hard kill threshold, calibrate the ceiling (about 3x the floor kept success within noise on Terminal-Bench 2.0 while infra errors fell from 5.8
+    to 2.1 percent), report the multiplier, and treat score gaps under 3 points as noise. Apply to runner and container limits behind any fleet benchmark or acceptance run.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-anthropic-skills-repo
+  domain: agents
+  target: anthropics/skills (official skills repo, 202k stars)
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    repo: https://github.com/anthropics/skills
+    docs: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
+  copy: 'Take skills as shipped folders with SKILL.md plus scripts: skill-creator for authoring and evaluating our own skills, webapp-testing for the Playwright evaluator, mcp-builder for new MCP servers,
+    claude-api for model questions, and docx/pdf/pptx/xlsx for document output; read their SKILL.md bodies as the house pattern for progressive disclosure.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-anthropic-official-plugins-catalog
+  domain: agents
+  target: 'claude-plugins-official plugins: ralph-loop, code-review, pr-review-toolkit, hookify, plugin-dev, mcp-server-dev, agent-sdk-dev'
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    repo:
+    - https://github.com/anthropics/claude-plugins-official/tree/main/plugins
+    - https://github.com/anthropics/claude-code/tree/main/plugins
+  copy: ralph-loop is a Stop hook that blocks the exit and re-feeds the prompt until a completion promise appears, which is the official form of the Ralph loop; hookify turns a markdown rule file with a
+    regex into a hook with no hooks.json editing; plugin-dev, mcp-server-dev and agent-sdk-dev scaffold our plugins, MCP servers and SDK runners. The same repo lists external_plugins (linear, github, gitlab,
+    serena, terraform, playwright, context7) we can enable instead of writing MCP wrappers.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-mcp-registry-and-servers
+  domain: agents
+  target: MCP Registry and reference servers (modelcontextprotocol, 7.5k and 92k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    registry: https://registry.modelcontextprotocol.io/
+    repo:
+    - https://github.com/modelcontextprotocol/registry
+    - https://github.com/modelcontextprotocol/servers
+    docs: https://modelcontextprotocol.io/registry/about
+  copy: Look up an MCP server in the official registry API (community-driven, queryable by name) before writing or installing one, and copy the reference servers as the baseline for how a fleet MCP tool
+    is shaped.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-claude-scheduled-tasks
+  domain: agents
+  target: Claude Code scheduled tasks (formerly routines) and self-hosted environments
+  kind: doc
+  status: candidate
+  evidence: read
+  pointers:
+    docs:
+    - https://code.claude.com/docs/en/routines
+    - https://code.claude.com/docs/en/scheduled-tasks
+    - https://code.claude.com/docs/en/self-hosted-environments
+  copy: A saved task is one prompt plus repositories plus connectors, run by any of three triggers (cron schedule or one-off time, an HTTP POST to its own endpoint with a bearer token, or a GitHub event
+    such as a PR) on Anthropic cloud or on our own self-hosted environment; research preview. Candidate for the weekly resource-kit job and PR review triggers.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-addy-osmani-code-agent-orchestra
+  domain: agents
+  target: 'Addy Osmani: The Code Agent Orchestra (2026-03-26)'
+  kind: person
+  status: candidate
+  evidence: read
+  pointers:
+    blog: https://addyosmani.com/blog/code-agent-orchestra/
+    people:
+    - Addy Osmani
+  copy: 'Concrete fleet numbers: 3-5 teammates per team, one read-only reviewer per 3-4 builders, TaskCompleted and TeammateIdle hooks running tests and lint before work is accepted, MAX_ITERATIONS=8, auto-pause
+    at 85 percent of the token budget, kill-and-reassign after 3 stuck iterations, and one file one owner to avoid conflicts.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-ronacher-the-coming-loop
+  domain: agents
+  target: 'Armin Ronacher: The Coming Loop (2026-06-23)'
+  kind: person
+  status: reference
+  evidence: read
+  pointers:
+    blog: https://lucumr.pocoo.org/2026/6/23/the-coming-loop/
+    people:
+    - Armin Ronacher
+  copy: 'A harness loop outside the agent loop: work is queued, an agent attempts it, and the harness decides done by a test or LLM-judge signal, then continues the session, injects a message, starts a
+    fresh session or moves the task to another machine. His caveat: fine for disposable artifacts and ports, but it erodes human understanding of lasting software.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-humanlayer-12-factor
+  domain: agents
+  target: 12-Factor Agents (Dex Horthy, HumanLayer, 27k stars)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/humanlayer/12-factor-agents
+  copy: Twelve principles written as short files; the ones we use are factor 3 (own your context window), factor 4 (tools are structured outputs), launch/pause/resume through simple APIs, and compact errors
+    into the context. Last push 2025-09-21, so treat as stable reference, not moving.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-orchestrator-inc
+  domain: agents
+  target: Orchestrator.inc agent-orchestrator (15k stars, was ComposioHQ)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/OrchestratorInc/agent-orchestrator
+    docs: https://docs.orchestrator.inc/
+  copy: One planner agent starts a worker per piece in its own worktree; the board lane of each session is derived from the agent, its PR, CI and review state (never reported by hand); failed checks, review
+    comments and merge conflicts are routed back to the worker that owns the branch until the PR is approved; an optional reviewer agent reads each PR first. Same shape as our dispatch plus checker; compare
+    its lane derivation with ours.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: engine-dagger-container-use
+  domain: engine
+  target: dagger/container-use (4.1k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/dagger/container-use
+    docs: https://container-use.com/quickstart
+  copy: An MCP server (container-use stdio) that gives each agent a fresh container on its own git branch, logs every command so you see what the agent did rather than what it claimed, lets you attach to
+    its terminal, and is reviewed with a plain git checkout. Candidate isolation layer for masters on one box; README says early development.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: agents-mini-swe-agent
+  domain: agents
+  target: SWE-agent mini-swe-agent (10k stars)
+  kind: repo
+  status: reference
+  evidence: verify
+  pointers:
+    repo: https://github.com/SWE-agent/mini-swe-agent
+  copy: 'A roughly 100-line agent loop used as a baseline: if a task passes with it, extra harness machinery is not earning its cost.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-frameworks-not-adopted
+  domain: agents
+  target: 'Agent frameworks: LangGraph 45k, CrewAI 61k, OpenAI Agents SDK 31k, Google ADK 22k, Mastra 30k stars'
+  kind: repo
+  status: rejected
+  evidence: read
+  pointers:
+    repo:
+    - https://github.com/langchain-ai/langgraph
+    - https://github.com/crewAIInc/crewAI
+    - https://github.com/openai/openai-agents-python
+    - https://github.com/google/adk-python
+    - https://github.com/mastra-ai/mastra
+  copy: 'Not adopted: the spine is the Claude Agent SDK plus Claude Code, which already give the loop, subagents and hooks, and a second framework would add a runtime to maintain; revisit only if a feature
+    (durable graph state, handoffs) is needed that the spine lacks.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-superpowers-off
+  domain: agents
+  target: obra/superpowers (329k stars)
+  kind: repo
+  status: rejected
+  evidence: read
+  pointers:
+    repo: https://github.com/obra/superpowers
+  copy: 'Not adopted: superpowers is switched off fleet-wide (knowledge#15078) because its skills duplicate fleet-doctrine and add always-on context; keep only as a source of individual skill ideas.'
+  decided_where: knowledge#15078 (read from CLAUDE.md)
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-ruflo
+  domain: agents
+  target: ruvnet/ruflo (was claude-flow, 83k stars)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/ruvnet/ruflo
+  copy: Meta-harness installed with npx ruflo init, which adds its agents, hooks, memory and an MCP server to a project. Star count is high but we found no independent production write-up, so reference
+    only; adopt nothing without a measured run.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: agents-pi-harness
+  domain: agents
+  target: Pi (earendil-works/pi, 125k stars; Mario Zechner, now Earendil with Armin Ronacher)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/earendil-works/pi
+    docs: https://pi.dev/
+  copy: Minimal harness that deliberately ships without sub-agents or plan mode and adds them as extensions; driven in print or JSON mode, over RPC or by TypeScript SDK. Use as the counterexample when judging
+    how much harness we really need.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: cicd-rust-lang-bors
+  domain: ci_cd
+  target: rust-lang/bors (production queue of the Rust compiler)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/rust-lang/bors
+    design: https://github.com/rust-lang/bors/blob/main/docs/design.md
+  copy: 'Serial queue as a GitHub App with Postgres: @bors r+ approves, the bot merges the PR with the latest base into automation/bors/auto-merge, pushes it to automation/bors/auto for CI, runs exactly
+    one auto build at a time, fast-forwards the base on green; separate try branches for pre-merge builds and rollups of many PRs. Active (pushed 2026-11-27); the maintained successor to bors-ng and the
+    closest free match to our Refinery.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: cicd-zuul-gating
+  domain: ci_cd
+  target: Zuul speculative gating (OpenStack, self-hosted, free)
+  kind: system
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://zuul-ci.org/docs/zuul/latest/gating.html
+    repo: https://opendev.org/zuul/zuul
+  copy: 'Dependent pipeline: assume every queued change ahead will pass, test each change stacked on its predecessors in parallel, merge together if green, retest the ones behind a failure without it, with
+    an adaptive window of concurrent changes and Depends-On footers for cross-repo order. Supports GitHub; heavy to run, so the reference for scaling beyond one serial queue.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: cicd-kodiak
+  domain: ci_cd
+  target: Kodiak (chdsbd/kodiak, 1.1k stars, self-hostable)
+  kind: repo
+  status: reference
+  evidence: verify
+  pointers:
+    repo: https://github.com/chdsbd/kodiak
+    docs:
+    - https://kodiakhq.com/docs/self-hosting
+    - https://kodiakhq.com/docs/prior-art-and-alternatives
+  copy: 'A GitHub bot you can host yourself: add the automerge label and it merges once CI and approvals pass and keeps PRs updated from the base branch. Not confirmed whether it works without branch protection,
+    which the org free plan cannot enable, so read the config reference before any trial.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: cicd-gh-aw
+  domain: ci_cd
+  target: GitHub Agentic Workflows (gh-aw, 5.7k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/github/gh-aw
+    docs: https://github.github.com/gh-aw/introduction/overview/
+  copy: A workflow is a Markdown file with YAML frontmatter compiled to a GitHub Actions workflow; the agent job is read-only and sandboxed and any write (comment, label, PR) goes through validated safe-outputs;
+    engines include Claude Code, Codex, Copilot and Pi. Runs on our self-hosted runners and is the pattern for issue triage and PR review jobs.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: cicd-arc-runners
+  domain: ci_cd
+  target: Actions Runner Controller (actions/actions-runner-controller, 6.7k stars)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/actions/actions-runner-controller
+    docs: https://docs.github.com/en/actions/concepts/runners/actions-runner-controller
+  copy: A Kubernetes operator that scales ephemeral runner scale sets by the number of queued workflows; adopt only if the fleet runs a cluster, otherwise the three persistent runners already cover load.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: cicd-nektos-act
+  domain: ci_cd
+  target: nektos/act (72.8k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/nektos/act
+  copy: Runs a GitHub Actions workflow locally in Docker so an agent can check a workflow change before pushing instead of burning a CI round trip.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: cicd-forgejo-gitea-actions
+  domain: ci_cd
+  target: Forgejo and Gitea Actions (self-hosted forges)
+  kind: system
+  status: reference
+  evidence: read
+  pointers:
+    docs:
+    - https://forgejo.org/docs/latest/user/actions/reference/
+    - https://docs.gitea.com/usage/actions/overview
+    repo:
+    - https://codeberg.org/forgejo/forgejo
+    - https://github.com/go-gitea/gitea
+  copy: Self-hosted forge with an Actions-compatible runner, the exit if GitHub free-plan limits (no merge queue or branch protection on private repos) keep binding; Gitea has 59k stars.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: cicd-anthropic-review-stack
+  domain: ci_cd
+  target: 'Anthropic review plugins: code-review, pr-review-toolkit, claude-code-security-review'
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo:
+    - https://github.com/anthropics/claude-plugins-official/tree/main/plugins
+    - https://github.com/anthropics/claude-code-security-review
+  copy: code-review launches 4 parallel agents (2 for CLAUDE.md compliance, 1 for bugs, 1 for history), skips draft, closed, trivial and already-reviewed PRs, and filters by confidence score; pr-review-toolkit
+    bundles 6 specialist reviewers (comments, tests, errors, types, quality, simplification); security-review is a GitHub Action (last push 2026-02-11). Independent verifier candidates that comment and
+    never merge.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: run
+- id: cicd-anthropic-scion-no-queue
+  domain: ci_cd
+  target: Redesigning source control at Anthropic (Scion, 2026-10-13)
+  kind: doc
+  status: reference
+  evidence: read
+  pointers:
+    blog: https://www.anthropic.com/research/redesigning-source-control
+  copy: 'Counter-example to our serial queue: at 30,000 merged changes a day they dropped the global merge-queue lock and rely on post-merge and pre-deploy tests, accepting concurrent conflicts that Claude
+    fixes. Read when queue throughput, not correctness, becomes the limit; changeset-per-commit and no refs except main are the other ideas.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: board-backlog-md
+  domain: board_tracking
+  target: Backlog.md (MrLesk, 7.5k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/MrLesk/Backlog.md
+  copy: Every task is one .md file in the repo with description, acceptance criteria and milestone, then the agent writes its plan into the same task, then code; three review checkpoints (spec, plan, code)
+    and one task = one context window = one PR. Same shape as our spec.md plus plan.md; copy the checkpoint order.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: board-beads
+  domain: board_tracking
+  target: Beads (gastownhall/beads, 29k stars)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/gastownhall/beads
+    docs: https://beads.gascity.com/
+  copy: A dependency-aware issue graph stored in Dolt (versioned SQL), driven by bd create, bd ready (claimable work), bd update --claim, bd close, which releases blockers; bd dolt push and pull share it
+    across machines and agents. Copy bd ready as the definition of claimable.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: board-openspec
+  domain: board_tracking
+  target: OpenSpec (Fission-AI, 76k stars)
+  kind: repo
+  status: reference
+  evidence: verify
+  pointers:
+    repo: https://github.com/Fission-AI/OpenSpec
+  copy: Spec-driven framework (slash commands such as /openspec-explore) positioned for brownfield repos; read next to spec-kit before the next spec-process change, mechanism not read this pass.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: board-agents-md
+  domain: board_tracking
+  target: AGENTS.md open format (agentsmd/agents.md, 25.7k stars)
+  kind: doc
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://agents.md/
+    repo: https://github.com/agentsmd/agents.md
+  copy: One plain-markdown file of instructions read by many coding agents; relevant only if a non-Claude worker (Codex, Pi) joins, then mirror CLAUDE.md content rather than fork it.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: board-linear-agents
+  domain: board_tracking
+  target: Linear agents API
+  kind: system
+  status: reference
+  evidence: verify
+  pointers:
+    docs:
+    - https://linear.app/developers/agents
+    - https://linear.app/docs/agents-in-linear
+  copy: Agents appear as assignable users in the tracker; this is the tracker Symphony polls. We stay on GitHub Projects (only tracker), so reference for assignment semantics only.
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+- id: board-plane-taskmaster-rejected
+  domain: board_tracking
+  target: Plane (63k stars) and claude-task-master (28.6k stars, last push 2026-04-28)
+  kind: repo
+  status: rejected
+  evidence: read
+  pointers:
+    repo:
+    - https://github.com/makeplane/plane
+    - https://github.com/eyaltoledano/claude-task-master
+  copy: 'Not adopted: a second tracker breaks the board-is-the-only-tracker rule, and task-master has had no push since April 2026 while Backlog.md and OpenSpec are active.'
+  decided_where: RN/rk_agents_engine 2026-11-29
+  last_checked: '2026-11-29'
+  owner: architect
+  how: copy
+change:
+- target: agents-anthropic-harness
+  field: status
+  old: chosen
+  new: reference
+  why: Umbrella of three posts that already have their own chosen entries (effective-harnesses, harness-design, c-compiler); keeping it makes the same target appear twice. Fold pointers into those and mark
+    as index.
+- target: agents-anthropic-harness
+  field: pointers.blog
+  old: engineering/* URLs (3)
+  new: https://www.anthropic.com/research/effective-harnesses-for-long-running-agents, .../harness-design-long-running-apps, .../building-c-compiler
+  why: /engineering/ now 301s to /research/; point at the canonical URL.
+- target: agents-anthropic-multiagent-research
+  field: status
+  old: chosen
+  new: reference
+  why: Duplicates agents-anthropic-multiagent-research-deepen, agents-anthropic-project-vend and agents-anthropic-building-effective-agents (same two URLs); keep the three specific ones and treat this as
+    an index.
+- target: agents-anthropic-multiagent-research
+  field: pointers.blog
+  old: project-vend-1 and building-effective-agents
+  new: drop building-effective-agents (own entry)
+  why: Same target pointed at twice.
+- target: agents-factory-validation
+  field: status
+  old: chosen
+  new: rejected
+  why: Same target as agents-factory-missions-deepen (same article, factory.ai now 308s to factory.com); delete this one.
+- target: agents-factory-validation
+  field: pointers.docs
+  old: https://factory.ai/news/missions-architecture
+  new: https://factory.com/news/missions-architecture
+  why: factory.ai redirects (also in cicd-devin-openhands-factory).
+- target: cicd-devin-openhands-factory
+  field: pointers.docs
+  old: https://factory.ai/news/missions-architecture
+  new: https://factory.com/news/missions-architecture
+  why: factory.ai redirects.
+- target: agents-claude-code-action
+  field: status
+  old: reference
+  new: rejected
+  why: Same target and same two pointers as cicd-claude-code-action; delete this duplicate and keep the ci_cd one.
+- target: cicd-claude-code-action
+  field: how
+  old: copy
+  new: run
+  why: It is a GitHub Action used as-is (claude-code-action 10k stars, pushed 2026-11-25), not a design we rebuild.
+- target: engine-openai-symphony
+  field: status
+  old: chosen
+  new: reference
+  why: Same target as engine-symphony-spec-deepen, which carries the numbers; merge and delete this one.
+- target: engine-paperclip-deepen
+  field: status
+  old: chosen
+  new: reference
+  why: Same repo as engine-paperclip and its copy field holds no mechanism; merge and delete. Repo now 118k stars, pushed 2026-11-28.
+- target: engine-gastown-witness-deacon
+  field: status
+  old: chosen
+  new: reference
+  why: Same repo and roles as engine-gastown and agents-yegge-gastown-deepen; keep engine-gastown as the one entry and move the Symphony-numbers comparison into it.
+- target: agents-anthropic-c-compiler
+  field: status
+  old: proposed
+  new: chosen
+  why: Not one of the four allowed statuses. Primary source read; it is also the target of engine-anthropic-claim-files, so keep this as the entry and demote the pattern entry to a pointer.
+- target: agents-simon-willison
+  field: status
+  old: proposed
+  new: candidate
+  why: Not one of the four allowed statuses (checker will fail); it has chapters read.
+- target: engine-factory-fix-rate
+  field: status
+  old: proposed
+  new: candidate
+  why: Not one of the four allowed statuses; 34.4 percent fix-features measure is already in agents-factory-missions-deepen.
+- target: agents-manus-url-fix
+  field: target
+  old: 'Manus: Context Engineering for AI Agents (URL fix for agents-manus-context)'
+  new: 'Manus: Context Engineering for AI Agents (2025)'
+  why: The target is a repair note, not a thing we copy; agents-manus-context does not exist in the file, so this must stand alone.
+- target: agents-manus-url-fix
+  field: copy
+  old: supplies the missing primary URL (HTTP 200); filesystem as memory, keep failures in context
+  new: Treat the filesystem as unlimited memory (write state to files, keep the path in context) and leave failed actions and errors in the context so the model stops repeating them.
+  why: Sentence described the edit, not the mechanism.
+- target: agents-claude-managed-agents
+  field: copy
+  old: agent (model, prompt, tools, skills) created once ... copy the object model only
+  new: 'Copy four objects only: agent (model, prompt, tools, skills) created once and referenced by id, environment, session with a server-side event log, and steering by sending events; do not adopt the
+    product because it bills as API usage. Design source is the engineering post engine-anthropic-managed-agents-post.'
+  why: Was three sentences; now one mechanism and a pointer to the architecture post.
+- target: agents-claude-managed-agents
+  field: pointers.blog
+  old: (absent)
+  new: https://www.anthropic.com/research/managed-agents
+  why: The Apr 2026 engineering post was missing.
+- target: agents-mcp
+  field: how
+  old: copy
+  new: run
+  why: We run fleet-ops, fleet-events, projector, desk and ears as MCP servers and use the protocol as-is; nothing is rebuilt.
+- target: agents-claude-agent-sdk
+  field: pointers.repo
+  old: python repo only
+  new: add https://github.com/anthropics/claude-agent-sdk-typescript (1.9k stars, pushed 2026-11-25), https://code.claude.com/docs/en/agent-sdk/subagents, https://code.claude.com/docs/en/agent-sdk/hosting
+  why: TypeScript SDK, subagents and hosting docs all answer 200; hosting is the page for running the SDK as a long-lived worker.
+- target: agents-anthropic-evals-and-mcp-code
+  field: target
+  old: Demystifying evals for AI agents; Code execution with MCP
+  new: 'split: keep Demystifying evals (2026-01-09); code-execution-with-mcp joins agents-anthropic-advanced-tool-use'
+  why: Two unrelated posts in one entry, and "bodies not read" is now false for the tool-use side.
+- target: agents-anthropic-writing-tools
+  field: copy
+  old: tool-description quality and token-efficient tool results; applies to fleet-ops and fleet-events MCP tools. Body not read this pass
+  new: Write tool descriptions as you would brief a new hire, return only high-signal fields with a response-format option, and let the agent help rewrite its own tools from eval transcripts; apply to fleet-ops
+    and fleet-events.
+  why: Mechanism rather than vibe; also status candidate should become chosen since we run those tools.
+- target: agents-claude-code-plugins-marketplaces
+  field: copy
+  old: plugin = skills+agents+hooks+MCP bundled ... (long measurement)
+  new: A plugin bundles skills, agents, hooks and MCP servers, enabled per scope from a marketplace.json; claude-plugins-official (48.6k stars, pushed 2026-11-28) holds the official ones, and the catalog
+    specifics are in agents-anthropic-official-plugins-catalog.
+  why: Split the measurement (which belongs to UPG 1) from the mechanism.
+- target: agents-claude-code-skills
+  field: pointers.repo
+  old: https://github.com/anthropics/skills
+  new: keep, and link agents-anthropic-skills-repo
+  why: Repo is now 202k stars and has its own entry; avoid the repo being described in three entries (also agents-anthropic-agent-skills-post).
+- target: agents-yegge-gastown-deepen
+  field: pointers.post
+  old: https://steve-yegge.medium.com/welcome-to-gas-town-4f25ee16dd04 (403 to curl)
+  new: move to refs; keep repo pointers only
+  why: A pointer that does not answer 200 breaks the checker (re-measured 403 on 2026-11-29).
+- target: agents-yegge-gastown-deepen
+  field: copy
+  old: Beads = git-backed issue tracker
+  new: Beads = Dolt-backed issue graph (bd ready, bd update --claim, bd close)
+  why: The Beads README now says powered by Dolt; git-backed is out of date (see board-beads).
+- target: agents-amp-sourcegraph
+  field: pointers.sourcegraph
+  old: https://sourcegraph.com/blog
+  new: https://ampcode.com/
+  why: The Amp pages (sourcegraph.com/amp, /manual) now redirect to ampcode.com; the blog pointer does not carry Amp content.
+- target: agents-anthropic-building-effective-agents
+  field: status
+  old: reference
+  new: reference (keep) but fix copy
+  why: Page says date from memory; read the post and record the date before the next check, and drop the duplicate pointer in agents-anthropic-multiagent-research.
+- target: agents-huntley-ralph
+  field: copy
+  old: one task per fresh-context iteration against a plan file; same shape as the initializer/worker split. Body not re-read
+  new: One task per fresh-context iteration of a bash while-true loop over a plan file; the official form is the ralph-loop Stop-hook plugin (agents-anthropic-official-plugins-catalog) and snarktank/ralph
+    (22k stars, PRD items until all pass; last push 2026-02-02).
+  why: Beaten for our use by the official plugin; keep as concept source.
+- target: agents-openhands
+  field: copy
+  old: open sandboxed coding agent; reviewed under Manus clones, not adopted as product.
+  new: OpenHands (94.5k stars) runs the agent loop inside a sandboxed runtime and exposes an SDK; reference only because the spine is Claude Code, so we copy its sandbox-per-task idea at most.
+  why: Add star count and the exact idea.
+- target: board-task-contract
+  field: how
+  old: copy
+  new: run
+  why: The speckit-specify, speckit-plan and speckit-tasks skills are installed on ra, so spec-kit (152k stars, pushed 2026-11-26) is used as-is, not rebuilt.
+- target: board-task-contract
+  field: copy
+  old: thick task = spec + plan with checkboxes as work state
+  new: Each thick task is a spec.md (objective, acceptance, scope, grounding) plus a plan.md whose checkboxes are the work state, produced by the spec-kit commands; compare the 3-checkpoint order in board-backlog-md.
+  why: One concrete sentence naming the file pair and the tool.
+- target: board-github-projects
+  field: pointers.docs
+  old: learning-about-projects/about-projects
+  new: keep
+  why: 200 confirmed; no change except note that the GitHub merge queue is not available on this plan (see cicd-gh-merge-queue).
+- target: cicd-gh-merge-queue
+  field: status
+  old: candidate
+  new: rejected
+  why: 'Docs re-read 2026-11-29: merge queues exist only in public org repos or private repos on Enterprise Cloud, so a free-plan private org cannot use them (matches the measured 403).'
+- target: cicd-gh-merge-queue
+  field: copy
+  old: 'semantics: temporary gh-readonly-queue/<base> branch ... API 403 measured'
+  new: 'Reference semantics only: PRs queue, GitHub builds a temporary gh-readonly-queue/<base> branch with the merged tree, runs required checks there, and merges on green; not available on our plan.'
+  why: Beaten by cicd-rust-lang-bors, which does the same serial build without a paid plan.
+- target: cicd-mergify
+  field: how
+  old: copy
+  new: run
+  why: It is a SaaS GitHub App used as-is.
+- target: cicd-mergify
+  field: copy
+  old: batching and parallel (speculative) checks; ... [aggregators disagree]
+  new: Speculative parallel checks on stacked queued PRs plus batches tested in one CI run; pricing page 2026-11-29 confirms Free / Open Source $0 for private teams of up to 5 users, which fits the fleet;
+    whether it needs branch protection is still unread (check /merge-queue/setup).
+  why: Resolved the aggregator disagreement from the primary pricing page.
+- target: cicd-mergify
+  field: status
+  old: candidate
+  new: candidate (rank 2 behind cicd-rust-lang-bors)
+  why: Free tier confirmed but SaaS and limited to 5 users.
+- target: cicd-buildkite-dagger-woodpecker
+  field: status
+  old: candidate
+  new: reference
+  why: Three products in one entry, "not researched to primary yet"; Buildkite is paid, Dagger is already the base of container-use, Woodpecker (8.3k stars) is free but needs no adoption while self-hosted
+    Actions runners work. Split on adoption.
+- target: cicd-buildkite-dagger-woodpecker
+  field: pointers.docs
+  old: https://docs.dagger.io
+  new: https://docs.dagger.io/getting-started/introduction/
+  why: Redirects.
+- target: cicd-bors-ng
+  field: copy
+  old: idea only (r+ then serial verified merge); repo is archived and points to GitHub merge queue
+  new: Beaten by rust-lang/bors (cicd-rust-lang-bors, same r+ then serial auto build, active 2026); bors-ng stays rejected.
+  why: Say what beats it.
+- target: cicd-graphite
+  field: copy
+  old: stacked PRs idea; merge queue is a paid tier
+  new: Stacked PRs (each PR branches from the previous so reviews stay small); the merge queue is a paid tier and is rejected.
+  why: One concrete sentence.
+- target: cicd-selfhosted-runners
+  field: pointers.docs
+  old: https://docs.github.com/en/actions/hosting-your-own-runners
+  new: https://docs.github.com/en/actions/concepts/runners/self-hosted-runners
+  why: Redirect; add ARC as the scale-out path (cicd-arc-runners).
+- target: cicd-copilot-agent
+  field: pointers.docs
+  old: '.../coding-agent/about-coding-agent'
+  new: https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github
+  why: The old URL redirects here; facts (59 min cap, one branch one PR, self-hosted runners only for Actions sessions) re-read and still true.
+- target: cicd-cursor-bugbot
+  field: how
+  old: copy
+  new: copy (keep)
+  why: Fine; but target says Cloud Agent, which duplicates agents-cursor-cloud; trim to Bugbot only.
+- target: engine-anthropic-claim-files
+  field: status
+  old: candidate
+  new: reference
+  why: Same source as agents-anthropic-c-compiler; Cursor measured locks as the bottleneck and we already chose Paperclip atomic checkout.
+- target: engine-cursor-optimistic-concurrency
+  field: status
+  old: candidate
+  new: reference
+  why: Same post as agents-cursor-scaling-agents; this is one sentence of it.
+- target: engine-temporal-nomad-celery
+  field: copy
+  old: numbers compared in the budget table; not adopted over the three above
+  new: Temporal RetryPolicy (initial interval, backoff coefficient, maximum interval and attempts), Nomad restart blocks and Celery autoretry were compared; none adopted, because engine-k8s-job and Symphony
+    cover the same cases without a new runtime (Temporal has 24.7k stars).
+  why: Name what was compared.
+- target: agents-claude-code-hooks
+  field: pointers.docs
+  old: hooks only
+  new: add https://code.claude.com/docs/en/agent-teams
+  why: TaskCompleted and TeammateIdle are documented there and are named in the copy field.
+- target: board-backstage-adr
+  field: target
+  old: Backstage catalog, ADR registries, llms.txt, awesome-lists
+  new: 'split: keep descriptor-format; others are references'
+  why: Four unrelated targets in one entry; the sindresorhus/awesome pointer is not a source for the map format.
+- target: board-backstage-adr
+  field: pointers.docs
+  old: https://github.com/sindresorhus/awesome
+  new: drop (use https://github.com/hesreallyhim/awesome-claude-code, 59k stars, pushed 2026-11-29, as the Claude-specific curated list)
+  why: Generic awesome list is not a primary source for our needs.

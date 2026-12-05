@@ -1,0 +1,1742 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1128.28,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 8.0,
+      "text": "Okay, so this video is about the second type of list and this is like using custom scraping tools."
+    },
+    {
+      "id": 1,
+      "start": 8.0,
+      "end": 16.0,
+      "text": "So the previous videos were about how to use the big databases, how to do the keywords."
+    },
+    {
+      "id": 2,
+      "start": 16.0,
+      "end": 21.0,
+      "text": "It spits out a big list and then you just verify it and you start your list."
+    },
+    {
+      "id": 3,
+      "start": 21.0,
+      "end": 29.0,
+      "text": "This requires a few more steps, which is a good thing in that most people are not going to want to do that."
+    },
+    {
+      "id": 4,
+      "start": 29.0,
+      "end": 37.0,
+      "text": "Most people are lazy. So there are a ton of different custom scraping tools out there."
+    },
+    {
+      "id": 5,
+      "start": 37.0,
+      "end": 43.0,
+      "text": "The biggest thing that you're going to want to scrape is Google Maps."
+    },
+    {
+      "id": 6,
+      "start": 43.0,
+      "end": 53.0,
+      "text": "So Google Maps has millions of listings and the primary kind of Google Maps scraper is Outscraper."
+    },
+    {
+      "id": 7,
+      "start": 53.0,
+      "end": 58.0,
+      "text": "And Outscraper is good because it's easy."
+    },
+    {
+      "id": 8,
+      "start": 58.0,
+      "end": 59.0,
+      "text": "It's easy to use."
+    },
+    {
+      "id": 9,
+      "start": 59.0,
+      "end": 60.0,
+      "text": "It's easy to understand."
+    },
+    {
+      "id": 10,
+      "start": 60.0,
+      "end": 67.0,
+      "text": "The UI is fairly easy and it spits out like a nice output, but it's also more expensive."
+    },
+    {
+      "id": 11,
+      "start": 67.0,
+      "end": 70.0,
+      "text": "So it's more convenient, but it's more expensive."
+    },
+    {
+      "id": 12,
+      "start": 70.0,
+      "end": 75.0,
+      "text": "So I'm going to go over Outscraper, just kind of go through it real quick."
+    },
+    {
+      "id": 13,
+      "start": 75.0,
+      "end": 80.0,
+      "text": "And then we're going to go through Appify, which is a library of custom scrapers."
+    },
+    {
+      "id": 14,
+      "start": 80.0,
+      "end": 84.0,
+      "text": "Pretty much any scraper that you can think of is on there."
+    },
+    {
+      "id": 15,
+      "start": 84.0,
+      "end": 88.0,
+      "text": "And then we're going to talk a little bit about Cloud Code and other sources,"
+    },
+    {
+      "id": 16,
+      "start": 88.0,
+      "end": 90.0,
+      "text": "because a lot of times you don't even need a custom scraper."
+    },
+    {
+      "id": 17,
+      "start": 90.0,
+      "end": 100.0,
+      "text": "You already have one with Cloud Code as long as the website is public and it's not behind a paywall."
+    },
+    {
+      "id": 18,
+      "start": 100.0,
+      "end": 112.0,
+      "text": "And then down here, there's a little bonus that you can get 12 million business scrapes from Google Maps for free."
+    },
+    {
+      "id": 19,
+      "start": 112.0,
+      "end": 114.0,
+      "text": "I'm going to show you how to do that."
+    },
+    {
+      "id": 20,
+      "start": 114.0,
+      "end": 117.0,
+      "text": "So let's go to Outscraper."
+    },
+    {
+      "id": 21,
+      "start": 117.0,
+      "end": 124.0,
+      "text": "So Outscraper charges per..."
+    },
+    {
+      "id": 22,
+      "start": 124.0,
+      "end": 128.0,
+      "text": "So go to Outscraper, you got to sign in, you have to put your credit card down."
+    },
+    {
+      "id": 23,
+      "start": 128.0,
+      "end": 131.0,
+      "text": "I usually go to Google Maps Scraper."
+    },
+    {
+      "id": 24,
+      "start": 131.0,
+      "end": 136.0,
+      "text": "In here, you simply search what the category is."
+    },
+    {
+      "id": 25,
+      "start": 136.0,
+      "end": 137.0,
+      "text": "You search what the brand is."
+    },
+    {
+      "id": 26,
+      "start": 137.0,
+      "end": 141.0,
+      "text": "I think the last one that I did was like hair for a client."
+    },
+    {
+      "id": 27,
+      "start": 141.0,
+      "end": 146.0,
+      "text": "I was doing like hair restoration clinic."
+    },
+    {
+      "id": 28,
+      "start": 147.0,
+      "end": 156.0,
+      "text": "Hang on."
+    },
+    {
+      "id": 29,
+      "start": 156.0,
+      "end": 158.0,
+      "text": "Hair restoration clinic."
+    },
+    {
+      "id": 30,
+      "start": 158.0,
+      "end": 160.0,
+      "text": "Yeah, I think I was doing that."
+    },
+    {
+      "id": 31,
+      "start": 160.0,
+      "end": 161.0,
+      "text": "And then you can just choose."
+    },
+    {
+      "id": 32,
+      "start": 161.0,
+      "end": 165.0,
+      "text": "So it'll show you, you know, for the different..."
+    },
+    {
+      "id": 33,
+      "start": 165.0,
+      "end": 169.0,
+      "text": "There's a different type of output that you can get and the pricing is different."
+    },
+    {
+      "id": 34,
+      "start": 169.0,
+      "end": 173.0,
+      "text": "But a couple of things to consider."
+    },
+    {
+      "id": 35,
+      "start": 173.0,
+      "end": 176.0,
+      "text": "So Google Maps has kind of its own..."
+    },
+    {
+      "id": 36,
+      "start": 176.0,
+      "end": 180.0,
+      "text": "Its own ways to describe things."
+    },
+    {
+      "id": 37,
+      "start": 180.0,
+      "end": 185.0,
+      "text": "And so you can look on here."
+    },
+    {
+      "id": 38,
+      "start": 185.0,
+      "end": 188.0,
+      "text": "Where was it?"
+    },
+    {
+      "id": 39,
+      "start": 188.0,
+      "end": 189.0,
+      "text": "In here, there is..."
+    },
+    {
+      "id": 40,
+      "start": 189.0,
+      "end": 196.0,
+      "text": "Somewhere there's a tutorial in here where you can see what the common keywords are for Google Maps."
+    },
+    {
+      "id": 41,
+      "start": 196.0,
+      "end": 201.0,
+      "text": "So it could be that you come up and you like you type in a keyword that like no one actually uses."
+    },
+    {
+      "id": 42,
+      "start": 201.0,
+      "end": 204.0,
+      "text": "So you want to make sure that you're using a keyword that people actually use."
+    },
+    {
+      "id": 43,
+      "start": 204.0,
+      "end": 212.0,
+      "text": "So I could have put hair like hair like hair surgeon or hair surgery clinic."
+    },
+    {
+      "id": 44,
+      "start": 212.0,
+      "end": 216.0,
+      "text": "And maybe that wasn't the right keyword."
+    },
+    {
+      "id": 45,
+      "start": 216.0,
+      "end": 218.0,
+      "text": "And so like you won't get any results."
+    },
+    {
+      "id": 46,
+      "start": 218.0,
+      "end": 224.0,
+      "text": "So I can't remember where it was, but on this website or I think it's on this website."
+    },
+    {
+      "id": 47,
+      "start": 224.0,
+      "end": 233.0,
+      "text": "They'll have information on what are like the most logical keywords that Google Maps uses."
+    },
+    {
+      "id": 48,
+      "start": 233.0,
+      "end": 238.0,
+      "text": "And so to start I would probably do."
+    },
+    {
+      "id": 49,
+      "start": 238.0,
+      "end": 242.0,
+      "text": "I would I would probably do like a location in a city."
+    },
+    {
+      "id": 50,
+      "start": 242.0,
+      "end": 247.0,
+      "text": "There's other tools where you can actually draw like your area that you want to do."
+    },
+    {
+      "id": 51,
+      "start": 247.0,
+      "end": 249.0,
+      "text": "Like you can do that in clay."
+    },
+    {
+      "id": 52,
+      "start": 249.0,
+      "end": 252.0,
+      "text": "For me, I would rather start with a small small list."
+    },
+    {
+      "id": 53,
+      "start": 252.0,
+      "end": 253.0,
+      "text": "See what comes up."
+    },
+    {
+      "id": 54,
+      "start": 253.0,
+      "end": 258.0,
+      "text": "If it's the right thing, then I would go the entire United States."
+    },
+    {
+      "id": 55,
+      "start": 258.0,
+      "end": 263.0,
+      "text": "But you should know that scraping Google Maps is going to give you."
+    },
+    {
+      "id": 56,
+      "start": 263.0,
+      "end": 265.0,
+      "text": "A fuck ton of noise."
+    },
+    {
+      "id": 57,
+      "start": 265.0,
+      "end": 268.0,
+      "text": "So how much is noise?"
+    },
+    {
+      "id": 58,
+      "start": 268.0,
+      "end": 272.0,
+      "text": "I've had Google Maps scrapes where 50% of it was just wrong information."
+    },
+    {
+      "id": 59,
+      "start": 272.0,
+      "end": 274.0,
+      "text": "So you need to factor that in."
+    },
+    {
+      "id": 60,
+      "start": 274.0,
+      "end": 284.0,
+      "text": "So whatever your output is, just know that a decent percent of it will just be incorrectly categorized."
+    },
+    {
+      "id": 61,
+      "start": 284.0,
+      "end": 289.0,
+      "text": "So this is this is the most used one that I know of."
+    },
+    {
+      "id": 62,
+      "start": 289.0,
+      "end": 292.0,
+      "text": "And it's like it's the it's the most user friendly."
+    },
+    {
+      "id": 63,
+      "start": 292.0,
+      "end": 293.0,
+      "text": "It's pretty easy."
+    },
+    {
+      "id": 64,
+      "start": 293.0,
+      "end": 297.0,
+      "text": "It's pretty easy to use, but it's it's more expensive than the other ones."
+    },
+    {
+      "id": 65,
+      "start": 297.0,
+      "end": 300.0,
+      "text": "So the other ones is Appify."
+    },
+    {
+      "id": 66,
+      "start": 300.0,
+      "end": 303.0,
+      "text": "So Appify is amazing."
+    },
+    {
+      "id": 67,
+      "start": 303.0,
+      "end": 312.0,
+      "text": "Appify is just people just post different scrapers that they've come up with."
+    },
+    {
+      "id": 68,
+      "start": 312.0,
+      "end": 314.0,
+      "text": "And there's a ton of different ones in there."
+    },
+    {
+      "id": 69,
+      "start": 314.0,
+      "end": 319.0,
+      "text": "Like you can scrape like like Instagram handles."
+    },
+    {
+      "id": 70,
+      "start": 319.0,
+      "end": 322.0,
+      "text": "You can scrape like almost anything that you can think of."
+    },
+    {
+      "id": 71,
+      "start": 322.0,
+      "end": 324.0,
+      "text": "You can scrape on here."
+    },
+    {
+      "id": 72,
+      "start": 324.0,
+      "end": 326.0,
+      "text": "You can scrape job boards."
+    },
+    {
+      "id": 73,
+      "start": 326.0,
+      "end": 330.0,
+      "text": "You can scrape like Google Maps."
+    },
+    {
+      "id": 74,
+      "start": 330.0,
+      "end": 332.0,
+      "text": "You can scrape."
+    },
+    {
+      "id": 75,
+      "start": 332.0,
+      "end": 334.0,
+      "text": "I mean, let's go through it."
+    },
+    {
+      "id": 76,
+      "start": 334.0,
+      "end": 338.0,
+      "text": "The generation you can scrape Craigslist."
+    },
+    {
+      "id": 77,
+      "start": 338.0,
+      "end": 342.0,
+      "text": "You can scrape, you know, you can scrape reviews."
+    },
+    {
+      "id": 78,
+      "start": 342.0,
+      "end": 344.0,
+      "text": "You can scrape pretty much anything."
+    },
+    {
+      "id": 79,
+      "start": 344.0,
+      "end": 351.0,
+      "text": "But the thing that you should you need to pay attention to is they need to have lots of reviews."
+    },
+    {
+      "id": 80,
+      "start": 351.0,
+      "end": 355.0,
+      "text": "And they need to have, you know, lots of people using it."
+    },
+    {
+      "id": 81,
+      "start": 355.0,
+      "end": 360.0,
+      "text": "Otherwise, you're kind of like you're rolling the dice on whether or not it works really well."
+    },
+    {
+      "id": 82,
+      "start": 360.0,
+      "end": 364.0,
+      "text": "So for me, there's a bunch of different Google Maps scrapers."
+    },
+    {
+      "id": 83,
+      "start": 364.0,
+      "end": 369.0,
+      "text": "The one that I use is just I would use the one with the most reviews."
+    },
+    {
+      "id": 84,
+      "start": 369.0,
+      "end": 374.0,
+      "text": "And that has that is, you know, using the has the most users."
+    },
+    {
+      "id": 85,
+      "start": 374.0,
+      "end": 376.0,
+      "text": "So."
+    },
+    {
+      "id": 86,
+      "start": 376.0,
+      "end": 380.0,
+      "text": "For me, I usually use either Google Maps scrapers or Google Maps scrapers."
+    },
+    {
+      "id": 87,
+      "start": 380.0,
+      "end": 382.0,
+      "text": "Or Google Maps extractor."
+    },
+    {
+      "id": 88,
+      "start": 382.0,
+      "end": 385.0,
+      "text": "And so for this."
+    },
+    {
+      "id": 89,
+      "start": 385.0,
+      "end": 389.0,
+      "text": "You can see 450, 457,000 people use this."
+    },
+    {
+      "id": 90,
+      "start": 389.0,
+      "end": 401.0,
+      "text": "And so generally, these scrapers will either charge you like a monthly fee or they'll charge you an amount per thousand scraped."
+    },
+    {
+      "id": 91,
+      "start": 401.0,
+      "end": 403.0,
+      "text": "So this is this is cheap."
+    },
+    {
+      "id": 92,
+      "start": 403.0,
+      "end": 405.0,
+      "text": "Three dollars per thousand scraped."
+    },
+    {
+      "id": 93,
+      "start": 405.0,
+      "end": 409.0,
+      "text": "I think if you go larger, maybe you get a little bit better price."
+    },
+    {
+      "id": 94,
+      "start": 409.0,
+      "end": 415.0,
+      "text": "And here it's very similar to you can see how I was searching LASIK."
+    },
+    {
+      "id": 95,
+      "start": 415.0,
+      "end": 417.0,
+      "text": "It's very similar to outscraper."
+    },
+    {
+      "id": 96,
+      "start": 417.0,
+      "end": 420.0,
+      "text": "So I would come up with search terms."
+    },
+    {
+      "id": 97,
+      "start": 420.0,
+      "end": 422.0,
+      "text": "And I would use the location again."
+    },
+    {
+      "id": 98,
+      "start": 422.0,
+      "end": 431.0,
+      "text": "I would probably start with a small location and see how how many come up to use."
+    },
+    {
+      "id": 99,
+      "start": 431.0,
+      "end": 436.0,
+      "text": "Appify. It's like twenty nine dollars a month as of the recording of this video."
+    },
+    {
+      "id": 100,
+      "start": 436.0,
+      "end": 439.0,
+      "text": "But that that amount applies."
+    },
+    {
+      "id": 101,
+      "start": 439.0,
+      "end": 443.0,
+      "text": "So if you're running a scraper."
+    },
+    {
+      "id": 102,
+      "start": 443.0,
+      "end": 447.0,
+      "text": "Like what you spend on that scraper is taken out of that twenty nine."
+    },
+    {
+      "id": 103,
+      "start": 447.0,
+      "end": 450.0,
+      "text": "And then like once you get to the twenty nine, then you have to like top up."
+    },
+    {
+      "id": 104,
+      "start": 450.0,
+      "end": 454.0,
+      "text": "But well worth the twenty nine bucks."
+    },
+    {
+      "id": 105,
+      "start": 454.0,
+      "end": 457.0,
+      "text": "And."
+    },
+    {
+      "id": 106,
+      "start": 457.0,
+      "end": 461.0,
+      "text": "Yeah, so."
+    },
+    {
+      "id": 107,
+      "start": 461.0,
+      "end": 467.0,
+      "text": "For this Google Maps scraper, you know, it's going to run it and then let's see."
+    },
+    {
+      "id": 108,
+      "start": 467.0,
+      "end": 469.0,
+      "text": "Let's look at the runs."
+    },
+    {
+      "id": 109,
+      "start": 469.0,
+      "end": 473.0,
+      "text": "So here's some runs that I've done recently."
+    },
+    {
+      "id": 110,
+      "start": 473.0,
+      "end": 474.0,
+      "text": "So I did this run."
+    },
+    {
+      "id": 111,
+      "start": 474.0,
+      "end": 480.0,
+      "text": "I can't remember what it was, but I got nine thousand seven hundred forty nine results."
+    },
+    {
+      "id": 112,
+      "start": 480.0,
+      "end": 486.0,
+      "text": "So theoretically, that should be nine hundred and nine thousand seven hundred businesses."
+    },
+    {
+      "id": 113,
+      "start": 486.0,
+      "end": 491.0,
+      "text": "In reality, I probably got like five thousand like businesses off that."
+    },
+    {
+      "id": 114,
+      "start": 491.0,
+      "end": 494.0,
+      "text": "And your output is going to be it's going to be messy."
+    },
+    {
+      "id": 115,
+      "start": 494.0,
+      "end": 497.0,
+      "text": "It's going to be it's going to show you like."
+    },
+    {
+      "id": 116,
+      "start": 497.0,
+      "end": 498.0,
+      "text": "Let me show you."
+    },
+    {
+      "id": 117,
+      "start": 498.0,
+      "end": 500.0,
+      "text": "What an output looks like for Google Maps."
+    },
+    {
+      "id": 118,
+      "start": 500.0,
+      "end": 501.0,
+      "text": "Great."
+    },
+    {
+      "id": 119,
+      "start": 501.0,
+      "end": 503.0,
+      "text": "One second."
+    },
+    {
+      "id": 120,
+      "start": 503.0,
+      "end": 507.0,
+      "text": "OK, so here's an output that is not nearly as messy as as it normally is."
+    },
+    {
+      "id": 121,
+      "start": 507.0,
+      "end": 510.0,
+      "text": "This is for commercial roofing companies."
+    },
+    {
+      "id": 122,
+      "start": 510.0,
+      "end": 521.0,
+      "text": "I don't remember when I did this, but it'll pull like it'll like this will be the name and it will have a total score and I'll have a reviews count like this matters if you're going to be scraping from Google Maps."
+    },
+    {
+      "id": 123,
+      "start": 521.0,
+      "end": 526.0,
+      "text": "So total score is just, you know, would be."
+    },
+    {
+      "id": 124,
+      "start": 526.0,
+      "end": 528.0,
+      "text": "It's the average stars."
+    },
+    {
+      "id": 125,
+      "start": 528.0,
+      "end": 546.0,
+      "text": "So generally, if you're doing local businesses or home services or, you know, the guys on Google Maps are the businesses that usually didn't make it or have not made it to the big databases, they're like lower key."
+    },
+    {
+      "id": 126,
+      "start": 546.0,
+      "end": 548.0,
+      "text": "They're kind of like off grid."
+    },
+    {
+      "id": 127,
+      "start": 548.0,
+      "end": 550.0,
+      "text": "You know, they don't have LinkedIn accounts."
+    },
+    {
+      "id": 128,
+      "start": 550.0,
+      "end": 554.0,
+      "text": "So for these guys, if you're going to do outreach, you're going to have to make sure that you're going to have a lot of people."
+    },
+    {
+      "id": 129,
+      "start": 554.0,
+      "end": 555.0,
+      "text": "You're going to have a lot of people."
+    },
+    {
+      "id": 130,
+      "start": 555.0,
+      "end": 565.0,
+      "text": "So if you're going to do outreach, I would highly recommend filtering by the number of reviews and also the total score."
+    },
+    {
+      "id": 131,
+      "start": 565.0,
+      "end": 579.0,
+      "text": "So like for the really rough, like blue collar stuff like commercial roofing and like HVAC and all that, like I would recommend them having at least a couple hundred reviews."
+    },
+    {
+      "id": 132,
+      "start": 579.0,
+      "end": 584.0,
+      "text": "If you reaching out to people with no reviews and a low score, it's going to be a bad time."
+    },
+    {
+      "id": 133,
+      "start": 584.0,
+      "end": 585.0,
+      "text": "It's not going to be a good time."
+    },
+    {
+      "id": 134,
+      "start": 585.0,
+      "end": 586.0,
+      "text": "It's not going to be fun."
+    },
+    {
+      "id": 135,
+      "start": 586.0,
+      "end": 595.0,
+      "text": "I've gotten some like pretty crazy responses from, you know, from HVAC guys, commercial roofers."
+    },
+    {
+      "id": 136,
+      "start": 595.0,
+      "end": 599.0,
+      "text": "So, yeah, just a caveat there."
+    },
+    {
+      "id": 137,
+      "start": 599.0,
+      "end": 608.0,
+      "text": "So and this is something that you can either build in clay or you can build it out when you're pulling lists and then you're uploading them to cloud code."
+    },
+    {
+      "id": 138,
+      "start": 608.0,
+      "end": 613.0,
+      "text": "You can say, hey, go through this and only give me, you know, ones with at least 100 reviews and a total score of 100."
+    },
+    {
+      "id": 139,
+      "start": 613.0,
+      "end": 613.0,
+      "text": ""
+    },
+    {
+      "id": 140,
+      "start": 613.0,
+      "end": 613.0,
+      "text": ""
+    },
+    {
+      "id": 141,
+      "start": 613.0,
+      "end": 613.0,
+      "text": ""
+    },
+    {
+      "id": 142,
+      "start": 613.0,
+      "end": 613.1,
+      "text": "Yeah."
+    },
+    {
+      "id": 143,
+      "start": 613.1,
+      "end": 613.2,
+      "text": "Yeah."
+    },
+    {
+      "id": 144,
+      "start": 613.2,
+      "end": 613.3,
+      "text": "Yeah."
+    },
+    {
+      "id": 145,
+      "start": 613.3,
+      "end": 613.4,
+      "text": "Yeah."
+    },
+    {
+      "id": 146,
+      "start": 613.4,
+      "end": 613.5,
+      "text": "Yeah."
+    },
+    {
+      "id": 147,
+      "start": 613.5,
+      "end": 613.5,
+      "text": ""
+    },
+    {
+      "id": 148,
+      "start": 613.5,
+      "end": 613.6,
+      "text": "Yeah."
+    },
+    {
+      "id": 149,
+      "start": 613.6,
+      "end": 613.7,
+      "text": "Yeah."
+    },
+    {
+      "id": 150,
+      "start": 613.7,
+      "end": 613.7,
+      "text": ""
+    },
+    {
+      "id": 151,
+      "start": 613.7,
+      "end": 613.8,
+      "text": "Yeah."
+    },
+    {
+      "id": 152,
+      "start": 613.8,
+      "end": 613.9,
+      "text": "Yeah."
+    },
+    {
+      "id": 153,
+      "start": 613.9,
+      "end": 614.0,
+      "text": "Yeah."
+    },
+    {
+      "id": 154,
+      "start": 614.0,
+      "end": 614.0,
+      "text": ""
+    },
+    {
+      "id": 155,
+      "start": 614.0,
+      "end": 614.1,
+      "text": "Yeah."
+    },
+    {
+      "id": 156,
+      "start": 614.1,
+      "end": 614.1,
+      "text": ""
+    },
+    {
+      "id": 157,
+      "start": 614.1,
+      "end": 614.2,
+      "text": "Yeah."
+    },
+    {
+      "id": 158,
+      "start": 614.2,
+      "end": 614.2,
+      "text": ""
+    },
+    {
+      "id": 159,
+      "start": 614.2,
+      "end": 614.3,
+      "text": "Yeah."
+    },
+    {
+      "id": 160,
+      "start": 614.3,
+      "end": 614.3,
+      "text": ""
+    },
+    {
+      "id": 161,
+      "start": 614.3,
+      "end": 614.3,
+      "text": ""
+    },
+    {
+      "id": 162,
+      "start": 614.3,
+      "end": 614.4,
+      "text": "Yeah."
+    },
+    {
+      "id": 163,
+      "start": 614.4,
+      "end": 614.4,
+      "text": ""
+    },
+    {
+      "id": 164,
+      "start": 614.4,
+      "end": 614.5,
+      "text": "Yeah."
+    },
+    {
+      "id": 165,
+      "start": 614.5,
+      "end": 614.5,
+      "text": ""
+    },
+    {
+      "id": 166,
+      "start": 614.5,
+      "end": 622.1,
+      "text": "Yeah."
+    },
+    {
+      "id": 167,
+      "start": 622.1,
+      "end": 624.2,
+      "text": "Okay."
+    },
+    {
+      "id": 168,
+      "start": 624.2,
+      "end": 626.0,
+      "text": "Great question there because today just dropped off both angles were shorter leads saying wow wait better predictions came next half seasonfinnal beep\u5c71 Jeremiah"
+    },
+    {
+      "id": 169,
+      "start": 626.0,
+      "end": 640.78,
+      "text": "Bear Originally onions realised Lincoln Springs Jazz LAN linha"
+    },
+    {
+      "id": 170,
+      "start": 641.0,
+      "end": 643.8,
+      "text": "Hank Jacobs \u00ce"
+    },
+    {
+      "id": 171,
+      "start": 643.8,
+      "end": 648.14,
+      "text": "So for this, I'm trying to back into like who the actual decision maker is."
+    },
+    {
+      "id": 172,
+      "start": 648.2199999999999,
+      "end": 652.3199999999999,
+      "text": "But most of these will be just like info, support."
+    },
+    {
+      "id": 173,
+      "start": 653.14,
+      "end": 659.2199999999999,
+      "text": "You know, some of these actually have names, but a lot of them are just going to be info."
+    },
+    {
+      "id": 174,
+      "start": 659.4399999999999,
+      "end": 667.5799999999999,
+      "text": "And so when you're actually building up these lists and you're reaching out to people at just general, you know, emails, you just don't include a name."
+    },
+    {
+      "id": 175,
+      "start": 667.5799999999999,
+      "end": 670.9,
+      "text": "You just say like, hey, and then you just put the rest of your copy."
+    },
+    {
+      "id": 176,
+      "start": 670.9,
+      "end": 675.64,
+      "text": "You know, those these guys are used to that."
+    },
+    {
+      "id": 177,
+      "start": 675.8199999999999,
+      "end": 683.48,
+      "text": "And I've had plenty of lists where you you don't put a person's name and you can still get a good reply rate if you have a good offer and you can still book calls."
+    },
+    {
+      "id": 178,
+      "start": 683.6999999999999,
+      "end": 690.88,
+      "text": "Just accept that you're not going to have people's names or you can build it out where something like this."
+    },
+    {
+      "id": 179,
+      "start": 691.06,
+      "end": 698.5799999999999,
+      "text": "There's actually a guy's name and you can build it out where you just assume that that is the person's first name."
+    },
+    {
+      "id": 180,
+      "start": 699.38,
+      "end": 700.1,
+      "text": "And then."
+    },
+    {
+      "id": 181,
+      "start": 700.9,
+      "end": 712.6999999999999,
+      "text": "Yeah, you put that in, you know, you run that through a verifier because not all you would think that all general, you know, emails would be verified because it's these people putting their own emails."
+    },
+    {
+      "id": 182,
+      "start": 712.6999999999999,
+      "end": 714.38,
+      "text": "But they're not all up to date."
+    },
+    {
+      "id": 183,
+      "start": 714.48,
+      "end": 721.38,
+      "text": "You know, they could be there's a lot that could just no longer be active and that would end up getting, you know, you're going to have a lot of bounces."
+    },
+    {
+      "id": 184,
+      "start": 721.38,
+      "end": 725.98,
+      "text": "So definitely, definitely run them through a verifier."
+    },
+    {
+      "id": 185,
+      "start": 727.28,
+      "end": 730.38,
+      "text": "So this is this is kind of like."
+    },
+    {
+      "id": 186,
+      "start": 730.9,
+      "end": 735.66,
+      "text": "The basics around scraping Google Maps."
+    },
+    {
+      "id": 187,
+      "start": 737.42,
+      "end": 738.6999999999999,
+      "text": "This is kind of a high level."
+    },
+    {
+      "id": 188,
+      "start": 738.8,
+      "end": 745.16,
+      "text": "There's probably some some minutia in here that maybe I missed, but this is kind of high level."
+    },
+    {
+      "id": 189,
+      "start": 745.16,
+      "end": 757.26,
+      "text": "Now, what I talked about in the beginning was before you scrape any Google Maps, I would go to Eric Nowoslawski's GitHub."
+    },
+    {
+      "id": 190,
+      "start": 757.98,
+      "end": 760.78,
+      "text": "And he has scraped 12 million US."
+    },
+    {
+      "id": 191,
+      "start": 760.78,
+      "end": 760.88,
+      "text": "Bills."
+    },
+    {
+      "id": 192,
+      "start": 760.9,
+      "end": 761.8199999999999,
+      "text": "Businesses."
+    },
+    {
+      "id": 193,
+      "start": 762.8199999999999,
+      "end": 765.66,
+      "text": "And he's posted it on his GitHub for free."
+    },
+    {
+      "id": 194,
+      "start": 766.14,
+      "end": 768.34,
+      "text": "So you can take cloud code."
+    },
+    {
+      "id": 195,
+      "start": 768.64,
+      "end": 775.8,
+      "text": "You can download all these things and then you can filter it through cloud code is probably going to take up a shitload of tokens."
+    },
+    {
+      "id": 196,
+      "start": 775.8199999999999,
+      "end": 776.22,
+      "text": "But."
+    },
+    {
+      "id": 197,
+      "start": 778.66,
+      "end": 779.98,
+      "text": "But you can get all this stuff for free."
+    },
+    {
+      "id": 198,
+      "start": 780.9,
+      "end": 783.9399999999999,
+      "text": "This is it's it's broken down by zip code."
+    },
+    {
+      "id": 199,
+      "start": 783.9599999999999,
+      "end": 789.42,
+      "text": "So it's not as helpful as, you know, Appify or out scraper."
+    },
+    {
+      "id": 200,
+      "start": 789.46,
+      "end": 790.9,
+      "text": "But, you know, if you want the data."
+    },
+    {
+      "id": 201,
+      "start": 790.9399999999999,
+      "end": 791.52,
+      "text": "For free."
+    },
+    {
+      "id": 202,
+      "start": 792.66,
+      "end": 793.5799999999999,
+      "text": "Just go to GitHub."
+    },
+    {
+      "id": 203,
+      "start": 793.66,
+      "end": 794.86,
+      "text": "It's growth engine."
+    },
+    {
+      "id": 204,
+      "start": 794.92,
+      "end": 797.56,
+      "text": "Now, was Lowski cold outbound skills."
+    },
+    {
+      "id": 205,
+      "start": 798.04,
+      "end": 803.5,
+      "text": "I would highly recommend following him as well just because he posts really good stuff all the time."
+    },
+    {
+      "id": 206,
+      "start": 805.24,
+      "end": 805.6,
+      "text": "OK."
+    },
+    {
+      "id": 207,
+      "start": 806.02,
+      "end": 808.12,
+      "text": "So going back to this."
+    },
+    {
+      "id": 208,
+      "start": 808.18,
+      "end": 809.4399999999999,
+      "text": "So we went through out scraper."
+    },
+    {
+      "id": 209,
+      "start": 809.78,
+      "end": 810.78,
+      "text": "We went through Appify."
+    },
+    {
+      "id": 210,
+      "start": 811.14,
+      "end": 814.48,
+      "text": "Now let's go through cloud code and other sources."
+    },
+    {
+      "id": 211,
+      "start": 815.06,
+      "end": 818.8,
+      "text": "So if you're an e-comm, if you have any clients that are e-comm."
+    },
+    {
+      "id": 212,
+      "start": 819.6999999999999,
+      "end": 820.12,
+      "text": "Uh."
+    },
+    {
+      "id": 213,
+      "start": 820.12,
+      "end": 825.22,
+      "text": "Like store leads is is the database and there's probably other people in C.A."
+    },
+    {
+      "id": 214,
+      "start": 825.5,
+      "end": 828.46,
+      "text": "That have e-comm clients."
+    },
+    {
+      "id": 215,
+      "start": 828.52,
+      "end": 833.74,
+      "text": "And so you should try to split the subscription with them or maybe they have a list."
+    },
+    {
+      "id": 216,
+      "start": 834.46,
+      "end": 836.92,
+      "text": "So if you do any com goes to leads."
+    },
+    {
+      "id": 217,
+      "start": 837.88,
+      "end": 840.88,
+      "text": "Terms are just like scraping the web like with."
+    },
+    {
+      "id": 218,
+      "start": 843.5600000000001,
+      "end": 844.36,
+      "text": "With cloud code."
+    },
+    {
+      "id": 219,
+      "start": 844.82,
+      "end": 849.88,
+      "text": "The other day I was just randomly doing like."
+    },
+    {
+      "id": 220,
+      "start": 850.12,
+      "end": 852.36,
+      "text": "Energy brokers."
+    },
+    {
+      "id": 221,
+      "start": 852.4,
+      "end": 856.02,
+      "text": "I don't know why I was doing that, but doing energy brokers."
+    },
+    {
+      "id": 222,
+      "start": 856.72,
+      "end": 858.12,
+      "text": "Energy brokers in."
+    },
+    {
+      "id": 223,
+      "start": 859.36,
+      "end": 860.02,
+      "text": "Uh huh."
+    },
+    {
+      "id": 224,
+      "start": 860.16,
+      "end": 861.08,
+      "text": "New York."
+    },
+    {
+      "id": 225,
+      "start": 862.24,
+      "end": 866.86,
+      "text": "And one of the things I found was so you need to remember that."
+    },
+    {
+      "id": 226,
+      "start": 868.12,
+      "end": 871.78,
+      "text": "There's the info that comes in the big databases and then there's like the scraped info."
+    },
+    {
+      "id": 227,
+      "start": 871.92,
+      "end": 875.26,
+      "text": "But there's a lot of info that is not in the big databases."
+    },
+    {
+      "id": 228,
+      "start": 875.5,
+      "end": 877.42,
+      "text": "And so anything that's like."
+    },
+    {
+      "id": 229,
+      "start": 878.2,
+      "end": 880.1,
+      "text": "A government run."
+    },
+    {
+      "id": 230,
+      "start": 880.24,
+      "end": 880.96,
+      "text": "Program."
+    },
+    {
+      "id": 231,
+      "start": 881.0,
+      "end": 885.74,
+      "text": "Anything that's like an association where they have a list of like members."
+    },
+    {
+      "id": 232,
+      "start": 886.0600000000001,
+      "end": 894.3,
+      "text": "Anything where it's it's public like every municipality has to post like information about like pretty much everything."
+    },
+    {
+      "id": 233,
+      "start": 894.88,
+      "end": 902.8,
+      "text": "And that's information that can be scraped and it's not necessarily in Apollo or Liske or you know, I arc."
+    },
+    {
+      "id": 234,
+      "start": 903.3,
+      "end": 903.8,
+      "text": "So."
+    },
+    {
+      "id": 235,
+      "start": 904.24,
+      "end": 904.84,
+      "text": "Um."
+    },
+    {
+      "id": 236,
+      "start": 904.92,
+      "end": 909.58,
+      "text": "I was just going through is like looking at energy brokers and I was like, oh, maybe there's some sort of like."
+    },
+    {
+      "id": 237,
+      "start": 909.6800000000001,
+      "end": 910.1,
+      "text": "Associate."
+    },
+    {
+      "id": 238,
+      "start": 910.24,
+      "end": 911.44,
+      "text": "Out of that out there."
+    },
+    {
+      "id": 239,
+      "start": 911.8,
+      "end": 914.0,
+      "text": "And I just randomly found this."
+    },
+    {
+      "id": 240,
+      "start": 916.1,
+      "end": 921.0,
+      "text": "Energy brokers and consultants listing of energy brokers consultants just within NY."
+    },
+    {
+      "id": 241,
+      "start": 921.62,
+      "end": 923.62,
+      "text": "And there's like a lot."
+    },
+    {
+      "id": 242,
+      "start": 925.36,
+      "end": 925.94,
+      "text": "Right."
+    },
+    {
+      "id": 243,
+      "start": 926.36,
+      "end": 930.64,
+      "text": "So there's four hundred thirty one just in New York."
+    },
+    {
+      "id": 244,
+      "start": 931.22,
+      "end": 936.08,
+      "text": "And so and they give emails and they give some of them have."
+    },
+    {
+      "id": 245,
+      "start": 936.6,
+      "end": 938.08,
+      "text": "They have what they have phone numbers."
+    },
+    {
+      "id": 246,
+      "start": 938.08,
+      "end": 940.08,
+      "text": "Uh, most of them have emails."
+    },
+    {
+      "id": 247,
+      "start": 940.12,
+      "end": 941.5600000000001,
+      "text": "Uh, websites, et cetera."
+    },
+    {
+      "id": 248,
+      "start": 941.5600000000001,
+      "end": 944.52,
+      "text": "So you can literally just take cloud code."
+    },
+    {
+      "id": 249,
+      "start": 944.52,
+      "end": 948.88,
+      "text": "You put in this website and you say, uh, I want you to scrape all this data."
+    },
+    {
+      "id": 250,
+      "start": 949.3,
+      "end": 951.62,
+      "text": "And then this is just New York."
+    },
+    {
+      "id": 251,
+      "start": 951.64,
+      "end": 955.78,
+      "text": "So pick out the other big states like Texas and California."
+    },
+    {
+      "id": 252,
+      "start": 955.96,
+      "end": 960.36,
+      "text": "Any place that uses a lot of energy and you're going to have another list."
+    },
+    {
+      "id": 253,
+      "start": 960.36,
+      "end": 968.62,
+      "text": "So if you cobbled all that together, you could probably have a list of like two or three thousand contacts, which maybe."
+    },
+    {
+      "id": 254,
+      "start": 968.62,
+      "end": 971.36,
+      "text": "Are not in the big databases."
+    },
+    {
+      "id": 255,
+      "start": 971.36,
+      "end": 973.62,
+      "text": "So maybe these guys don't get hit that often."
+    },
+    {
+      "id": 256,
+      "start": 973.66,
+      "end": 977.64,
+      "text": "And if they don't get hit that often, then your reply rate is going to go up significantly."
+    },
+    {
+      "id": 257,
+      "start": 977.86,
+      "end": 987.44,
+      "text": "And I say that because I did a Google scrape recently where I was, uh, I was scraping like security companies."
+    },
+    {
+      "id": 258,
+      "start": 987.94,
+      "end": 997.92,
+      "text": "And I guess these guys just don't get hit a lot because like the reply rate was like five point one percent and the."
+    },
+    {
+      "id": 259,
+      "start": 997.92,
+      "end": 998.42,
+      "text": "The."
+    },
+    {
+      "id": 260,
+      "start": 998.42,
+      "end": 1003.0999999999999,
+      "text": "Positive reply rate was like sixty percent or something like that."
+    },
+    {
+      "id": 261,
+      "start": 1003.4599999999999,
+      "end": 1008.02,
+      "text": "Uh, now granted, a lot of these guys were not qualified."
+    },
+    {
+      "id": 262,
+      "start": 1008.02,
+      "end": 1011.68,
+      "text": "Some of them, like their LTV was just not high enough, but a lot of them were."
+    },
+    {
+      "id": 263,
+      "start": 1012.0999999999999,
+      "end": 1022.78,
+      "text": "Um, and this is just, this shows you that there's all these like different sectors and like different niches that are not in these big databases."
+    },
+    {
+      "id": 264,
+      "start": 1023.0799999999999,
+      "end": 1026.5,
+      "text": "And these guys don't get slammed with emails every single day."
+    },
+    {
+      "id": 265,
+      "start": 1026.8,
+      "end": 1028.3,
+      "text": "Um, and if you have a good offer, then."
+    },
+    {
+      "id": 266,
+      "start": 1028.32,
+      "end": 1028.3999999999999,
+      "text": "Yeah."
+    },
+    {
+      "id": 267,
+      "start": 1028.42,
+      "end": 1033.94,
+      "text": "You know, you can, you know, you can have a small list and get and book a ton of calls."
+    },
+    {
+      "id": 268,
+      "start": 1034.26,
+      "end": 1046.0600000000002,
+      "text": "So, um, I don't know if this, uh, example was helpful, but you literally, like what I would do is I would literally just pull up quad code and I would just start asking it questions."
+    },
+    {
+      "id": 269,
+      "start": 1046.42,
+      "end": 1053.74,
+      "text": "Uh, uh, can you scrape the net to see if there's any type of like association for energy brokers in California?"
+    },
+    {
+      "id": 270,
+      "start": 1053.9,
+      "end": 1054.16,
+      "text": "Okay."
+    },
+    {
+      "id": 271,
+      "start": 1054.16,
+      "end": 1056.14,
+      "text": "So California specific."
+    },
+    {
+      "id": 272,
+      "start": 1056.14,
+      "end": 1058.3600000000001,
+      "text": "So California energy associates, California."
+    },
+    {
+      "id": 273,
+      "start": 1058.36,
+      "end": 1061.3,
+      "text": "Energy Alliance, um, all this other stuff."
+    },
+    {
+      "id": 274,
+      "start": 1061.6,
+      "end": 1067.9199999999998,
+      "text": "And I would just click on these and I would go through it and I, anything that comes up with there's actual people, uh, you just have to scrape it."
+    },
+    {
+      "id": 275,
+      "start": 1068.28,
+      "end": 1077.56,
+      "text": "And so that can be applied to almost any niche that you can think of that has some sort of like association."
+    },
+    {
+      "id": 276,
+      "start": 1077.9199999999998,
+      "end": 1083.4399999999998,
+      "text": "Also another thing that's, um, interesting is, um, scraping, uh, trade shows."
+    },
+    {
+      "id": 277,
+      "start": 1083.4399999999998,
+      "end": 1088.1999999999998,
+      "text": "So a lot of times trade shows will have listings of people that exhibited and some, some."
+    },
+    {
+      "id": 278,
+      "start": 1088.2,
+      "end": 1091.92,
+      "text": "Sometimes these guys are like, you know, they're, they're off, they're off grid."
+    },
+    {
+      "id": 279,
+      "start": 1091.92,
+      "end": 1095.46,
+      "text": "They're not, you know, uh, they're not on the big databases."
+    },
+    {
+      "id": 280,
+      "start": 1095.82,
+      "end": 1103.44,
+      "text": "So this is kind of just like a general overview of, uh, kind of custom scraping methods."
+    },
+    {
+      "id": 281,
+      "start": 1103.5,
+      "end": 1109.3600000000001,
+      "text": "I would highly recommend going into Appify and just like playing around, just see what's out there."
+    },
+    {
+      "id": 282,
+      "start": 1109.6200000000001,
+      "end": 1115.16,
+      "text": "Um, because you know, there's probably, uh, a scraper for what, what you're looking for."
+    },
+    {
+      "id": 283,
+      "start": 1115.74,
+      "end": 1118.1000000000001,
+      "text": "Um, and then I would just."
+    },
+    {
+      "id": 284,
+      "start": 1118.1000000000001,
+      "end": 1118.1200000000001,
+      "text": "Yeah."
+    },
+    {
+      "id": 285,
+      "start": 1118.1200000000001,
+      "end": 1118.18,
+      "text": "Try."
+    },
+    {
+      "id": 286,
+      "start": 1118.2,
+      "end": 1119.04,
+      "text": "To get creative."
+    },
+    {
+      "id": 287,
+      "start": 1119.46,
+      "end": 1125.22,
+      "text": "Um, sometimes the big databases don't have what you need and sometimes you have to get creative, especially when you're working with clients."
+    },
+    {
+      "id": 288,
+      "start": 1125.82,
+      "end": 1128.28,
+      "text": "Um, so yeah, I hope this was helpful."
+    }
+  ]
+}

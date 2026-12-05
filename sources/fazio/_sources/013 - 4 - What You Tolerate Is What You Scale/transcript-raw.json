@@ -1,0 +1,398 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 346.78,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.26,
+      "text": "Every business has problems. That's perfectly normal. However, if those same problems end up"
+    },
+    {
+      "id": 1,
+      "start": 7.26,
+      "end": 14.24,
+      "text": "repeating themselves, then that is now a standard. And whatever is a standard is a reflection of what"
+    },
+    {
+      "id": 2,
+      "start": 14.24,
+      "end": 22.38,
+      "text": "you tolerate as a founder. Now you may get a team member that keeps underperforming. Now you may"
+    },
+    {
+      "id": 3,
+      "start": 22.38,
+      "end": 30.799999999999997,
+      "text": "have a client that keeps violating the scope. And now you have a founder that keeps undervaluing"
+    },
+    {
+      "id": 4,
+      "start": 30.799999999999997,
+      "end": 37.8,
+      "text": "themselves when someone pushes back inside a sales conversation. And if your response to that is,"
+    },
+    {
+      "id": 5,
+      "start": 38.34,
+      "end": 43.5,
+      "text": "well, I'll deal with this later. This is fine. You know, it's just a one-time thing."
+    },
+    {
+      "id": 6,
+      "start": 43.5,
+      "end": 50.7,
+      "text": "Then you're not being flexible, but you're tolerating mediocrity. And this is a decision"
+    },
+    {
+      "id": 7,
+      "start": 50.7,
+      "end": 52.06,
+      "text": "making pattern."
+    },
+    {
+      "id": 8,
+      "start": 52.38,
+      "end": 57.660000000000004,
+      "text": "And this is a problem that I call conflict avoidance. And it shows up where you avoid hard"
+    },
+    {
+      "id": 9,
+      "start": 57.660000000000004,
+      "end": 64.58,
+      "text": "conversations with a team member, with a client at home, where you avoid giving direct feedback."
+    },
+    {
+      "id": 10,
+      "start": 65.08,
+      "end": 70.02000000000001,
+      "text": "You're like, hey, you know, if you don't mind, maybe, you know, rather than just saying how it"
+    },
+    {
+      "id": 11,
+      "start": 70.02000000000001,
+      "end": 76.58,
+      "text": "is. And so you don't hold people accountable. Also with clients, you don't define boundaries."
+    },
+    {
+      "id": 12,
+      "start": 76.58,
+      "end": 82.0,
+      "text": "And this is a huge problem because now this begins to leak."
+    },
+    {
+      "id": 13,
+      "start": 82.38,
+      "end": 89.94,
+      "text": "What you don't address directly, wherever you avoid a conflict, you end up being the one that"
+    },
+    {
+      "id": 14,
+      "start": 89.94,
+      "end": 96.11999999999999,
+      "text": "carries that on your shoulders. And remember what I said about founder dependency. The more"
+    },
+    {
+      "id": 15,
+      "start": 96.11999999999999,
+      "end": 102.24,
+      "text": "decisions, the more activities depend on you, the more the business is capped in its scale."
+    },
+    {
+      "id": 16,
+      "start": 102.82,
+      "end": 106.78,
+      "text": "And some people think, hey, look, I'm just being a nice guy. I'm just being kind. You know,"
+    },
+    {
+      "id": 17,
+      "start": 107.32,
+      "end": 110.88,
+      "text": "being kind is amazing. It's wonderful."
+    },
+    {
+      "id": 18,
+      "start": 111.5,
+      "end": 112.36,
+      "text": "However, if you don't have that kind of dependency, then you're not being able to handle it. You're not"
+    },
+    {
+      "id": 19,
+      "start": 112.36,
+      "end": 114.6,
+      "text": "being able to handle it. If you cannot be kind and direct and clear,"
+    },
+    {
+      "id": 20,
+      "start": 115.58,
+      "end": 119.3,
+      "text": "that's where the conflict avoidance lives. Now think about this."
+    },
+    {
+      "id": 21,
+      "start": 120.76,
+      "end": 126.46,
+      "text": "The thing about conflict avoidance is the more conflict avoidant you are, the less you're going"
+    },
+    {
+      "id": 22,
+      "start": 126.46,
+      "end": 134.36,
+      "text": "to be standardizing your culture in your systems and your processes. Because when it comes to"
+    },
+    {
+      "id": 23,
+      "start": 134.36,
+      "end": 140.57999999999998,
+      "text": "building standards, creating a standard, this is how we work. This is why we work. This is what we"
+    },
+    {
+      "id": 24,
+      "start": 140.57999999999998,
+      "end": 141.48,
+      "text": "do. That's easy. This is why we work. This is why we work. This is why we work. This is why we work."
+    },
+    {
+      "id": 25,
+      "start": 141.48,
+      "end": 147.32,
+      "text": "That's easy. Anyone can do that. But because we're human beings, people are not going to adhere"
+    },
+    {
+      "id": 26,
+      "start": 147.32,
+      "end": 152.06,
+      "text": "those standards. They're going to test you. You're going to have someone in a sales conversation that"
+    },
+    {
+      "id": 27,
+      "start": 152.06,
+      "end": 159.98,
+      "text": "instead of paying you 5k, it's like, hey, but what about 3k, 3.5k? And if you are too afraid to push"
+    },
+    {
+      "id": 28,
+      "start": 159.98,
+      "end": 166.26,
+      "text": "back to that, now your standard is lowered from 5k to 3k. And that will now compound because you're"
+    },
+    {
+      "id": 29,
+      "start": 166.26,
+      "end": 170.92,
+      "text": "not going to do it just once. You're going to do it more and more. And then when a customer asks you,"
+    },
+    {
+      "id": 30,
+      "start": 170.92,
+      "end": 176.26,
+      "text": "I know we agreed on this, but could we also do that? Guess what? Now your margins are shrinking"
+    },
+    {
+      "id": 31,
+      "start": 176.26,
+      "end": 183.79999999999998,
+      "text": "because now you have to devote manpower and time to a client that paid you, let's say 5k,"
+    },
+    {
+      "id": 32,
+      "start": 183.92,
+      "end": 191.26,
+      "text": "but now you're doing a delivery at a level of 7k. You might have a team member that keeps showing"
+    },
+    {
+      "id": 33,
+      "start": 191.26,
+      "end": 197.04,
+      "text": "up late or keeps missing deadlines or keeps ignoring the playbook you have and keeps coming"
+    },
+    {
+      "id": 34,
+      "start": 197.04,
+      "end": 200.89999999999998,
+      "text": "back to you to ask you. That means your entire process,"
+    },
+    {
+      "id": 35,
+      "start": 200.92,
+      "end": 207.66,
+      "text": "decision-making flow is not being honored. And if you have a conflict avoidance,"
+    },
+    {
+      "id": 36,
+      "start": 207.79999999999998,
+      "end": 212.76,
+      "text": "then you're building a structure inside your business where everything again is too dependent"
+    },
+    {
+      "id": 37,
+      "start": 212.76,
+      "end": 218.06,
+      "text": "on you. And then guess what? If you try to scale up, that's going to be really, really difficult"
+    },
+    {
+      "id": 38,
+      "start": 218.06,
+      "end": 223.98,
+      "text": "because you're too dependent. And even when it comes to outreach and making deals, I see this"
+    },
+    {
+      "id": 39,
+      "start": 223.98,
+      "end": 230.39999999999998,
+      "text": "time and time again, the more conflict avoidant you are, the less you're going to be reaching"
+    },
+    {
+      "id": 40,
+      "start": 230.39999999999998,
+      "end": 230.89999999999998,
+      "text": "out directly to the client. And that's why I say, if you're not doing that, then you're not going to"
+    },
+    {
+      "id": 41,
+      "start": 230.92,
+      "end": 235.64,
+      "text": "be reaching out directly to people, especially people that you perceive at a higher level of"
+    },
+    {
+      "id": 42,
+      "start": 235.64,
+      "end": 241.72,
+      "text": "authority. And here, a lot of founders tend to think, well, I just need better people,"
+    },
+    {
+      "id": 43,
+      "start": 242.06,
+      "end": 247.17999999999998,
+      "text": "you know, better people on my team. I just need more A players or I need better clients."
+    },
+    {
+      "id": 44,
+      "start": 247.85999999999999,
+      "end": 255.1,
+      "text": "Well, before you go to better people, you want to make sure, am I clearly communicating my standards,"
+    },
+    {
+      "id": 45,
+      "start": 255.57999999999998,
+      "end": 260.71999999999997,
+      "text": "holding people accountable with consequences to those standards? And if I'm not doing that,"
+    },
+    {
+      "id": 46,
+      "start": 260.71999999999997,
+      "end": 260.9,
+      "text": "I should be doing that. And if I'm not doing that, I should be doing that. And if I'm not doing that,"
+    },
+    {
+      "id": 47,
+      "start": 260.92,
+      "end": 267.12,
+      "text": "I should not be worrying about better people. I should be worrying about being a better conflict"
+    },
+    {
+      "id": 48,
+      "start": 267.12,
+      "end": 273.74,
+      "text": "embracing founder. So at this point, I want you to reflect and be very honest with yourself."
+    },
+    {
+      "id": 49,
+      "start": 274.1,
+      "end": 280.8,
+      "text": "Right now, where are you tolerating underperformance? Where are you tolerating"
+    },
+    {
+      "id": 50,
+      "start": 280.8,
+      "end": 286.82,
+      "text": "misalignment? Are you working with a client that you shouldn't be working with? Do you have someone"
+    },
+    {
+      "id": 51,
+      "start": 286.82,
+      "end": 290.72,
+      "text": "on your team that shouldn't be there? And where are the expectations that you should be working with?"
+    },
+    {
+      "id": 52,
+      "start": 290.72,
+      "end": 290.98,
+      "text": "Do you have someone on your team that should be working with? Do you have someone on your team"
+    },
+    {
+      "id": 53,
+      "start": 290.98,
+      "end": 290.98,
+      "text": ""
+    },
+    {
+      "id": 54,
+      "start": 290.98,
+      "end": 297.54,
+      "text": "expectations that you have for the standard that you want unclear? And lastly, where are you saying"
+    },
+    {
+      "id": 55,
+      "start": 297.54,
+      "end": 304.78000000000003,
+      "text": "to yourself and others, oh, it's fine when it's not. Anything that creates a sense of friction"
+    },
+    {
+      "id": 56,
+      "start": 304.78000000000003,
+      "end": 313.3,
+      "text": "for you, but stays, that's where you're tolerating. So now, pick one thing, identify one thing that"
+    },
+    {
+      "id": 57,
+      "start": 313.3,
+      "end": 320.32000000000005,
+      "text": "you're tolerating, and then address it head on. Make a decision today to fix it. Because the sooner"
+    },
+    {
+      "id": 58,
+      "start": 320.32000000000005,
+      "end": 320.52000000000004,
+      "text": "you do it, the sooner you're going to be able to fix it. So I want you to think about that."
+    },
+    {
+      "id": 59,
+      "start": 320.52,
+      "end": 320.97999999999996,
+      "text": "The sooner you do it, the sooner you're going to be able to fix it. So I want you to think about that."
+    },
+    {
+      "id": 60,
+      "start": 320.97999999999996,
+      "end": 321.18,
+      "text": "The sooner you do it, the sooner you're going to be able to fix it. So I want you to think about that."
+    },
+    {
+      "id": 61,
+      "start": 321.18,
+      "end": 325.78,
+      "text": "The faster your business is going to grow. And if you want a super boost with this,"
+    },
+    {
+      "id": 62,
+      "start": 326.41999999999996,
+      "end": 334.21999999999997,
+      "text": "take the next seven days and address one thing every single day. Remember, standards are not"
+    },
+    {
+      "id": 63,
+      "start": 334.21999999999997,
+      "end": 341.35999999999996,
+      "text": "what you say. Standards are what you enforce. And the low standards you tolerate of yourself"
+    },
+    {
+      "id": 64,
+      "start": 341.35999999999996,
+      "end": 346.78,
+      "text": "and others today are going to become tomorrow's bottlenecks. I'll see you in the next video."
+    }
+  ]
+}

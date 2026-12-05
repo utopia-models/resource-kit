@@ -1,0 +1,6800 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 3828.3199999999997,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.84,
+      "text": "all right I'm gonna move this a little bit I walk a lot so yeah good you're"
+    },
+    {
+      "id": 1,
+      "start": 7.84,
+      "end": 13.92,
+      "text": "uncle all right how y'all doing happy I'm gonna said Saturday but Friday so"
+    },
+    {
+      "id": 2,
+      "start": 13.92,
+      "end": 19.46,
+      "text": "yeah just want to thank these guys Christian Dan Daniel Andre ton cuz like"
+    },
+    {
+      "id": 3,
+      "start": 19.46,
+      "end": 25.52,
+      "text": "seriously I think it was two years ago I joined see like CA and yeah I was a"
+    },
+    {
+      "id": 4,
+      "start": 25.52,
+      "end": 29.2,
+      "text": "freaking idiot like I always refer back to it but like Daniel ripped me a new"
+    },
+    {
+      "id": 5,
+      "start": 29.2,
+      "end": 33.879999999999995,
+      "text": "one on a call once and since then I remember it vividly I was in a like a"
+    },
+    {
+      "id": 6,
+      "start": 33.879999999999995,
+      "end": 38.44,
+      "text": "balcony in London and I was tweaking out in the DMs messaging him and all this"
+    },
+    {
+      "id": 7,
+      "start": 38.44,
+      "end": 42.22,
+      "text": "shit for like two weeks and finally I popped out his offers call he was like"
+    },
+    {
+      "id": 8,
+      "start": 42.22,
+      "end": 49.16,
+      "text": "you are just being absolutely blank just saying that one for the recordings but"
+    },
+    {
+      "id": 9,
+      "start": 49.16,
+      "end": 54.1,
+      "text": "yeah you need to just do this and I was like okay cool and did it and you know"
+    },
+    {
+      "id": 10,
+      "start": 54.1,
+      "end": 58.96,
+      "text": "now we we surpassed 300k a month which is cool and yeah it's been dope so"
+    },
+    {
+      "id": 11,
+      "start": 58.96,
+      "end": 59.18,
+      "text": "yeah I'm gonna go ahead and wrap up and I'll see you guys next week."
+    },
+    {
+      "id": 12,
+      "start": 59.2,
+      "end": 67.3,
+      "text": "listen listen to these guys so cool so my talk today is gonna be very like ads"
+    },
+    {
+      "id": 13,
+      "start": 67.3,
+      "end": 71.14,
+      "text": "focus we're gonna talk about offers a good bit if you've seen me present"
+    },
+    {
+      "id": 14,
+      "start": 71.14,
+      "end": 75.16,
+      "text": "before you know that I can be a little awkward presenting sometimes and also go"
+    },
+    {
+      "id": 15,
+      "start": 75.16,
+      "end": 78.88,
+      "text": "very in-depth into stuff and talk fast if there's any questions you have"
+    },
+    {
+      "id": 16,
+      "start": 78.88,
+      "end": 82.94,
+      "text": "especially as a small group raise your hand tell me to chill and ask a question"
+    },
+    {
+      "id": 17,
+      "start": 82.94,
+      "end": 86.38,
+      "text": "so I'm gonna go over the three things that you need to make ads run on easy"
+    },
+    {
+      "id": 18,
+      "start": 86.38,
+      "end": 88.96000000000001,
+      "text": "mode so you're gonna break down three things today that if you execute"
+    },
+    {
+      "id": 19,
+      "start": 88.96,
+      "end": 93.33999999999999,
+      "text": "them all properly it's gonna make your life running ads infinitely easier and"
+    },
+    {
+      "id": 20,
+      "start": 93.33999999999999,
+      "end": 96.33999999999999,
+      "text": "really just like doing content or anything in general and more profitable"
+    },
+    {
+      "id": 21,
+      "start": 96.33999999999999,
+      "end": 100.0,
+      "text": "so if you stack all them together it's very hard not to print money so we're"
+    },
+    {
+      "id": 22,
+      "start": 100.0,
+      "end": 104.05999999999999,
+      "text": "gonna talk about these three things first is expanding your market second is"
+    },
+    {
+      "id": 23,
+      "start": 104.05999999999999,
+      "end": 107.89999999999999,
+      "text": "having an offer a lot of people actually want to buy and three is creating ads"
+    },
+    {
+      "id": 24,
+      "start": 107.89999999999999,
+      "end": 110.56,
+      "text": "that get a lot of people to stop and listen to your offer in the first place"
+    },
+    {
+      "id": 25,
+      "start": 110.56,
+      "end": 114.67999999999999,
+      "text": "and at the end I'm gonna be diving into some small account best practices so how"
+    },
+    {
+      "id": 26,
+      "start": 114.67999999999999,
+      "end": 118.72,
+      "text": "many guys are running ads currently right now cool and"
+    },
+    {
+      "id": 27,
+      "start": 118.72,
+      "end": 124.3,
+      "text": "what about like agencies running for accounts or for clients no cool so we'll"
+    },
+    {
+      "id": 28,
+      "start": 124.3,
+      "end": 127.28,
+      "text": "be going over some small account things I'll rip through that but start with the"
+    },
+    {
+      "id": 29,
+      "start": 127.28,
+      "end": 129.88,
+      "text": "first thing alright so first is expanding your market this applies if"
+    },
+    {
+      "id": 30,
+      "start": 129.88,
+      "end": 133.5,
+      "text": "you're running ads or doing content whatever lead gen alright if you're just"
+    },
+    {
+      "id": 31,
+      "start": 133.5,
+      "end": 137.54,
+      "text": "running an agency so your service all of you at the end of the day solves a"
+    },
+    {
+      "id": 32,
+      "start": 137.54,
+      "end": 141.76,
+      "text": "problem for people so ad services alright solves the not having enough"
+    },
+    {
+      "id": 33,
+      "start": 141.76,
+      "end": 146.14,
+      "text": "leads problem accounting services solves the I don't know my freaking numbers and"
+    },
+    {
+      "id": 34,
+      "start": 146.14,
+      "end": 148.1,
+      "text": "can't track keep track of everything problem that businesses have so that's the first thing I'm gonna talk about today."
+    },
+    {
+      "id": 35,
+      "start": 148.72,
+      "end": 154.16,
+      "text": "email marketing services my emails make no money solves that problem right now"
+    },
+    {
+      "id": 36,
+      "start": 154.16,
+      "end": 157.84,
+      "text": "you probably have a some problem for one specific market that you actually solve"
+    },
+    {
+      "id": 37,
+      "start": 157.84,
+      "end": 162.78,
+      "text": "for so one specific industry or like niche now that same problem that you"
+    },
+    {
+      "id": 38,
+      "start": 162.78,
+      "end": 166.96,
+      "text": "solve currently for one market in most cases can be solved for other markets"
+    },
+    {
+      "id": 39,
+      "start": 166.96,
+      "end": 171.6,
+      "text": "too sometimes you get so hyper focused and I was guilty about this for a very"
+    },
+    {
+      "id": 40,
+      "start": 171.6,
+      "end": 176.02,
+      "text": "long time on a specific market or like subset of your market that you sell to"
+    },
+    {
+      "id": 41,
+      "start": 176.02,
+      "end": 178.36,
+      "text": "that you limit your pool of buyers drastically"
+    },
+    {
+      "id": 42,
+      "start": 178.72,
+      "end": 180.94,
+      "text": "sometimes you forget that you can sell"
+    },
+    {
+      "id": 43,
+      "start": 180.94,
+      "end": 184.98,
+      "text": "the same thing you do right now two tons of different markets with little effect"
+    },
+    {
+      "id": 44,
+      "start": 184.98,
+      "end": 187.96,
+      "text": "on your operations so let's break this down somewhere"
+    },
+    {
+      "id": 45,
+      "start": 187.96,
+      "end": 193.88,
+      "text": "alright I hear this like all the time so no example but let's say you sell cold"
+    },
+    {
+      "id": 46,
+      "start": 193.88,
+      "end": 198.48,
+      "text": "email to B to B SaaS companies that do above 500 K per month in revenue the"
+    },
+    {
+      "id": 47,
+      "start": 198.48,
+      "end": 203.02,
+      "text": "core problem you solve for them is their lack of leads problem they have no leads"
+    },
+    {
+      "id": 48,
+      "start": 203.02,
+      "end": 207.36,
+      "text": "you can get them leads so they will happily pay you to solve their lack of"
+    },
+    {
+      "id": 49,
+      "start": 207.36,
+      "end": 207.72,
+      "text": "leads problem so apart from claims division tender Aktiens Budget Investment"
+    },
+    {
+      "id": 50,
+      "start": 207.72,
+      "end": 208.44,
+      "text": "buscar \uc124\u5947\u602a"
+    },
+    {
+      "id": 51,
+      "start": 208.44,
+      "end": 208.68,
+      "text": "ann\u00e9e"
+    },
+    {
+      "id": 52,
+      "start": 208.68,
+      "end": 213.6,
+      "text": "Why can't you solve that lack of leads problem in the same way to other markets?"
+    },
+    {
+      "id": 53,
+      "start": 213.6,
+      "end": 219.08,
+      "text": "Why can't you solve that same problem for fractional CFO companies or marketing agencies?"
+    },
+    {
+      "id": 54,
+      "start": 219.22,
+      "end": 223.94,
+      "text": "Your deliverable literally barely changes if at all by selling to other markets"
+    },
+    {
+      "id": 55,
+      "start": 223.94,
+      "end": 230.54000000000002,
+      "text": "You'll unlock a ton more people to sell your actual thing to especially if you start to sell to markets that are freaking huge and growing"
+    },
+    {
+      "id": 56,
+      "start": 230.76000000000002,
+      "end": 234.8,
+      "text": "The bigger the market the more people who can buy your offer. It's just flat out how it is"
+    },
+    {
+      "id": 57,
+      "start": 235.0,
+      "end": 237.44,
+      "text": "So the reason I bring this up is a lot of times"
+    },
+    {
+      "id": 58,
+      "start": 237.44,
+      "end": 241.84,
+      "text": "I'll be talking to people and they have like two tight or two specific of a market that they sell to"
+    },
+    {
+      "id": 59,
+      "start": 242.02,
+      "end": 248.48,
+      "text": "Their TAM is way too small. So damn total just one market for who can buy their thing and their"
+    },
+    {
+      "id": 60,
+      "start": 248.82,
+      "end": 253.94,
+      "text": "Criteria for who can buy their thing is like way too specific and small they box themselves into too tight of a market"
+    },
+    {
+      "id": 61,
+      "start": 253.94,
+      "end": 259.22,
+      "text": "And that just makes running ads or just I mean lead gen in general way harder"
+    },
+    {
+      "id": 62,
+      "start": 259.3,
+      "end": 264.86,
+      "text": "So sit down and determine the core problem that your service solves and then sell your solution"
+    },
+    {
+      "id": 63,
+      "start": 264.86,
+      "end": 266.72,
+      "text": "Which is your core offer?"
+    },
+    {
+      "id": 64,
+      "start": 266.72,
+      "end": 267.42,
+      "text": "To that"
+    },
+    {
+      "id": 65,
+      "start": 267.42,
+      "end": 269.40000000000003,
+      "text": "Problem to as many people who need it as possible"
+    },
+    {
+      "id": 66,
+      "start": 269.98,
+      "end": 276.06,
+      "text": "So challenge yourself to think about what other markets have the same core problem that your service solves and then think about how you can"
+    },
+    {
+      "id": 67,
+      "start": 276.06,
+      "end": 281.64000000000004,
+      "text": "Sell your services to them. It may be way bigger markets. It may be different subsets of your market"
+    },
+    {
+      "id": 68,
+      "start": 281.64000000000004,
+      "end": 285.72,
+      "text": "So like if you sell to kind of like up here to roofers see if you could sell the same thing to I don't know"
+    },
+    {
+      "id": 69,
+      "start": 285.72,
+      "end": 289.44,
+      "text": "HVAC companies or electricians or just home service companies in general"
+    },
+    {
+      "id": 70,
+      "start": 290.06,
+      "end": 294.48,
+      "text": "Remember you can choose your market. You can choose who to sell to no one. There's there's no rules here"
+    },
+    {
+      "id": 71,
+      "start": 294.48,
+      "end": 294.8,
+      "text": "alright"
+    },
+    {
+      "id": 72,
+      "start": 294.8,
+      "end": 296.8,
+      "text": "so pick a market that's easy to sell to and"
+    },
+    {
+      "id": 73,
+      "start": 297.68,
+      "end": 299.40000000000003,
+      "text": "Pull yourself together"
+    },
+    {
+      "id": 74,
+      "start": 299.40000000000003,
+      "end": 320.88,
+      "text": "Cause remember sugar cane resurrection\uc6e0 tobacco"
+    },
+    {
+      "id": 75,
+      "start": 322.58000000000004,
+      "end": 323.92,
+      "text": "Honey"
+    },
+    {
+      "id": 76,
+      "start": 323.92,
+      "end": 325.26,
+      "text": "\u01a1n"
+    },
+    {
+      "id": 77,
+      "start": 325.26,
+      "end": 326.34000000000003,
+      "text": "usz"
+    },
+    {
+      "id": 78,
+      "start": 326.34000000000003,
+      "end": 326.86,
+      "text": "Railroad"
+    },
+    {
+      "id": 79,
+      "start": 326.86,
+      "end": 330.64,
+      "text": "offers that sell the same service at the end of the day and they solve the same"
+    },
+    {
+      "id": 80,
+      "start": 330.64,
+      "end": 336.22,
+      "text": "core problem but they attract two different types of people so the other"
+    },
+    {
+      "id": 81,
+      "start": 336.22,
+      "end": 339.40000000000003,
+      "text": "thing too is I I talked to some of you guys on calls and you're like yeah I"
+    },
+    {
+      "id": 82,
+      "start": 339.40000000000003,
+      "end": 344.08000000000004,
+      "text": "have one case study with like concrete companies in the Midwest so I can only"
+    },
+    {
+      "id": 83,
+      "start": 344.08000000000004,
+      "end": 349.6,
+      "text": "sell to them like why it's like oh well that's just who I know just like get get"
+    },
+    {
+      "id": 84,
+      "start": 349.6,
+      "end": 353.18,
+      "text": "rid of that thinking because I was stuck I had something where I was like I could"
+    },
+    {
+      "id": 85,
+      "start": 353.18,
+      "end": 357.94,
+      "text": "only help coaching companies that do above 500k per month in revenue have it"
+    },
+    {
+      "id": 86,
+      "start": 357.94,
+      "end": 361.16,
+      "text": "was like very specific I wrote it down it's like two setters and two closers"
+    },
+    {
+      "id": 87,
+      "start": 361.16,
+      "end": 364.76,
+      "text": "and like the owner is still in marketing and stuff I was like what the fuck am I"
+    },
+    {
+      "id": 88,
+      "start": 364.76,
+      "end": 367.82,
+      "text": "even doing like this is like I can't there's like three of these people on"
+    },
+    {
+      "id": 89,
+      "start": 367.82,
+      "end": 372.44,
+      "text": "earth so no so we'll talk about the second thing now which is the actual"
+    },
+    {
+      "id": 90,
+      "start": 372.44,
+      "end": 375.46000000000004,
+      "text": "offer and this is more about how you kind of articulate the offer which I get"
+    },
+    {
+      "id": 91,
+      "start": 375.46000000000004,
+      "end": 379.22,
+      "text": "this question quite quite a bit so your goal should be to create an offer that"
+    },
+    {
+      "id": 92,
+      "start": 379.22,
+      "end": 383.14,
+      "text": "the majority amount of people in the market we sell to actively"
+    },
+    {
+      "id": 93,
+      "start": 383.14,
+      "end": 383.16,
+      "text": "work with and that's what I'm talking about and that's what I'm talking about"
+    },
+    {
+      "id": 94,
+      "start": 383.18,
+      "end": 386.90000000000003,
+      "text": "right so we want to actually buy so this is everyone in your market I have"
+    },
+    {
+      "id": 95,
+      "start": 386.90000000000003,
+      "end": 393.68,
+      "text": "very easy demonstration we want an offer that they all want to buy right an offer"
+    },
+    {
+      "id": 96,
+      "start": 393.68,
+      "end": 397.1,
+      "text": "is the thing that we give people in exchange for money so that thing can be"
+    },
+    {
+      "id": 97,
+      "start": 397.1,
+      "end": 402.56,
+      "text": "a deliverable or it can be an outcome but if your offer is all centered around"
+    },
+    {
+      "id": 98,
+      "start": 402.56,
+      "end": 406.94,
+      "text": "providing some sort of deliverable it's tougher to actually sell to cold traffic"
+    },
+    {
+      "id": 99,
+      "start": 406.94,
+      "end": 410.96000000000004,
+      "text": "unless the market desperately needs that deliverable at that current point for"
+    },
+    {
+      "id": 100,
+      "start": 410.96000000000004,
+      "end": 413.14,
+      "text": "most of you here the deliverable you sell is"
+    },
+    {
+      "id": 101,
+      "start": 413.14,
+      "end": 416.47999999999996,
+      "text": "like masks during covid alright it's not like some crazy deliverable that's"
+    },
+    {
+      "id": 102,
+      "start": 416.47999999999996,
+      "end": 419.7,
+      "text": "like hyper in demand you can't just state the deliverables your offer and"
+    },
+    {
+      "id": 103,
+      "start": 419.7,
+      "end": 423.56,
+      "text": "print money you can't just say I sell cold email and then make you know a ton"
+    },
+    {
+      "id": 104,
+      "start": 423.56,
+      "end": 426.82,
+      "text": "of money you need to sell a clear outcome versus a deliverable when you"
+    },
+    {
+      "id": 105,
+      "start": 426.82,
+      "end": 431.02,
+      "text": "present your actual offer and again this goes for ads content whatever so we'll"
+    },
+    {
+      "id": 106,
+      "start": 431.02,
+      "end": 434.9,
+      "text": "dive into an example pretend you sell ad creative someone yourself ad creatives"
+    },
+    {
+      "id": 107,
+      "start": 434.9,
+      "end": 442.86,
+      "text": "as a service well yeah little side quest one yep and let's say this is your offer"
+    },
+    {
+      "id": 108,
+      "start": 442.86,
+      "end": 445.68,
+      "text": "I'll give you 30 I creatives in exchange for money alright that's what"
+    },
+    {
+      "id": 109,
+      "start": 445.68,
+      "end": 450.04,
+      "text": "you say in all your content your ads cold email everything alright the problem"
+    },
+    {
+      "id": 110,
+      "start": 450.04,
+      "end": 454.02000000000004,
+      "text": "with that offer is this there's no clear outcome you can't just say hey I have"
+    },
+    {
+      "id": 111,
+      "start": 454.02000000000004,
+      "end": 458.04,
+      "text": "this deliverable do you want it alright so the thing you sell will be viewed as"
+    },
+    {
+      "id": 112,
+      "start": 458.04,
+      "end": 463.6,
+      "text": "a commodity you will have to compete on price or features like my ads are using"
+    },
+    {
+      "id": 113,
+      "start": 463.6,
+      "end": 467.12,
+      "text": "this new AI model which no one gives a shit about alright all this stuff which"
+    },
+    {
+      "id": 114,
+      "start": 467.12,
+      "end": 470.96000000000004,
+      "text": "makes selling the thing actually much harder with this offer unless someone"
+    },
+    {
+      "id": 115,
+      "start": 470.96000000000004,
+      "end": 472.2,
+      "text": "specifically knows as well that 30% of the offer is a deliveryable and that's"
+    },
+    {
+      "id": 116,
+      "start": 472.2,
+      "end": 472.68,
+      "text": "the thing that you want to sell unless someone specifically knows as well that"
+    },
+    {
+      "id": 117,
+      "start": 472.68,
+      "end": 472.84000000000003,
+      "text": "30% of the offer is a deliveryable and that's the thing that you want to sell"
+    },
+    {
+      "id": 118,
+      "start": 472.84,
+      "end": 473.21999999999997,
+      "text": "unless someone specifically knows as well that 30% of the offer is a deliveryable and that's the thing that you want to sell"
+    },
+    {
+      "id": 119,
+      "start": 473.21999999999997,
+      "end": 477.4,
+      "text": "creatives will get them a big sexy outcome they will just treat that offer"
+    },
+    {
+      "id": 120,
+      "start": 477.4,
+      "end": 481.67999999999995,
+      "text": "again like a commodity so unless they definitively know okay if I buy 30 ad"
+    },
+    {
+      "id": 121,
+      "start": 481.67999999999995,
+      "end": 484.9,
+      "text": "creatives I'm gonna get to my goal I'm gonna get my outcome they're gonna treat"
+    },
+    {
+      "id": 122,
+      "start": 484.9,
+      "end": 488.02,
+      "text": "it like it's a commodity it's very tough to sell so don't get me wrong you could"
+    },
+    {
+      "id": 123,
+      "start": 488.02,
+      "end": 492.14,
+      "text": "still make some sales of this offer but your life will be way harder and you"
+    },
+    {
+      "id": 124,
+      "start": 492.14,
+      "end": 495.82,
+      "text": "won't grow as fast as you could when running ads so we can make this offer"
+    },
+    {
+      "id": 125,
+      "start": 495.82,
+      "end": 500.46,
+      "text": "better you have to sell the big outcome that the 30 ad creatives creates so a"
+    },
+    {
+      "id": 126,
+      "start": 500.46,
+      "end": 502.65999999999997,
+      "text": "better offer would be I will beat the best"
+    },
+    {
+      "id": 127,
+      "start": 502.66,
+      "end": 506.52000000000004,
+      "text": "best performing ad that you have ever ran inside of your ad account over the next 30 days by making"
+    },
+    {
+      "id": 128,
+      "start": 506.52000000000004,
+      "end": 511.62,
+      "text": "you 30 viral street interview style ad creatives. There is now a clear outcome attached to this"
+    },
+    {
+      "id": 129,
+      "start": 511.62,
+      "end": 515.98,
+      "text": "offer and it's a clear outcome that people actually want a better performing ad. Like,"
+    },
+    {
+      "id": 130,
+      "start": 516.02,
+      "end": 519.94,
+      "text": "oh, I want one that beats everything I've ran in my account. Cool. Better performing ads,"
+    },
+    {
+      "id": 131,
+      "start": 519.94,
+      "end": 525.82,
+      "text": "higher rise, more money. The mechanism is also clear. So I can visually see how I will get that"
+    },
+    {
+      "id": 132,
+      "start": 525.82,
+      "end": 531.02,
+      "text": "actual result by buying that offer. 30 ad creatives still is the actual deliverable. We didn't change"
+    },
+    {
+      "id": 133,
+      "start": 531.02,
+      "end": 535.8,
+      "text": "anything with that, but the ad creatives are just packaged as a vehicle that helps them get to that"
+    },
+    {
+      "id": 134,
+      "start": 535.8,
+      "end": 540.56,
+      "text": "big outcome. All right. The offer isn't selling the actual deliverable. It's selling the big outcome."
+    },
+    {
+      "id": 135,
+      "start": 540.86,
+      "end": 546.0799999999999,
+      "text": "So you can now charge more because the prospect is focused on the outcome, not the actual deliverable"
+    },
+    {
+      "id": 136,
+      "start": 546.0799999999999,
+      "end": 552.38,
+      "text": "itself. Now there's a lot of trainings on creating great offers. And I, again, simplify a good"
+    },
+    {
+      "id": 137,
+      "start": 552.38,
+      "end": 557.02,
+      "text": "traffic offer down to this, right? You want to sell an offer that the entire market you sell to"
+    },
+    {
+      "id": 138,
+      "start": 557.02,
+      "end": 560.66,
+      "text": "actually wants to buy. If you can achieve that, you'll make a ridiculous amount of money very fast."
+    },
+    {
+      "id": 139,
+      "start": 561.02,
+      "end": 564.1999999999999,
+      "text": "You're hunting for the offer that the most amount of people need in your market."
+    },
+    {
+      "id": 140,
+      "start": 564.98,
+      "end": 569.8199999999999,
+      "text": "And a good mental frame is this. If you could just slap the most basic, boring, ugly ads up,"
+    },
+    {
+      "id": 141,
+      "start": 570.04,
+      "end": 573.42,
+      "text": "would you still print money just because of the offer? You guys have probably seen some"
+    },
+    {
+      "id": 142,
+      "start": 573.42,
+      "end": 577.72,
+      "text": "people that you talk to and they're like, oh yeah, I just put this red static up with white"
+    },
+    {
+      "id": 143,
+      "start": 577.72,
+      "end": 581.48,
+      "text": "text and they just print money. You're like, how the fuck did that even happen? And it's because"
+    },
+    {
+      "id": 144,
+      "start": 581.48,
+      "end": 586.0799999999999,
+      "text": "they have a good offer. So if the answer is yes to that question there, then your offer is dialed."
+    },
+    {
+      "id": 145,
+      "start": 586.46,
+      "end": 590.96,
+      "text": "So this increased a little bit, but we've launched officially over about 200 offers."
+    },
+    {
+      "id": 146,
+      "start": 591.02,
+      "end": 596.1,
+      "text": "On ads now, which is pretty sick. We analyzed all of them and the ones that worked, the ones that"
+    },
+    {
+      "id": 147,
+      "start": 596.1,
+      "end": 600.34,
+      "text": "didn't work. And there are commonalities amongst the ones that actually worked and the ones that"
+    },
+    {
+      "id": 148,
+      "start": 600.34,
+      "end": 604.64,
+      "text": "didn't. So the more of these following eight components I'm going to go over that your offer"
+    },
+    {
+      "id": 149,
+      "start": 604.64,
+      "end": 608.92,
+      "text": "has, the better it will work on cold traffic. So again, this applies for whatever lead gen that"
+    },
+    {
+      "id": 150,
+      "start": 608.92,
+      "end": 615.06,
+      "text": "you're doing. All right. So these are the eight components we'll go through one by one. And again,"
+    },
+    {
+      "id": 151,
+      "start": 615.06,
+      "end": 618.8199999999999,
+      "text": "you guys are going to get this presentation stuff too, plus the recording. So we'll go through each"
+    },
+    {
+      "id": 152,
+      "start": 618.8199999999999,
+      "end": 620.88,
+      "text": "component and then run through some examples."
+    },
+    {
+      "id": 153,
+      "start": 621.02,
+      "end": 629.0,
+      "text": "So the first one it's the offer has cognitive fluency. So I'm going to get a little technical or"
+    },
+    {
+      "id": 154,
+      "start": 629.0,
+      "end": 633.86,
+      "text": "whatever here. Cognitive fluency is a subjective ease or difficulty with which the brain processes"
+    },
+    {
+      "id": 155,
+      "start": 633.86,
+      "end": 639.5,
+      "text": "information. High fluency, which is information that is easy to understand it's familiar or it's"
+    },
+    {
+      "id": 156,
+      "start": 639.5,
+      "end": 644.0,
+      "text": "visually clear, creates positive feelings, trust, and a higher perceived truth. All right. It acts"
+    },
+    {
+      "id": 157,
+      "start": 644.0,
+      "end": 649.96,
+      "text": "as a mental shortcut where easy is equated with true and safe. This simply means, you know, all"
+    },
+    {
+      "id": 158,
+      "start": 649.96,
+      "end": 654.84,
+      "text": "that, like all the definition stuff. It simply means that if someone hears your offer, they shouldn't"
+    },
+    {
+      "id": 159,
+      "start": 654.84,
+      "end": 660.24,
+      "text": "have to do mental gymnastics to understand it. They should just hear it and be like, cool, I get it."
+    },
+    {
+      "id": 160,
+      "start": 660.24,
+      "end": 665.58,
+      "text": "Right. I did this. I posted a real, so we had an event a couple of months ago and I had a couple"
+    },
+    {
+      "id": 161,
+      "start": 665.58,
+      "end": 671.14,
+      "text": "of people on the Friday before it just go out and walk. I got to post these. It was kind of funny."
+    },
+    {
+      "id": 162,
+      "start": 671.14,
+      "end": 676.02,
+      "text": "Just go out and like walk up to random. Of course they all picked women, but walk up to random women"
+    },
+    {
+      "id": 163,
+      "start": 676.02,
+      "end": 679.7800000000001,
+      "text": "in Miami and just like state their offer. And they're like, can you tell me like what I do?"
+    },
+    {
+      "id": 164,
+      "start": 679.96,
+      "end": 685.5400000000001,
+      "text": "And most of like literally 75% of time they're like, huh? And the only ones that like actually"
+    },
+    {
+      "id": 165,
+      "start": 685.5400000000001,
+      "end": 689.3000000000001,
+      "text": "like they're like, oh yeah, I understand what you do. It's like, we'll get you a million views by"
+    },
+    {
+      "id": 166,
+      "start": 689.3000000000001,
+      "end": 694.62,
+      "text": "helping you post on organic or short form. I was like, oh, so that was a fun little thing you guys"
+    },
+    {
+      "id": 167,
+      "start": 694.62,
+      "end": 698.6800000000001,
+      "text": "can go do later. Just walk around and just like walk up to chicks and be like, hey, I got to post"
+    },
+    {
+      "id": 168,
+      "start": 698.6800000000001,
+      "end": 704.4200000000001,
+      "text": "it. They're so funny. Like I stayed back. My COO cam is like the more social one. So he was like"
+    },
+    {
+      "id": 169,
+      "start": 704.42,
+      "end": 710.9,
+      "text": "holding the camera and shit. I was like, oh yeah, no, not at all. No, no. COO is a loose term for"
+    },
+    {
+      "id": 170,
+      "start": 710.9,
+      "end": 716.9599999999999,
+      "text": "him. He's kind of just like, yeah, everything. But if you guys, before you title people,"
+    },
+    {
+      "id": 171,
+      "start": 717.52,
+      "end": 724.12,
+      "text": "talk to Andre, cause I think you told me not to call him a COO and I did. And so yeah,"
+    },
+    {
+      "id": 172,
+      "start": 724.12,
+      "end": 728.54,
+      "text": "it worked out very well though. But yeah, very well. He also told me you're like one of the only"
+    },
+    {
+      "id": 173,
+      "start": 728.54,
+      "end": 733.68,
+      "text": "people that told me to hire him too. So that was cool. But anyways, your offer should be clear and"
+    },
+    {
+      "id": 174,
+      "start": 733.68,
+      "end": 734.4,
+      "text": "easy to understand."
+    },
+    {
+      "id": 175,
+      "start": 734.42,
+      "end": 738.8199999999999,
+      "text": "So anyone should be able to read a sentence and immediately understand what you're selling and"
+    },
+    {
+      "id": 176,
+      "start": 738.8199999999999,
+      "end": 743.64,
+      "text": "what the promised outcome is. Nobody should have to guess what the outcome is you're providing or"
+    },
+    {
+      "id": 177,
+      "start": 743.64,
+      "end": 748.16,
+      "text": "what people even freaking get with your offer. So again, clear offer. I will get you a million"
+    },
+    {
+      "id": 178,
+      "start": 748.16,
+      "end": 753.0999999999999,
+      "text": "views in six months on social media. Cool. You can instantly and clearly picture this. You can"
+    },
+    {
+      "id": 179,
+      "start": 753.0999999999999,
+      "end": 757.68,
+      "text": "walk up to anyone in the street and they will instantly understand that offer. Now the second"
+    },
+    {
+      "id": 180,
+      "start": 757.68,
+      "end": 762.26,
+      "text": "one is the offer solves a big problem that your market has. So this is the classic painkiller"
+    },
+    {
+      "id": 181,
+      "start": 762.26,
+      "end": 763.6999999999999,
+      "text": "versus vitamin analogy."
+    },
+    {
+      "id": 182,
+      "start": 764.42,
+      "end": 769.36,
+      "text": "Painkillers instantly solve big problems. Vitamins are just, you know, nice to haves. You want to sell"
+    },
+    {
+      "id": 183,
+      "start": 769.36,
+      "end": 773.0799999999999,
+      "text": "a painkiller to the most amount of people in your market as possible. Something that provides the"
+    },
+    {
+      "id": 184,
+      "start": 773.0799999999999,
+      "end": 777.8399999999999,
+      "text": "biggest outcome to the biggest problem to the most amount of people in your market. You're hunting"
+    },
+    {
+      "id": 185,
+      "start": 777.8399999999999,
+      "end": 782.64,
+      "text": "for that freaking painkiller that your market needs. All right. That's the problem. Now the"
+    },
+    {
+      "id": 186,
+      "start": 782.64,
+      "end": 787.9599999999999,
+      "text": "third thing is it's easy for the prospect to implement. So your offer has to be as push button"
+    },
+    {
+      "id": 187,
+      "start": 787.9599999999999,
+      "end": 792.9599999999999,
+      "text": "easy for the prospect to implement and get a result with as humanly possible. So how close are"
+    },
+    {
+      "id": 188,
+      "start": 792.9599999999999,
+      "end": 794.42,
+      "text": "you currently to the situation?"
+    },
+    {
+      "id": 189,
+      "start": 794.42,
+      "end": 799.92,
+      "text": "Where the prospect hits buy and they instantly get a result in some capacity by virtually doing"
+    },
+    {
+      "id": 190,
+      "start": 799.92,
+      "end": 803.92,
+      "text": "nothing. The closer you can get to that, the better it's going to sell. The prospect should do as"
+    },
+    {
+      "id": 191,
+      "start": 803.92,
+      "end": 809.76,
+      "text": "little as possible to get a result. All right. So even like coaching stuff, right? If you give like"
+    },
+    {
+      "id": 192,
+      "start": 809.76,
+      "end": 814.4799999999999,
+      "text": "resources and stuff like that, you can like frame it as it's easy to implement. So high risk is a"
+    },
+    {
+      "id": 193,
+      "start": 814.4799999999999,
+      "end": 817.88,
+      "text": "great example of this. So plug this software into your ad account and instantly increase your ads"
+    },
+    {
+      "id": 194,
+      "start": 817.88,
+      "end": 824.26,
+      "text": "revenue by 20% because you know your numbers. Cool. Plug and play. Pay per X offer. So like calls,"
+    },
+    {
+      "id": 195,
+      "start": 824.26,
+      "end": 824.4,
+      "text": "leads, and so on. So you can get a lot of results. You can get a lot of results. You can get a lot of"
+    },
+    {
+      "id": 196,
+      "start": 824.42,
+      "end": 830.28,
+      "text": "leads, apps as well. That also fits into this. So pay me and you literally get leads or shown calls"
+    },
+    {
+      "id": 197,
+      "start": 830.28,
+      "end": 835.3199999999999,
+      "text": "instantly and you do nothing. So the next one is the offer states a clear timeframe in which the"
+    },
+    {
+      "id": 198,
+      "start": 835.3199999999999,
+      "end": 839.26,
+      "text": "buyer is going to get an outcome. So when people buy something, they want to know when they will"
+    },
+    {
+      "id": 199,
+      "start": 839.26,
+      "end": 843.4599999999999,
+      "text": "get the thing that they just bought. That's why you don't order something on Uber Eats and it's"
+    },
+    {
+      "id": 200,
+      "start": 843.4599999999999,
+      "end": 848.56,
+      "text": "like, yep, it'll get there. Okay, cool. When? So without the clear timeframe in which they will get"
+    },
+    {
+      "id": 201,
+      "start": 848.56,
+      "end": 853.3,
+      "text": "the actual thing, the prospect will have an unresolved open loop in their mind. And that open"
+    },
+    {
+      "id": 202,
+      "start": 853.3,
+      "end": 854.26,
+      "text": "loop causes a lack of clarity. So you can get a lot of results. So that's why you don't want to"
+    },
+    {
+      "id": 203,
+      "start": 854.26,
+      "end": 858.8,
+      "text": "trust in the offer. Whether it's a deliverable or an outcome, people just want to know when they're"
+    },
+    {
+      "id": 204,
+      "start": 858.8,
+      "end": 863.5,
+      "text": "going to actually get the thing. The shorter the timeframe, the better. Also, I like this quote"
+    },
+    {
+      "id": 205,
+      "start": 863.5,
+      "end": 867.96,
+      "text": "too by Hermosi, but it's if you can do something in half the time as everybody else, then you can"
+    },
+    {
+      "id": 206,
+      "start": 867.96,
+      "end": 873.5,
+      "text": "charge a lot more money than everybody else. Next one is the offer sells a clear outcome,"
+    },
+    {
+      "id": 207,
+      "start": 873.64,
+      "end": 878.58,
+      "text": "not a mechanism process or tool. So you have to sell a clear outcome that your market actually"
+    },
+    {
+      "id": 208,
+      "start": 878.58,
+      "end": 883.14,
+      "text": "wants. We covered this earlier a bit, but a good offer doesn't necessarily sell the process"
+    },
+    {
+      "id": 209,
+      "start": 883.14,
+      "end": 884.1,
+      "text": "mechanism or"
+    },
+    {
+      "id": 210,
+      "start": 884.1,
+      "end": 889.5600000000001,
+      "text": "tool. It again, sells the outcome that the process mechanism or tool actually provides in the first"
+    },
+    {
+      "id": 211,
+      "start": 889.5600000000001,
+      "end": 896.0,
+      "text": "place, not just how great your features are or whatever, or how elite your offshore hires are,"
+    },
+    {
+      "id": 212,
+      "start": 896.12,
+      "end": 901.5,
+      "text": "or how your cold email system uses AI and tend all this stuff like that, right? It's a feature you"
+    },
+    {
+      "id": 213,
+      "start": 901.5,
+      "end": 905.84,
+      "text": "can mention, but it's not the thing that's going to help you rip a hole into the market. So focus"
+    },
+    {
+      "id": 214,
+      "start": 905.84,
+      "end": 910.2,
+      "text": "on making the outcome clear when you promote your offer. Now, you still want to explain your"
+    },
+    {
+      "id": 215,
+      "start": 910.2,
+      "end": 914.08,
+      "text": "mechanism. So the prospect actually knows how you will get them the outcome. So you want to"
+    },
+    {
+      "id": 216,
+      "start": 914.1,
+      "end": 917.34,
+      "text": "make sure that you're not just selling the outcome. And if there is some differentiation, you"
+    },
+    {
+      "id": 217,
+      "start": 917.34,
+      "end": 921.5400000000001,
+      "text": "can lean into that. But the mechanism is not at the end of the day what you're still selling. It's"
+    },
+    {
+      "id": 218,
+      "start": 921.5400000000001,
+      "end": 926.34,
+      "text": "not the thing that you focus on in a lot of your copy and content ads. Your focus should be on the"
+    },
+    {
+      "id": 219,
+      "start": 926.34,
+      "end": 932.16,
+      "text": "outcome and the result that people get. So dive into an example. Look at this offer, right? So I"
+    },
+    {
+      "id": 220,
+      "start": 932.16,
+      "end": 937.14,
+      "text": "will book you 30 to 50 calls per month, which is the outcome by sending cold emails to your entire"
+    },
+    {
+      "id": 221,
+      "start": 937.32,
+      "end": 943.94,
+      "text": "TAM, which is the mechanism. So the offer is selling the outcome of 30 to 50 book calls, which leads to"
+    },
+    {
+      "id": 222,
+      "start": 943.94,
+      "end": 944.0600000000001,
+      "text": "increased revenue."
+    },
+    {
+      "id": 223,
+      "start": 944.1,
+      "end": 949.8000000000001,
+      "text": "It's not selling cold emails themselves or even the mechanism of sending cold emails to their entire"
+    },
+    {
+      "id": 224,
+      "start": 949.8000000000001,
+      "end": 957.4,
+      "text": "TAM. Pretend that I just said, I will send cold emails to your entire TAM. This offer lacks a clear"
+    },
+    {
+      "id": 225,
+      "start": 957.4,
+      "end": 961.82,
+      "text": "outcome. It's like, cool. Your brain's like, cool. What is this going to get me? What does it even do?"
+    },
+    {
+      "id": 226,
+      "start": 961.88,
+      "end": 966.86,
+      "text": "What is that going to result in? Unless the prospect has some sort of preconceived notion,"
+    },
+    {
+      "id": 227,
+      "start": 967.26,
+      "end": 973.94,
+      "text": "that sending cold emails to their whole TAM will get them a significant amount of book calls and"
+    },
+    {
+      "id": 228,
+      "start": 973.94,
+      "end": 980.3000000000001,
+      "text": "increased revenue, then their mind thinks, okay, cool. Like, so what? The outcome you provide, the"
+    },
+    {
+      "id": 229,
+      "start": 980.3000000000001,
+      "end": 985.0400000000001,
+      "text": "outcome your offer provides needs to be stated and needs to be just genuinely clear. So the next one is"
+    },
+    {
+      "id": 230,
+      "start": 985.0400000000001,
+      "end": 990.6800000000001,
+      "text": "the offer has a clear how. So while again, you don't want to focus on only selling your process, mechanism"
+    },
+    {
+      "id": 231,
+      "start": 990.6800000000001,
+      "end": 995.84,
+      "text": "or tool that gets people an outcome when pitching your offer, you still need to mention it at the end of"
+    },
+    {
+      "id": 232,
+      "start": 995.84,
+      "end": 1001.1800000000001,
+      "text": "the day. The process, mechanism or tool helps you, helps the prospect clearly see in their mind how you"
+    },
+    {
+      "id": 233,
+      "start": 1001.1800000000001,
+      "end": 1002.5400000000001,
+      "text": "will get them a promised outcome."
+    },
+    {
+      "id": 234,
+      "start": 1003.1800000000001,
+      "end": 1003.74,
+      "text": "So without"
+    },
+    {
+      "id": 235,
+      "start": 1003.74,
+      "end": 1008.72,
+      "text": "explaining the how, there's just going to be a big gap in their brain. They're going to think, cool, you say you're"
+    },
+    {
+      "id": 236,
+      "start": 1008.72,
+      "end": 1014.62,
+      "text": "going to get me this result, but how? So the prospect can clearly see how you will help them go from their"
+    },
+    {
+      "id": 237,
+      "start": 1014.62,
+      "end": 1019.88,
+      "text": "current state to the dream state, they will trust your offer more. This is the how is the actual like bridge in"
+    },
+    {
+      "id": 238,
+      "start": 1019.88,
+      "end": 1025.88,
+      "text": "their brain. So back to this example, I will book you 30 to 50 calls per month, which is the outcome by sending"
+    },
+    {
+      "id": 239,
+      "start": 1025.88,
+      "end": 1032.18,
+      "text": "cold emails to your entire TAM. If I just said I will book you 30 to 50 calls per month, your brain thinks, cool,"
+    },
+    {
+      "id": 240,
+      "start": 1032.24,
+      "end": 1033.6200000000001,
+      "text": "how the fuck are you going to do that?"
+    },
+    {
+      "id": 241,
+      "start": 1033.74,
+      "end": 1040.46,
+      "text": "All right, the clear how is missing. So there's a mental gap that's left there. The next one, which is my favorite"
+    },
+    {
+      "id": 242,
+      "start": 1040.46,
+      "end": 1047.84,
+      "text": "one, is the offers outcome is believable, has to be. So having a big outcome that you state in your offers is"
+    },
+    {
+      "id": 243,
+      "start": 1047.84,
+      "end": 1053.6,
+      "text": "great, but it's only great if the prospect believes that it can happen to them. And again, if they can understand"
+    },
+    {
+      "id": 244,
+      "start": 1053.6,
+      "end": 1061.5,
+      "text": "how you will actually get them that outcome. So this is an offer that I saw. It's very funny. It's I guarantee I will"
+    },
+    {
+      "id": 245,
+      "start": 1061.5,
+      "end": 1063.44,
+      "text": "generate you $1 million in revenue."
+    },
+    {
+      "id": 246,
+      "start": 1063.74,
+      "end": 1074.3,
+      "text": "Six months or less with my five step blueprint. Fuck yeah. That sounds sick. Not kidding. This was it. All right. I'm"
+    },
+    {
+      "id": 247,
+      "start": 1074.3,
+      "end": 1076.38,
+      "text": "just gonna let you guys read the caption. This show is so funny."
+    },
+    {
+      "id": 248,
+      "start": 1078.8,
+      "end": 1079.3,
+      "text": "Fair."
+    },
+    {
+      "id": 249,
+      "start": 1081.92,
+      "end": 1089.42,
+      "text": "Yep. There you go. My five step blueprint. It does sound a bit crazy. So what does that even fucking mean? How will you"
+    },
+    {
+      "id": 250,
+      "start": 1089.42,
+      "end": 1092.24,
+      "text": "get me the outcome? The five step blueprint is vague. Like what? What do you mean?"
+    },
+    {
+      "id": 251,
+      "start": 1092.24,
+      "end": 1092.74,
+      "text": "Okay."
+    },
+    {
+      "id": 252,
+      "start": 1092.74,
+      "end": 1093.24,
+      "text": "Okay."
+    },
+    {
+      "id": 253,
+      "start": 1093.24,
+      "end": 1093.74,
+      "text": "Okay."
+    },
+    {
+      "id": 254,
+      "start": 1094.18,
+      "end": 1116.56,
+      "text": "Add keywords here are Bhutan pars Yuudd\u06be richtieg \u03b5\u03af Lopez ruim bog\uc2dc\uace0\u011fa Random"
+    },
+    {
+      "id": 255,
+      "start": 1118.18,
+      "end": 1122.88,
+      "text": "promo"
+    },
+    {
+      "id": 256,
+      "start": 1122.88,
+      "end": 1125.94,
+      "text": "and I was like I had to throw this in here too because I love when people are"
+    },
+    {
+      "id": 257,
+      "start": 1125.94,
+      "end": 1133.0600000000002,
+      "text": "like so we supported companies in Forbes like what does that even mean yeah there"
+    },
+    {
+      "id": 258,
+      "start": 1133.0600000000002,
+      "end": 1142.5600000000002,
+      "text": "you go yeah to double growth for your business yeah yeah so what does that"
+    },
+    {
+      "id": 259,
+      "start": 1142.5600000000002,
+      "end": 1148.68,
+      "text": "even mean but yeah that offer didn't work for him I I'm gonna cold DM them"
+    },
+    {
+      "id": 260,
+      "start": 1148.68,
+      "end": 1156.88,
+      "text": "yeah yeah I this is the second time I've done this part of the presentations"
+    },
+    {
+      "id": 261,
+      "start": 1156.88,
+      "end": 1166.92,
+      "text": "I've rinsed him twice in two different rooms so yeah so don't be like Steph"
+    },
+    {
+      "id": 262,
+      "start": 1166.92,
+      "end": 1174.18,
+      "text": "Martel but okay here's another one too so econ brands do I love the fucking UFO"
+    },
+    {
+      "id": 263,
+      "start": 1174.18,
+      "end": 1177.8600000000001,
+      "text": "thing too like econ brands doing over 50k per month we will"
+    },
+    {
+      "id": 264,
+      "start": 1177.8600000000001,
+      "end": 1178.66,
+      "text": "get I'm gonna go back to the first one I'm gonna go back to the first one I'm"
+    },
+    {
+      "id": 265,
+      "start": 1178.66,
+      "end": 1179.38,
+      "text": "gonna go back to the first one I'm gonna go back to the first one I mean I just"
+    },
+    {
+      "id": 266,
+      "start": 1179.38,
+      "end": 1184.5400000000002,
+      "text": "really wait well okay well guarantee will scale your brand to 1 million month"
+    },
+    {
+      "id": 267,
+      "start": 1184.5400000000002,
+      "end": 1189.98,
+      "text": "you don't pay and then it goes to this page which was funny but like okay cool"
+    },
+    {
+      "id": 268,
+      "start": 1189.98,
+      "end": 1193.88,
+      "text": "what does that even fucking mean too how are you gonna do it so make sure it's"
+    },
+    {
+      "id": 269,
+      "start": 1193.88,
+      "end": 1198.52,
+      "text": "believable the final thing is the offer shifts more risk onto the actual seller"
+    },
+    {
+      "id": 270,
+      "start": 1198.52,
+      "end": 1203.0800000000002,
+      "text": "itself so the best offers also shift risk offer the buyer onto the seller as"
+    },
+    {
+      "id": 271,
+      "start": 1203.0800000000002,
+      "end": 1207.78,
+      "text": "much as possible now this does not mean you need to run a free trial offer or"
+    },
+    {
+      "id": 272,
+      "start": 1207.78,
+      "end": 1208.66,
+      "text": "tack on a guarantee"
+    },
+    {
+      "id": 273,
+      "start": 1208.66,
+      "end": 1214.1200000000001,
+      "text": "even though those do work 100% they do work but you can also test out like less"
+    },
+    {
+      "id": 274,
+      "start": 1214.1200000000001,
+      "end": 1217.8400000000001,
+      "text": "risky payment structures or an offer structures so half upfront half upon"
+    },
+    {
+      "id": 275,
+      "start": 1217.8400000000001,
+      "end": 1222.4,
+      "text": "delivery free five-day trial sprint offer which is like a fixed time frame"
+    },
+    {
+      "id": 276,
+      "start": 1222.4,
+      "end": 1225.3600000000001,
+      "text": "and a clear result expectation in that time frame so I talked about that a lot"
+    },
+    {
+      "id": 277,
+      "start": 1225.3600000000001,
+      "end": 1229.0400000000002,
+      "text": "but like we'll get you X and over the next 90 days by setting up a funnel for"
+    },
+    {
+      "id": 278,
+      "start": 1229.0400000000002,
+      "end": 1232.1200000000001,
+      "text": "you and running your ads for 90 days then we can hand it off to you and you"
+    },
+    {
+      "id": 279,
+      "start": 1232.1200000000001,
+      "end": 1236.3200000000002,
+      "text": "can yeah stuff like that setup offer one-time payment structures they'll do"
+    },
+    {
+      "id": 280,
+      "start": 1236.3200000000002,
+      "end": 1237.8200000000002,
+      "text": "really well low risk front end offers so like that's kind of like the whole idea"
+    },
+    {
+      "id": 281,
+      "start": 1237.8200000000002,
+      "end": 1237.88,
+      "text": "for me this is like I don't know if you've seen this before but like you know"
+    },
+    {
+      "id": 282,
+      "start": 1237.88,
+      "end": 1238.0600000000002,
+      "text": "this is like I don't know if you've seen this before but like I don't know if you've"
+    },
+    {
+      "id": 283,
+      "start": 1238.0600000000002,
+      "end": 1238.3000000000002,
+      "text": "seen this before but like I don't know if you've seen this before but like I don't"
+    },
+    {
+      "id": 284,
+      "start": 1238.3,
+      "end": 1242.3799999999999,
+      "text": "end offers that roll into your core offer so kind of like the will beat your"
+    },
+    {
+      "id": 285,
+      "start": 1242.3799999999999,
+      "end": 1246.1,
+      "text": "best performing ad guaranteed that's a low risk front end and you roll into the"
+    },
+    {
+      "id": 286,
+      "start": 1246.1,
+      "end": 1250.54,
+      "text": "back end and also like pay-per-x offers so pay-per-call app lead all that stuff"
+    },
+    {
+      "id": 287,
+      "start": 1250.54,
+      "end": 1254.86,
+      "text": "so these flexible terms and offer structures de-risk the engagement more"
+    },
+    {
+      "id": 288,
+      "start": 1254.86,
+      "end": 1259.36,
+      "text": "for the actual buyer so now that we have the checklist we'll go over some"
+    },
+    {
+      "id": 289,
+      "start": 1259.36,
+      "end": 1263.5,
+      "text": "examples so these are some of our client accounts that we are we're running and"
+    },
+    {
+      "id": 290,
+      "start": 1263.5,
+      "end": 1268.06,
+      "text": "we took their offer before and just use this checklist to kind of modify it"
+    },
+    {
+      "id": 291,
+      "start": 1268.06,
+      "end": 1274.44,
+      "text": "so here's a cold email one so the offer now is over the next 90 days will get"
+    },
+    {
+      "id": 292,
+      "start": 1274.44,
+      "end": 1277.72,
+      "text": "you 30 to 50 calls per month by sending highly personalized cold emails every"
+    },
+    {
+      "id": 293,
+      "start": 1277.72,
+      "end": 1281.4199999999998,
+      "text": "single decision maker in your Tam first campaigns launched in ten days the offer"
+    },
+    {
+      "id": 294,
+      "start": 1281.4199999999998,
+      "end": 1285.22,
+      "text": "structures in 90 days sprint and their target market is B to B business owners"
+    },
+    {
+      "id": 295,
+      "start": 1285.22,
+      "end": 1291.22,
+      "text": "not just B to B SaaS companies above 300 K with a full sales team that live in"
+    },
+    {
+      "id": 296,
+      "start": 1291.22,
+      "end": 1296.26,
+      "text": "Nevada alright so cognitive fluency does it have it yep I can understand it does"
+    },
+    {
+      "id": 297,
+      "start": 1296.26,
+      "end": 1298.04,
+      "text": "it solve a big problem yes a lack of"
+    },
+    {
+      "id": 298,
+      "start": 1298.04,
+      "end": 1325.26,
+      "text": "liquidity occurs multiple dozen Southern inversion"
+    },
+    {
+      "id": 299,
+      "start": 1325.26,
+      "end": 1327.68,
+      "text": "schedules existed daily\u738b"
+    },
+    {
+      "id": 300,
+      "start": 1327.68,
+      "end": 1327.98,
+      "text": "\u4e0d"
+    },
+    {
+      "id": 301,
+      "start": 1327.98,
+      "end": 1331.34,
+      "text": "on camera by making a high volume of AI UDC content"
+    },
+    {
+      "id": 302,
+      "start": 1331.34,
+      "end": 1334.08,
+      "text": "for your brand, you pay per 1000 real views."
+    },
+    {
+      "id": 303,
+      "start": 1334.08,
+      "end": 1337.08,
+      "text": "This is actually a legitimate offer, it's pretty sick."
+    },
+    {
+      "id": 304,
+      "start": 1337.08,
+      "end": 1338.88,
+      "text": "So offer structures, pay on results,"
+    },
+    {
+      "id": 305,
+      "start": 1338.88,
+      "end": 1340.82,
+      "text": "target market is business owners,"
+    },
+    {
+      "id": 306,
+      "start": 1340.82,
+      "end": 1342.96,
+      "text": "and it's got all these two, cognitive fluency,"
+    },
+    {
+      "id": 307,
+      "start": 1342.96,
+      "end": 1346.1200000000001,
+      "text": "yep, solves a big problem, yep, easy to implement,"
+    },
+    {
+      "id": 308,
+      "start": 1346.1200000000001,
+      "end": 1348.76,
+      "text": "yep, clear timeframe, yep, clear outcome,"
+    },
+    {
+      "id": 309,
+      "start": 1348.76,
+      "end": 1352.48,
+      "text": "yep, clear how, yep, believable, yes, shifts risk,"
+    },
+    {
+      "id": 310,
+      "start": 1352.48,
+      "end": 1354.18,
+      "text": "yes, the pay on results structure."
+    },
+    {
+      "id": 311,
+      "start": 1355.1200000000001,
+      "end": 1357.8600000000001,
+      "text": "So just take a step back and look at this offer here"
+    },
+    {
+      "id": 312,
+      "start": 1357.86,
+      "end": 1361.8,
+      "text": "for organic social media and compare it with this here,"
+    },
+    {
+      "id": 313,
+      "start": 1361.8,
+      "end": 1365.6,
+      "text": "like we'll script and edit 30 short form videos per month"
+    },
+    {
+      "id": 314,
+      "start": 1365.6,
+      "end": 1367.74,
+      "text": "to help you get more leads and grow your brand, right?"
+    },
+    {
+      "id": 315,
+      "start": 1367.74,
+      "end": 1369.5,
+      "text": "Way more powerful."
+    },
+    {
+      "id": 316,
+      "start": 1369.5,
+      "end": 1371.58,
+      "text": "Next one is SEO for smoke shops,"
+    },
+    {
+      "id": 317,
+      "start": 1371.58,
+      "end": 1373.04,
+      "text": "dispensaries, and vape shops."
+    },
+    {
+      "id": 318,
+      "start": 1373.04,
+      "end": 1375.36,
+      "text": "I didn't think I would be running one of those offers,"
+    },
+    {
+      "id": 319,
+      "start": 1375.36,
+      "end": 1377.26,
+      "text": "but we are, so it's pretty sick."
+    },
+    {
+      "id": 320,
+      "start": 1378.2199999999998,
+      "end": 1380.82,
+      "text": "So the offer is we'll get you 1000 new customers every month"
+    },
+    {
+      "id": 321,
+      "start": 1380.82,
+      "end": 1382.86,
+      "text": "for your smoke shop, dispensary, or vape shop"
+    },
+    {
+      "id": 322,
+      "start": 1382.86,
+      "end": 1384.74,
+      "text": "by getting you ranked as the number one shop"
+    },
+    {
+      "id": 323,
+      "start": 1384.74,
+      "end": 1387.8,
+      "text": "in your city on Google for the five highest search"
+    },
+    {
+      "id": 324,
+      "start": 1387.8,
+      "end": 1389.24,
+      "text": "keywords over the next six months."
+    },
+    {
+      "id": 325,
+      "start": 1389.24,
+      "end": 1392.3999999999999,
+      "text": "It's a retainer model and target market is smoke shops,"
+    },
+    {
+      "id": 326,
+      "start": 1392.3999999999999,
+      "end": 1394.6399999999999,
+      "text": "vape shops, and dispensaries in the US and Canada."
+    },
+    {
+      "id": 327,
+      "start": 1394.6399999999999,
+      "end": 1395.54,
+      "text": "Another thing too, if you could sell"
+    },
+    {
+      "id": 328,
+      "start": 1395.54,
+      "end": 1398.54,
+      "text": "to like international markets, you should do it."
+    },
+    {
+      "id": 329,
+      "start": 1398.54,
+      "end": 1401.52,
+      "text": "Not like some countries, but like, you know,"
+    },
+    {
+      "id": 330,
+      "start": 1401.52,
+      "end": 1403.76,
+      "text": "Canada, the UK, does pretty well."
+    },
+    {
+      "id": 331,
+      "start": 1404.58,
+      "end": 1405.84,
+      "text": "Not something you need to jump on immediately,"
+    },
+    {
+      "id": 332,
+      "start": 1405.84,
+      "end": 1406.96,
+      "text": "but think about it."
+    },
+    {
+      "id": 333,
+      "start": 1406.96,
+      "end": 1409.54,
+      "text": "Cognitive fluency, yes, solves a big problem, yep,"
+    },
+    {
+      "id": 334,
+      "start": 1409.54,
+      "end": 1411.52,
+      "text": "lack of new customers, easy to implement,"
+    },
+    {
+      "id": 335,
+      "start": 1411.52,
+      "end": 1413.6599999999999,
+      "text": "to done for you service, so yes."
+    },
+    {
+      "id": 336,
+      "start": 1413.6599999999999,
+      "end": 1416.72,
+      "text": "Clear timeframe, six months, clear outcome, yep,"
+    },
+    {
+      "id": 337,
+      "start": 1416.72,
+      "end": 1419.44,
+      "text": "clear how, yep, believable, yep, and shifts risk,"
+    },
+    {
+      "id": 338,
+      "start": 1419.44,
+      "end": 1421.74,
+      "text": "yes, they have a full money back guarantee that they do"
+    },
+    {
+      "id": 339,
+      "start": 1421.74,
+      "end": 1424.32,
+      "text": "if they don't get you ranked for three keywords."
+    },
+    {
+      "id": 340,
+      "start": 1425.6200000000001,
+      "end": 1428.44,
+      "text": "So lead generation for final expense agencies"
+    },
+    {
+      "id": 341,
+      "start": 1428.44,
+      "end": 1429.3600000000001,
+      "text": "is another one."
+    },
+    {
+      "id": 342,
+      "start": 1429.3600000000001,
+      "end": 1432.24,
+      "text": "So the offer is we'll get you warm, exclusive inbound calls"
+    },
+    {
+      "id": 343,
+      "start": 1432.24,
+      "end": 1435.1000000000001,
+      "text": "from leads actively seeking final expense policies"
+    },
+    {
+      "id": 344,
+      "start": 1435.1000000000001,
+      "end": 1436.72,
+      "text": "and you only pay when your phone rings."
+    },
+    {
+      "id": 345,
+      "start": 1436.72,
+      "end": 1439.06,
+      "text": "So it's a pay per call structure on this one."
+    },
+    {
+      "id": 346,
+      "start": 1439.06,
+      "end": 1441.8600000000001,
+      "text": "And again, final expense agencies and agents"
+    },
+    {
+      "id": 347,
+      "start": 1441.8600000000001,
+      "end": 1445.68,
+      "text": "is the target market, which is a huge market, by the way."
+    },
+    {
+      "id": 348,
+      "start": 1445.68,
+      "end": 1449.24,
+      "text": "So cognitive fluency, yep, solves a big problem, yep,"
+    },
+    {
+      "id": 349,
+      "start": 1449.24,
+      "end": 1451.8,
+      "text": "easy to implement, yeah, it's literally pay per call."
+    },
+    {
+      "id": 350,
+      "start": 1451.8,
+      "end": 1453.72,
+      "text": "There's no buyer implementation."
+    },
+    {
+      "id": 351,
+      "start": 1453.72,
+      "end": 1455.8,
+      "text": "You pay them and you get calls."
+    },
+    {
+      "id": 352,
+      "start": 1455.8,
+      "end": 1458.74,
+      "text": "Clear timeframe, yep, immediately you get calls coming in."
+    },
+    {
+      "id": 353,
+      "start": 1458.74,
+      "end": 1461.98,
+      "text": "Clear outcome, yes, constant stream of inbound calls,"
+    },
+    {
+      "id": 354,
+      "start": 1461.98,
+      "end": 1463.52,
+      "text": "which is something that was a big pain point"
+    },
+    {
+      "id": 355,
+      "start": 1463.52,
+      "end": 1464.76,
+      "text": "for a lot of people in this space."
+    },
+    {
+      "id": 356,
+      "start": 1464.76,
+      "end": 1467.0600000000002,
+      "text": "They get like leads, but not inbound calls"
+    },
+    {
+      "id": 357,
+      "start": 1467.0600000000002,
+      "end": 1468.52,
+      "text": "that are already screened."
+    },
+    {
+      "id": 358,
+      "start": 1468.52,
+      "end": 1471.94,
+      "text": "Has a clear how, yep, believable, yep, and shifts risk,"
+    },
+    {
+      "id": 359,
+      "start": 1471.94,
+      "end": 1473.18,
+      "text": "yep, pay per call."
+    },
+    {
+      "id": 360,
+      "start": 1473.18,
+      "end": 1475.46,
+      "text": "All risk is on the actual seller to generate those calls."
+    },
+    {
+      "id": 361,
+      "start": 1475.46,
+      "end": 1478.6000000000001,
+      "text": "And if they're not qualified, they give them the money back."
+    },
+    {
+      "id": 362,
+      "start": 1478.6000000000001,
+      "end": 1481.4,
+      "text": "Next is a coaching program for roofers"
+    },
+    {
+      "id": 363,
+      "start": 1481.4,
+      "end": 1482.64,
+      "text": "who take on insurance jobs."
+    },
+    {
+      "id": 364,
+      "start": 1482.64,
+      "end": 1486.3400000000001,
+      "text": "We'll help you make 30 to 40% more per insurance job"
+    },
+    {
+      "id": 365,
+      "start": 1486.3400000000001,
+      "end": 1488.96,
+      "text": "you take on by helping you write adjuster friendly estimates,"
+    },
+    {
+      "id": 366,
+      "start": 1488.96,
+      "end": 1490.7,
+      "text": "which was a huge mechanism for them, by the way,"
+    },
+    {
+      "id": 367,
+      "start": 1490.7,
+      "end": 1494.38,
+      "text": "that gives insurance companies exactly what they need"
+    },
+    {
+      "id": 368,
+      "start": 1494.38,
+      "end": 1495.4,
+      "text": "to give you a bigger payout."
+    },
+    {
+      "id": 369,
+      "start": 1495.4,
+      "end": 1497.64,
+      "text": "Plus, we'll even write your first three estimates for you."
+    },
+    {
+      "id": 370,
+      "start": 1497.64,
+      "end": 1500.0,
+      "text": "So offer structure is a six month coaching program"
+    },
+    {
+      "id": 371,
+      "start": 1500.0,
+      "end": 1504.1000000000001,
+      "text": "with a done for you element, which is the writing estimates."
+    },
+    {
+      "id": 372,
+      "start": 1504.1000000000001,
+      "end": 1505.3400000000001,
+      "text": "And target market's roofers,"
+    },
+    {
+      "id": 373,
+      "start": 1505.34,
+      "end": 1506.78,
+      "text": "which is a big market."
+    },
+    {
+      "id": 374,
+      "start": 1506.78,
+      "end": 1509.34,
+      "text": "So cognitive fluency, yep, I can understand it."
+    },
+    {
+      "id": 375,
+      "start": 1509.34,
+      "end": 1510.56,
+      "text": "Solves a big problem, yep."
+    },
+    {
+      "id": 376,
+      "start": 1510.56,
+      "end": 1513.5,
+      "text": "Roofers get stiffed by insurance all the freaking time."
+    },
+    {
+      "id": 377,
+      "start": 1513.5,
+      "end": 1515.36,
+      "text": "So this solves that problem."
+    },
+    {
+      "id": 378,
+      "start": 1515.36,
+      "end": 1516.56,
+      "text": "Easy to implement, yes,"
+    },
+    {
+      "id": 379,
+      "start": 1516.56,
+      "end": 1519.54,
+      "text": "especially the first three estimates written done for you."
+    },
+    {
+      "id": 380,
+      "start": 1519.54,
+      "end": 1523.1999999999998,
+      "text": "Clear timeframe, yep, six months is the full training program."
+    },
+    {
+      "id": 381,
+      "start": 1523.1999999999998,
+      "end": 1525.34,
+      "text": "Clear outcome, yes."
+    },
+    {
+      "id": 382,
+      "start": 1525.34,
+      "end": 1526.84,
+      "text": "Clear how, yes, as well."
+    },
+    {
+      "id": 383,
+      "start": 1526.84,
+      "end": 1529.3,
+      "text": "Also leaning into the adjuster friendly estimates."
+    },
+    {
+      "id": 384,
+      "start": 1529.3,
+      "end": 1531.76,
+      "text": "Believable, yep, and they also had a money back guarantee,"
+    },
+    {
+      "id": 385,
+      "start": 1531.76,
+      "end": 1532.9599999999998,
+      "text": "so it shifts risk."
+    },
+    {
+      "id": 386,
+      "start": 1532.9599999999998,
+      "end": 1535.02,
+      "text": "This offer ripped, funny story."
+    },
+    {
+      "id": 387,
+      "start": 1535.34,
+      "end": 1540.34,
+      "text": "Until the owner took out like $3 million in loans"
+    },
+    {
+      "id": 388,
+      "start": 1540.4199999999998,
+      "end": 1542.24,
+      "text": "to do whatever the fuck."
+    },
+    {
+      "id": 389,
+      "start": 1542.24,
+      "end": 1545.1,
+      "text": "Because funny enough, I know their CFO,"
+    },
+    {
+      "id": 390,
+      "start": 1545.1,
+      "end": 1546.98,
+      "text": "you guys probably all know them as well,"
+    },
+    {
+      "id": 391,
+      "start": 1546.98,
+      "end": 1548.1599999999999,
+      "text": "if you've been in CA for a while."
+    },
+    {
+      "id": 392,
+      "start": 1548.1599999999999,
+      "end": 1550.28,
+      "text": "I know their CFO team."
+    },
+    {
+      "id": 393,
+      "start": 1550.28,
+      "end": 1553.06,
+      "text": "And I was like, we're at like a 5.35X ROAS"
+    },
+    {
+      "id": 394,
+      "start": 1553.06,
+      "end": 1554.28,
+      "text": "and they're bitching all the fucking time"
+    },
+    {
+      "id": 395,
+      "start": 1554.28,
+      "end": 1555.1999999999998,
+      "text": "on a coaching program."
+    },
+    {
+      "id": 396,
+      "start": 1555.1999999999998,
+      "end": 1557.6999999999998,
+      "text": "She's like, oh yeah, they took out $3 million in loans"
+    },
+    {
+      "id": 397,
+      "start": 1557.6999999999998,
+      "end": 1558.9599999999998,
+      "text": "and she just kind of vanished."
+    },
+    {
+      "id": 398,
+      "start": 1558.9599999999998,
+      "end": 1560.84,
+      "text": "I was like, cool, all right."
+    },
+    {
+      "id": 399,
+      "start": 1560.84,
+      "end": 1564.08,
+      "text": "So it was a great offer, but yeah,"
+    },
+    {
+      "id": 400,
+      "start": 1564.08,
+      "end": 1565.34,
+      "text": "they are no longer in business."
+    },
+    {
+      "id": 401,
+      "start": 1565.34,
+      "end": 1568.8799999999999,
+      "text": "So don't know what she did with the money, but there you go."
+    },
+    {
+      "id": 402,
+      "start": 1568.8799999999999,
+      "end": 1570.74,
+      "text": "Or how she got that much money."
+    },
+    {
+      "id": 403,
+      "start": 1571.62,
+      "end": 1573.24,
+      "text": "Yeah, who am I?"
+    },
+    {
+      "id": 404,
+      "start": 1573.24,
+      "end": 1575.3799999999999,
+      "text": "Anyways, so Ecom Email Marketing."
+    },
+    {
+      "id": 405,
+      "start": 1575.3799999999999,
+      "end": 1577.1999999999998,
+      "text": "So a good front end offer that a lot of guys"
+    },
+    {
+      "id": 406,
+      "start": 1577.1999999999998,
+      "end": 1580.86,
+      "text": "have been running in some offers that we ran"
+    },
+    {
+      "id": 407,
+      "start": 1580.86,
+      "end": 1583.3,
+      "text": "is we'll build you five free emails in the next 72 hours"
+    },
+    {
+      "id": 408,
+      "start": 1583.3,
+      "end": 1584.28,
+      "text": "that will drive more revenue"
+    },
+    {
+      "id": 409,
+      "start": 1584.28,
+      "end": 1586.62,
+      "text": "than any of your brand's campaigns guaranteed."
+    },
+    {
+      "id": 410,
+      "start": 1586.62,
+      "end": 1589.62,
+      "text": "It's a free trial offer and target market is Ecom brand."
+    },
+    {
+      "id": 411,
+      "start": 1589.62,
+      "end": 1591.06,
+      "text": "So has all of these as well."
+    },
+    {
+      "id": 412,
+      "start": 1591.06,
+      "end": 1593.6399999999999,
+      "text": "Cognitive fluency, I could easily understand it."
+    },
+    {
+      "id": 413,
+      "start": 1593.6399999999999,
+      "end": 1595.3,
+      "text": "Solves a big problem, yep."
+    },
+    {
+      "id": 414,
+      "start": 1595.34,
+      "end": 1597.1799999999998,
+      "text": "Easy to implement, yes, it's done for you."
+    },
+    {
+      "id": 415,
+      "start": 1597.1799999999998,
+      "end": 1599.8,
+      "text": "Clear timeframe, yep, 72 hours."
+    },
+    {
+      "id": 416,
+      "start": 1599.8,
+      "end": 1601.9199999999998,
+      "text": "Sells a clear outcome, yes, these emails"
+    },
+    {
+      "id": 417,
+      "start": 1601.9199999999998,
+      "end": 1604.9599999999998,
+      "text": "will drive more revenue than any campaign you have."
+    },
+    {
+      "id": 418,
+      "start": 1604.9599999999998,
+      "end": 1607.28,
+      "text": "Has a clear how, yep, by making emails."
+    },
+    {
+      "id": 419,
+      "start": 1607.28,
+      "end": 1609.1399999999999,
+      "text": "Believable, yes, and also shifts risk,"
+    },
+    {
+      "id": 420,
+      "start": 1609.1399999999999,
+      "end": 1611.28,
+      "text": "yes, gets a free trial offer."
+    },
+    {
+      "id": 421,
+      "start": 1611.28,
+      "end": 1615.84,
+      "text": "So now here's an offer that flopped and a breakdown of why."
+    },
+    {
+      "id": 422,
+      "start": 1615.84,
+      "end": 1617.52,
+      "text": "So it's also Ecom Email Marketing."
+    },
+    {
+      "id": 423,
+      "start": 1617.52,
+      "end": 1619.8999999999999,
+      "text": "The offer is we'll get you one in four customers"
+    },
+    {
+      "id": 424,
+      "start": 1619.8999999999999,
+      "end": 1623.1599999999999,
+      "text": "to buy again so you can scale at breakeven."
+    },
+    {
+      "id": 425,
+      "start": 1623.1599999999999,
+      "end": 1624.72,
+      "text": "Who wants to scale at breakeven?"
+    },
+    {
+      "id": 426,
+      "start": 1624.72,
+      "end": 1601.62,
+      "text": "Fuck yes."
+    },
+    {
+      "id": 427,
+      "start": 1601.62,
+      "end": 1615.54,
+      "text": "So that's the first one."
+    },
+    {
+      "id": 428,
+      "start": 1615.54,
+      "end": 1616.3799999999999,
+      "text": "So that's the second one."
+    },
+    {
+      "id": 429,
+      "start": 1616.3799999999999,
+      "end": 1617.22,
+      "text": "So that's the third one."
+    },
+    {
+      "id": 430,
+      "start": 1617.22,
+      "end": 1618.06,
+      "text": "So that's the fourth one."
+    },
+    {
+      "id": 431,
+      "start": 1618.06,
+      "end": 1618.8799999999999,
+      "text": "So that's the fifth one."
+    },
+    {
+      "id": 432,
+      "start": 1618.8799999999999,
+      "end": 1619.72,
+      "text": "So that's the sixth one."
+    },
+    {
+      "id": 433,
+      "start": 1619.72,
+      "end": 1620.54,
+      "text": "So that's the sixth one."
+    },
+    {
+      "id": 434,
+      "start": 1620.54,
+      "end": 1622.74,
+      "text": "OK."
+    },
+    {
+      "id": 435,
+      "start": 1622.74,
+      "end": 1624.78,
+      "text": "Cool."
+    },
+    {
+      "id": 436,
+      "start": 1624.78,
+      "end": 1627.3799999999999,
+      "text": "Awesome."
+    },
+    {
+      "id": 437,
+      "start": 1627.3799999999999,
+      "end": 1629.6399999999999,
+      "text": "Going through cognitive fluency for Squarespace"
+    },
+    {
+      "id": 438,
+      "start": 1629.6399999999999,
+      "end": 1633.22,
+      "text": "tech analyst\u043b\u0435\u043d\u0438\u044f explained several lists"
+    },
+    {
+      "id": 439,
+      "start": 1633.22,
+      "end": 1636.0,
+      "text": "such as TensorFlow \uc788\ufffd Tax Transfer sano"
+    },
+    {
+      "id": 440,
+      "start": 1636.0,
+      "end": 1641.46,
+      "text": "\ufffd\ufffd\ufffd \u00fe registryquarter f\u00edsica"
+    },
+    {
+      "id": 441,
+      "start": 1641.46,
+      "end": 1646.86,
+      "text": "SAS \u0442\u043e\u0431\u043e\u0439 przest Ariana"
+    },
+    {
+      "id": 442,
+      "start": 1646.86,
+      "end": 1649.86,
+      "text": "\uc368\ufffd Trung Lao"
+    },
+    {
+      "id": 443,
+      "start": 1649.86,
+      "end": 1654.86,
+      "text": "that's done for you. Clear timeframe? No. Does it sell a clear outcome? Yeah, but I guess it's like"
+    },
+    {
+      "id": 444,
+      "start": 1654.86,
+      "end": 1661.86,
+      "text": "a weak outcome. It's scale at breakeven. Does it have a clear how? No. Believable? I mean, sure,"
+    },
+    {
+      "id": 445,
+      "start": 1662.06,
+      "end": 1666.1599999999999,
+      "text": "you could, some people can help you scale at breakeven, I guess. It's not anything too crazy."
+    },
+    {
+      "id": 446,
+      "start": 1666.74,
+      "end": 1671.24,
+      "text": "Shifts risk? No. So now I'll go over a couple more before and afters to kind of help us lock"
+    },
+    {
+      "id": 447,
+      "start": 1671.24,
+      "end": 1675.8,
+      "text": "this in some more. This is an offer that we recently took on, which I'm pumped about,"
+    },
+    {
+      "id": 448,
+      "start": 1675.8,
+      "end": 1681.3,
+      "text": "but it's music production coaching. So the offer is we help electronic music artists turn their"
+    },
+    {
+      "id": 449,
+      "start": 1681.3,
+      "end": 1685.68,
+      "text": "project into a professional career by improving their music brand and marketing. So that's the"
+    },
+    {
+      "id": 450,
+      "start": 1685.68,
+      "end": 1689.52,
+      "text": "before. And it's missing a couple of things like easy to implement, right? There's nothing clear"
+    },
+    {
+      "id": 451,
+      "start": 1689.52,
+      "end": 1695.18,
+      "text": "about this being easy to implement. Clear timeframe? No, it's kind of just vague. Not"
+    },
+    {
+      "id": 452,
+      "start": 1695.18,
+      "end": 1699.56,
+      "text": "really a clear how they kind of says improving their music brand and marketing, but it's kind"
+    },
+    {
+      "id": 453,
+      "start": 1699.56,
+      "end": 1702.02,
+      "text": "of like everything. It's kind of like, I'm just going to improve your life and you're going to,"
+    },
+    {
+      "id": 454,
+      "start": 1702.02,
+      "end": 1705.26,
+      "text": "you know, be a better person. It's like, cool. Shifts risk? No."
+    },
+    {
+      "id": 455,
+      "start": 1705.8,
+      "end": 1711.56,
+      "text": "So the after is we'll help you launch a full-time career as an electronic music artist in the next"
+    },
+    {
+      "id": 456,
+      "start": 1711.56,
+      "end": 1717.28,
+      "text": "six months, which is what people definitively told him that they want by handing you the exact"
+    },
+    {
+      "id": 457,
+      "start": 1717.28,
+      "end": 1721.94,
+      "text": "plug and play system. Hundreds of artists have used to finish three to five label ready tracks"
+    },
+    {
+      "id": 458,
+      "start": 1721.94,
+      "end": 1727.98,
+      "text": "every month, build a thriving fan base and secure DJ gigs that actually pay you. We'll even work"
+    },
+    {
+      "id": 459,
+      "start": 1727.98,
+      "end": 1731.48,
+      "text": "for you for free until you get a paid gig. So that now meets all of these things. Yep."
+    },
+    {
+      "id": 460,
+      "start": 1732.22,
+      "end": 1735.76,
+      "text": "This is a really long offer. So I want to know, like,"
+    },
+    {
+      "id": 461,
+      "start": 1735.8,
+      "end": 1740.72,
+      "text": "is there any guideline for does longer perform better or shorter punchier perform better?"
+    },
+    {
+      "id": 462,
+      "start": 1741.0,
+      "end": 1744.8,
+      "text": "So yeah, a couple of things on that. So this isn't something that we have in like the headline."
+    },
+    {
+      "id": 463,
+      "start": 1745.34,
+      "end": 1748.9199999999998,
+      "text": "So we'll try to like, I write the offer out first and I'll try to condense it down."
+    },
+    {
+      "id": 464,
+      "start": 1749.3999999999999,
+      "end": 1753.72,
+      "text": "But this stacks a lot of things that, and some of them aren't that long, obviously, but"
+    },
+    {
+      "id": 465,
+      "start": 1753.72,
+      "end": 1757.6599999999999,
+      "text": "this stacks a lot of things that people definitively say over and over again on sales"
+    },
+    {
+      "id": 466,
+      "start": 1757.6599999999999,
+      "end": 1762.1,
+      "text": "calls that they want. So like, I'm okay in the ads. They're a little bit longer. I can send you"
+    },
+    {
+      "id": 467,
+      "start": 1762.1,
+      "end": 1765.58,
+      "text": "some of them after too. They're a little longer because they hit on all this stuff, but that's"
+    },
+    {
+      "id": 468,
+      "start": 1765.8,
+      "end": 1770.44,
+      "text": "literally every single time that we looked at a good prospect showing up on the sales call over"
+    },
+    {
+      "id": 469,
+      "start": 1770.44,
+      "end": 1775.34,
+      "text": "the past six months. They say these exact things over and over again, even like label ready tracks."
+    },
+    {
+      "id": 470,
+      "start": 1775.34,
+      "end": 1781.76,
+      "text": "So don't stretch it to be long. Like if it doesn't have to be long, like a lot of them weren't long."
+    },
+    {
+      "id": 471,
+      "start": 1783.28,
+      "end": 1787.04,
+      "text": "Don't make it long. But yeah, like I won't, I won't have this as like the headline just like,"
+    },
+    {
+      "id": 472,
+      "start": 1787.04,
+      "end": 1791.54,
+      "text": "holy shit. So I'll take this first, write it out and then try to condense it down. Also utilize"
+    },
+    {
+      "id": 473,
+      "start": 1791.54,
+      "end": 1795.32,
+      "text": "like the sub headline a good bit and then some stuff as well. Um, like the we'll work for you"
+    },
+    {
+      "id": 474,
+      "start": 1795.32,
+      "end": 1795.36,
+      "text": "for free until then. Okay. Okay. All right. All right. All right. All right. All right. All right. All"
+    },
+    {
+      "id": 475,
+      "start": 1795.36,
+      "end": 1797.2199999999998,
+      "text": "right. All right. All right. All right. For free until you book a paid gig. Like"
+    },
+    {
+      "id": 476,
+      "start": 1797.2199999999998,
+      "end": 1800.3999999999999,
+      "text": "that's something that we split tested on the page and just in the sales process."
+    },
+    {
+      "id": 477,
+      "start": 1800.3999999999999,
+      "end": 1803.0,
+      "text": "So um, yeah. Does that answer it? Yep."
+    },
+    {
+      "id": 478,
+      "start": 1803.0,
+      "end": 1805.4399999999998,
+      "text": "Like write it out first and get everything on paper and then"
+    },
+    {
+      "id": 479,
+      "start": 1805.4399999999998,
+      "end": 1807.4799999999998,
+      "text": "see what you can trim down for like headlines and stuff."
+    },
+    {
+      "id": 480,
+      "start": 1807.4799999999998,
+      "end": 1807.7199999999998,
+      "text": "Okay."
+    },
+    {
+      "id": 481,
+      "start": 1807.7199999999998,
+      "end": 1810.26,
+      "text": "But that the ads pretty much say all this honestly."
+    },
+    {
+      "id": 482,
+      "start": 1812.3999999999999,
+      "end": 1813.02,
+      "text": "Cool. Cool. Cool."
+    },
+    {
+      "id": 483,
+      "start": 1814.04,
+      "end": 1816.6399999999999,
+      "text": "Uh, next one staffing agency. So the before was we'll hire"
+    },
+    {
+      "id": 484,
+      "start": 1816.6399999999999,
+      "end": 1820.4399999999998,
+      "text": "you an offshore A player to save you costs in time you pay when we place someone."
+    },
+    {
+      "id": 485,
+      "start": 1820.4399999999998,
+      "end": 1823.8999999999999,
+      "text": "All right. So yeah, I can understand it did solve the big problem? Like"
+    },
+    {
+      "id": 486,
+      "start": 1823.9,
+      "end": 1828.6000000000001,
+      "text": "no it's not really stated like saving your cost and time like isn't really a"
+    },
+    {
+      "id": 487,
+      "start": 1828.6000000000001,
+      "end": 1832.14,
+      "text": "clear articulation of the problem still solving something but it's not really too"
+    },
+    {
+      "id": 488,
+      "start": 1832.14,
+      "end": 1837.24,
+      "text": "clear so easy to implement yep done for you service clear time frame nope there's"
+    },
+    {
+      "id": 489,
+      "start": 1837.24,
+      "end": 1841.14,
+      "text": "no time frame stated does it sell a clear outcome like not really like I"
+    },
+    {
+      "id": 490,
+      "start": 1841.14,
+      "end": 1844.76,
+      "text": "can't really picture saving costs and time it's kind of different for everyone"
+    },
+    {
+      "id": 491,
+      "start": 1844.76,
+      "end": 1848.22,
+      "text": "too much is left up to individual interpretation which when I'm trying to"
+    },
+    {
+      "id": 492,
+      "start": 1848.22,
+      "end": 1850.74,
+      "text": "sell an outcome I don't really want there to be like interpretation from"
+    },
+    {
+      "id": 493,
+      "start": 1850.74,
+      "end": 1855.72,
+      "text": "person to person so does it have a clear how like no hiring a players is"
+    },
+    {
+      "id": 494,
+      "start": 1855.72,
+      "end": 1860.1,
+      "text": "kind of vague everyone's also just used and abused that believable yes shifts"
+    },
+    {
+      "id": 495,
+      "start": 1860.1,
+      "end": 1864.48,
+      "text": "risk yes because they have the you only pay when we play someone this is one"
+    },
+    {
+      "id": 496,
+      "start": 1864.48,
+      "end": 1867.7,
+      "text": "that we did after it's freaking ripping right now because no one else was"
+    },
+    {
+      "id": 497,
+      "start": 1867.7,
+      "end": 1871.26,
+      "text": "running this in the space too but we'll map out every single hire you need in"
+    },
+    {
+      "id": 498,
+      "start": 1871.26,
+      "end": 1874.98,
+      "text": "the next six months to 3x your revenue which is something by the way that was"
+    },
+    {
+      "id": 499,
+      "start": 1874.98,
+      "end": 1879.46,
+      "text": "hilarious all the good calls that he had they kept specifically saying that which"
+    },
+    {
+      "id": 500,
+      "start": 1879.46,
+      "end": 1880.5,
+      "text": "is weird"
+    },
+    {
+      "id": 501,
+      "start": 1880.5,
+      "end": 1884.4,
+      "text": "and then source onboard and train them for you so you only have to focus on"
+    },
+    {
+      "id": 502,
+      "start": 1884.4,
+      "end": 1887.76,
+      "text": "growing the business you only pay after your first hire plus will replace any"
+    },
+    {
+      "id": 503,
+      "start": 1887.76,
+      "end": 1892.32,
+      "text": "employee for free for the next six months so it now has all of these dialed"
+    },
+    {
+      "id": 504,
+      "start": 1892.32,
+      "end": 1896.32,
+      "text": "in so I can understand it it solves a big problem getting stuck in fulfillment"
+    },
+    {
+      "id": 505,
+      "start": 1896.32,
+      "end": 1900.0,
+      "text": "and not growing which everyone here is probably experienced easy to implement"
+    },
+    {
+      "id": 506,
+      "start": 1900.0,
+      "end": 1903.82,
+      "text": "yes it's framed better it's now a plug-and-play system clear time frame six"
+    },
+    {
+      "id": 507,
+      "start": 1903.82,
+      "end": 1907.74,
+      "text": "months sells a clear outcome yep 3x or revenue and not having to be in"
+    },
+    {
+      "id": 508,
+      "start": 1907.74,
+      "end": 1910.44,
+      "text": "fulfillment has a clear how yes so the process is"
+    },
+    {
+      "id": 509,
+      "start": 1910.5,
+      "end": 1931.44,
+      "text": "looking forward looks beyond manus Inv\uc2a4\ud2b8\u0438\u0447\u0435\u0441\u043a\u0438\u0439"
+    },
+    {
+      "id": 510,
+      "start": 1934.4,
+      "end": 1919.7,
+      "text": "manuscript"
+    },
+    {
+      "id": 511,
+      "start": 1937.72,
+      "end": 1938.68,
+      "text": "Ved ranks"
+    },
+    {
+      "id": 512,
+      "start": 1938.68,
+      "end": 1939.5,
+      "text": "Objectives"
+    },
+    {
+      "id": 513,
+      "start": 1939.5,
+      "end": 1940.36,
+      "text": "companions \ud588\ub294\ub370"
+    },
+    {
+      "id": 514,
+      "start": 1940.36,
+      "end": 1940.5,
+      "text": "\u6211\u5011"
+    },
+    {
+      "id": 515,
+      "start": 1940.5,
+      "end": 1945.98,
+      "text": "Yeah, if they don't have anything then like I'll go back and forth and ask them and that'll be something like we evolve over time"
+    },
+    {
+      "id": 516,
+      "start": 1945.98,
+      "end": 1949.82,
+      "text": "But most of the time when we sign people for example, they got like a bunch of sales calls"
+    },
+    {
+      "id": 517,
+      "start": 1950.74,
+      "end": 1953.66,
+      "text": "Yeah, it helps a lot man. This is good for it, too"
+    },
+    {
+      "id": 518,
+      "start": 1961.6,
+      "end": 1969.98,
+      "text": "Yeah, yeah, yeah, yeah, there's definitely there's definitely some yeah, there's there's some I mean the guys we've been signing lately like they luckily have it"
+    },
+    {
+      "id": 519,
+      "start": 1970.5,
+      "end": 1974.66,
+      "text": "especially like fathom is now pretty much used by everybody and all that read AI but"
+    },
+    {
+      "id": 520,
+      "start": 1975.48,
+      "end": 1981.08,
+      "text": "Yeah, I've had it before and then I install it on the frickin zoom and like you need to use this all your reps need"
+    },
+    {
+      "id": 521,
+      "start": 1981.08,
+      "end": 1982.24,
+      "text": "to use this and"
+    },
+    {
+      "id": 522,
+      "start": 1982.24,
+      "end": 1984.68,
+      "text": "Then from there, there's some other things that we'll do. So"
+    },
+    {
+      "id": 523,
+      "start": 1985.32,
+      "end": 1990.02,
+      "text": "If I don't have sales calls, obviously, I'll just ask them if they have like sales reps"
+    },
+    {
+      "id": 524,
+      "start": 1990.02,
+      "end": 1992.62,
+      "text": "I'll go to them and just chat with them back and forth and say hey"
+    },
+    {
+      "id": 525,
+      "start": 1992.62,
+      "end": 1995.42,
+      "text": "what are you dealing with or we're seeing on calls that people want and"
+    },
+    {
+      "id": 526,
+      "start": 1996.26,
+      "end": 2000.48,
+      "text": "If they don't even have like that then I'll just have them send a survey into the community"
+    },
+    {
+      "id": 527,
+      "start": 2000.5,
+      "end": 2005.08,
+      "text": "And we get some good feedback on that too or to their clients if it's a agency. Yeah"
+    },
+    {
+      "id": 528,
+      "start": 2005.78,
+      "end": 2007.18,
+      "text": "cool"
+    },
+    {
+      "id": 529,
+      "start": 2007.18,
+      "end": 2008.1,
+      "text": "so"
+    },
+    {
+      "id": 530,
+      "start": 2008.1,
+      "end": 2010.0,
+      "text": "Next one is operations and automations"
+    },
+    {
+      "id": 531,
+      "start": 2010.0,
+      "end": 2015.7,
+      "text": "So the offer before was will fully automate your operations so you can eliminate manual work and scale without chaos"
+    },
+    {
+      "id": 532,
+      "start": 2016.08,
+      "end": 2021.0,
+      "text": "So yeah, I can understand it solves a big problem. Sure being stuck in manual work. Yep"
+    },
+    {
+      "id": 533,
+      "start": 2021.54,
+      "end": 2028.62,
+      "text": "Easy to implement. Yes done for you services clear time frame to actually give this offer. No, so the clear outcome. No"
+    },
+    {
+      "id": 534,
+      "start": 2029.44,
+      "end": 2030.38,
+      "text": "because"
+    },
+    {
+      "id": 535,
+      "start": 2030.38,
+      "end": 2036.0600000000002,
+      "text": "Eliminating manual work and scaling about chaos is vague and different again for everybody has a clear how no"
+    },
+    {
+      "id": 536,
+      "start": 2036.0600000000002,
+      "end": 2042.0600000000002,
+      "text": "I don't really know how you're gonna do this believable. Yes and shifts risk. No, so that was the headline beforehand"
+    },
+    {
+      "id": 537,
+      "start": 2043.5800000000002,
+      "end": 2048.1400000000003,
+      "text": "The new one is will map out every single process in your business in 14 days"
+    },
+    {
+      "id": 538,
+      "start": 2048.42,
+      "end": 2052.28,
+      "text": "Bless her and show you how to automate 50 to 75 percent of it"
+    },
+    {
+      "id": 539,
+      "start": 2052.34,
+      "end": 2055.6,
+      "text": "So you can take on more clients fast without getting sucked into the business"
+    },
+    {
+      "id": 540,
+      "start": 2056.3,
+      "end": 2059.7000000000003,
+      "text": "So cognitive fluency. Yep, I can understand it solves a big problem"
+    },
+    {
+      "id": 541,
+      "start": 2059.78,
+      "end": 2060.2000000000003,
+      "text": "and"
+    },
+    {
+      "id": 542,
+      "start": 2060.2,
+      "end": 2063.4399999999996,
+      "text": "Yes, not being able to scale fast enough because you're stuck in fulfillment"
+    },
+    {
+      "id": 543,
+      "start": 2063.8799999999997,
+      "end": 2069.24,
+      "text": "Easy to implement. Yep done for you clear timeframe. Yes 14 days sells a clear outcome"
+    },
+    {
+      "id": 544,
+      "start": 2069.2599999999998,
+      "end": 2075.7,
+      "text": "Yes 50 to 75 percent of the business being automated so I could take on more clients without getting stuck in fulfillment"
+    },
+    {
+      "id": 545,
+      "start": 2076.02,
+      "end": 2082.2599999999998,
+      "text": "Clear how yes by mapping out the full business and showing what can be automated believable? Yes shifts risk"
+    },
+    {
+      "id": 546,
+      "start": 2082.2599999999998,
+      "end": 2087.54,
+      "text": "Yes, they also have no questions money back guarantee if they can't find things to actually automate"
+    },
+    {
+      "id": 547,
+      "start": 2088.2799999999997,
+      "end": 2090.16,
+      "text": "So there's no reason why you can't"
+    },
+    {
+      "id": 548,
+      "start": 2090.22,
+      "end": 2096.06,
+      "text": "Test new offers and positioning just like you test out new creatives or messaging at the end of the day people just want to know"
+    },
+    {
+      "id": 549,
+      "start": 2096.3599999999997,
+      "end": 2102.3399999999997,
+      "text": "These things when evaluating your offer. What will I get? What's the outcome and when will I get the actual outcome?"
+    },
+    {
+      "id": 550,
+      "start": 2102.3399999999997,
+      "end": 2104.92,
+      "text": "And also can I trust you how risky is this for me now?"
+    },
+    {
+      "id": 551,
+      "start": 2105.48,
+      "end": 2109.7999999999997,
+      "text": "That's the offer side of things. So we'll touch on the ads here"
+    },
+    {
+      "id": 552,
+      "start": 2110.3599999999997,
+      "end": 2116.08,
+      "text": "So aside from testing new ad angles, which everyone should be doing or yeah similar stuff with cold email"
+    },
+    {
+      "id": 553,
+      "start": 2116.48,
+      "end": 2119.2799999999997,
+      "text": "The biggest lever you can pull is testing creative formats"
+    },
+    {
+      "id": 554,
+      "start": 2119.2799999999997,
+      "end": 2119.92,
+      "text": "so"
+    },
+    {
+      "id": 555,
+      "start": 2119.92,
+      "end": 2123.7400000000002,
+      "text": "A creative format is the actual style of the ad itself."
+    },
+    {
+      "id": 556,
+      "start": 2123.7400000000002,
+      "end": 2129.58,
+      "text": "So direct to camera, selfie videos, green screen, skits, whiteboard ads, podcast style"
+    },
+    {
+      "id": 557,
+      "start": 2129.58,
+      "end": 2132.12,
+      "text": "ads, these are all different creative formats."
+    },
+    {
+      "id": 558,
+      "start": 2132.12,
+      "end": 2137.08,
+      "text": "So you can take a winning direct to camera ad angle or a winning just like direct static"
+    },
+    {
+      "id": 559,
+      "start": 2137.08,
+      "end": 2141.92,
+      "text": "ad and amplify it by making new format variations of that ad."
+    },
+    {
+      "id": 560,
+      "start": 2141.92,
+      "end": 2145.38,
+      "text": "The reason this works is because certain people are attracted to and resonate with certain"
+    },
+    {
+      "id": 561,
+      "start": 2145.38,
+      "end": 2147.88,
+      "text": "types of creative formats over others."
+    },
+    {
+      "id": 562,
+      "start": 2147.88,
+      "end": 2153.5,
+      "text": "Some people, myself included for example, never watch any direct to camera videos anymore"
+    },
+    {
+      "id": 563,
+      "start": 2153.5,
+      "end": 2157.04,
+      "text": "regardless of their ads or organic piece of content."
+    },
+    {
+      "id": 564,
+      "start": 2157.04,
+      "end": 2160.0,
+      "text": "I just skip past it."
+    },
+    {
+      "id": 565,
+      "start": 2160.0,
+      "end": 2164.88,
+      "text": "But selfie style videos and educational videos that use like mirror boards or whiteboards"
+    },
+    {
+      "id": 566,
+      "start": 2164.88,
+      "end": 2167.9,
+      "text": "all grab my attention and make me stop scrolling."
+    },
+    {
+      "id": 567,
+      "start": 2167.9,
+      "end": 2170.2000000000003,
+      "text": "And whiteboard, that's a goaded prop."
+    },
+    {
+      "id": 568,
+      "start": 2170.2000000000003,
+      "end": 2173.28,
+      "text": "This is something everyone needs to buy."
+    },
+    {
+      "id": 569,
+      "start": 2173.28,
+      "end": 2177.3,
+      "text": "What's funny about this one too is I looked back at this ad and this was when I first"
+    },
+    {
+      "id": 570,
+      "start": 2177.3,
+      "end": 2177.8,
+      "text": "like..."
+    },
+    {
+      "id": 571,
+      "start": 2177.88,
+      "end": 2179.2000000000003,
+      "text": "Even like got a camera."
+    },
+    {
+      "id": 572,
+      "start": 2179.2000000000003,
+      "end": 2181.5,
+      "text": "I was like, fuck it, let's go like film some stuff."
+    },
+    {
+      "id": 573,
+      "start": 2181.5,
+      "end": 2185.1400000000003,
+      "text": "And the whiteboard helps so much that like if you actually watch the ad a little bit,"
+    },
+    {
+      "id": 574,
+      "start": 2185.1400000000003,
+      "end": 2187.92,
+      "text": "my hands are like kind of moving because I didn't have a stabilizer for the camera."
+    },
+    {
+      "id": 575,
+      "start": 2187.92,
+      "end": 2189.7000000000003,
+      "text": "So I was like this."
+    },
+    {
+      "id": 576,
+      "start": 2189.7000000000003,
+      "end": 2190.7000000000003,
+      "text": "Whiteboards rip."
+    },
+    {
+      "id": 577,
+      "start": 2190.7000000000003,
+      "end": 2192.94,
+      "text": "Like immediately you can get a huge, huge rise."
+    },
+    {
+      "id": 578,
+      "start": 2192.94,
+      "end": 2193.94,
+      "text": "Buy one."
+    },
+    {
+      "id": 579,
+      "start": 2193.94,
+      "end": 2196.56,
+      "text": "Flip, flip chart, whiteboard, go for it."
+    },
+    {
+      "id": 580,
+      "start": 2196.56,
+      "end": 2198.9,
+      "text": "So this is why you need to test different creative formats."
+    },
+    {
+      "id": 581,
+      "start": 2198.9,
+      "end": 2202.44,
+      "text": "If you only lean on one format, you're only reaching people in your market that resonate"
+    },
+    {
+      "id": 582,
+      "start": 2202.44,
+      "end": 2205.6400000000003,
+      "text": "with that format and that angle at the same time."
+    },
+    {
+      "id": 583,
+      "start": 2205.6400000000003,
+      "end": 2207.88,
+      "text": "Meta also serves different formats to different people."
+    },
+    {
+      "id": 584,
+      "start": 2207.88,
+      "end": 2211.38,
+      "text": "So if you lean on one format only, you're only reaching a certain percentage of people"
+    },
+    {
+      "id": 585,
+      "start": 2211.38,
+      "end": 2212.54,
+      "text": "on the platform."
+    },
+    {
+      "id": 586,
+      "start": 2212.54,
+      "end": 2215.98,
+      "text": "So I'll show you guys a pie chart real quick to break this down."
+    },
+    {
+      "id": 587,
+      "start": 2215.98,
+      "end": 2218.5,
+      "text": "Pretend this is all the people in your market that you advertise to."
+    },
+    {
+      "id": 588,
+      "start": 2218.5,
+      "end": 2219.6800000000003,
+      "text": "This big old pie chart."
+    },
+    {
+      "id": 589,
+      "start": 2219.6800000000003,
+      "end": 2222.12,
+      "text": "All these dots are fucking people."
+    },
+    {
+      "id": 590,
+      "start": 2222.12,
+      "end": 2223.12,
+      "text": "All right."
+    },
+    {
+      "id": 591,
+      "start": 2223.12,
+      "end": 2224.6,
+      "text": "Oh, there you go."
+    },
+    {
+      "id": 592,
+      "start": 2224.6,
+      "end": 2229.98,
+      "text": "So direct to camera ads may only stop the scroll and resonate with a little sliver of"
+    },
+    {
+      "id": 593,
+      "start": 2229.98,
+      "end": 2230.98,
+      "text": "your market."
+    },
+    {
+      "id": 594,
+      "start": 2230.98,
+      "end": 2232.6600000000003,
+      "text": "All right."
+    },
+    {
+      "id": 595,
+      "start": 2232.6600000000003,
+      "end": 2237.12,
+      "text": "Maybe then you launch some raw selfie style videos and that pulls in some more people."
+    },
+    {
+      "id": 596,
+      "start": 2237.12,
+      "end": 2241.8399999999997,
+      "text": "So it increases the total sum of people who will stop and listen to you because you"
+    },
+    {
+      "id": 597,
+      "start": 2241.8399999999997,
+      "end": 2243.2599999999998,
+      "text": "launch a new format."
+    },
+    {
+      "id": 598,
+      "start": 2243.2599999999998,
+      "end": 2246.68,
+      "text": "Then say you launch a bunch of AI animated ads that are like super hot right now."
+    },
+    {
+      "id": 599,
+      "start": 2246.68,
+      "end": 2248.06,
+      "text": "You guys should all attack that."
+    },
+    {
+      "id": 600,
+      "start": 2248.06,
+      "end": 2251.5,
+      "text": "You guys all have a like, you guys look at Camilo Castaneda."
+    },
+    {
+      "id": 601,
+      "start": 2251.5,
+      "end": 2252.5,
+      "text": "I always mess his name up."
+    },
+    {
+      "id": 602,
+      "start": 2252.5,
+      "end": 2254.8199999999997,
+      "text": "He's cracked at this stuff."
+    },
+    {
+      "id": 603,
+      "start": 2254.8199999999997,
+      "end": 2258.48,
+      "text": "Watch this stuff and say it sweeps like a bigger portion of your market."
+    },
+    {
+      "id": 604,
+      "start": 2258.48,
+      "end": 2260.3199999999997,
+      "text": "You get an ad that just is a freaking ripper."
+    },
+    {
+      "id": 605,
+      "start": 2260.3199999999997,
+      "end": 2262.88,
+      "text": "Just keeps on going and going and going and going."
+    },
+    {
+      "id": 606,
+      "start": 2262.88,
+      "end": 2266.3399999999997,
+      "text": "And then maybe you launch some selfie style skit ads and they flop."
+    },
+    {
+      "id": 607,
+      "start": 2266.34,
+      "end": 2269.82,
+      "text": "So you didn't expand the market at all."
+    },
+    {
+      "id": 608,
+      "start": 2269.82,
+      "end": 2273.84,
+      "text": "And then you launch some educational style nine by 16 mirror board ads, which I love"
+    },
+    {
+      "id": 609,
+      "start": 2273.84,
+      "end": 2274.84,
+      "text": "doing."
+    },
+    {
+      "id": 610,
+      "start": 2274.84,
+      "end": 2278.6800000000003,
+      "text": "I'll show you guys examples in a few or have a SOP for you and that takes some more of"
+    },
+    {
+      "id": 611,
+      "start": 2278.6800000000003,
+      "end": 2279.6800000000003,
+      "text": "the market."
+    },
+    {
+      "id": 612,
+      "start": 2279.6800000000003,
+      "end": 2282.34,
+      "text": "And then you launch direct statics and they attract more people."
+    },
+    {
+      "id": 613,
+      "start": 2282.34,
+      "end": 2283.34,
+      "text": "Right?"
+    },
+    {
+      "id": 614,
+      "start": 2283.34,
+      "end": 2285.2400000000002,
+      "text": "So you're basically building up a portfolio of creative formats."
+    },
+    {
+      "id": 615,
+      "start": 2285.2400000000002,
+      "end": 2291.6000000000004,
+      "text": "So if you guys want to scan this too, this is a SOP that has 47 different formats you"
+    },
+    {
+      "id": 616,
+      "start": 2291.6000000000004,
+      "end": 2292.6000000000004,
+      "text": "can steal right now."
+    },
+    {
+      "id": 617,
+      "start": 2292.6000000000004,
+      "end": 2294.48,
+      "text": "And I got to update this more because I got like 10 more to add that have been written."
+    },
+    {
+      "id": 618,
+      "start": 2294.48,
+      "end": 2295.48,
+      "text": "So I'm going to go ahead and do that."
+    },
+    {
+      "id": 619,
+      "start": 2295.48,
+      "end": 2295.48,
+      "text": ""
+    },
+    {
+      "id": 620,
+      "start": 2296.34,
+      "end": 2299.04,
+      "text": "And if one starts a flop, I just remove it."
+    },
+    {
+      "id": 621,
+      "start": 2299.04,
+      "end": 2301.04,
+      "text": "So yeah."
+    },
+    {
+      "id": 622,
+      "start": 2301.04,
+      "end": 2303.04,
+      "text": "All good."
+    },
+    {
+      "id": 623,
+      "start": 2303.04,
+      "end": 2304.04,
+      "text": "Cool."
+    },
+    {
+      "id": 624,
+      "start": 2304.04,
+      "end": 2305.04,
+      "text": "Cool."
+    },
+    {
+      "id": 625,
+      "start": 2305.04,
+      "end": 2306.04,
+      "text": "Yeah."
+    },
+    {
+      "id": 626,
+      "start": 2306.04,
+      "end": 2312.84,
+      "text": "It's got like each format frame folder of like examples and then how to make it."
+    },
+    {
+      "id": 627,
+      "start": 2312.84,
+      "end": 2313.84,
+      "text": "Cool."
+    },
+    {
+      "id": 628,
+      "start": 2313.84,
+      "end": 2314.84,
+      "text": "All good."
+    },
+    {
+      "id": 629,
+      "start": 2314.84,
+      "end": 2316.84,
+      "text": "Oh, we got that one."
+    },
+    {
+      "id": 630,
+      "start": 2316.84,
+      "end": 2317.84,
+      "text": "Nope."
+    },
+    {
+      "id": 631,
+      "start": 2317.84,
+      "end": 2321.88,
+      "text": "If you have any issues, just hit me up after."
+    },
+    {
+      "id": 632,
+      "start": 2321.88,
+      "end": 2324.84,
+      "text": "So don't make slop too for the sake of diversity."
+    },
+    {
+      "id": 633,
+      "start": 2324.84,
+      "end": 2325.84,
+      "text": "Please don't do that."
+    },
+    {
+      "id": 634,
+      "start": 2325.84,
+      "end": 2327.34,
+      "text": "But one of the things that I would say is be intentional with the formats that you're"
+    },
+    {
+      "id": 635,
+      "start": 2327.34,
+      "end": 2328.34,
+      "text": "actually testing."
+    },
+    {
+      "id": 636,
+      "start": 2328.34,
+      "end": 2331.92,
+      "text": "So always think like, is this format hot right now?"
+    },
+    {
+      "id": 637,
+      "start": 2331.92,
+      "end": 2336.1600000000003,
+      "text": "Or does this format help convey my ad better than if I just did this direct to camera?"
+    },
+    {
+      "id": 638,
+      "start": 2336.1600000000003,
+      "end": 2340.44,
+      "text": "Like some of you guys do like a educational style ad and you do it direct to camera when"
+    },
+    {
+      "id": 639,
+      "start": 2340.44,
+      "end": 2345.08,
+      "text": "you should just like use a fricking whiteboard or something or a mirror board."
+    },
+    {
+      "id": 640,
+      "start": 2345.08,
+      "end": 2346.08,
+      "text": "So do this tonight."
+    },
+    {
+      "id": 641,
+      "start": 2346.08,
+      "end": 2351.34,
+      "text": "First, if you have a winning ad, make 10 variations of that ad in different formats."
+    },
+    {
+      "id": 642,
+      "start": 2351.34,
+      "end": 2354.54,
+      "text": "Then another exercise is write out another 10 ads from scratch and see which format is"
+    },
+    {
+      "id": 643,
+      "start": 2354.54,
+      "end": 2359.58,
+      "text": "scratch and see which formats from that SOP best fits the angle of each ad on"
+    },
+    {
+      "id": 644,
+      "start": 2359.58,
+      "end": 2363.66,
+      "text": "your list so what I do is I'll write the ads out and then I'll go back to the"
+    },
+    {
+      "id": 645,
+      "start": 2363.66,
+      "end": 2367.44,
+      "text": "actual SOP and like okay cool this ad would actually pair really well with"
+    },
+    {
+      "id": 646,
+      "start": 2367.44,
+      "end": 2370.56,
+      "text": "like this loom screen share thing if I showed this ad account or something like"
+    },
+    {
+      "id": 647,
+      "start": 2370.56,
+      "end": 2374.7,
+      "text": "that and I'll modify the copy a little bit in the ad but I write them out first"
+    },
+    {
+      "id": 648,
+      "start": 2374.7,
+      "end": 2379.44,
+      "text": "and then I go back to the SOP then I'll go back to that so to come up with more"
+    },
+    {
+      "id": 649,
+      "start": 2379.44,
+      "end": 2383.74,
+      "text": "creative formats as well aside from the SOP just open up your feed and scroll"
+    },
+    {
+      "id": 650,
+      "start": 2383.74,
+      "end": 2387.2799999999997,
+      "text": "through Instagram so save posts that grab your attention have a lot of likes"
+    },
+    {
+      "id": 651,
+      "start": 2387.2799999999997,
+      "end": 2394.0,
+      "text": "views and shares if you have to set up a separate Instagram do it mine is like"
+    },
+    {
+      "id": 652,
+      "start": 2394.0,
+      "end": 2399.1,
+      "text": "not good for researching this stuff so I have a whole separate I have a lot of"
+    },
+    {
+      "id": 653,
+      "start": 2399.1,
+      "end": 2404.2,
+      "text": "memes on that thing there's some crazy shit on there so it's wild so I have a"
+    },
+    {
+      "id": 654,
+      "start": 2404.2,
+      "end": 2408.62,
+      "text": "separate Instagram that like curated to just be like a basically an ad generator"
+    },
+    {
+      "id": 655,
+      "start": 2408.62,
+      "end": 2412.7999999999997,
+      "text": "for me there's also on my Instagram I have a video of this but there's a"
+    },
+    {
+      "id": 656,
+      "start": 2412.7999999999997,
+      "end": 2413.2799999999997,
+      "text": "little like"
+    },
+    {
+      "id": 657,
+      "start": 2413.74,
+      "end": 2418.9799999999996,
+      "text": "hack that you can do to just consistently get ads on your feed so if"
+    },
+    {
+      "id": 658,
+      "start": 2418.9799999999996,
+      "end": 2422.64,
+      "text": "you go to reels and you start scrolling there's gonna be a point where four"
+    },
+    {
+      "id": 659,
+      "start": 2422.64,
+      "end": 2426.8799999999997,
+      "text": "different types of reels pop up or like add so it says choose which one if you"
+    },
+    {
+      "id": 660,
+      "start": 2426.8799999999997,
+      "end": 2430.68,
+      "text": "click on one I'll have to find the video for you guys but if you click on one it"
+    },
+    {
+      "id": 661,
+      "start": 2430.68,
+      "end": 2435.3399999999997,
+      "text": "like glitches out it's only ads you just continuously scroll just add add add add"
+    },
+    {
+      "id": 662,
+      "start": 2435.3399999999997,
+      "end": 2439.0,
+      "text": "add forever so like I get stuck in that it's like a wormhole of ads I just keep"
+    },
+    {
+      "id": 663,
+      "start": 2439.0,
+      "end": 2442.3599999999997,
+      "text": "going and saving stuff that's kind of cool very personalized too so if you"
+    },
+    {
+      "id": 664,
+      "start": 2442.3599999999997,
+      "end": 2443.7,
+      "text": "have like stuff that if you're a if you're a"
+    },
+    {
+      "id": 665,
+      "start": 2443.74,
+      "end": 2450.22,
+      "text": "impulse buyer man you'll be buying stuff like crazy on that I just do that"
+    },
+    {
+      "id": 666,
+      "start": 2450.22,
+      "end": 2454.12,
+      "text": "like some of them you could save as a post other ones we have like a group chat"
+    },
+    {
+      "id": 667,
+      "start": 2454.12,
+      "end": 2457.8999999999996,
+      "text": "we just send stuff into if it's like a story though usually I'll just screen"
+    },
+    {
+      "id": 668,
+      "start": 2457.8999999999996,
+      "end": 2464.08,
+      "text": "record it sometimes that just vanishes so like a story placement yeah yeah"
+    },
+    {
+      "id": 669,
+      "start": 2464.08,
+      "end": 2468.52,
+      "text": "those it's usually if it's a real like a real style that got placed onto a story"
+    },
+    {
+      "id": 670,
+      "start": 2468.52,
+      "end": 2473.18,
+      "text": "placement I'll just like guess green chair hmm yep or statics I'll screenshot"
+    },
+    {
+      "id": 671,
+      "start": 2473.18,
+      "end": 2473.54,
+      "text": "it and then put it in there so like if you're like I don't know if you want to"
+    },
+    {
+      "id": 672,
+      "start": 2473.54,
+      "end": 2473.7,
+      "text": "share it or like if you want to share it or if you want to share it or if you want"
+    },
+    {
+      "id": 673,
+      "start": 2473.7,
+      "end": 2475.0,
+      "text": "and Google Drive."
+    },
+    {
+      "id": 674,
+      "start": 2475.0,
+      "end": 2477.24,
+      "text": "Do you use any to be able to save on your computer,"
+    },
+    {
+      "id": 675,
+      "start": 2477.24,
+      "end": 2479.24,
+      "text": "like, 4Play or anything like that?"
+    },
+    {
+      "id": 676,
+      "start": 2479.24,
+      "end": 2482.52,
+      "text": "I do it a little bit with them."
+    },
+    {
+      "id": 677,
+      "start": 2482.52,
+      "end": 2484.98,
+      "text": "Honestly, I just haven't really used it too much."
+    },
+    {
+      "id": 678,
+      "start": 2484.98,
+      "end": 2486.04,
+      "text": "I've used it a bit."
+    },
+    {
+      "id": 679,
+      "start": 2486.04,
+      "end": 2488.12,
+      "text": "I find some decent stuff on it, but I"
+    },
+    {
+      "id": 680,
+      "start": 2488.12,
+      "end": 2491.02,
+      "text": "find it just easier to just look through what's in my space,"
+    },
+    {
+      "id": 681,
+      "start": 2491.02,
+      "end": 2493.9399999999996,
+      "text": "especially if I curate a feed for who"
+    },
+    {
+      "id": 682,
+      "start": 2493.9399999999996,
+      "end": 2495.02,
+      "text": "I'm trying to advertise to."
+    },
+    {
+      "id": 683,
+      "start": 2495.02,
+      "end": 2499.72,
+      "text": "So for that music production offer on a different Instagram,"
+    },
+    {
+      "id": 684,
+      "start": 2499.72,
+      "end": 2501.7,
+      "text": "I basically just started interacting"
+    },
+    {
+      "id": 685,
+      "start": 2501.7,
+      "end": 2503.2999999999997,
+      "text": "like I'm a music producer."
+    },
+    {
+      "id": 686,
+      "start": 2503.3,
+      "end": 2505.48,
+      "text": "And I just started seeing all the content of that"
+    },
+    {
+      "id": 687,
+      "start": 2505.48,
+      "end": 2507.48,
+      "text": "and all the ads that other people are running."
+    },
+    {
+      "id": 688,
+      "start": 2507.48,
+      "end": 2509.2000000000003,
+      "text": "I was like, oh, shit, this is good."
+    },
+    {
+      "id": 689,
+      "start": 2509.2000000000003,
+      "end": 2510.82,
+      "text": "Before, most people would just sit there and be like,"
+    },
+    {
+      "id": 690,
+      "start": 2510.82,
+      "end": 2511.7400000000002,
+      "text": "oh, direct to camera."
+    },
+    {
+      "id": 691,
+      "start": 2511.7400000000002,
+      "end": 2514.2400000000002,
+      "text": "If you want to do x, y, and z, we'll help you do it."
+    },
+    {
+      "id": 692,
+      "start": 2514.2400000000002,
+      "end": 2517.1000000000004,
+      "text": "But once I started to curate my feed to that,"
+    },
+    {
+      "id": 693,
+      "start": 2517.1000000000004,
+      "end": 2519.3,
+      "text": "I saw a bunch of trends."
+    },
+    {
+      "id": 694,
+      "start": 2519.3,
+      "end": 2521.82,
+      "text": "For example, in the visual hooks,"
+    },
+    {
+      "id": 695,
+      "start": 2521.82,
+      "end": 2523.7000000000003,
+      "text": "they would talk a lot about, oh, we"
+    },
+    {
+      "id": 696,
+      "start": 2523.7000000000003,
+      "end": 2527.4,
+      "text": "helped this artist in our program perform at EDC"
+    },
+    {
+      "id": 697,
+      "start": 2527.4,
+      "end": 2528.94,
+      "text": "or Electric Force or something."
+    },
+    {
+      "id": 698,
+      "start": 2528.94,
+      "end": 2530.88,
+      "text": "They would show overlays every single time"
+    },
+    {
+      "id": 699,
+      "start": 2530.88,
+      "end": 2532.42,
+      "text": "of that artist performing there."
+    },
+    {
+      "id": 700,
+      "start": 2532.42,
+      "end": 2532.94,
+      "text": "And I was like, cool."
+    },
+    {
+      "id": 701,
+      "start": 2532.94,
+      "end": 2535.8,
+      "text": "We're going to weave that into the ads here."
+    },
+    {
+      "id": 702,
+      "start": 2535.8,
+      "end": 2538.16,
+      "text": "So stuff like that you can pick up."
+    },
+    {
+      "id": 703,
+      "start": 2538.16,
+      "end": 2540.16,
+      "text": "But yeah, when you're going through, just take note"
+    },
+    {
+      "id": 704,
+      "start": 2540.16,
+      "end": 2542.16,
+      "text": "of the verbal hooks, visual hooks,"
+    },
+    {
+      "id": 705,
+      "start": 2542.16,
+      "end": 2543.96,
+      "text": "and the creative formats as well."
+    },
+    {
+      "id": 706,
+      "start": 2543.96,
+      "end": 2546.8,
+      "text": "So use those as inspiration for your upcoming ads and also"
+    },
+    {
+      "id": 707,
+      "start": 2546.8,
+      "end": 2547.88,
+      "text": "content too."
+    },
+    {
+      "id": 708,
+      "start": 2547.88,
+      "end": 2549.46,
+      "text": "Don't just stick to talking heads."
+    },
+    {
+      "id": 709,
+      "start": 2549.46,
+      "end": 2550.84,
+      "text": "Just try to break out of that."
+    },
+    {
+      "id": 710,
+      "start": 2550.84,
+      "end": 2555.6,
+      "text": "Try raw selfie style ads, green screen skits, 16 by 9 screen"
+    },
+    {
+      "id": 711,
+      "start": 2555.6,
+      "end": 2559.3,
+      "text": "shares, podcast style ads, whiteboard ads, direct statics,"
+    },
+    {
+      "id": 712,
+      "start": 2559.3,
+      "end": 2561.54,
+      "text": "creative statics, carousels."
+    },
+    {
+      "id": 713,
+      "start": 2561.54,
+      "end": 2562.92,
+      "text": "Don't be afraid to just test stuff."
+    },
+    {
+      "id": 714,
+      "start": 2562.94,
+      "end": 2566.32,
+      "text": "And now for all the guys that are running on small accounts,"
+    },
+    {
+      "id": 715,
+      "start": 2566.32,
+      "end": 2567.46,
+      "text": "we'll go into a quick bonus section"
+    },
+    {
+      "id": 716,
+      "start": 2567.46,
+      "end": 2568.7400000000002,
+      "text": "that I wanted to cover real fast."
+    },
+    {
+      "id": 717,
+      "start": 2568.7400000000002,
+      "end": 2571.94,
+      "text": "And we'll rip through it because we're good on time."
+    },
+    {
+      "id": 718,
+      "start": 2571.94,
+      "end": 2574.76,
+      "text": "So this is how we're getting stability running call funnels"
+    },
+    {
+      "id": 719,
+      "start": 2574.76,
+      "end": 2579.12,
+      "text": "with low budgets, so sub $500 per day typically."
+    },
+    {
+      "id": 720,
+      "start": 2579.12,
+      "end": 2583.14,
+      "text": "So here's how just meta works in just a high level."
+    },
+    {
+      "id": 721,
+      "start": 2583.14,
+      "end": 2585.64,
+      "text": "When you launch ads, meta looks at your ads,"
+    },
+    {
+      "id": 722,
+      "start": 2585.64,
+      "end": 2587.94,
+      "text": "so the messaging and the format, your landing page copy,"
+    },
+    {
+      "id": 723,
+      "start": 2587.94,
+      "end": 2589.92,
+      "text": "your ad copy, your past conversions,"
+    },
+    {
+      "id": 724,
+      "start": 2589.92,
+      "end": 2592.42,
+      "text": "your targeting that you selected, and your campaign"
+    },
+    {
+      "id": 725,
+      "start": 2592.42,
+      "end": 2592.92,
+      "text": "objective."
+    },
+    {
+      "id": 726,
+      "start": 2592.94,
+      "end": 2596.2400000000002,
+      "text": "And it chooses some initial audience pocket"
+    },
+    {
+      "id": 727,
+      "start": 2596.2400000000002,
+      "end": 2599.18,
+      "text": "to serve ads to based upon all of that, all this stuff."
+    },
+    {
+      "id": 728,
+      "start": 2599.18,
+      "end": 2599.8,
+      "text": "It looks at that."
+    },
+    {
+      "id": 729,
+      "start": 2599.8,
+      "end": 2600.7200000000003,
+      "text": "It's like, cool."
+    },
+    {
+      "id": 730,
+      "start": 2600.7200000000003,
+      "end": 2603.18,
+      "text": "I think audience pocket one is good."
+    },
+    {
+      "id": 731,
+      "start": 2603.18,
+      "end": 2605.7000000000003,
+      "text": "So it thinks that those people initially"
+    },
+    {
+      "id": 732,
+      "start": 2605.7000000000003,
+      "end": 2607.68,
+      "text": "have the highest likelihood of converting,"
+    },
+    {
+      "id": 733,
+      "start": 2607.68,
+      "end": 2610.4,
+      "text": "people in that pocket."
+    },
+    {
+      "id": 734,
+      "start": 2610.4,
+      "end": 2613.68,
+      "text": "Now if conversions start to report back to the ad platform,"
+    },
+    {
+      "id": 735,
+      "start": 2613.68,
+      "end": 2616.2200000000003,
+      "text": "so they're hitting the results column like this,"
+    },
+    {
+      "id": 736,
+      "start": 2616.2200000000003,
+      "end": 2618.46,
+      "text": "it stays in that pocket longer."
+    },
+    {
+      "id": 737,
+      "start": 2618.46,
+      "end": 2620.42,
+      "text": "Because meta is like, OK, sick."
+    },
+    {
+      "id": 738,
+      "start": 2620.42,
+      "end": 2622.42,
+      "text": "I'm getting results and Evan's paying me money."
+    },
+    {
+      "id": 739,
+      "start": 2622.42,
+      "end": 2623.66,
+      "text": "You must like these results."
+    },
+    {
+      "id": 740,
+      "start": 2623.66,
+      "end": 2625.84,
+      "text": "I'm getting closer to exiting the learning phase."
+    },
+    {
+      "id": 741,
+      "start": 2625.84,
+      "end": 2630.02,
+      "text": "I will stay in this pocket as long as there are people in it."
+    },
+    {
+      "id": 742,
+      "start": 2630.02,
+      "end": 2632.46,
+      "text": "But if conversions stop or if it runs out"
+    },
+    {
+      "id": 743,
+      "start": 2632.46,
+      "end": 2635.54,
+      "text": "of people in that pocket, meta will move audience pockets"
+    },
+    {
+      "id": 744,
+      "start": 2635.54,
+      "end": 2637.8,
+      "text": "in an attempt to find another audience pocket that will bring"
+    },
+    {
+      "id": 745,
+      "start": 2637.8,
+      "end": 2639.28,
+      "text": "in more conversions."
+    },
+    {
+      "id": 746,
+      "start": 2639.28,
+      "end": 2641.08,
+      "text": "So it's like, all right, pocket one's dead."
+    },
+    {
+      "id": 747,
+      "start": 2641.08,
+      "end": 2642.7000000000003,
+      "text": "Let me move to two."
+    },
+    {
+      "id": 748,
+      "start": 2642.7000000000003,
+      "end": 2645.16,
+      "text": "And there's no definitive amount of, oh, there's"
+    },
+    {
+      "id": 749,
+      "start": 2645.16,
+      "end": 2647.6,
+      "text": "100 people or 1,000 people in this pocket."
+    },
+    {
+      "id": 750,
+      "start": 2647.6,
+      "end": 2649.8,
+      "text": "It's just kind of the way that algo just works."
+    },
+    {
+      "id": 751,
+      "start": 2649.8,
+      "end": 2650.8,
+      "text": "But you can see it too."
+    },
+    {
+      "id": 752,
+      "start": 2650.8,
+      "end": 2652.3,
+      "text": "If you guys are running ads, you might see, like, oh, I'm going to do this."
+    },
+    {
+      "id": 753,
+      "start": 2652.3,
+      "end": 2648.8,
+      "text": "I'm going to do this."
+    },
+    {
+      "id": 754,
+      "start": 2648.8,
+      "end": 2648.8,
+      "text": ""
+    },
+    {
+      "id": 755,
+      "start": 2648.8,
+      "end": 2649.14,
+      "text": "I'm going to do this."
+    },
+    {
+      "id": 756,
+      "start": 2649.14,
+      "end": 2649.2400000000002,
+      "text": "I'm going to do this."
+    },
+    {
+      "id": 757,
+      "start": 2649.2400000000002,
+      "end": 2649.34,
+      "text": "I'm going to do this."
+    },
+    {
+      "id": 758,
+      "start": 2652.42,
+      "end": 2653.54,
+      "text": "And then it just swings."
+    },
+    {
+      "id": 759,
+      "start": 2653.54,
+      "end": 2655.7000000000003,
+      "text": "And you're like, why the fuck am I getting electricians now?"
+    },
+    {
+      "id": 760,
+      "start": 2655.7000000000003,
+      "end": 2657.6800000000003,
+      "text": "And then it goes to beauty salons or something."
+    },
+    {
+      "id": 761,
+      "start": 2657.6800000000003,
+      "end": 2659.62,
+      "text": "It moves pockets."
+    },
+    {
+      "id": 762,
+      "start": 2659.62,
+      "end": 2662.8,
+      "text": "So if it finds results in audience pocket two now,"
+    },
+    {
+      "id": 763,
+      "start": 2662.8,
+      "end": 2666.6,
+      "text": "it will stay in that pocket longer and just spend through it."
+    },
+    {
+      "id": 764,
+      "start": 2666.6,
+      "end": 2670.76,
+      "text": "If not, it's going to move pockets again forever and ever and ever and ever"
+    },
+    {
+      "id": 765,
+      "start": 2670.76,
+      "end": 2674.9,
+      "text": "until it eventually just blows into super cold audiences that"
+    },
+    {
+      "id": 766,
+      "start": 2674.9,
+      "end": 2676.38,
+      "text": "will bring you no results at all."
+    },
+    {
+      "id": 767,
+      "start": 2676.38,
+      "end": 2678.04,
+      "text": "That's just the death of the campaign."
+    },
+    {
+      "id": 768,
+      "start": 2678.04,
+      "end": 2678.54,
+      "text": "It's done."
+    },
+    {
+      "id": 769,
+      "start": 2678.54,
+      "end": 2680.06,
+      "text": "You reach the end of the lifecycle."
+    },
+    {
+      "id": 770,
+      "start": 2680.06,
+      "end": 2680.64,
+      "text": "It's done."
+    },
+    {
+      "id": 771,
+      "start": 2680.64,
+      "end": 2681.7000000000003,
+      "text": "You've gone through it."
+    },
+    {
+      "id": 772,
+      "start": 2681.7000000000003,
+      "end": 2682.3,
+      "text": "You've gone through it."
+    },
+    {
+      "id": 773,
+      "start": 2682.3,
+      "end": 2689.26,
+      "text": "it's done finito all right now why is this all relevant because if meta's not getting conversions"
+    },
+    {
+      "id": 774,
+      "start": 2689.26,
+      "end": 2694.1400000000003,
+      "text": "it's going to be just swinging through audience pockets like crazy to try and find you conversions"
+    },
+    {
+      "id": 775,
+      "start": 2694.1400000000003,
+      "end": 2699.02,
+      "text": "that's what it's trying to do all right and some of those pockets suck all right and multiple"
+    },
+    {
+      "id": 776,
+      "start": 2699.02,
+      "end": 2704.54,
+      "text": "might just suck in a row so each audience pocket has different types of people in them so some are"
+    },
+    {
+      "id": 777,
+      "start": 2704.54,
+      "end": 2710.3,
+      "text": "good some are bad some in totally different icps and some have book calls some that don't so the"
+    },
+    {
+      "id": 778,
+      "start": 2710.3,
+      "end": 2715.6600000000003,
+      "text": "quicker we can find a good audience pocket and stay just entrenched in that pocket longer"
+    },
+    {
+      "id": 779,
+      "start": 2715.6600000000003,
+      "end": 2720.54,
+      "text": "the more stability we're going to see in our campaigns overall and the only way to stay"
+    },
+    {
+      "id": 780,
+      "start": 2720.54,
+      "end": 2726.38,
+      "text": "entrenched in audience pockets longer is to send conversions back to meta so we are getting results"
+    },
+    {
+      "id": 781,
+      "start": 2726.38,
+      "end": 2730.1400000000003,
+      "text": "in that audience pocket we want meta to know that hey we're good like look conversions are"
+    },
+    {
+      "id": 782,
+      "start": 2730.1400000000003,
+      "end": 2735.26,
+      "text": "coming here just like stay in this pocket we're happy with this now the problem is this running"
+    },
+    {
+      "id": 783,
+      "start": 2735.26,
+      "end": 2739.5,
+      "text": "a call funnel at low spends means you're only getting like one to three conversions a day"
+    },
+    {
+      "id": 784,
+      "start": 2739.5,
+      "end": 2740.28,
+      "text": "sometimes nine conversions a day sometimes nine conversions a day sometimes nine conversions a day"
+    },
+    {
+      "id": 785,
+      "start": 2740.28,
+      "end": 2745.0600000000004,
+      "text": "none with that little amount of conversions reporting back to the platform meta is going"
+    },
+    {
+      "id": 786,
+      "start": 2745.0600000000004,
+      "end": 2749.02,
+      "text": "to swing through pockets like crazy in an attempt to find an audience that's going to bring you more"
+    },
+    {
+      "id": 787,
+      "start": 2749.02,
+      "end": 2754.6600000000003,
+      "text": "conversions so if your funnel is like super restrictive on who you actually allow to report"
+    },
+    {
+      "id": 788,
+      "start": 2754.6600000000003,
+      "end": 2759.78,
+      "text": "back and you have a weak offer and you have weak ads stability is never going to come all right you"
+    },
+    {
+      "id": 789,
+      "start": 2759.78,
+      "end": 2764.46,
+      "text": "won't be reporting much back at all to bring in enough stability so most people when they start"
+    },
+    {
+      "id": 790,
+      "start": 2764.46,
+      "end": 2769.94,
+      "text": "running ads like way too restrictive with their funnel on who they actually allow to be reported"
+    },
+    {
+      "id": 791,
+      "start": 2769.94,
+      "end": 2770.2000000000003,
+      "text": "back to the platform and that's what we're going to see in our campaigns overall so we're going to"
+    },
+    {
+      "id": 792,
+      "start": 2770.2000000000003,
+      "end": 2770.26,
+      "text": "see a lot of conversions and we're going to see a lot of conversions and we're going to see a lot of conversions"
+    },
+    {
+      "id": 793,
+      "start": 2770.26,
+      "end": 2775.0600000000004,
+      "text": "back to meta at low spends so i want to get personally on lower spend accounts just flow"
+    },
+    {
+      "id": 794,
+      "start": 2775.0600000000004,
+      "end": 2780.5800000000004,
+      "text": "like just get me people through that are within my icp at low spends and on top of that as well"
+    },
+    {
+      "id": 795,
+      "start": 2780.5800000000004,
+      "end": 2784.82,
+      "text": "when they're way too restrictive they'll have like terrible ads that don't get anyone to stop"
+    },
+    {
+      "id": 796,
+      "start": 2784.82,
+      "end": 2788.7400000000002,
+      "text": "and actually watch their stuff they have a weak offer that not a lot of people freaking want"
+    },
+    {
+      "id": 797,
+      "start": 2788.7400000000002,
+      "end": 2794.26,
+      "text": "and they also target way too small the tam all of that together just drastically restricts"
+    },
+    {
+      "id": 798,
+      "start": 2794.26,
+      "end": 2799.94,
+      "text": "your ability to get high volumes of conversions at low spends so meta is going to go crazy"
+    },
+    {
+      "id": 799,
+      "start": 2799.94,
+      "end": 2806.26,
+      "text": "and you will experience this wild volatility and swings in lead quality so what do you got to do"
+    },
+    {
+      "id": 800,
+      "start": 2806.26,
+      "end": 2810.86,
+      "text": "one is again have a great offer that stands out in your market that a lot of people want so people"
+    },
+    {
+      "id": 801,
+      "start": 2810.86,
+      "end": 2814.9,
+      "text": "are like oh shit this is a sick offer i need to learn more about this thing two is sell to a bigger"
+    },
+    {
+      "id": 802,
+      "start": 2814.9,
+      "end": 2819.68,
+      "text": "market so more people can actually see your ads if you sell to like for example insurance agents"
+    },
+    {
+      "id": 803,
+      "start": 2819.68,
+      "end": 2824.1,
+      "text": "which is a massive market there's a lot more people on the ad platform that are scrolling"
+    },
+    {
+      "id": 804,
+      "start": 2824.1,
+      "end": 2829.62,
+      "text": "through and can stop on your ad and opt into your funnel than concrete companies right"
+    },
+    {
+      "id": 805,
+      "start": 2830.7400000000002,
+      "end": 2834.34,
+      "text": "three is have great ads that get a lot of people to stop scroll click and trust you"
+    },
+    {
+      "id": 806,
+      "start": 2834.34,
+      "end": 2838.5,
+      "text": "enough to actually book in a call and please have a good funnel too i'm just assuming that"
+    },
+    {
+      "id": 807,
+      "start": 2839.38,
+      "end": 2845.14,
+      "text": "and then four is have way less friction on your application in your funnel at lower spends so i"
+    },
+    {
+      "id": 808,
+      "start": 2845.14,
+      "end": 2849.62,
+      "text": "let a lot of people personally book in at lower spends and i even will report some of the"
+    },
+    {
+      "id": 809,
+      "start": 2849.62,
+      "end": 2854.7400000000002,
+      "text": "unqualified leads i get back uh in this like if i'm in a good audience pocket i'll let some of"
+    },
+    {
+      "id": 810,
+      "start": 2854.7400000000002,
+      "end": 2859.94,
+      "text": "the unqualified people report back to the platform and it's mainly for this uh i want to use those"
+    },
+    {
+      "id": 811,
+      "start": 2859.94,
+      "end": 2864.98,
+      "text": "unqualified prospects to essentially inflate my conversion numbers so meta keeps me in good"
+    },
+    {
+      "id": 812,
+      "start": 2864.98,
+      "end": 2870.18,
+      "text": "audience pockets longer so if i'm like running ads i'm getting five leads that come through right if"
+    },
+    {
+      "id": 813,
+      "start": 2870.9,
+      "end": 2875.38,
+      "text": "two out of the five are kind of like unqualified but they're still within my icp i'm happy like"
+    },
+    {
+      "id": 814,
+      "start": 2875.38,
+      "end": 2878.5,
+      "text": "that's just keeping me in that pocket with the three other good people longer"
+    },
+    {
+      "id": 815,
+      "start": 2879.62,
+      "end": 2884.66,
+      "text": "so as long as you have some qualified prospects booking in again alongside the unqualified ones"
+    },
+    {
+      "id": 816,
+      "start": 2884.66,
+      "end": 2889.14,
+      "text": "that's fine it's not going to nuke your pixel i know people are all like tweaking about their"
+    },
+    {
+      "id": 817,
+      "start": 2889.14,
+      "end": 2889.7400000000002,
+      "text": "pixel and shit but i'm just saying if you're looking for a good audience pocket then you're"
+    },
+    {
+      "id": 818,
+      "start": 2889.74,
+      "end": 2890.54,
+      "text": "going to want to look at the pixel and see what you're looking for and if you're looking for a"
+    },
+    {
+      "id": 819,
+      "start": 2890.54,
+      "end": 2891.58,
+      "text": "good audience pocket then you're going to want to look at the pixel and see what you're looking for"
+    },
+    {
+      "id": 820,
+      "start": 2891.58,
+      "end": 2896.8599999999997,
+      "text": "the only time i've ever had to make a new pixel because i got nuked was uh when i was running ads"
+    },
+    {
+      "id": 821,
+      "start": 2896.8599999999997,
+      "end": 2902.06,
+      "text": "for gym launch before the actual like book launch event once they like announced the book launch"
+    },
+    {
+      "id": 822,
+      "start": 2902.06,
+      "end": 2908.9399999999996,
+      "text": "that or mosey was doing it just funnel hacker city overnight i had like it was like 3 000 conversions"
+    },
+    {
+      "id": 823,
+      "start": 2908.9399999999996,
+      "end": 2913.66,
+      "text": "on the funnel i was like what the is this so that toasted the pixel but you're fine all"
+    },
+    {
+      "id": 824,
+      "start": 2913.66,
+      "end": 2918.4599999999996,
+      "text": "right um those unqualified prospects are basically tricking the algo to keep you in pockets that are"
+    },
+    {
+      "id": 825,
+      "start": 2918.4599999999996,
+      "end": 2919.66,
+      "text": "still bringing you in good audience pockets and then you're like oh my god i'm not even in the"
+    },
+    {
+      "id": 826,
+      "start": 2919.66,
+      "end": 2924.94,
+      "text": "good people as well long enough just make sure like those unqualified prospects aren't totally"
+    },
+    {
+      "id": 827,
+      "start": 2924.94,
+      "end": 2929.74,
+      "text": "outside of your icp and aren't horrible so i still unlike my forms that are less restrictive like"
+    },
+    {
+      "id": 828,
+      "start": 2929.74,
+      "end": 2934.7799999999997,
+      "text": "screen for industry and niche um i still like if i'm selling the econ brands i don't want home"
+    },
+    {
+      "id": 829,
+      "start": 2934.7799999999997,
+      "end": 2939.8199999999997,
+      "text": "service people to report back so i just won't do like econ brands above 100k like i'll just"
+    },
+    {
+      "id": 830,
+      "start": 2939.8199999999997,
+      "end": 2944.54,
+      "text": "probably remove the revenue question temporarily so you can't be insanely restrictive on who you"
+    },
+    {
+      "id": 831,
+      "start": 2944.54,
+      "end": 2949.58,
+      "text": "allow to report back to the platform as a you know basically when you're running call funnels at low"
+    },
+    {
+      "id": 832,
+      "start": 2949.58,
+      "end": 2954.06,
+      "text": "low spends so unless you're willing to tolerate volatility and have patience listen to this"
+    },
+    {
+      "id": 833,
+      "start": 2954.86,
+      "end": 2959.58,
+      "text": "another method as well is you can technically switch to like a different type of funnel so like"
+    },
+    {
+      "id": 834,
+      "start": 2959.58,
+      "end": 2964.06,
+      "text": "lead forms or low ticket or webinars but they have their own challenges i just wanted to"
+    },
+    {
+      "id": 835,
+      "start": 2964.06,
+      "end": 2969.18,
+      "text": "put this in here for any advanced folk that are watching but um you know they get conversion at"
+    },
+    {
+      "id": 836,
+      "start": 2969.18,
+      "end": 2973.2599999999998,
+      "text": "cheaper cost but again this is not the silver bullet don't just go out and do that today"
+    },
+    {
+      "id": 837,
+      "start": 2973.2599999999998,
+      "end": 2978.06,
+      "text": "i'm just keeping the back of your mind or you could just get balls and spend more money that's"
+    },
+    {
+      "id": 838,
+      "start": 2979.58,
+      "end": 2984.7799999999997,
+      "text": "what i'm doing so to wrap up uh sell to more people make an offer people want and make ads"
+    },
+    {
+      "id": 839,
+      "start": 2984.7799999999997,
+      "end": 2991.58,
+      "text": "that get more people to stop watch and listen and you will print cool any questions yes sir"
+    },
+    {
+      "id": 840,
+      "start": 2992.7799999999997,
+      "end": 2998.46,
+      "text": "so for your what does your creative process look like when you're trying to like get out volume"
+    },
+    {
+      "id": 841,
+      "start": 2999.02,
+      "end": 3002.94,
+      "text": "with creative like because that's kind of like my biggest thing right now is just"
+    },
+    {
+      "id": 842,
+      "start": 3004.14,
+      "end": 3009.42,
+      "text": "volume of like creative so okay yeah whenever some all right so like"
+    },
+    {
+      "id": 843,
+      "start": 3009.74,
+      "end": 3012.7799999999997,
+      "text": "i don't know if this is like the last time i've ever done this but i think like"
+    },
+    {
+      "id": 844,
+      "start": 3012.86,
+      "end": 3017.2599999999998,
+      "text": "volume okay here's the thing i was talking to daniel about this too a good bit like"
+    },
+    {
+      "id": 845,
+      "start": 3018.38,
+      "end": 3022.54,
+      "text": "most like the whole andromeda thing everyone went like hard onto volume"
+    },
+    {
+      "id": 846,
+      "start": 3023.66,
+      "end": 3030.46,
+      "text": "and then they make ads that just suck ass so i would rather you do less like i'm assuming you're"
+    },
+    {
+      "id": 847,
+      "start": 3030.46,
+      "end": 3034.2999999999997,
+      "text": "saying that because like your ads currently aren't hitting and they're probably not hitting just"
+    },
+    {
+      "id": 848,
+      "start": 3034.2999999999997,
+      "end": 3039.02,
+      "text": "because they're not good ads with good formats and good angles so like volume doesn't really solve"
+    },
+    {
+      "id": 849,
+      "start": 3039.02,
+      "end": 3042.08,
+      "text": "what they'll do is they'll go and make like a bunch of just whatever AI ads or"
+    },
+    {
+      "id": 850,
+      "start": 3042.08,
+      "end": 3044.66,
+      "text": "they'll use Manus to make a bunch of scripts and they'll sit down and rip"
+    },
+    {
+      "id": 851,
+      "start": 3044.66,
+      "end": 3047.42,
+      "text": "like 50 fucking direct-to-camera ads that don't that aren't good to begin"
+    },
+    {
+      "id": 852,
+      "start": 3047.42,
+      "end": 3053.06,
+      "text": "with so I'd rather you take like make less ads versus like a high volume but"
+    },
+    {
+      "id": 853,
+      "start": 3053.06,
+      "end": 3057.06,
+      "text": "make them good and then test that I don't just go straight to the volume"
+    },
+    {
+      "id": 854,
+      "start": 3057.06,
+      "end": 3059.96,
+      "text": "because like a lot of times when you're trying to make a high volume of ads to"
+    },
+    {
+      "id": 855,
+      "start": 3059.96,
+      "end": 3063.32,
+      "text": "you're just like reaching for angles and like reaching for stuff that isn't"
+    },
+    {
+      "id": 856,
+      "start": 3063.32,
+      "end": 3066.74,
+      "text": "really there and you're making these like way too hyper specific ads and"
+    },
+    {
+      "id": 857,
+      "start": 3066.74,
+      "end": 3077.5,
+      "text": "angles and it's don't like work so good at so an angle that it kind of like oh"
+    },
+    {
+      "id": 858,
+      "start": 3077.5,
+      "end": 3083.12,
+      "text": "on that I'll give you something after because you kind of have to know like it"
+    },
+    {
+      "id": 859,
+      "start": 3083.12,
+      "end": 3086.18,
+      "text": "basically goes back to the question of alright what's a good cost per call for"
+    },
+    {
+      "id": 860,
+      "start": 3086.18,
+      "end": 3089.3599999999997,
+      "text": "me for example like what should I expect I have a couple calculators I can send"
+    },
+    {
+      "id": 861,
+      "start": 3089.3599999999997,
+      "end": 3092.4199999999996,
+      "text": "you on that because I get that a lot like when people are newer to running"
+    },
+    {
+      "id": 862,
+      "start": 3092.4199999999996,
+      "end": 3094.5,
+      "text": "ads or something they'll ask me like what should my cost per call be it's"
+    },
+    {
+      "id": 863,
+      "start": 3094.5,
+      "end": 3096.72,
+      "text": "like I don't I have no fucking idea I can give you"
+    },
+    {
+      "id": 864,
+      "start": 3096.72,
+      "end": 3101.9599999999996,
+      "text": "a range of stuff like you know usually it's 150 250 300 sometimes and stuff"
+    },
+    {
+      "id": 865,
+      "start": 3101.9599999999996,
+      "end": 3105.6,
+      "text": "maybe even a little bit higher on some offers but totally depends on like your"
+    },
+    {
+      "id": 866,
+      "start": 3105.6,
+      "end": 3110.12,
+      "text": "offer your even like your your like fulfillment costs and everything I"
+    },
+    {
+      "id": 867,
+      "start": 3110.12,
+      "end": 3113.9599999999996,
+      "text": "factor in so I'll send you some stuff on on that if anyone else wants it just hit"
+    },
+    {
+      "id": 868,
+      "start": 3113.9599999999996,
+      "end": 3117.98,
+      "text": "me up but it's literally a calculator it tells you this is what you should it"
+    },
+    {
+      "id": 869,
+      "start": 3117.98,
+      "end": 3121.1,
+      "text": "like if you're below this number you're good if you're above this number you're"
+    },
+    {
+      "id": 870,
+      "start": 3121.1,
+      "end": 3125.9599999999996,
+      "text": "fucked so that'll help you out yes sir"
+    },
+    {
+      "id": 871,
+      "start": 3125.96,
+      "end": 3143.9,
+      "text": "yeah so yeah new new campaign new ads usually if it's a lower spend though I"
+    },
+    {
+      "id": 872,
+      "start": 3143.9,
+      "end": 3147.12,
+      "text": "know the whole like ad fatigue thing is like three days or whatever of low"
+    },
+    {
+      "id": 873,
+      "start": 3147.12,
+      "end": 3151.5,
+      "text": "performance but if you're spending like 150 bucks a day like again you might be"
+    },
+    {
+      "id": 874,
+      "start": 3151.5,
+      "end": 3155.84,
+      "text": "booking calls in at like 250 so it's not it's just not really that like you're not"
+    },
+    {
+      "id": 875,
+      "start": 3155.96,
+      "end": 3160.7,
+      "text": "spending like 200 bucks a day like it's not like fatigue it's just math you know"
+    },
+    {
+      "id": 876,
+      "start": 3160.7,
+      "end": 3165.7200000000003,
+      "text": "so the first thing is like I give them a little bit longer of a cycle it's like"
+    },
+    {
+      "id": 877,
+      "start": 3165.7200000000003,
+      "end": 3169.34,
+      "text": "five to seven days even sometimes if I like really low spends if my cost per"
+    },
+    {
+      "id": 878,
+      "start": 3169.34,
+      "end": 3174.26,
+      "text": "call is like 250 plus but even then if it's not good then yeah I'll spin up"
+    },
+    {
+      "id": 879,
+      "start": 3174.26,
+      "end": 3182.76,
+      "text": "spin up new ads yeah so if it's if it's CBO usually I'll make a new campaign"
+    },
+    {
+      "id": 880,
+      "start": 3182.76,
+      "end": 3185.78,
+      "text": "sometimes I'll just turn off the ad set though and just put it in into there if"
+    },
+    {
+      "id": 881,
+      "start": 3185.78,
+      "end": 3187.6200000000003,
+      "text": "If it's ABO, I'll just turn off that ad set"
+    },
+    {
+      "id": 882,
+      "start": 3187.6200000000003,
+      "end": 3190.98,
+      "text": "and do a new ad set within that ABO."
+    },
+    {
+      "id": 883,
+      "start": 3190.98,
+      "end": 3192.32,
+      "text": "Yeah."
+    },
+    {
+      "id": 884,
+      "start": 3192.32,
+      "end": 3192.82,
+      "text": "Yes, sir?"
+    },
+    {
+      "id": 885,
+      "start": 3192.82,
+      "end": 3195.28,
+      "text": "What are the most LV ads and direct to camera?"
+    },
+    {
+      "id": 886,
+      "start": 3195.28,
+      "end": 3197.44,
+      "text": "How do you think about books?"
+    },
+    {
+      "id": 887,
+      "start": 3197.44,
+      "end": 3201.1400000000003,
+      "text": "Like visual books, text books, what do you think about them?"
+    },
+    {
+      "id": 888,
+      "start": 3201.1400000000003,
+      "end": 3203.6600000000003,
+      "text": "Oh yeah, text books, I always have an overlay on them."
+    },
+    {
+      "id": 889,
+      "start": 3203.6600000000003,
+      "end": 3205.7000000000003,
+      "text": "So I got it from Christian, actually."
+    },
+    {
+      "id": 890,
+      "start": 3205.7000000000003,
+      "end": 3208.1400000000003,
+      "text": "If you look at a lot of his short forms,"
+    },
+    {
+      "id": 891,
+      "start": 3208.1400000000003,
+      "end": 3210.6200000000003,
+      "text": "it's the overlay is right in your face,"
+    },
+    {
+      "id": 892,
+      "start": 3210.6200000000003,
+      "end": 3212.0,
+      "text": "and it grabs your attention."
+    },
+    {
+      "id": 893,
+      "start": 3212.0,
+      "end": 3212.5400000000004,
+      "text": "Yeah."
+    },
+    {
+      "id": 894,
+      "start": 3212.5400000000004,
+      "end": 3213.9,
+      "text": "So you're scrolling, and you're like, oh, I"
+    },
+    {
+      "id": 895,
+      "start": 3213.9,
+      "end": 3215.1800000000003,
+      "text": "know exactly what this is about."
+    },
+    {
+      "id": 896,
+      "start": 3215.18,
+      "end": 3217.94,
+      "text": "So it usually hits a pain point or something like that,"
+    },
+    {
+      "id": 897,
+      "start": 3217.94,
+      "end": 3221.3799999999997,
+      "text": "or just states the offer if it's a sick offer."
+    },
+    {
+      "id": 898,
+      "start": 3221.3799999999997,
+      "end": 3223.48,
+      "text": "So that's how I think about those."
+    },
+    {
+      "id": 899,
+      "start": 3223.48,
+      "end": 3225.9199999999996,
+      "text": "And then obviously stuff like environment needs to be good,"
+    },
+    {
+      "id": 900,
+      "start": 3225.9199999999996,
+      "end": 3227.68,
+      "text": "lighting needs to be good."
+    },
+    {
+      "id": 901,
+      "start": 3227.68,
+      "end": 3230.2,
+      "text": "If I'm trying to just, if I can't really"
+    },
+    {
+      "id": 902,
+      "start": 3230.2,
+      "end": 3231.6,
+      "text": "think of a visual hook, I'll just"
+    },
+    {
+      "id": 903,
+      "start": 3231.6,
+      "end": 3234.04,
+      "text": "do stuff where I'll fucking be sitting,"
+    },
+    {
+      "id": 904,
+      "start": 3234.04,
+      "end": 3237.08,
+      "text": "and I'll stand up or something, or I'll swing like this."
+    },
+    {
+      "id": 905,
+      "start": 3237.08,
+      "end": 3239.14,
+      "text": "Yeah, this movement helps with those ones."
+    },
+    {
+      "id": 906,
+      "start": 3239.14,
+      "end": 3240.14,
+      "text": "Yeah."
+    },
+    {
+      "id": 907,
+      "start": 3240.14,
+      "end": 3241.64,
+      "text": "Yes, sir?"
+    },
+    {
+      "id": 908,
+      "start": 3241.64,
+      "end": 3244.74,
+      "text": "With the direct to camera ads being sort of boring,"
+    },
+    {
+      "id": 909,
+      "start": 3244.74,
+      "end": 3245.18,
+      "text": "are you?"
+    },
+    {
+      "id": 910,
+      "start": 3245.18,
+      "end": 3247.18,
+      "text": "Do you also apply that to the VSLs"
+    },
+    {
+      "id": 911,
+      "start": 3247.18,
+      "end": 3250.3999999999996,
+      "text": "and try to have more creative format there?"
+    },
+    {
+      "id": 912,
+      "start": 3250.3999999999996,
+      "end": 3251.54,
+      "text": "So, OK."
+    },
+    {
+      "id": 913,
+      "start": 3251.54,
+      "end": 3254.4199999999996,
+      "text": "VSLs lately, what I've been testing on some offers,"
+    },
+    {
+      "id": 914,
+      "start": 3254.4199999999996,
+      "end": 3257.06,
+      "text": "I've been doing like trying to script them out"
+    },
+    {
+      "id": 915,
+      "start": 3257.06,
+      "end": 3259.8799999999997,
+      "text": "like YouTube videos and make it more like a YouTube type video."
+    },
+    {
+      "id": 916,
+      "start": 3259.8799999999997,
+      "end": 3261.0,
+      "text": "So I'll script out the hook."
+    },
+    {
+      "id": 917,
+      "start": 3261.0,
+      "end": 3263.64,
+      "text": "We'll have a lot of hyper editing at the beginning."
+    },
+    {
+      "id": 918,
+      "start": 3263.64,
+      "end": 3266.3999999999996,
+      "text": "And then I'll use visual aids like a Miro board and stuff."
+    },
+    {
+      "id": 919,
+      "start": 3266.3999999999996,
+      "end": 3268.46,
+      "text": "So I've been trying to apply that, especially"
+    },
+    {
+      "id": 920,
+      "start": 3268.46,
+      "end": 3269.66,
+      "text": "if the play rate's low."
+    },
+    {
+      "id": 921,
+      "start": 3269.66,
+      "end": 3272.48,
+      "text": "I usually, if I can't get the client to do that initially,"
+    },
+    {
+      "id": 922,
+      "start": 3272.48,
+      "end": 3275.06,
+      "text": "I'll launch with just a basic one."
+    },
+    {
+      "id": 923,
+      "start": 3275.06,
+      "end": 3277.2599999999998,
+      "text": "And then if the play rate's low and engagement rate sucks"
+    },
+    {
+      "id": 924,
+      "start": 3277.2599999999998,
+      "end": 3279.2999999999997,
+      "text": "and all that, then I'll switch to something else."
+    },
+    {
+      "id": 925,
+      "start": 3279.2999999999997,
+      "end": 3282.02,
+      "text": "We have one, I made a reel about it too,"
+    },
+    {
+      "id": 926,
+      "start": 3282.02,
+      "end": 3287.48,
+      "text": "that our current one has like a 65% play rate or something."
+    },
+    {
+      "id": 927,
+      "start": 3287.48,
+      "end": 3290.12,
+      "text": "I think it's like a 15% retention to the pitch."
+    },
+    {
+      "id": 928,
+      "start": 3290.12,
+      "end": 3295.08,
+      "text": "And the pitch is 23 minutes into the video, which is sick."
+    },
+    {
+      "id": 929,
+      "start": 3295.08,
+      "end": 3297.62,
+      "text": "So it's just a YouTube video, basically,"
+    },
+    {
+      "id": 930,
+      "start": 3297.62,
+      "end": 3300.2,
+      "text": "that I made with a pitch at the end of it."
+    },
+    {
+      "id": 931,
+      "start": 3300.2,
+      "end": 3304.18,
+      "text": "So yeah, you can kind of test some of that stuff out."
+    },
+    {
+      "id": 932,
+      "start": 3304.18,
+      "end": 3304.68,
+      "text": "Yep."
+    },
+    {
+      "id": 933,
+      "start": 3305.06,
+      "end": 3307.82,
+      "text": "Anyone else got anything?"
+    },
+    {
+      "id": 934,
+      "start": 3307.82,
+      "end": 3308.32,
+      "text": "Yo."
+    },
+    {
+      "id": 935,
+      "start": 3308.32,
+      "end": 3308.82,
+      "text": "Yeah."
+    },
+    {
+      "id": 936,
+      "start": 3308.82,
+      "end": 3310.5,
+      "text": "Go first?"
+    },
+    {
+      "id": 937,
+      "start": 3310.5,
+      "end": 3311.0,
+      "text": "Fight for it."
+    },
+    {
+      "id": 938,
+      "start": 3311.0,
+      "end": 3312.12,
+      "text": "Just like fucking swing."
+    },
+    {
+      "id": 939,
+      "start": 3312.12,
+      "end": 3314.62,
+      "text": "Oh my god."
+    },
+    {
+      "id": 940,
+      "start": 3314.62,
+      "end": 3322.06,
+      "text": "There was an offer, one that was like paying per 1,000."
+    },
+    {
+      "id": 941,
+      "start": 3322.06,
+      "end": 3322.9,
+      "text": "How does that?"
+    },
+    {
+      "id": 942,
+      "start": 3322.9,
+      "end": 3324.88,
+      "text": "Let me find it."
+    },
+    {
+      "id": 943,
+      "start": 3324.88,
+      "end": 3325.38,
+      "text": "Let me find it."
+    },
+    {
+      "id": 944,
+      "start": 3325.38,
+      "end": 3325.88,
+      "text": "Hold up."
+    },
+    {
+      "id": 945,
+      "start": 3325.88,
+      "end": 3327.74,
+      "text": "Yeah."
+    },
+    {
+      "id": 946,
+      "start": 3327.74,
+      "end": 3329.0,
+      "text": "Yeah, theirs is crazy."
+    },
+    {
+      "id": 947,
+      "start": 3329.0,
+      "end": 3330.18,
+      "text": "They have a."
+    },
+    {
+      "id": 948,
+      "start": 3330.18,
+      "end": 3332.7999999999997,
+      "text": "That's so interesting to me as a content agency,"
+    },
+    {
+      "id": 949,
+      "start": 3332.7999999999997,
+      "end": 3335.06,
+      "text": "because it's like, how do you?"
+    },
+    {
+      "id": 950,
+      "start": 3335.06,
+      "end": 3338.44,
+      "text": "How do you determine if the views are valid?"
+    },
+    {
+      "id": 951,
+      "start": 3338.44,
+      "end": 3342.34,
+      "text": "Like, I can create a reel that can get 5 million views easily."
+    },
+    {
+      "id": 952,
+      "start": 3342.34,
+      "end": 3342.94,
+      "text": "Yeah, this one."
+    },
+    {
+      "id": 953,
+      "start": 3342.94,
+      "end": 3346.04,
+      "text": "So it's just like, would they just run that up and just like?"
+    },
+    {
+      "id": 954,
+      "start": 3346.04,
+      "end": 3346.7599999999998,
+      "text": "Yeah."
+    },
+    {
+      "id": 955,
+      "start": 3346.7599999999998,
+      "end": 3350.02,
+      "text": "So on that side, I honestly have no idea how they track it."
+    },
+    {
+      "id": 956,
+      "start": 3350.02,
+      "end": 3351.12,
+      "text": "I'll find out for you, though."
+    },
+    {
+      "id": 957,
+      "start": 3351.12,
+      "end": 3356.2799999999997,
+      "text": "But yeah, it's transparent to the client as well and them."
+    },
+    {
+      "id": 958,
+      "start": 3356.2799999999997,
+      "end": 3358.66,
+      "text": "But yeah, it's a sick offer."
+    },
+    {
+      "id": 959,
+      "start": 3358.66,
+      "end": 3360.16,
+      "text": "It's literally like, I will get you views."
+    },
+    {
+      "id": 960,
+      "start": 3360.16,
+      "end": 3362.68,
+      "text": "You pay per 1,000 real views."
+    },
+    {
+      "id": 961,
+      "start": 3362.68,
+      "end": 3363.62,
+      "text": "And it has a gear."
+    },
+    {
+      "id": 962,
+      "start": 3363.62,
+      "end": 3364.86,
+      "text": "It's like, what the fuck?"
+    },
+    {
+      "id": 963,
+      "start": 3364.86,
+      "end": 3366.5,
+      "text": "And it's AI UGC content."
+    },
+    {
+      "id": 964,
+      "start": 3366.5,
+      "end": 3368.2200000000003,
+      "text": "So it's like, damn."
+    },
+    {
+      "id": 965,
+      "start": 3368.2200000000003,
+      "end": 3370.42,
+      "text": "Yeah, it's a crazy offer."
+    },
+    {
+      "id": 966,
+      "start": 3370.42,
+      "end": 3370.92,
+      "text": "Yeah."
+    },
+    {
+      "id": 967,
+      "start": 3370.92,
+      "end": 3375.58,
+      "text": "So for this one, though, and the ultimate question I have,"
+    },
+    {
+      "id": 968,
+      "start": 3375.58,
+      "end": 3381.96,
+      "text": "is to solve the big problem, the one that I always, as content,"
+    },
+    {
+      "id": 969,
+      "start": 3381.96,
+      "end": 3388.56,
+      "text": "is always like for the ad guys, you have your actual result"
+    },
+    {
+      "id": 970,
+      "start": 3388.56,
+      "end": 3393.56,
+      "text": "that comes and someone spends money on necessarily,"
+    },
+    {
+      "id": 971,
+      "start": 3393.56,
+      "end": 3394.7400000000002,
+      "text": "like you can't take a million views."
+    },
+    {
+      "id": 972,
+      "start": 3394.74,
+      "end": 3401.3599999999997,
+      "text": "But what what's your take on how closely this actually solves the big problem?"
+    },
+    {
+      "id": 973,
+      "start": 3401.3599999999997,
+      "end": 3411.8399999999997,
+      "text": "Because I could also say as a business, my problem is I don't have enough views."
+    },
+    {
+      "id": 974,
+      "start": 3411.8399999999997,
+      "end": 3415.9199999999996,
+      "text": "My problem is I don't have enough revenue."
+    },
+    {
+      "id": 975,
+      "start": 3415.9199999999996,
+      "end": 3416.9199999999996,
+      "text": "Yeah."
+    },
+    {
+      "id": 976,
+      "start": 3416.9199999999996,
+      "end": 3420.8799999999997,
+      "text": "A big thing for them was like the big problem that they were really leaning into with this"
+    },
+    {
+      "id": 977,
+      "start": 3420.8799999999997,
+      "end": 3423.2999999999997,
+      "text": "offer is the pain of having to film content."
+    },
+    {
+      "id": 978,
+      "start": 3423.3,
+      "end": 3426.54,
+      "text": "Like that was something that continuously was like a huge pain."
+    },
+    {
+      "id": 979,
+      "start": 3426.6200000000003,
+      "end": 3428.32,
+      "text": "I mean, some of you guys have probably tried to make content."
+    },
+    {
+      "id": 980,
+      "start": 3428.42,
+      "end": 3430.04,
+      "text": "You sit down and you're like, oh, this fucking sucks."
+    },
+    {
+      "id": 981,
+      "start": 3430.5800000000004,
+      "end": 3432.6800000000003,
+      "text": "And that's like a huge thing for them."
+    },
+    {
+      "id": 982,
+      "start": 3432.7000000000003,
+      "end": 3438.8,
+      "text": "It's like you literally just get views and like we didn't really have to like tie anything back to revenue or whatever."
+    },
+    {
+      "id": 983,
+      "start": 3438.9,
+      "end": 3443.2200000000003,
+      "text": "That might be something down the line if a lot of people start to like copy this offer and sophistication goes up, yada, yada, yada."
+    },
+    {
+      "id": 984,
+      "start": 3443.7000000000003,
+      "end": 3446.02,
+      "text": "But yeah, like that was a huge pain."
+    },
+    {
+      "id": 985,
+      "start": 3446.02,
+      "end": 3449.82,
+      "text": "That was the big problem that it really solves was just you don't have to film content."
+    },
+    {
+      "id": 986,
+      "start": 3450.0600000000004,
+      "end": 3451.6200000000003,
+      "text": "And like literally you don't have to script."
+    },
+    {
+      "id": 987,
+      "start": 3451.62,
+      "end": 3454.2799999999997,
+      "text": "You don't have to look at our scripts and then modify stuff."
+    },
+    {
+      "id": 988,
+      "start": 3454.4,
+      "end": 3455.4,
+      "text": "You don't have to like set a camera up."
+    },
+    {
+      "id": 989,
+      "start": 3455.44,
+      "end": 3456.08,
+      "text": "You don't have to buy a camera."
+    },
+    {
+      "id": 990,
+      "start": 3457.0,
+      "end": 3460.14,
+      "text": "Like I hired a content agency, which is a big agency a while back."
+    },
+    {
+      "id": 991,
+      "start": 3461.02,
+      "end": 3465.8599999999997,
+      "text": "And like, dude, they sent me I paid for 30 short form pieces of content."
+    },
+    {
+      "id": 992,
+      "start": 3466.52,
+      "end": 3468.58,
+      "text": "And they said, like, we scripted out and all that."
+    },
+    {
+      "id": 993,
+      "start": 3468.64,
+      "end": 3469.72,
+      "text": "We edit it each month."
+    },
+    {
+      "id": 994,
+      "start": 3469.74,
+      "end": 3470.24,
+      "text": "I was like, cool."
+    },
+    {
+      "id": 995,
+      "start": 3470.92,
+      "end": 3473.9,
+      "text": "I consider myself to be kind of a smart person."
+    },
+    {
+      "id": 996,
+      "start": 3475.06,
+      "end": 3479.68,
+      "text": "And like I was looking at these fucking scripts and I was like, what is this?"
+    },
+    {
+      "id": 997,
+      "start": 3479.68,
+      "end": 3480.52,
+      "text": "Like, what am I?"
+    },
+    {
+      "id": 998,
+      "start": 3480.7999999999997,
+      "end": 3481.58,
+      "text": "I had to have."
+    },
+    {
+      "id": 999,
+      "start": 3481.62,
+      "end": 3484.92,
+      "text": "I had my camera here sometimes pointing down at me this way."
+    },
+    {
+      "id": 1000,
+      "start": 3485.16,
+      "end": 3488.4,
+      "text": "And then the other one I had to be like sitting on the roof of my car."
+    },
+    {
+      "id": 1001,
+      "start": 3488.62,
+      "end": 3490.7999999999997,
+      "text": "And then the other one I had to like on top of that."
+    },
+    {
+      "id": 1002,
+      "start": 3490.7999999999997,
+      "end": 3493.7999999999997,
+      "text": "So I had to modify some of the scripts and it was like, what the fuck even is this?"
+    },
+    {
+      "id": 1003,
+      "start": 3493.7999999999997,
+      "end": 3494.64,
+      "text": "Like, this is awful."
+    },
+    {
+      "id": 1004,
+      "start": 3494.66,
+      "end": 3496.92,
+      "text": "So I had to insert things."
+    },
+    {
+      "id": 1005,
+      "start": 3496.92,
+      "end": 3498.06,
+      "text": "I had like screen record stuff."
+    },
+    {
+      "id": 1006,
+      "start": 3498.06,
+      "end": 3500.2999999999997,
+      "text": "Like it was just this whole just crazy thing."
+    },
+    {
+      "id": 1007,
+      "start": 3501.48,
+      "end": 3503.52,
+      "text": "So I wouldn't have bought if I knew that ahead of time."
+    },
+    {
+      "id": 1008,
+      "start": 3503.8599999999997,
+      "end": 3508.62,
+      "text": "But yeah, like that's a big pain that they solved specifically."
+    },
+    {
+      "id": 1009,
+      "start": 3508.64,
+      "end": 3509.7,
+      "text": "So yeah."
+    },
+    {
+      "id": 1010,
+      "start": 3510.8599999999997,
+      "end": 3511.12,
+      "text": "Yep."
+    },
+    {
+      "id": 1011,
+      "start": 3511.62,
+      "end": 3513.72,
+      "text": "So I do pull emails."
+    },
+    {
+      "id": 1012,
+      "start": 3513.72,
+      "end": 3518.62,
+      "text": "I don't do paid ads, but interested to know kind of coming up with the offer and clients"
+    },
+    {
+      "id": 1013,
+      "start": 3518.62,
+      "end": 3521.22,
+      "text": "rejecting the offers or things like that."
+    },
+    {
+      "id": 1014,
+      "start": 3521.22,
+      "end": 3524.52,
+      "text": "Like that entire process, the results are obviously very dependent on that."
+    },
+    {
+      "id": 1015,
+      "start": 3524.7599999999998,
+      "end": 3525.06,
+      "text": "Yeah."
+    },
+    {
+      "id": 1016,
+      "start": 3525.06,
+      "end": 3526.98,
+      "text": "It's kind of like objection handling with them sometimes."
+    },
+    {
+      "id": 1017,
+      "start": 3527.1,
+      "end": 3532.08,
+      "text": "Um, if it's, if it's something that's going to like definitively break their operations,"
+    },
+    {
+      "id": 1018,
+      "start": 3532.08,
+      "end": 3534.38,
+      "text": "then like, okay, I will modify some stuff."
+    },
+    {
+      "id": 1019,
+      "start": 3534.38,
+      "end": 3538.6,
+      "text": "But most of the time it's like there are most of them."
+    },
+    {
+      "id": 1020,
+      "start": 3538.6,
+      "end": 3539.64,
+      "text": "The offers are kind of decent."
+    },
+    {
+      "id": 1021,
+      "start": 3539.64,
+      "end": 3541.5,
+      "text": "I have to tweak a couple of things with like this."
+    },
+    {
+      "id": 1022,
+      "start": 3541.5,
+      "end": 3541.6,
+      "text": "Check."
+    },
+    {
+      "id": 1023,
+      "start": 3541.62,
+      "end": 3542.52,
+      "text": "Checklist and add a few things."
+    },
+    {
+      "id": 1024,
+      "start": 3542.52,
+      "end": 3547.46,
+      "text": "I literally just go through this with all of them and I'm not the presentation, but like the checklist, make sure we have it."
+    },
+    {
+      "id": 1025,
+      "start": 3547.8599999999997,
+      "end": 3549.72,
+      "text": "And, um, I go through like one thing."
+    },
+    {
+      "id": 1026,
+      "start": 3549.72,
+      "end": 3551.58,
+      "text": "I'm like, you see how this could make sense and work."
+    },
+    {
+      "id": 1027,
+      "start": 3551.58,
+      "end": 3551.88,
+      "text": "Cool."
+    },
+    {
+      "id": 1028,
+      "start": 3551.88,
+      "end": 3552.7599999999998,
+      "text": "All right, let's lock that in."
+    },
+    {
+      "id": 1029,
+      "start": 3552.7599999999998,
+      "end": 3553.68,
+      "text": "You just go down the list."
+    },
+    {
+      "id": 1030,
+      "start": 3553.98,
+      "end": 3559.7999999999997,
+      "text": "Um, really most of the time lately it's been getting them to expand outside of a certain market."
+    },
+    {
+      "id": 1031,
+      "start": 3560.2799999999997,
+      "end": 3566.46,
+      "text": "So like, um, one guy that I was talking to recently, he was like, I only sell to med spas and I was like, why?"
+    },
+    {
+      "id": 1032,
+      "start": 3566.52,
+      "end": 3571.4,
+      "text": "He's like, well, I've, I have two case studies for med spas and it's like, you couldn't just like solve that."
+    },
+    {
+      "id": 1033,
+      "start": 3571.4,
+      "end": 3571.62,
+      "text": "Same."
+    },
+    {
+      "id": 1034,
+      "start": 3571.62,
+      "end": 3573.42,
+      "text": "Same thing for other niche."
+    },
+    {
+      "id": 1035,
+      "start": 3573.42,
+      "end": 3573.8199999999997,
+      "text": "There every day."
+    },
+    {
+      "id": 1036,
+      "start": 3573.8199999999997,
+      "end": 3574.92,
+      "text": "Oh, well they're going to give me an objection."
+    },
+    {
+      "id": 1037,
+      "start": 3574.92,
+      "end": 3577.8399999999997,
+      "text": "Have you done that for my niche before and stuff?"
+    },
+    {
+      "id": 1038,
+      "start": 3577.8399999999997,
+      "end": 3579.68,
+      "text": "It's like, how many times have they even come up on sales calls?"
+    },
+    {
+      "id": 1039,
+      "start": 3579.68,
+      "end": 3582.42,
+      "text": "If it does like, all right, chalk it up to the fucking game or try to get around it."
+    },
+    {
+      "id": 1040,
+      "start": 3582.42,
+      "end": 3585.7799999999997,
+      "text": "So, um, yeah, usually it's like solving that."
+    },
+    {
+      "id": 1041,
+      "start": 3586.38,
+      "end": 3588.8399999999997,
+      "text": "And that's probably a similar thing for you guys."
+    },
+    {
+      "id": 1042,
+      "start": 3588.8399999999997,
+      "end": 3592.16,
+      "text": "I talked to a lot of cold email guys and they're like, yeah, they want to target this very specific thing."
+    },
+    {
+      "id": 1043,
+      "start": 3592.16,
+      "end": 3594.8399999999997,
+      "text": "And it's just asking them, why can't you expand that?"
+    },
+    {
+      "id": 1044,
+      "start": 3595.3199999999997,
+      "end": 3598.44,
+      "text": "And usually it's a sales problem or it's again, like some bias that they have."
+    },
+    {
+      "id": 1045,
+      "start": 3599.0,
+      "end": 3599.18,
+      "text": "Yeah."
+    },
+    {
+      "id": 1046,
+      "start": 3599.18,
+      "end": 3601.3199999999997,
+      "text": "You can like perceive the bias prior."
+    },
+    {
+      "id": 1047,
+      "start": 3601.62,
+      "end": 3602.62,
+      "text": "Or their case study."
+    },
+    {
+      "id": 1048,
+      "start": 3602.94,
+      "end": 3603.2999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 1049,
+      "start": 3603.3599999999997,
+      "end": 3604.44,
+      "text": "I love the case study thing."
+    },
+    {
+      "id": 1050,
+      "start": 3604.8399999999997,
+      "end": 3605.2799999999997,
+      "text": "It's like, cool."
+    },
+    {
+      "id": 1051,
+      "start": 3605.2799999999997,
+      "end": 3608.74,
+      "text": "So you're just going to do this for the rest of your life at only service med spas."
+    },
+    {
+      "id": 1052,
+      "start": 3608.8199999999997,
+      "end": 3612.24,
+      "text": "So yeah, yeah, it works well."
+    },
+    {
+      "id": 1053,
+      "start": 3612.2799999999997,
+      "end": 3612.8599999999997,
+      "text": "I just go through it."
+    },
+    {
+      "id": 1054,
+      "start": 3612.8599999999997,
+      "end": 3615.24,
+      "text": "It's like, here makes it like brain dead for me too."
+    },
+    {
+      "id": 1055,
+      "start": 3615.3599999999997,
+      "end": 3618.54,
+      "text": "So we get that a lot on, sorry to interrupt."
+    },
+    {
+      "id": 1056,
+      "start": 3618.54,
+      "end": 3619.92,
+      "text": "We get that a lot on cold emails."
+    },
+    {
+      "id": 1057,
+      "start": 3620.46,
+      "end": 3626.88,
+      "text": "And Nick will be talking on cold emails for a while and a little bit, but I don't know how you experience it too."
+    },
+    {
+      "id": 1058,
+      "start": 3626.88,
+      "end": 3631.4,
+      "text": "But when you sell like the frog rather than the specific niche, can they ask, do you have a case study?"
+    },
+    {
+      "id": 1059,
+      "start": 3631.4,
+      "end": 3632.9,
+      "text": "Maybe for their specific offer?"
+    },
+    {
+      "id": 1060,
+      "start": 3633.56,
+      "end": 3639.98,
+      "text": "Obviously you'll accumulate them over time, but if you don't, it's just like, well, if it worked for this offer, why would it work for yours?"
+    },
+    {
+      "id": 1061,
+      "start": 3639.98,
+      "end": 3644.3,
+      "text": "All we're doing is putting your offer in front of prospects in your target market."
+    },
+    {
+      "id": 1062,
+      "start": 3644.48,
+      "end": 3644.9,
+      "text": "The region."
+    },
+    {
+      "id": 1063,
+      "start": 3645.84,
+      "end": 3649.82,
+      "text": "Like it's nothing unique to this specific market that works well."
+    },
+    {
+      "id": 1064,
+      "start": 3649.82,
+      "end": 3650.9,
+      "text": "It's not over here."
+    },
+    {
+      "id": 1065,
+      "start": 3650.9,
+      "end": 3652.88,
+      "text": "It's just the concept of cold emails."
+    },
+    {
+      "id": 1066,
+      "start": 3652.88,
+      "end": 3657.92,
+      "text": "We're putting your offer in front of your prospects in an email."
+    },
+    {
+      "id": 1067,
+      "start": 3658.46,
+      "end": 3661.38,
+      "text": "It's like once you say it that way, so it's like, oh, it's."
+    },
+    {
+      "id": 1068,
+      "start": 3661.4,
+      "end": 3667.96,
+      "text": "So you don't think if I put your offer in front of people that are interested in an email format that it works?"
+    },
+    {
+      "id": 1069,
+      "start": 3669.26,
+      "end": 3671.78,
+      "text": "It's like, actually, do you think it works?"
+    },
+    {
+      "id": 1070,
+      "start": 3672.1600000000003,
+      "end": 3677.4,
+      "text": "I don't know if I run an issue as much as lately as much as I think I saw Nicky tweet something like this too."
+    },
+    {
+      "id": 1071,
+      "start": 3677.4,
+      "end": 3678.64,
+      "text": "Like we're paid for meeting too."
+    },
+    {
+      "id": 1072,
+      "start": 3678.86,
+      "end": 3684.1600000000003,
+      "text": "So like convincing, like having that conversation of improving the offer and getting more out of the offer."
+    },
+    {
+      "id": 1073,
+      "start": 3685.2200000000003,
+      "end": 3689.9,
+      "text": "They, yeah, it's more of like that."
+    },
+    {
+      "id": 1074,
+      "start": 3690.4,
+      "end": 3691.36,
+      "text": "I mean, we do a pretty good job."
+    },
+    {
+      "id": 1075,
+      "start": 3691.4,
+      "end": 3693.26,
+      "text": "But overall, I'm just interested."
+    },
+    {
+      "id": 1076,
+      "start": 3693.44,
+      "end": 3693.98,
+      "text": "It's interesting."
+    },
+    {
+      "id": 1077,
+      "start": 3693.98,
+      "end": 3694.64,
+      "text": "You're in the guy's head."
+    },
+    {
+      "id": 1078,
+      "start": 3696.64,
+      "end": 3698.9,
+      "text": "Yeah, I'll take one more."
+    },
+    {
+      "id": 1079,
+      "start": 3698.96,
+      "end": 3699.32,
+      "text": "Go for it."
+    },
+    {
+      "id": 1080,
+      "start": 3699.98,
+      "end": 3705.56,
+      "text": "This fine-tuning that you do where you push on qualified people in so that you stay in the pocket."
+    },
+    {
+      "id": 1081,
+      "start": 3706.76,
+      "end": 3709.2200000000003,
+      "text": "Is that something that you're doing constantly or is that just."
+    },
+    {
+      "id": 1082,
+      "start": 3709.58,
+      "end": 3712.82,
+      "text": "I'll get, I'll get out of it once I get the higher spend for sure."
+    },
+    {
+      "id": 1083,
+      "start": 3713.6600000000003,
+      "end": 3715.5,
+      "text": "At lower spend, I'll keep that going."
+    },
+    {
+      "id": 1084,
+      "start": 3715.5,
+      "end": 3717.06,
+      "text": "So you just want to get flow through."
+    },
+    {
+      "id": 1085,
+      "start": 3717.12,
+      "end": 3721.26,
+      "text": "The funny thing too is like I've had some guys do that and they see like."
+    },
+    {
+      "id": 1086,
+      "start": 3721.4,
+      "end": 3723.02,
+      "text": "Like, especially the revenue question."
+    },
+    {
+      "id": 1087,
+      "start": 3723.06,
+      "end": 3726.98,
+      "text": "They'll get somebody that like marks zero to like 30K or whatever, zero to 50K."
+    },
+    {
+      "id": 1088,
+      "start": 3727.2200000000003,
+      "end": 3736.1800000000003,
+      "text": "And they'll come through it, especially like it's funny that some of the SaaS guys that sell to like software companies and they'll come through like, oh, yeah, we're like just spinning up a new segment or whatever, a new product and stuff."
+    },
+    {
+      "id": 1089,
+      "start": 3736.1800000000003,
+      "end": 3738.2200000000003,
+      "text": "But yeah, it's pretty revenue, but like we're heavily funded."
+    },
+    {
+      "id": 1090,
+      "start": 3738.2200000000003,
+      "end": 3739.02,
+      "text": "They're like, oh, fuck."
+    },
+    {
+      "id": 1091,
+      "start": 3739.02,
+      "end": 3743.4,
+      "text": "All right, let's do this thing to actually get some people that are coming through that are good."
+    },
+    {
+      "id": 1092,
+      "start": 3743.6,
+      "end": 3751.2200000000003,
+      "text": "And what I'll do too, as a side note is for the unqualified people, typically what I'll do is if I need to protect."
+    },
+    {
+      "id": 1093,
+      "start": 3751.2200000000003,
+      "end": 3751.38,
+      "text": "Count."
+    },
+    {
+      "id": 1094,
+      "start": 3751.4,
+      "end": 3756.98,
+      "text": "Under space, then I'll just like send them off to a confirmation page with like I won't allow them to actually book."
+    },
+    {
+      "id": 1095,
+      "start": 3756.98,
+      "end": 3758.54,
+      "text": "They'll go from the app to the confirmation page."
+    },
+    {
+      "id": 1096,
+      "start": 3758.54,
+      "end": 3762.96,
+      "text": "I'll try and triage them or they'll go to like a deprioritized like 15 minute calendar or something."
+    },
+    {
+      "id": 1097,
+      "start": 3762.96,
+      "end": 3765.44,
+      "text": "So it doesn't take out like main slots on the calendar."
+    },
+    {
+      "id": 1098,
+      "start": 3766.34,
+      "end": 3768.52,
+      "text": "But yeah, once I get up like higher spends, I get more stability."
+    },
+    {
+      "id": 1099,
+      "start": 3768.52,
+      "end": 3770.78,
+      "text": "Like, yeah, I'm getting more restricted with it."
+    },
+    {
+      "id": 1100,
+      "start": 3772.3,
+      "end": 3772.52,
+      "text": "Yep."
+    },
+    {
+      "id": 1101,
+      "start": 3772.76,
+      "end": 3773.1800000000003,
+      "text": "Take one more."
+    },
+    {
+      "id": 1102,
+      "start": 3773.28,
+      "end": 3773.58,
+      "text": "Go for it."
+    },
+    {
+      "id": 1103,
+      "start": 3773.58,
+      "end": 3774.4,
+      "text": "Follow up on that."
+    },
+    {
+      "id": 1104,
+      "start": 3774.4,
+      "end": 3781.2200000000003,
+      "text": "Cause for the lead flow, are you still sending the vent first?"
+    },
+    {
+      "id": 1105,
+      "start": 3781.2200000000003,
+      "end": 3781.28,
+      "text": "Yeah."
+    },
+    {
+      "id": 1106,
+      "start": 3781.4,
+      "end": 3783.64,
+      "text": "Schedule."
+    },
+    {
+      "id": 1107,
+      "start": 3783.64,
+      "end": 3783.86,
+      "text": "Yeah."
+    },
+    {
+      "id": 1108,
+      "start": 3785.1600000000003,
+      "end": 3785.4,
+      "text": "Yeah."
+    },
+    {
+      "id": 1109,
+      "start": 3785.4,
+      "end": 3785.8,
+      "text": "Schedule."
+    },
+    {
+      "id": 1110,
+      "start": 3792.0,
+      "end": 3792.64,
+      "text": "Just like padding."
+    },
+    {
+      "id": 1111,
+      "start": 3792.64,
+      "end": 3793.86,
+      "text": "Cause you got to keep it in that."
+    },
+    {
+      "id": 1112,
+      "start": 3793.86,
+      "end": 3794.1,
+      "text": "Yeah."
+    },
+    {
+      "id": 1113,
+      "start": 3794.1600000000003,
+      "end": 3795.52,
+      "text": "It's got a report back of that conversion."
+    },
+    {
+      "id": 1114,
+      "start": 3797.6600000000003,
+      "end": 3797.88,
+      "text": "Yeah."
+    },
+    {
+      "id": 1115,
+      "start": 3797.9,
+      "end": 3798.52,
+      "text": "Just this guy."
+    },
+    {
+      "id": 1116,
+      "start": 3798.58,
+      "end": 3798.78,
+      "text": "Yeah."
+    },
+    {
+      "id": 1117,
+      "start": 3798.78,
+      "end": 3800.58,
+      "text": "Whatever the schedule stands, whatever I'm optimizing around."
+    },
+    {
+      "id": 1118,
+      "start": 3800.84,
+      "end": 3805.2200000000003,
+      "text": "Is it like 50 events across like the ad account or per like ad set?"
+    },
+    {
+      "id": 1119,
+      "start": 3805.4,
+      "end": 3805.64,
+      "text": "Yeah."
+    },
+    {
+      "id": 1120,
+      "start": 3806.56,
+      "end": 3806.9,
+      "text": "That's it."
+    },
+    {
+      "id": 1121,
+      "start": 3806.94,
+      "end": 3811.2200000000003,
+      "text": "It's I've seen it like still get more stability, like 25 to 30 even at times."
+    },
+    {
+      "id": 1122,
+      "start": 3811.22,
+      "end": 3815.8999999999996,
+      "text": "But yeah, 50 is like what they, they say it's been popping up now on ad accounts too."
+    },
+    {
+      "id": 1123,
+      "start": 3816.12,
+      "end": 3818.72,
+      "text": "Some of them where they like gamify it."
+    },
+    {
+      "id": 1124,
+      "start": 3818.72,
+      "end": 3821.4599999999996,
+      "text": "They're like, oh, you're at three out of 50 conversions for the week."
+    },
+    {
+      "id": 1125,
+      "start": 3821.4599999999996,
+      "end": 3822.4599999999996,
+      "text": "It's like, oh damn."
+    },
+    {
+      "id": 1126,
+      "start": 3824.06,
+      "end": 3824.2999999999997,
+      "text": "Yeah."
+    },
+    {
+      "id": 1127,
+      "start": 3825.1,
+      "end": 3825.2599999999998,
+      "text": "Cool."
+    },
+    {
+      "id": 1128,
+      "start": 3825.2599999999998,
+      "end": 3825.5,
+      "text": "Cool."
+    },
+    {
+      "id": 1129,
+      "start": 3826.56,
+      "end": 3826.8399999999997,
+      "text": "Dope."
+    },
+    {
+      "id": 1130,
+      "start": 3826.9199999999996,
+      "end": 3827.3399999999997,
+      "text": "Appreciate y'all."
+    },
+    {
+      "id": 1131,
+      "start": 3827.98,
+      "end": 3828.3199999999997,
+      "text": "Thank you."
+    }
+  ]
+}

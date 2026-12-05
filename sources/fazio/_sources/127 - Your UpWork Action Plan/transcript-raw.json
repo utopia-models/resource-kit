@@ -1,0 +1,530 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 229.94,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.64,
+      "end": 4.5200000000000005,
+      "text": "Okay, so this is going to be your Upwork action plan."
+    },
+    {
+      "id": 1,
+      "start": 4.64,
+      "end": 7.38,
+      "text": "Now let me make this very, very, very, very, very clear."
+    },
+    {
+      "id": 2,
+      "start": 7.96,
+      "end": 12.56,
+      "text": "Many of you, I'm going to assume, may have skipped to this video."
+    },
+    {
+      "id": 3,
+      "start": 13.24,
+      "end": 15.46,
+      "text": "You're like, hey, I just want to go to the action plan."
+    },
+    {
+      "id": 4,
+      "start": 15.6,
+      "end": 19.22,
+      "text": "I don't want to listen to all the other videos in this course."
+    },
+    {
+      "id": 5,
+      "start": 19.78,
+      "end": 24.54,
+      "text": "If that is you, stop this video right now, go back and watch every single video before this."
+    },
+    {
+      "id": 6,
+      "start": 24.8,
+      "end": 27.72,
+      "text": "Do not just skip to this video because if you do,"
+    },
+    {
+      "id": 7,
+      "start": 27.72,
+      "end": 31.88,
+      "text": "you're going to be missing so much context and so much content that you should have watched."
+    },
+    {
+      "id": 8,
+      "start": 32.24,
+      "end": 36.08,
+      "text": "So go back, watch this course in its entirety from start to finish."
+    },
+    {
+      "id": 9,
+      "start": 36.18,
+      "end": 37.46,
+      "text": "It's not going to take you that long."
+    },
+    {
+      "id": 10,
+      "start": 37.76,
+      "end": 38.96,
+      "text": "Just go back and do that."
+    },
+    {
+      "id": 11,
+      "start": 39.12,
+      "end": 43.96,
+      "text": "But if you're here after watching every single video before it, then continue watching."
+    },
+    {
+      "id": 12,
+      "start": 44.26,
+      "end": 46.8,
+      "text": "So what is the Upwork action plan?"
+    },
+    {
+      "id": 13,
+      "start": 47.04,
+      "end": 50.26,
+      "text": "This is everything you need to do this week to get started."
+    },
+    {
+      "id": 14,
+      "start": 50.58,
+      "end": 53.56,
+      "text": "So number one is obviously sign up and then upgrade your account."
+    },
+    {
+      "id": 15,
+      "start": 53.56,
+      "end": 56.94,
+      "text": "So create your Upwork profile, upgrade to Freelancer Plus,"
+    },
+    {
+      "id": 16,
+      "start": 56.94,
+      "end": 59.94,
+      "text": "and fill out every single section in your profile completely."
+    },
+    {
+      "id": 17,
+      "start": 59.94,
+      "end": 63.44,
+      "text": "Again, there is a video on that earlier in one of the modules."
+    },
+    {
+      "id": 18,
+      "start": 63.44,
+      "end": 64.44,
+      "text": "Go watch that."
+    },
+    {
+      "id": 19,
+      "start": 64.44,
+      "end": 67.44,
+      "text": "And again, if you haven't watched this entire course, watch the entire course."
+    },
+    {
+      "id": 20,
+      "start": 67.44,
+      "end": 68.94,
+      "text": "Don't just skip to this video."
+    },
+    {
+      "id": 21,
+      "start": 68.94,
+      "end": 70.64,
+      "text": "Please, for the love of God, do not do that."
+    },
+    {
+      "id": 22,
+      "start": 71.44,
+      "end": 72.94,
+      "text": "Number two is optimize for keywords."
+    },
+    {
+      "id": 23,
+      "start": 72.94,
+      "end": 76.44,
+      "text": "So that is part of working on your profile and getting your profile set up."
+    },
+    {
+      "id": 24,
+      "start": 76.44,
+      "end": 79.44,
+      "text": "Again, we have a document linked in that video where we cover,"
+    },
+    {
+      "id": 25,
+      "start": 79.44,
+      "end": 82.44,
+      "text": "you know, creating your profile and filling out every section."
+    },
+    {
+      "id": 26,
+      "start": 82.44,
+      "end": 86.94,
+      "text": "We have a document link there with the keywords for different business models that are coming up."
+    },
+    {
+      "id": 27,
+      "start": 86.94,
+      "end": 89.94,
+      "text": "And that's what we're going to cover in this, you know, program."
+    },
+    {
+      "id": 28,
+      "start": 89.94,
+      "end": 93.94,
+      "text": "Mention your keyword or keywords 50 plus times in your profile."
+    },
+    {
+      "id": 29,
+      "start": 93.94,
+      "end": 99.94,
+      "text": "Build three to five portfolio items and record a 60 second video intro for your Upwork profile."
+    },
+    {
+      "id": 30,
+      "start": 99.94,
+      "end": 102.94,
+      "text": "On your Upwork profile, again, I'm not going to reiterate this."
+    },
+    {
+      "id": 31,
+      "start": 102.94,
+      "end": 104.94,
+      "text": "Go back and watch those videos on the Upwork profile."
+    },
+    {
+      "id": 32,
+      "start": 104.94,
+      "end": 107.94,
+      "text": "Your portfolio content, to summarize this,"
+    },
+    {
+      "id": 33,
+      "start": 107.94,
+      "end": 112.94,
+      "text": "this should either be real client work or example work you've done for clients."
+    },
+    {
+      "id": 34,
+      "start": 112.94,
+      "end": 115.94,
+      "text": "You have to show competence through your Upwork profile."
+    },
+    {
+      "id": 35,
+      "start": 115.94,
+      "end": 116.94,
+      "text": "So,"
+    },
+    {
+      "id": 36,
+      "start": 116.94,
+      "end": 117.94,
+      "text": "again,"
+    },
+    {
+      "id": 37,
+      "start": 117.94,
+      "end": 120.94,
+      "text": "if you're like me and you've done a lot of work for a ton of different clients,"
+    },
+    {
+      "id": 38,
+      "start": 120.94,
+      "end": 125.94,
+      "text": "that is real client work that you produced for that client that you've worked with,"
+    },
+    {
+      "id": 39,
+      "start": 125.94,
+      "end": 128.94,
+      "text": "you can either put that or if you have no experience,"
+    },
+    {
+      "id": 40,
+      "start": 128.94,
+      "end": 129.94,
+      "text": "you need to show competence."
+    },
+    {
+      "id": 41,
+      "start": 129.94,
+      "end": 131.94,
+      "text": "You have to have one of those two."
+    },
+    {
+      "id": 42,
+      "start": 131.94,
+      "end": 136.94,
+      "text": "And again, if you haven't actually done real work for a client you've actually signed,"
+    },
+    {
+      "id": 43,
+      "start": 136.94,
+      "end": 138.94,
+      "text": "you can still have example work."
+    },
+    {
+      "id": 44,
+      "start": 138.94,
+      "end": 139.94,
+      "text": "For example,"
+    },
+    {
+      "id": 45,
+      "start": 139.94,
+      "end": 143.94,
+      "text": "in Klaviyo Email Marketing, if I had no results whatsoever,"
+    },
+    {
+      "id": 46,
+      "start": 143.94,
+      "end": 145.94,
+      "text": "I would have designs that I've put together."
+    },
+    {
+      "id": 47,
+      "start": 145.94,
+      "end": 150.94,
+      "text": "That look amazing so that I can prove that I have competence and know what I'm doing,"
+    },
+    {
+      "id": 48,
+      "start": 150.94,
+      "end": 154.94,
+      "text": "even if I haven't technically worked with a client before."
+    },
+    {
+      "id": 49,
+      "start": 154.94,
+      "end": 157.94,
+      "text": "Next up is find a job."
+    },
+    {
+      "id": 50,
+      "start": 157.94,
+      "end": 158.94,
+      "text": "Gosh, what?"
+    },
+    {
+      "id": 51,
+      "start": 158.94,
+      "end": 160.94,
+      "text": "Find jobs."
+    },
+    {
+      "id": 52,
+      "start": 160.94,
+      "end": 162.94,
+      "text": "Find jobs and send first proposal."
+    },
+    {
+      "id": 53,
+      "start": 162.94,
+      "end": 164.94,
+      "text": "I don't know why that typo was there."
+    },
+    {
+      "id": 54,
+      "start": 164.94,
+      "end": 165.94,
+      "text": "So,"
+    },
+    {
+      "id": 55,
+      "start": 165.94,
+      "end": 166.94,
+      "text": "use recommended search terms for your business model,"
+    },
+    {
+      "id": 56,
+      "start": 166.94,
+      "end": 169.94,
+      "text": "then start the process of making a banger video for the proposal."
+    },
+    {
+      "id": 57,
+      "start": 169.94,
+      "end": 170.94,
+      "text": "Again,"
+    },
+    {
+      "id": 58,
+      "start": 170.94,
+      "end": 174.94,
+      "text": "Casey covers the Loom video strategy for proposals."
+    },
+    {
+      "id": 59,
+      "start": 174.94,
+      "end": 179.94,
+      "text": "But let me go over here real quick and just show you."
+    },
+    {
+      "id": 60,
+      "start": 179.94,
+      "end": 180.94,
+      "text": "Again, this is covered in other videos,"
+    },
+    {
+      "id": 61,
+      "start": 180.94,
+      "end": 182.94,
+      "text": "but you are going to have,"
+    },
+    {
+      "id": 62,
+      "start": 182.94,
+      "end": 184.94,
+      "text": "once you have built out your entire profile,"
+    },
+    {
+      "id": 63,
+      "start": 184.94,
+      "end": 187.94,
+      "text": "you are going to have a homepage that looks like this,"
+    },
+    {
+      "id": 64,
+      "start": 187.94,
+      "end": 189.94,
+      "text": "where it's going to have jobs, best matches,"
+    },
+    {
+      "id": 65,
+      "start": 189.94,
+      "end": 190.94,
+      "text": "most recent meaning they've,"
+    },
+    {
+      "id": 66,
+      "start": 190.94,
+      "end": 192.94,
+      "text": "you know, most recently been posted,"
+    },
+    {
+      "id": 67,
+      "start": 192.94,
+      "end": 193.94,
+      "text": "et cetera, et cetera."
+    },
+    {
+      "id": 68,
+      "start": 193.94,
+      "end": 194.94,
+      "text": "Very, very simple."
+    },
+    {
+      "id": 69,
+      "start": 194.94,
+      "end": 197.94,
+      "text": "And you're just going to be applying for jobs here."
+    },
+    {
+      "id": 70,
+      "start": 197.94,
+      "end": 203.94,
+      "text": "And then one of my number one pieces of advice is reply fast and you will close faster."
+    },
+    {
+      "id": 71,
+      "start": 203.94,
+      "end": 205.94,
+      "text": "Have Upwork on your phone,"
+    },
+    {
+      "id": 72,
+      "start": 205.94,
+      "end": 206.94,
+      "text": "have notifications turned on,"
+    },
+    {
+      "id": 73,
+      "start": 206.94,
+      "end": 208.94,
+      "text": "reply to messages in under five minutes,"
+    },
+    {
+      "id": 74,
+      "start": 208.94,
+      "end": 211.94,
+      "text": "book calls this week and follow up fast."
+    },
+    {
+      "id": 75,
+      "start": 211.94,
+      "end": 212.94,
+      "text": "That is,"
+    },
+    {
+      "id": 76,
+      "start": 212.94,
+      "end": 213.94,
+      "text": "it's literally that simple."
+    },
+    {
+      "id": 77,
+      "start": 213.94,
+      "end": 216.94,
+      "text": "Now, obviously there's no guarantee that you were going to book calls this week,"
+    },
+    {
+      "id": 78,
+      "start": 216.94,
+      "end": 218.94,
+      "text": "but the point is have Upwork on your phone,"
+    },
+    {
+      "id": 79,
+      "start": 218.94,
+      "end": 219.94,
+      "text": "reply to messages in under five minutes,"
+    },
+    {
+      "id": 80,
+      "start": 219.94,
+      "end": 222.94,
+      "text": "ideally like immediately and follow up fast."
+    },
+    {
+      "id": 81,
+      "start": 222.94,
+      "end": 223.94,
+      "text": "If you do those things,"
+    },
+    {
+      "id": 82,
+      "start": 223.94,
+      "end": 224.94,
+      "text": "you are going to be able to book calls very,"
+    },
+    {
+      "id": 83,
+      "start": 224.94,
+      "end": 225.94,
+      "text": "very, very quickly."
+    },
+    {
+      "id": 84,
+      "start": 225.94,
+      "end": 227.94,
+      "text": "So that is everything."
+    },
+    {
+      "id": 85,
+      "start": 227.94,
+      "end": 228.94,
+      "text": "And yeah,"
+    },
+    {
+      "id": 86,
+      "start": 228.94,
+      "end": 229.94,
+      "text": "let's keep going."
+    }
+  ]
+}

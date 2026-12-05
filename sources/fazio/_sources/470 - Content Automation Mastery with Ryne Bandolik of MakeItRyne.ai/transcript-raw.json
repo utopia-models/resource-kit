@@ -1,0 +1,4196 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 3133.14,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.74,
+      "text": "But we got a ton in here."
+    },
+    {
+      "id": 1,
+      "start": 2.46,
+      "end": 7.24,
+      "text": "Ron, I can send you my three-day idea at the end if that's cool."
+    },
+    {
+      "id": 2,
+      "start": 7.76,
+      "end": 9.66,
+      "text": "So, Ryan, feel free to take it away."
+    },
+    {
+      "id": 3,
+      "start": 9.76,
+      "end": 10.24,
+      "text": "Share the screen."
+    },
+    {
+      "id": 4,
+      "start": 10.32,
+      "end": 11.4,
+      "text": "I'm going to put you in the spotlight now."
+    },
+    {
+      "id": 5,
+      "start": 11.96,
+      "end": 13.86,
+      "text": "And go for it."
+    },
+    {
+      "id": 6,
+      "start": 14.86,
+      "end": 15.16,
+      "text": "Sweet."
+    },
+    {
+      "id": 7,
+      "start": 15.58,
+      "end": 16.26,
+      "text": "Thanks, Lucas."
+    },
+    {
+      "id": 8,
+      "start": 16.26,
+      "end": 21.3,
+      "text": "So, I posted in one of the main chats not too long ago."
+    },
+    {
+      "id": 9,
+      "start": 21.3,
+      "end": 30.200000000000003,
+      "text": "So, really, in being in this program, I think the hardest thing that I've dealt with prior to joining was just bottlenecks, right?"
+    },
+    {
+      "id": 10,
+      "start": 30.240000000000002,
+      "end": 34.7,
+      "text": "So, every single time I had a bottleneck, it would prevent me from making money ultimately."
+    },
+    {
+      "id": 11,
+      "start": 35.22,
+      "end": 46.260000000000005,
+      "text": "And so, since being here and joining a lot of these automation calls, I've realized that we're at a place now with technology where we can essentially alleviate all bottlenecks."
+    },
+    {
+      "id": 12,
+      "start": 46.42,
+      "end": 48.8,
+      "text": "It's just a matter of how we want to go about doing that."
+    },
+    {
+      "id": 13,
+      "start": 49.0,
+      "end": 51.28,
+      "text": "And so, being a guy who's doing it."
+    },
+    {
+      "id": 14,
+      "start": 51.419999999999995,
+      "end": 51.919999999999995,
+      "text": "AI automation."
+    },
+    {
+      "id": 15,
+      "start": 52.419999999999995,
+      "end": 53.419999999999995,
+      "text": "That's what I'm selling."
+    },
+    {
+      "id": 16,
+      "start": 53.559999999999995,
+      "end": 54.14,
+      "text": "That's my offer."
+    },
+    {
+      "id": 17,
+      "start": 54.36,
+      "end": 55.16,
+      "text": "That's what I enjoy doing."
+    },
+    {
+      "id": 18,
+      "start": 55.54,
+      "end": 57.14,
+      "text": "Because that's going to be a signal."
+    },
+    {
+      "id": 19,
+      "start": 59.36,
+      "end": 59.72,
+      "text": "Sorry."
+    },
+    {
+      "id": 20,
+      "start": 60.379999999999995,
+      "end": 60.54,
+      "text": "Yeah."
+    },
+    {
+      "id": 21,
+      "start": 60.58,
+      "end": 62.98,
+      "text": "So, that's what I enjoy doing is AI automation."
+    },
+    {
+      "id": 22,
+      "start": 63.28,
+      "end": 72.88,
+      "text": "And so, from doing AI automation, like a lot of folks that I've talked to in this agency have talked about how it's really hard to sell that as a cold offer."
+    },
+    {
+      "id": 23,
+      "start": 73.0,
+      "end": 74.52,
+      "text": "It's hard to do cold email with AI automation."
+    },
+    {
+      "id": 24,
+      "start": 74.72,
+      "end": 76.03999999999999,
+      "text": "It's hard to get people interested."
+    },
+    {
+      "id": 25,
+      "start": 76.82,
+      "end": 78.62,
+      "text": "And so, I was on a call with Fazio."
+    },
+    {
+      "id": 26,
+      "start": 78.74,
+      "end": 81.28,
+      "text": "And he basically said, hey, you need to do AI automation."
+    },
+    {
+      "id": 27,
+      "start": 81.4,
+      "end": 82.16,
+      "text": "Do content."
+    },
+    {
+      "id": 28,
+      "start": 82.44,
+      "end": 83.9,
+      "text": "Like, you've got to do it every single day."
+    },
+    {
+      "id": 29,
+      "start": 84.52,
+      "end": 86.78,
+      "text": "And I'm not someone who likes doing content."
+    },
+    {
+      "id": 30,
+      "start": 86.9,
+      "end": 87.96000000000001,
+      "text": "I hate being behind the camera."
+    },
+    {
+      "id": 31,
+      "start": 88.36,
+      "end": 90.88,
+      "text": "And I was like, I've got to figure out a way so I can freaking do this."
+    },
+    {
+      "id": 32,
+      "start": 92.32000000000001,
+      "end": 95.24000000000001,
+      "text": "And so, I was like, well, there's got to be a way I can automate this."
+    },
+    {
+      "id": 33,
+      "start": 95.9,
+      "end": 98.66,
+      "text": "And so, I have a little bit of a tech background."
+    },
+    {
+      "id": 34,
+      "start": 98.96000000000001,
+      "end": 100.6,
+      "text": "I never really programmed anything."
+    },
+    {
+      "id": 35,
+      "start": 100.74000000000001,
+      "end": 102.88,
+      "text": "But I always had a good understanding for how programming works."
+    },
+    {
+      "id": 36,
+      "start": 102.88,
+      "end": 111.26,
+      "text": "And so, having that knowledge, like I think most of the folks here have, it's really easy to utilize the tools that we have to build."
+    },
+    {
+      "id": 37,
+      "start": 111.26,
+      "end": 122.64,
+      "text": "And so, what I wanted to do was build a full studio that would allow me to spend an hour or two hours a day or even just an hour or two hours a week to do batch content."
+    },
+    {
+      "id": 38,
+      "start": 122.84,
+      "end": 128.4,
+      "text": "So, I could knock out all my content for the whole week and not have to worry about, oh, I missed a day or I missed two days."
+    },
+    {
+      "id": 39,
+      "start": 128.42000000000002,
+      "end": 132.20000000000002,
+      "text": "Because being consistent is obviously the biggest key to doing well in the content space."
+    },
+    {
+      "id": 40,
+      "start": 132.86,
+      "end": 135.34,
+      "text": "So, that's the brief overview."
+    },
+    {
+      "id": 41,
+      "start": 135.68,
+      "end": 137.22,
+      "text": "Let me show you what I built."
+    },
+    {
+      "id": 42,
+      "start": 137.22,
+      "end": 138.68,
+      "text": "So, I'll share my screen."
+    },
+    {
+      "id": 43,
+      "start": 141.26,
+      "end": 151.54,
+      "text": "And essentially, what I did was I created a full studio essentially that has everything I could possibly ever need to help me create content."
+    },
+    {
+      "id": 44,
+      "start": 152.35999999999999,
+      "end": 154.45999999999998,
+      "text": "So, and I'll talk more about this along the way."
+    },
+    {
+      "id": 45,
+      "start": 154.6,
+      "end": 161.78,
+      "text": "I mean, really what this started as was me having a conversation with Claude and using Fable to just say, hey, this is the problem that I have."
+    },
+    {
+      "id": 46,
+      "start": 162.44,
+      "end": 169.44,
+      "text": "Here's the full big picture dream scenario of what I have that will allow me to do better at my content."
+    },
+    {
+      "id": 47,
+      "start": 169.76,
+      "end": 170.85999999999999,
+      "text": "And I just talked through everything."
+    },
+    {
+      "id": 48,
+      "start": 170.86,
+      "end": 173.08,
+      "text": "Like, you know, I'd like to be able to copy people's reels."
+    },
+    {
+      "id": 49,
+      "start": 173.28,
+      "end": 175.68,
+      "text": "I'd like to be able to see what the top performing reels are."
+    },
+    {
+      "id": 50,
+      "start": 175.96,
+      "end": 180.76000000000002,
+      "text": "I'd like to be able to see analytics on, you know, what some other people are posting."
+    },
+    {
+      "id": 51,
+      "start": 180.9,
+      "end": 182.48000000000002,
+      "text": "I want to know who the top creators are."
+    },
+    {
+      "id": 52,
+      "start": 182.76000000000002,
+      "end": 187.10000000000002,
+      "text": "Like, all the things that you see on all the ads, like when people are like, hey, we'll do your content."
+    },
+    {
+      "id": 53,
+      "start": 187.64000000000001,
+      "end": 194.68,
+      "text": "And they talk about, you know, scraping and looking at Appify and looking at YouTube analytics to figure out what you should post."
+    },
+    {
+      "id": 54,
+      "start": 194.68,
+      "end": 196.48000000000002,
+      "text": "I wanted to have that all in one place."
+    },
+    {
+      "id": 55,
+      "start": 197.24,
+      "end": 198.84,
+      "text": "And so, talked through Fable."
+    },
+    {
+      "id": 56,
+      "start": 199.62,
+      "end": 200.68,
+      "text": "Basically built out."
+    },
+    {
+      "id": 57,
+      "start": 200.86,
+      "end": 202.54000000000002,
+      "text": "All the bones of everything I wanted, right?"
+    },
+    {
+      "id": 58,
+      "start": 203.28,
+      "end": 207.70000000000002,
+      "text": "And after doing that, you know, it built it and it was decent."
+    },
+    {
+      "id": 59,
+      "start": 207.84,
+      "end": 211.68,
+      "text": "And then, you know, over the past three weeks, I've just done minor tweaks here and there, right?"
+    },
+    {
+      "id": 60,
+      "start": 211.70000000000002,
+      "end": 213.96,
+      "text": "Like, looking at things like my AI spend."
+    },
+    {
+      "id": 61,
+      "start": 214.34,
+      "end": 217.86,
+      "text": "Like, I don't want to use Claude for everything that gets done in this."
+    },
+    {
+      "id": 62,
+      "start": 218.02,
+      "end": 220.02,
+      "text": "I don't want to use Higgs field for all my graphics."
+    },
+    {
+      "id": 63,
+      "start": 220.02,
+      "end": 227.14000000000001,
+      "text": "Like, I want you to optimize all of the LLMs that I have at my, that I'm utilizing."
+    },
+    {
+      "id": 64,
+      "start": 227.48000000000002,
+      "end": 230.58,
+      "text": "And use the ones that are most cost effective that will do the best job."
+    },
+    {
+      "id": 65,
+      "start": 230.86,
+      "end": 232.24,
+      "text": "So, I'll talk more about that."
+    },
+    {
+      "id": 66,
+      "start": 232.24,
+      "end": 236.92000000000002,
+      "text": "But let me show you the whole studio and then I'll explain some of the tweaks that I made along the way, right?"
+    },
+    {
+      "id": 67,
+      "start": 237.06,
+      "end": 239.26000000000002,
+      "text": "So, you see here, this is my dashboard."
+    },
+    {
+      "id": 68,
+      "start": 239.66000000000003,
+      "end": 242.4,
+      "text": "I built this on just a free ngrok site."
+    },
+    {
+      "id": 69,
+      "start": 242.78,
+      "end": 245.48000000000002,
+      "text": "It was the cheapest way to get it done, to get it working, right?"
+    },
+    {
+      "id": 70,
+      "start": 246.64000000000001,
+      "end": 248.38000000000002,
+      "text": "And so, it's all built right here."
+    },
+    {
+      "id": 71,
+      "start": 248.44000000000003,
+      "end": 249.36,
+      "text": "And so, here's my dashboard."
+    },
+    {
+      "id": 72,
+      "start": 249.84,
+      "end": 251.66000000000003,
+      "text": "Basically, it'll ask what I want to post about today."
+    },
+    {
+      "id": 73,
+      "start": 251.74,
+      "end": 255.5,
+      "text": "So, if I have an idea and I go, hey, I think this is something I want to post about."
+    },
+    {
+      "id": 74,
+      "start": 256.16,
+      "end": 257.34000000000003,
+      "text": "I'll put the idea in here."
+    },
+    {
+      "id": 75,
+      "start": 257.64,
+      "end": 260.32,
+      "text": "I'll choose what type of video."
+    },
+    {
+      "id": 76,
+      "start": 260.32,
+      "end": 260.32,
+      "text": ""
+    },
+    {
+      "id": 77,
+      "start": 260.32,
+      "end": 260.34000000000003,
+      "text": "I'll put the idea in here."
+    },
+    {
+      "id": 78,
+      "start": 260.34000000000003,
+      "end": 260.40000000000003,
+      "text": "I'll put the idea in here."
+    },
+    {
+      "id": 79,
+      "start": 260.40000000000003,
+      "end": 260.46000000000004,
+      "text": "I'll put the idea in here."
+    },
+    {
+      "id": 80,
+      "start": 260.48,
+      "end": 260.56,
+      "text": "I'll put the idea in here."
+    },
+    {
+      "id": 81,
+      "start": 260.66,
+      "end": 262.64,
+      "text": "Whether it's a YouTube video."
+    },
+    {
+      "id": 82,
+      "start": 262.96,
+      "end": 264.72,
+      "text": "Whether I want them to make a carousel for me."
+    },
+    {
+      "id": 83,
+      "start": 265.2,
+      "end": 267.5,
+      "text": "Whether I want it to be just a how-to video."
+    },
+    {
+      "id": 84,
+      "start": 268.18,
+      "end": 268.82,
+      "text": "Maybe it's a ranking."
+    },
+    {
+      "id": 85,
+      "start": 270.12,
+      "end": 278.16,
+      "text": "You start to see posts that you like and then you add to the studio the type of posts that you want to be able to generate."
+    },
+    {
+      "id": 86,
+      "start": 278.64,
+      "end": 280.14,
+      "text": "And so, over time, I've added more and more."
+    },
+    {
+      "id": 87,
+      "start": 280.78,
+      "end": 285.22,
+      "text": "But I guess the main two that I've been focusing on lately are carousels and clips."
+    },
+    {
+      "id": 88,
+      "start": 286.14,
+      "end": 290.42,
+      "text": "So, that's basically like your 60-second reels and then your carousels."
+    },
+    {
+      "id": 89,
+      "start": 290.42,
+      "end": 290.54,
+      "text": "Right?"
+    },
+    {
+      "id": 90,
+      "start": 290.54,
+      "end": 290.56,
+      "text": "Right?"
+    },
+    {
+      "id": 91,
+      "start": 290.56,
+      "end": 297.38,
+      "text": "probably see fazio do uh carousels all the time on his instagram um basically they look like this"
+    },
+    {
+      "id": 92,
+      "start": 297.38,
+      "end": 307.2,
+      "text": "um and this is almost like a complete replica of what fazio does for his uh um carousels i basically"
+    },
+    {
+      "id": 93,
+      "start": 307.2,
+      "end": 314.04,
+      "text": "used my tool to study exactly how he creates his carousels and said hey use my voice and build"
+    },
+    {
+      "id": 94,
+      "start": 314.04,
+      "end": 319.34000000000003,
+      "text": "carousels the same way that he does same branding same underlines i thought his were really cool so"
+    },
+    {
+      "id": 95,
+      "start": 319.34,
+      "end": 323.29999999999995,
+      "text": "i was like all right i'm gonna copy it um and that's the kind of stuff you can do right you"
+    },
+    {
+      "id": 96,
+      "start": 323.29999999999995,
+      "end": 329.9,
+      "text": "look at people that you like um you use combinations of your voice and their work and you build out full"
+    },
+    {
+      "id": 97,
+      "start": 329.9,
+      "end": 340.29999999999995,
+      "text": "creatives or content essentially exactly how that would be so long story short this whole studio is"
+    },
+    {
+      "id": 98,
+      "start": 340.29999999999995,
+      "end": 348.14,
+      "text": "a combination of my voice um creators that i like and top performing posts and it uses all that"
+    },
+    {
+      "id": 99,
+      "start": 348.14,
+      "end": 349.32,
+      "text": "information to generate"
+    },
+    {
+      "id": 100,
+      "start": 349.34,
+      "end": 356.11999999999995,
+      "text": "the content so i'm just gonna like show you one that has already been created just so you get an"
+    },
+    {
+      "id": 101,
+      "start": 356.11999999999995,
+      "end": 361.44,
+      "text": "idea so let's say that um you know i wanted to copy one that i really saw on the on instagram"
+    },
+    {
+      "id": 102,
+      "start": 361.44,
+      "end": 365.64,
+      "text": "that i loved or let's say that um i wanted to create one that i thought over the top of my head"
+    },
+    {
+      "id": 103,
+      "start": 365.64,
+      "end": 370.34,
+      "text": "so i'll put this information i'll click analyze and copy or generate video it'll start generating"
+    },
+    {
+      "id": 104,
+      "start": 370.34,
+      "end": 375.65999999999997,
+      "text": "so once it starts generating it shows up here in my pipeline as building once it's finished"
+    },
+    {
+      "id": 105,
+      "start": 375.65999999999997,
+      "end": 379.14,
+      "text": "building it moves to the next step in my pipeline i wanted this to be kind of like a combat"
+    },
+    {
+      "id": 106,
+      "start": 379.34,
+      "end": 383.76,
+      "text": "on board where like or like um the other one that they use here at client ascension where you can"
+    },
+    {
+      "id": 107,
+      "start": 383.76,
+      "end": 389.9,
+      "text": "kind of have statuses of where your projects are at right so these are all in to record status i"
+    },
+    {
+      "id": 108,
+      "start": 389.9,
+      "end": 395.38,
+      "text": "wanted this to be easy enough where all i have to do every day is go into my pipeline see what's in"
+    },
+    {
+      "id": 109,
+      "start": 395.38,
+      "end": 401.41999999999996,
+      "text": "my to record status and just record the video and so for example let's say i wanted to do this"
+    },
+    {
+      "id": 110,
+      "start": 401.41999999999996,
+      "end": 407.7,
+      "text": "you know three or i asked you to fix a cafe sales sure so i'm going to do that one so if i click on"
+    },
+    {
+      "id": 111,
+      "start": 409.34,
+      "end": 415.15999999999997,
+      "text": "hit record up here it'll show like what the preview is like it shows all the b-roll that"
+    },
+    {
+      "id": 112,
+      "start": 415.15999999999997,
+      "end": 420.14,
+      "text": "automatically got generated and this is just like a rough estimate once it actually goes through"
+    },
+    {
+      "id": 113,
+      "start": 420.14,
+      "end": 424.03999999999996,
+      "text": "and applies it to my video it'll have it match the transcript and it'll be much better but"
+    },
+    {
+      "id": 114,
+      "start": 424.03999999999996,
+      "end": 431.4,
+      "text": "essentially i'll go here to record i'll click start recording it'll count down just like you"
+    },
+    {
+      "id": 115,
+      "start": 431.4,
+      "end": 436.12,
+      "text": "know you would with a loom video has my little face right here has a full transcript in my voice"
+    },
+    {
+      "id": 116,
+      "start": 436.46,
+      "end": 439.29999999999995,
+      "text": "in the top creator's voice and tells"
+    },
+    {
+      "id": 117,
+      "start": 439.34,
+      "end": 445.08,
+      "text": "me exactly what to say. I can change the speed that I want to record. I can change the microphone,"
+    },
+    {
+      "id": 118,
+      "start": 445.23999999999995,
+      "end": 449.06,
+      "text": "the inputs, whatever I want to do. I can change the script if I don't love it. I can edit it if"
+    },
+    {
+      "id": 119,
+      "start": 449.06,
+      "end": 454.47999999999996,
+      "text": "I'm like, hey, you know, that sounds too AI. I can change it. Or as I'm recording this video,"
+    },
+    {
+      "id": 120,
+      "start": 455.14,
+      "end": 462.15999999999997,
+      "text": "I can just kind of riff a little bit. You know, I don't have to follow the script exactly. As long"
+    },
+    {
+      "id": 121,
+      "start": 462.15999999999997,
+      "end": 467.21999999999997,
+      "text": "as I stay within the time frame that the video is set for. So I think this one's like 60 seconds."
+    },
+    {
+      "id": 122,
+      "start": 467.22,
+      "end": 473.0,
+      "text": "I have this built so it'll automatically ingest the B-roll and have it match the things that I say"
+    },
+    {
+      "id": 123,
+      "start": 473.0,
+      "end": 479.28000000000003,
+      "text": "in the video. So after I record, I'll click use this take. Once I click use this take, it'll take"
+    },
+    {
+      "id": 124,
+      "start": 479.28000000000003,
+      "end": 486.14000000000004,
+      "text": "some time to generate. And so while it's generating, it'll then move in the pipeline step to the next"
+    },
+    {
+      "id": 125,
+      "start": 486.14000000000004,
+      "end": 492.52000000000004,
+      "text": "phase to edit clip, right? And so then once it's in that phase, I'll show you one that was over there."
+    },
+    {
+      "id": 126,
+      "start": 492.52000000000004,
+      "end": 494.36,
+      "text": "So let's grab one of these that we did."
+    },
+    {
+      "id": 127,
+      "start": 497.22,
+      "end": 503.26000000000005,
+      "text": "I know I'm talking a lot, so I'll stop towards the end. But this is one that, you know, I really"
+    },
+    {
+      "id": 128,
+      "start": 503.26000000000005,
+      "end": 511.70000000000005,
+      "text": "wanted to use like real scenes that have my avatar in it. And so it shows you the intro."
+    },
+    {
+      "id": 129,
+      "start": 511.96000000000004,
+      "end": 519.26,
+      "text": "There's me from behind. Pretty cool. And so then just to show you what the editor looks like,"
+    },
+    {
+      "id": 130,
+      "start": 519.4200000000001,
+      "end": 523.86,
+      "text": "if I'm doing a YouTube video, I can edit it right here for YouTube and make it nice and long."
+    },
+    {
+      "id": 131,
+      "start": 523.86,
+      "end": 527.0,
+      "text": "I tried to make it very similar to like how CapCut would function."
+    },
+    {
+      "id": 132,
+      "start": 527.22,
+      "end": 532.6800000000001,
+      "text": "Or some of the other editing tools. If I'm making a 60 second clip, it all can get edited right here."
+    },
+    {
+      "id": 133,
+      "start": 532.98,
+      "end": 541.08,
+      "text": "And so same thing. I made it very similar to how a CapCut studio would function."
+    },
+    {
+      "id": 134,
+      "start": 541.26,
+      "end": 544.76,
+      "text": "You know, you can drag clips, you can get rid of B-roll, you can add text overlays."
+    },
+    {
+      "id": 135,
+      "start": 545.36,
+      "end": 549.26,
+      "text": "It's all really cool. And then one thing that was a pain for me was sometimes my face position"
+    },
+    {
+      "id": 136,
+      "start": 549.26,
+      "end": 552.48,
+      "text": "wasn't showing up in the center. So I wanted to be able to move it up, down, right or left"
+    },
+    {
+      "id": 137,
+      "start": 552.48,
+      "end": 555.1800000000001,
+      "text": "to make sure that my face was in the center. You can add music."
+    },
+    {
+      "id": 138,
+      "start": 556.14,
+      "end": 557.2,
+      "text": "It's really hard to add music."
+    },
+    {
+      "id": 139,
+      "start": 557.22,
+      "end": 563.1600000000001,
+      "text": "I've never had like the Instagram like music that they have licensed because there's no like real API"
+    },
+    {
+      "id": 140,
+      "start": 563.1600000000001,
+      "end": 569.24,
+      "text": "that will give you access to that. So what I found in creating these videos is I'll do everything"
+    },
+    {
+      "id": 141,
+      "start": 569.24,
+      "end": 574.6,
+      "text": "outside of do like a scheduler because when you use some kind of scheduler for content,"
+    },
+    {
+      "id": 142,
+      "start": 574.72,
+      "end": 578.6800000000001,
+      "text": "I haven't found a way to be able to select the appropriate cover photo that I want"
+    },
+    {
+      "id": 143,
+      "start": 578.6800000000001,
+      "end": 583.9200000000001,
+      "text": "and to select the appropriate music that I want. And so I've been manually posting these,"
+    },
+    {
+      "id": 144,
+      "start": 583.9200000000001,
+      "end": 586.36,
+      "text": "but you know, this gets me 90% of the way."
+    },
+    {
+      "id": 145,
+      "start": 587.22,
+      "end": 591.72,
+      "text": "So I'm not really trying to do anything about having to figure out what I want to post every day."
+    },
+    {
+      "id": 146,
+      "start": 591.72,
+      "end": 597.72,
+      "text": "I think the hardest part for me getting started was knowing what to post and this giving me ideas"
+    },
+    {
+      "id": 147,
+      "start": 597.72,
+      "end": 602.72,
+      "text": "and just kind of getting the brain going for what I should post has helped a ton."
+    },
+    {
+      "id": 148,
+      "start": 602.72,
+      "end": 607.72,
+      "text": "And so, okay, let's say we're good with this. I'll show you just kind of how it looks."
+    },
+    {
+      "id": 149,
+      "start": 611.72,
+      "end": 615.72,
+      "text": "All the B-roll lines up right with everything I'm saying."
+    },
+    {
+      "id": 150,
+      "start": 617.22,
+      "end": 630.22,
+      "text": "So just that was a quick video, but it gives you the general idea of, you know, how it's going to look."
+    },
+    {
+      "id": 151,
+      "start": 630.22,
+      "end": 634.22,
+      "text": "And so you say you're good with this. You finished editing it. You're ready to publish. Cool."
+    },
+    {
+      "id": 152,
+      "start": 634.22,
+      "end": 638.72,
+      "text": "So then you download it right here and it would just download as an MP4."
+    },
+    {
+      "id": 153,
+      "start": 638.72,
+      "end": 643.22,
+      "text": "You can download it right to your phone or you can go like what I've been doing."
+    },
+    {
+      "id": 154,
+      "start": 643.22,
+      "end": 646.72,
+      "text": "Sometimes I'll send it to myself through Slack or through I think Tailscan."
+    },
+    {
+      "id": 155,
+      "start": 647.22,
+      "end": 652.22,
+      "text": "I'll look at said you could do and you can have the video right on your phone."
+    },
+    {
+      "id": 156,
+      "start": 652.22,
+      "end": 655.22,
+      "text": "The other piece that I started implementing was the Google Drive."
+    },
+    {
+      "id": 157,
+      "start": 655.22,
+      "end": 660.22,
+      "text": "So if I want my content just to be shared directly into a drive folder so I can keep track of everything"
+    },
+    {
+      "id": 158,
+      "start": 660.22,
+      "end": 668.22,
+      "text": "and, you know, have it in like ready to post status or move to the next phase, you can use a Google Drive."
+    },
+    {
+      "id": 159,
+      "start": 668.22,
+      "end": 671.22,
+      "text": "So let's say that this is all complete. You're happy with the video."
+    },
+    {
+      "id": 160,
+      "start": 671.22,
+      "end": 674.22,
+      "text": "Now you got to figure out what you want to post for captions."
+    },
+    {
+      "id": 161,
+      "start": 674.22,
+      "end": 676.22,
+      "text": "So I also included like a caption generator."
+    },
+    {
+      "id": 162,
+      "start": 676.22,
+      "end": 680.22,
+      "text": "Research is all the top folks and the captions that have been really successful."
+    },
+    {
+      "id": 163,
+      "start": 680.22,
+      "end": 683.22,
+      "text": "Generates a caption for Instagram, the hashtags to use."
+    },
+    {
+      "id": 164,
+      "start": 683.22,
+      "end": 686.22,
+      "text": "If you're doing YouTube, everything to put for YouTube."
+    },
+    {
+      "id": 165,
+      "start": 686.22,
+      "end": 690.22,
+      "text": "And then if you're doing a LinkedIn post and you want to merge all this together,"
+    },
+    {
+      "id": 166,
+      "start": 690.22,
+      "end": 699.22,
+      "text": "here's the perfect kind of formatted caption for LinkedIn because the formatting is always going to be different depending on the platform that you're posting to."
+    },
+    {
+      "id": 167,
+      "start": 699.22,
+      "end": 703.22,
+      "text": "And so that was a big problem for me. But gives you the general idea."
+    },
+    {
+      "id": 168,
+      "start": 703.22,
+      "end": 705.22,
+      "text": "So that's like the whole start to finish studio."
+    },
+    {
+      "id": 169,
+      "start": 706.22,
+      "end": 710.22,
+      "text": "So I'm going to go ahead and show you a little bit of the video that I created in a nutshell."
+    },
+    {
+      "id": 170,
+      "start": 710.22,
+      "end": 716.22,
+      "text": "The things that I'm moving to make this even better are my cold email, my dream 100."
+    },
+    {
+      "id": 171,
+      "start": 716.22,
+      "end": 722.22,
+      "text": "I want to have like a one stop shop, basically like Lucas was kind of calling it like go to market agent."
+    },
+    {
+      "id": 172,
+      "start": 722.22,
+      "end": 726.22,
+      "text": "But I guess for me, I would call this just like my marketing OS."
+    },
+    {
+      "id": 173,
+      "start": 726.22,
+      "end": 734.22,
+      "text": "Right. I've got my content. I've got this is going to be my this is my fully automated cold email engine."
+    },
+    {
+      "id": 174,
+      "start": 734.22,
+      "end": 735.22,
+      "text": "And so the last piece that I'm going to want to connect to is my email."
+    },
+    {
+      "id": 175,
+      "start": 736.22,
+      "end": 746.22,
+      "text": "So what I want to connect to this is going to be my dream 100 so that everything happens and is somewhat connected to the content that I'm posting."
+    },
+    {
+      "id": 176,
+      "start": 746.22,
+      "end": 754.22,
+      "text": "One thing that I also left out is in you can't just post content right and just hope that people are going to want to talk to you."
+    },
+    {
+      "id": 177,
+      "start": 754.22,
+      "end": 761.22,
+      "text": "Right. You want to kind of capture the people that see your content and you want to be able to sell to them ultimately."
+    },
+    {
+      "id": 178,
+      "start": 761.22,
+      "end": 764.22,
+      "text": "And so you see all these creators that use many chat."
+    },
+    {
+      "id": 179,
+      "start": 764.22,
+      "end": 768.22,
+      "text": "And so you can see that they're using many chat tools to build lists based on the people that see their content."
+    },
+    {
+      "id": 180,
+      "start": 768.22,
+      "end": 774.22,
+      "text": "And so what I'll do on like 90 percent of my posts is I'll put, hey, use keyword prompts or use keyword content."
+    },
+    {
+      "id": 181,
+      "start": 774.22,
+      "end": 780.22,
+      "text": "And so here's all my keywords. This is connected directly to many chat to build a funnel with my content."
+    },
+    {
+      "id": 182,
+      "start": 780.22,
+      "end": 784.22,
+      "text": "So anyone that absorbs my content that likes it will comment prompts."
+    },
+    {
+      "id": 183,
+      "start": 784.22,
+      "end": 790.22,
+      "text": "My Instagram will automatically respond to them and say, hey, we saw that you typed prompts."
+    },
+    {
+      "id": 184,
+      "start": 790.22,
+      "end": 794.22,
+      "text": "Here's our information. If you provide your email, it grabs your email."
+    },
+    {
+      "id": 185,
+      "start": 794.22,
+      "end": 799.22,
+      "text": "And then it throws them into my newsletter. So you'll see on my analytics page, I've got all this tracked."
+    },
+    {
+      "id": 186,
+      "start": 799.22,
+      "end": 805.22,
+      "text": "I've got how many views I have, what my engagement looks like, how many followers I have submissions."
+    },
+    {
+      "id": 187,
+      "start": 805.22,
+      "end": 809.22,
+      "text": "These are the people that actually have opted into my newsletter."
+    },
+    {
+      "id": 188,
+      "start": 809.22,
+      "end": 814.22,
+      "text": "And ultimately, it's just a good way for me to keep track of everything. Right."
+    },
+    {
+      "id": 189,
+      "start": 814.22,
+      "end": 820.22,
+      "text": "The last thing I'll say is building this on Engraq was great, you know, when I was just kind of getting started."
+    },
+    {
+      "id": 190,
+      "start": 820.22,
+      "end": 822.22,
+      "text": "But as this is becoming more and more complex, like I noticed,"
+    },
+    {
+      "id": 191,
+      "start": 822.22,
+      "end": 823.22,
+      "text": "I'm starting to get a little bit more confused."
+    },
+    {
+      "id": 192,
+      "start": 823.22,
+      "end": 824.22,
+      "text": "I'm starting to get a little bit more confused."
+    },
+    {
+      "id": 193,
+      "start": 824.22,
+      "end": 827.22,
+      "text": "Sometimes like my analytics will take a really long time to load."
+    },
+    {
+      "id": 194,
+      "start": 827.22,
+      "end": 829.22,
+      "text": "Some of the videos will take a long time to render."
+    },
+    {
+      "id": 195,
+      "start": 829.22,
+      "end": 835.22,
+      "text": "And so what I'm in the process of doing now is completely moving this over to AWS."
+    },
+    {
+      "id": 196,
+      "start": 835.22,
+      "end": 843.22,
+      "text": "I've just had more success if I build tools that way because I already have a couple other projects that are hosted over there."
+    },
+    {
+      "id": 197,
+      "start": 843.22,
+      "end": 846.22,
+      "text": "And so everything functions a lot faster over here."
+    },
+    {
+      "id": 198,
+      "start": 846.22,
+      "end": 848.22,
+      "text": "And so I've slowly but surely been migrating."
+    },
+    {
+      "id": 199,
+      "start": 848.22,
+      "end": 852.22,
+      "text": "But like as a first step, if you're just getting started, you know, this worked fine."
+    },
+    {
+      "id": 200,
+      "start": 852.22,
+      "end": 853.22,
+      "text": "I know Lucas mentioned a couple of other things."
+    },
+    {
+      "id": 201,
+      "start": 853.22,
+      "end": 862.22,
+      "text": "I know Lucas mentioned a couple of other tutorial or a couple other websites where you can host things that are not expensive."
+    },
+    {
+      "id": 202,
+      "start": 862.22,
+      "end": 864.22,
+      "text": "And so that's another option if you're just building it for yourself."
+    },
+    {
+      "id": 203,
+      "start": 864.22,
+      "end": 875.22,
+      "text": "My goal is obviously to sell this to other folks, too, and give them the ability to log in and have like a fully done for you content studio where they can log in."
+    },
+    {
+      "id": 204,
+      "start": 875.22,
+      "end": 881.22,
+      "text": "It'll ask them questions about their voice, questions about their branding, and it'll just get them to a point where every day all they have to do is share their content."
+    },
+    {
+      "id": 205,
+      "start": 881.22,
+      "end": 882.22,
+      "text": "And so that's another option."
+    },
+    {
+      "id": 206,
+      "start": 882.22,
+      "end": 889.22,
+      "text": "The other next thing I want to do is shoot, you know, a couple hours of content and they're good for months."
+    },
+    {
+      "id": 207,
+      "start": 889.22,
+      "end": 891.22,
+      "text": "But that's it in a nutshell."
+    },
+    {
+      "id": 208,
+      "start": 891.22,
+      "end": 892.22,
+      "text": "I know I talked a lot."
+    },
+    {
+      "id": 209,
+      "start": 892.22,
+      "end": 898.22,
+      "text": "I want to give everyone an opportunity to ask questions or give their thoughts."
+    },
+    {
+      "id": 210,
+      "start": 898.22,
+      "end": 902.22,
+      "text": "Lucas, anything I may have missed or that you'd like me to share?"
+    },
+    {
+      "id": 211,
+      "start": 902.22,
+      "end": 905.22,
+      "text": "No, dude, I think you absolutely crushed that."
+    },
+    {
+      "id": 212,
+      "start": 905.22,
+      "end": 910.22,
+      "text": "I think one thing that maybe people will be interested here is just on what your process was like for actually building this out."
+    },
+    {
+      "id": 213,
+      "start": 910.22,
+      "end": 911.22,
+      "text": "As in, like, what were you saying to customers?"
+    },
+    {
+      "id": 214,
+      "start": 911.22,
+      "end": 912.22,
+      "text": "Yeah."
+    },
+    {
+      "id": 215,
+      "start": 912.22,
+      "end": 915.38,
+      "text": "Claude and stuff like that and all, you know, to get the kind of end result that you have now."
+    },
+    {
+      "id": 216,
+      "start": 916.5400000000001,
+      "end": 921.2,
+      "text": "Yeah, for sure. So, I mean, obviously the first thing you need, um, most folks know this is you,"
+    },
+    {
+      "id": 217,
+      "start": 921.32,
+      "end": 925.22,
+      "text": "you need a computer that never sleeps or a server that's always on. Right. So you got to have one"
+    },
+    {
+      "id": 218,
+      "start": 925.22,
+      "end": 932.24,
+      "text": "of those. Once you have that, um, I essentially just started working with, um, with Claude and"
+    },
+    {
+      "id": 219,
+      "start": 932.24,
+      "end": 937.58,
+      "text": "Fable and I just sat there and told him my big vision for what I want to do. Right. And then I"
+    },
+    {
+      "id": 220,
+      "start": 937.58,
+      "end": 943.82,
+      "text": "said, ask me all the questions that you would need to ask me, um, to develop this full scope"
+    },
+    {
+      "id": 221,
+      "start": 943.82,
+      "end": 948.12,
+      "text": "of what I want to do. And so it started asking me questions like, Hey, our analytics are important"
+    },
+    {
+      "id": 222,
+      "start": 948.12,
+      "end": 956.48,
+      "text": "to you. Um, you know, is this important to you? And it basically treated me like I was, um, someone"
+    },
+    {
+      "id": 223,
+      "start": 956.48,
+      "end": 962.1400000000001,
+      "text": "looking to do a development project. And so it built out the whole infrastructure of like what"
+    },
+    {
+      "id": 224,
+      "start": 962.1400000000001,
+      "end": 966.96,
+      "text": "my big vision was. Right. And then from there I started picking and choosing like what was a must"
+    },
+    {
+      "id": 225,
+      "start": 966.96,
+      "end": 967.5600000000001,
+      "text": "have, what, which is not."
+    },
+    {
+      "id": 226,
+      "start": 967.58,
+      "end": 974.62,
+      "text": "And what was a maybe later. And so, you know, it started with just the content and then I'm like,"
+    },
+    {
+      "id": 227,
+      "start": 974.6800000000001,
+      "end": 982.3000000000001,
+      "text": "okay, um, how can I make this work best? And so it would suggest things like, um, which tools to use"
+    },
+    {
+      "id": 228,
+      "start": 982.3000000000001,
+      "end": 987.7800000000001,
+      "text": "to handle the B roll. And so it was like, Higgs field would be a great one. Um, you can use Claude"
+    },
+    {
+      "id": 229,
+      "start": 987.7800000000001,
+      "end": 993.8000000000001,
+      "text": "or you can use chat GPT and use its image generator. And so I just started deciding based on"
+    },
+    {
+      "id": 230,
+      "start": 993.8000000000001,
+      "end": 996.8000000000001,
+      "text": "what I already had accounts for. I already knew I had a Higgs field account. So I'm like, okay,"
+    },
+    {
+      "id": 231,
+      "start": 996.8000000000001,
+      "end": 996.96,
+      "text": "just use that API. And then I started deciding based on what I already had accounts for. I"
+    },
+    {
+      "id": 232,
+      "start": 996.96,
+      "end": 997.5600000000001,
+      "text": "already knew I had a Higgs field account. So I'm like, okay, just use that API. And so I started"
+    },
+    {
+      "id": 233,
+      "start": 997.56,
+      "end": 1001.3,
+      "text": "deciding based on what I already had accounts for. I already knew I had a many chat account. So"
+    },
+    {
+      "id": 234,
+      "start": 1001.3,
+      "end": 1005.14,
+      "text": "I'm like, okay, use that API. I already had YouTube. So I'm like, okay, use that API. So I"
+    },
+    {
+      "id": 235,
+      "start": 1005.14,
+      "end": 1010.04,
+      "text": "mean, to get started, if you're trying to build something like this and you just want bare bones,"
+    },
+    {
+      "id": 236,
+      "start": 1010.0799999999999,
+      "end": 1015.5999999999999,
+      "text": "like what can I do for the least expensive, um, costs on my side and get it built the fastest,"
+    },
+    {
+      "id": 237,
+      "start": 1015.5999999999999,
+      "end": 1020.3199999999999,
+      "text": "like kind of your MVP, I would say the most important things are, you know, some kind of"
+    },
+    {
+      "id": 238,
+      "start": 1020.3199999999999,
+      "end": 1025.26,
+      "text": "LLM that can handle this. So Claude, um, you know, I do have Kimmy K three wired in here too."
+    },
+    {
+      "id": 239,
+      "start": 1025.26,
+      "end": 1027.06,
+      "text": "So you could use, you know, Kimmy,"
+    },
+    {
+      "id": 240,
+      "start": 1027.56,
+      "end": 1032.06,
+      "text": "um, sounds like you can use codecs too. I haven't ever touched codecs. Um, but from what"
+    },
+    {
+      "id": 241,
+      "start": 1032.06,
+      "end": 1036.48,
+      "text": "here, it's a pretty good experience. And from what you've said to Lucas, so you could probably"
+    },
+    {
+      "id": 242,
+      "start": 1036.48,
+      "end": 1043.84,
+      "text": "use one of those three. Um, and then as far as other like must haves, um, let me see here."
+    },
+    {
+      "id": 243,
+      "start": 1043.84,
+      "end": 1057.44,
+      "text": "I have it documented. Sorry. One sec. Oh, good. Um,"
+    },
+    {
+      "id": 244,
+      "start": 1057.44,
+      "end": 1062.94,
+      "text": "yeah. So, so like what I have here is called CLI and anthropic account, um, open router and the"
+    },
+    {
+      "id": 245,
+      "start": 1062.94,
+      "end": 1070.22,
+      "text": "Hermes CLI, um, the whisper CLI, that's very important for making copy. Um, and like your"
+    },
+    {
+      "id": 246,
+      "start": 1070.22,
+      "end": 1074.06,
+      "text": "kind of your, um, teleprompter. Um, so I would say that would be very important."
+    },
+    {
+      "id": 247,
+      "start": 1074.3,
+      "end": 1082.16,
+      "text": "And then Kimmy K three, um, for making content, I started with Claude. Um, and then I basically"
+    },
+    {
+      "id": 248,
+      "start": 1082.16,
+      "end": 1087.24,
+      "text": "have an agent every day that monitors my spend across all my platforms. And every morning I get"
+    },
+    {
+      "id": 249,
+      "start": 1087.24,
+      "end": 1090.54,
+      "text": "a report that says, Hey, you spent this much here, this much here, this much there. And it'll"
+    },
+    {
+      "id": 250,
+      "start": 1090.54,
+      "end": 1095.64,
+      "text": "make suggestions on, Hey, we could have, you know, deep seek, do this job. Would you like us to have"
+    },
+    {
+      "id": 251,
+      "start": 1095.64,
+      "end": 1103.06,
+      "text": "DC start doing this? And I go, sure. And essentially I guess like day one, you know, start with like"
+    },
+    {
+      "id": 252,
+      "start": 1103.06,
+      "end": 1107.8,
+      "text": "your Claude, your codecs, your Kimmy K three, whatever's kind of going to be your main, um,"
+    },
+    {
+      "id": 253,
+      "start": 1108.74,
+      "end": 1112.98,
+      "text": "builder. And then once you have it built to the specs that you like, then you can start,"
+    },
+    {
+      "id": 254,
+      "start": 1112.98,
+      "end": 1116.34,
+      "text": "you know, chipping away at your costs and swapping out some of the LLMs."
+    },
+    {
+      "id": 255,
+      "start": 1117.24,
+      "end": 1125.44,
+      "text": "Amazing. Sick. Sorry if I did a poor job explaining that it's my first time."
+    },
+    {
+      "id": 256,
+      "start": 1126.08,
+      "end": 1131.54,
+      "text": "Did a great job. Okay. Sick. So I think now we're going to do a bit of Q and a,"
+    },
+    {
+      "id": 257,
+      "start": 1131.74,
+      "end": 1135.6200000000001,
+      "text": "so if anyone's a question, please raise your hand. If you're currently unable to"
+    },
+    {
+      "id": 258,
+      "start": 1135.6200000000001,
+      "end": 1140.92,
+      "text": "talk on Mike, you can put it in the chat and I will read it out, but we've already got gauge"
+    },
+    {
+      "id": 259,
+      "start": 1140.92,
+      "end": 1145.84,
+      "text": "with the sound of, you want to go ahead, gauge? Yeah. Yeah. I'll go ahead. Let me see. Can you"
+    },
+    {
+      "id": 260,
+      "start": 1145.84,
+      "end": 1148.8999999999999,
+      "text": "hear me and see me? I can hear it. Yeah. You can see it too. Awesome. Perfect."
+    },
+    {
+      "id": 261,
+      "start": 1149.08,
+      "end": 1154.4199999999998,
+      "text": "Hey man. I appreciate the presentation. Uh, really cool stuff. My biggest question is on the, uh,"
+    },
+    {
+      "id": 262,
+      "start": 1154.4199999999998,
+      "end": 1161.24,
+      "text": "API pool for the analytics. How real time is that and how accurate is that? How do you feel like,"
+    },
+    {
+      "id": 263,
+      "start": 1161.24,
+      "end": 1166.4399999999998,
+      "text": "and what are you using to do so? Yes. So the API for the analytics,"
+    },
+    {
+      "id": 264,
+      "start": 1166.6799999999998,
+      "end": 1174.6599999999999,
+      "text": "um, it's a combination of plausible and the YouTube API. Um, and it's real time. I mean,"
+    },
+    {
+      "id": 265,
+      "start": 1174.6799999999998,
+      "end": 1174.02,
+      "text": "anytime you refresh this, it's a combination of plausible and the YouTube API. Um, and it's real"
+    },
+    {
+      "id": 266,
+      "start": 1174.02,
+      "end": 1175.82,
+      "text": "time. I mean, anytime you refresh this, it's a combination of plausible and the YouTube API. Um, and"
+    },
+    {
+      "id": 267,
+      "start": 1175.84,
+      "end": 1184.3,
+      "text": "you see right here, data refreshes automatically. Um, so basically it's pulling in, um, all your,"
+    },
+    {
+      "id": 268,
+      "start": 1184.4599999999998,
+      "end": 1195.48,
+      "text": "um, hold on. It's pulling in all your live results and your engagement. Um, so plausible and what"
+    },
+    {
+      "id": 269,
+      "start": 1195.48,
+      "end": 1199.76,
+      "text": "was the second one that I said? And the YouTube API is what I'm using right now. Um, I think"
+    },
+    {
+      "id": 270,
+      "start": 1199.76,
+      "end": 1205.12,
+      "text": "there's some other ones too. I haven't spent time on pulling Tik TOK in, but right now I have YouTube"
+    },
+    {
+      "id": 271,
+      "start": 1205.84,
+      "end": 1205.86,
+      "text": "API. Um, and I think there's some other ones too. I haven't spent time on pulling Tik TOK in, but right now I have"
+    },
+    {
+      "id": 272,
+      "start": 1205.86,
+      "end": 1211.1599999999999,
+      "text": "Instagram and then just like my website analytics. Okay. Really cool. Okay. I've never heard of that."
+    },
+    {
+      "id": 273,
+      "start": 1211.24,
+      "end": 1215.08,
+      "text": "So I missed a little bit of the call, but what you're saying is you kind of went in a bigger LLM,"
+    },
+    {
+      "id": 274,
+      "start": 1215.22,
+      "end": 1220.4599999999998,
+      "text": "like fable, gave it the big concept, ask it what tools it needed. And then did you build it right"
+    },
+    {
+      "id": 275,
+      "start": 1220.4599999999998,
+      "end": 1223.86,
+      "text": "there in fable or did you use something else to actually like write all the code and build it out?"
+    },
+    {
+      "id": 276,
+      "start": 1224.8799999999999,
+      "end": 1230.9599999999998,
+      "text": "I built it right in fable. Um, it just, I had the most trust in using that system. Cause that's,"
+    },
+    {
+      "id": 277,
+      "start": 1230.9599999999998,
+      "end": 1234.82,
+      "text": "that's what I've used for like really big builds, um, for like some of my personal stuff."
+    },
+    {
+      "id": 278,
+      "start": 1235.84,
+      "end": 1241.0,
+      "text": "Um, I'm sure there's other ways to do it. Um, but that was what I had the most success with."
+    },
+    {
+      "id": 279,
+      "start": 1241.4599999999998,
+      "end": 1246.4399999999998,
+      "text": "From what I understand, like fable is really good at giving you like, you know, designing a full"
+    },
+    {
+      "id": 280,
+      "start": 1246.4399999999998,
+      "end": 1252.3,
+      "text": "architecture and then you can get away with using Opus or, you know, some of the lower cost LLMs to"
+    },
+    {
+      "id": 281,
+      "start": 1252.3,
+      "end": 1259.0,
+      "text": "handle the actual building. Um, I just like what fable brings as far as architecture and design."
+    },
+    {
+      "id": 282,
+      "start": 1260.0,
+      "end": 1264.76,
+      "text": "Cool. And how are you hosting? Is it like on a physical side or like, how does that work?"
+    },
+    {
+      "id": 283,
+      "start": 1265.84,
+      "end": 1270.9599999999998,
+      "text": "Uh, so right now, when I first started, it was just on this ngrok site. That's how I"
+    },
+    {
+      "id": 284,
+      "start": 1270.9599999999998,
+      "end": 1277.02,
+      "text": "hosted to begin. Um, pretty easy. It was free. Um, and, and that's one of the things too,"
+    },
+    {
+      "id": 285,
+      "start": 1277.02,
+      "end": 1283.1,
+      "text": "as you're building this, that you need to decide. Um, I ultimately, like I said, I moved it to AWS"
+    },
+    {
+      "id": 286,
+      "start": 1283.1,
+      "end": 1288.1599999999999,
+      "text": "just because, you know, these, some of these cheaper free sites, um, it just doesn't seem"
+    },
+    {
+      "id": 287,
+      "start": 1288.1599999999999,
+      "end": 1295.3799999999999,
+      "text": "to have the same, um, speed as some of the, as like using AWS or some of the bigger ones. Um,"
+    },
+    {
+      "id": 288,
+      "start": 1295.3799999999999,
+      "end": 1295.82,
+      "text": "and so, um, I've been using it for a long time. Um, and I've been using it for a long time. Um,"
+    },
+    {
+      "id": 289,
+      "start": 1295.82,
+      "end": 1295.8799999999999,
+      "text": "and so, um, I've been using it for a long time. Um, and I've been using it for a long time. Um,"
+    },
+    {
+      "id": 290,
+      "start": 1295.8799999999999,
+      "end": 1297.4199999999998,
+      "text": "so yeah, that's why I'm ultimately migrating it."
+    },
+    {
+      "id": 291,
+      "start": 1297.84,
+      "end": 1300.54,
+      "text": "Okay. And what, what did you say that was called that you were on originally?"
+    },
+    {
+      "id": 292,
+      "start": 1301.32,
+      "end": 1303.96,
+      "text": "Uh, it's right here. And Oh, can you still see my screen? Sorry."
+    },
+    {
+      "id": 293,
+      "start": 1304.12,
+      "end": 1310.06,
+      "text": "Sorry. Sure. Again, I'll just, no worries. Yeah. So, um, it's ngrok."
+    },
+    {
+      "id": 294,
+      "start": 1314.56,
+      "end": 1316.02,
+      "text": "I didn't chat there as well."
+    },
+    {
+      "id": 295,
+      "start": 1318.6599999999999,
+      "end": 1322.58,
+      "text": "Yep. Last question. How did it take in total for you to build that out?"
+    },
+    {
+      "id": 296,
+      "start": 1322.58,
+      "end": 1324.8799999999999,
+      "text": "I would say like,"
+    },
+    {
+      "id": 297,
+      "start": 1325.82,
+      "end": 1333.9399999999998,
+      "text": "two or three weeks. Um, and you, I mean, you have to, you have to put a lot of time into it"
+    },
+    {
+      "id": 298,
+      "start": 1333.9399999999998,
+      "end": 1337.3999999999999,
+      "text": "because there's going to be so many bugs along the way and so many things that you don't like,"
+    },
+    {
+      "id": 299,
+      "start": 1337.46,
+      "end": 1343.98,
+      "text": "um, to get it exactly how you want your content to feel and look. Um, so I mean,"
+    },
+    {
+      "id": 300,
+      "start": 1344.36,
+      "end": 1348.28,
+      "text": "yeah, two to three weeks, but that's with me, you know, being a psycho and staying up till"
+    },
+    {
+      "id": 301,
+      "start": 1348.28,
+      "end": 1354.62,
+      "text": "3am every night. Cool. Are you giving this to clients? Like, are you in the content space or"
+    },
+    {
+      "id": 302,
+      "start": 1354.62,
+      "end": 1355.8,
+      "text": "is this more so for your own?"
+    },
+    {
+      "id": 303,
+      "start": 1355.82,
+      "end": 1362.7,
+      "text": "It was for my own benefit to start. Um, but like being an AI automation, um, everyone,"
+    },
+    {
+      "id": 304,
+      "start": 1362.9399999999998,
+      "end": 1368.46,
+      "text": "most of the folks in this space has said, you got, you need to have one kind of offer that you're"
+    },
+    {
+      "id": 305,
+      "start": 1368.46,
+      "end": 1371.74,
+      "text": "giving folks, right. To get them interested. And then you can sell them all the other cool"
+    },
+    {
+      "id": 306,
+      "start": 1371.74,
+      "end": 1377.0,
+      "text": "AI automation stuff you do. So right now I'm currently actually, that's my whole full"
+    },
+    {
+      "id": 307,
+      "start": 1377.0,
+      "end": 1382.6,
+      "text": "email campaign is for this offer. Um, I'm selling, you know, full content machines,"
+    },
+    {
+      "id": 308,
+      "start": 1382.82,
+      "end": 1385.7,
+      "text": "basically. Um, my plan is, I mean,"
+    },
+    {
+      "id": 309,
+      "start": 1385.7,
+      "end": 1385.8,
+      "text": "it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's,"
+    },
+    {
+      "id": 310,
+      "start": 1385.82,
+      "end": 1385.84,
+      "text": "it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's, it's,"
+    },
+    {
+      "id": 311,
+      "start": 1385.84,
+      "end": 1389.76,
+      "text": "it's still very early stages. So I don't have any clients that currently use this, but my goal would"
+    },
+    {
+      "id": 312,
+      "start": 1389.76,
+      "end": 1394.76,
+      "text": "be, um, to sell it as like a done for you where we'll do everything, run all your content. You"
+    },
+    {
+      "id": 313,
+      "start": 1394.76,
+      "end": 1402.6599999999999,
+      "text": "know, I'll have a team that'll actually edit and post it for the client or option B, um, give them"
+    },
+    {
+      "id": 314,
+      "start": 1402.6599999999999,
+      "end": 1407.78,
+      "text": "access to the studio, be available for support to get it to the way that they want it to work and"
+    },
+    {
+      "id": 315,
+      "start": 1407.78,
+      "end": 1411.74,
+      "text": "help them change any bugs along the way and sell it for like a, some kind of retainer."
+    },
+    {
+      "id": 316,
+      "start": 1413.52,
+      "end": 1415.4199999999998,
+      "text": "Love it. I appreciate your time, man. Thank you."
+    },
+    {
+      "id": 317,
+      "start": 1415.82,
+      "end": 1421.02,
+      "text": "Yes, sir. Fantastic, man. Uh, I will leave your screen share on in case you want to,"
+    },
+    {
+      "id": 318,
+      "start": 1421.02,
+      "end": 1424.28,
+      "text": "uh, show some other stuff. So, uh, Ryan, what's going on, brother?"
+    },
+    {
+      "id": 319,
+      "start": 1425.4399999999998,
+      "end": 1434.22,
+      "text": "Yo, what's going on? Uh, quick question for you. This is awesome. When you were filming the,"
+    },
+    {
+      "id": 320,
+      "start": 1434.22,
+      "end": 1441.46,
+      "text": "like the screen record, did you have an option to do it in like a nine by 16 for short form?"
+    },
+    {
+      "id": 321,
+      "start": 1441.46,
+      "end": 1445.72,
+      "text": "Like you could do it on your laptop or like, how are you recording that? And then how is it like"
+    },
+    {
+      "id": 322,
+      "start": 1445.72,
+      "end": 1445.8,
+      "text": "online? How is it like on your laptop? How is it like on your laptop? How is it like on your laptop?"
+    },
+    {
+      "id": 323,
+      "start": 1445.82,
+      "end": 1455.6799999999998,
+      "text": "Um, did you just ask Fable to make all that along with the teleprompter?"
+    },
+    {
+      "id": 324,
+      "start": 1456.6399999999999,
+      "end": 1459.72,
+      "text": "Yeah, those were just all improvements along the way. Right. Those are like,"
+    },
+    {
+      "id": 325,
+      "start": 1459.9399999999998,
+      "end": 1463.08,
+      "text": "kind of like what I was talking about earlier. Like you build it and you don't think of all the"
+    },
+    {
+      "id": 326,
+      "start": 1463.08,
+      "end": 1467.1,
+      "text": "a hundred things that you also need to think about. Right. And so once I got it built,"
+    },
+    {
+      "id": 327,
+      "start": 1467.28,
+      "end": 1470.8,
+      "text": "I was like, cool, this is great. It works for YouTube, but now the aspect ratio sucks."
+    },
+    {
+      "id": 328,
+      "start": 1471.1,
+      "end": 1475.52,
+      "text": "And so I pretty much said, um, as like a rule of thumb, um,"
+    },
+    {
+      "id": 329,
+      "start": 1475.58,
+      "end": 1475.54,
+      "text": "any aspect ratio sucks. So I pretty much said, um, as like a rule of thumb, um,"
+    },
+    {
+      "id": 330,
+      "start": 1475.58,
+      "end": 1475.8,
+      "text": "any aspect ratio sucks. Um, as like a rule of thumb, um, any aspect ratio sucks. Um,"
+    },
+    {
+      "id": 331,
+      "start": 1475.82,
+      "end": 1480.52,
+      "text": "any YouTube videos or videos that are longer than, you know, X amount of time, um, shoot in"
+    },
+    {
+      "id": 332,
+      "start": 1480.52,
+      "end": 1484.8999999999999,
+      "text": "this aspect ratio and any videos that are, you know, X amount of time or less shoot in this"
+    },
+    {
+      "id": 333,
+      "start": 1484.8999999999999,
+      "end": 1490.26,
+      "text": "aspect ratio. And so that's just my default. Um, the other thing you can do too, like this is just"
+    },
+    {
+      "id": 334,
+      "start": 1490.26,
+      "end": 1495.72,
+      "text": "the studio, right. So that you can do things like super fast on your own. Um, but like sometimes I"
+    },
+    {
+      "id": 335,
+      "start": 1495.72,
+      "end": 1499.8,
+      "text": "might have like a very cool, like specialized video that I want to shoot. That's not in my"
+    },
+    {
+      "id": 336,
+      "start": 1499.8,
+      "end": 1505.6799999999998,
+      "text": "studio. And so what I'll do is I'll go to my, um, directly into my terminal window,"
+    },
+    {
+      "id": 337,
+      "start": 1505.68,
+      "end": 1511.7,
+      "text": "with my cloud and I'll say, Hey, I'm creating a video. I want you to make it custom in my"
+    },
+    {
+      "id": 338,
+      "start": 1511.7,
+      "end": 1516.44,
+      "text": "tutorial studio. And this is going to be for my VSL. It's going to be eight minutes long. I want"
+    },
+    {
+      "id": 339,
+      "start": 1516.44,
+      "end": 1521.0600000000002,
+      "text": "to have all this in there. Right. And you can have cloud literally make a custom video and have it"
+    },
+    {
+      "id": 340,
+      "start": 1521.0600000000002,
+      "end": 1526.74,
+      "text": "show up right in your library, right in here and where you can edit it. Um, so like, for example,"
+    },
+    {
+      "id": 341,
+      "start": 1526.74,
+      "end": 1535.52,
+      "text": "like I'm trying to make a VSL right now for, um, for the new offer that I have. And so I think this"
+    },
+    {
+      "id": 342,
+      "start": 1535.52,
+      "end": 1535.44,
+      "text": "is the one I'm going to do. Um, so I'm going to go to my studio and I'm going to say, Hey, I want"
+    },
+    {
+      "id": 343,
+      "start": 1535.44,
+      "end": 1538.28,
+      "text": "you to make this video for me. This is the one I'm doing. And so this was a full custom one."
+    },
+    {
+      "id": 344,
+      "start": 1538.96,
+      "end": 1544.24,
+      "text": "And so I basically told Claude, Hey, this is what I want to talk about. Make me a full video with"
+    },
+    {
+      "id": 345,
+      "start": 1544.24,
+      "end": 1551.8600000000001,
+      "text": "this type of B roll, use images of me, use images of, you know, real life scenarios that fit. Um,"
+    },
+    {
+      "id": 346,
+      "start": 1551.8600000000001,
+      "end": 1556.68,
+      "text": "and I did a full custom one. So this wasn't even in part of my studio. Um, I think this,"
+    },
+    {
+      "id": 347,
+      "start": 1557.2,
+      "end": 1562.18,
+      "text": "I think what Lucas showed the other day with, um, you know, the new VSL tool that he created,"
+    },
+    {
+      "id": 348,
+      "start": 1562.18,
+      "end": 1565.28,
+      "text": "like that solves like 90% of the problem. I think for"
+    },
+    {
+      "id": 349,
+      "start": 1565.28,
+      "end": 1570.2,
+      "text": "me, it was like B roll. That was my problem. Um, so that's what I, why I set out to create"
+    },
+    {
+      "id": 350,
+      "start": 1570.2,
+      "end": 1576.42,
+      "text": "this whole thing is cause like, I wanted my B roll to be styled in the same way that I have my"
+    },
+    {
+      "id": 351,
+      "start": 1576.42,
+      "end": 1583.84,
+      "text": "branding and I wanted it to also like pull in, um, stock images. Like if I talk about Claude,"
+    },
+    {
+      "id": 352,
+      "start": 1583.92,
+      "end": 1589.34,
+      "text": "I want the Claude logo to pop up. If I talk about, you know, um, Kimmy, I want the Kimmy logo to pop"
+    },
+    {
+      "id": 353,
+      "start": 1589.34,
+      "end": 1594.02,
+      "text": "up. Like I want it to look like a real editor went in and took the time to do that. And so that's"
+    },
+    {
+      "id": 354,
+      "start": 1594.02,
+      "end": 1595.26,
+      "text": "why I set out to build this."
+    },
+    {
+      "id": 355,
+      "start": 1595.28,
+      "end": 1601.6399999999999,
+      "text": "Ultimately question on the B roll. Cause it looked like you had like motion graphics in"
+    },
+    {
+      "id": 356,
+      "start": 1601.6399999999999,
+      "end": 1605.8999999999999,
+      "text": "some of those short form videos. How are you creating those?"
+    },
+    {
+      "id": 357,
+      "start": 1607.96,
+      "end": 1615.7,
+      "text": "That's all a combination of Higgs field and runway. Um, and so basically, um, when I was"
+    },
+    {
+      "id": 358,
+      "start": 1615.7,
+      "end": 1620.68,
+      "text": "building this, a lot of what I was doing while I was building this is I would take things that I"
+    },
+    {
+      "id": 359,
+      "start": 1620.68,
+      "end": 1624.46,
+      "text": "like, or I saw in certain videos and I'd say, Hey, I want you to replicate this."
+    },
+    {
+      "id": 360,
+      "start": 1625.28,
+      "end": 1632.58,
+      "text": "And Claude would actually go to the Instagram account, look at the real and tell me exactly what"
+    },
+    {
+      "id": 361,
+      "start": 1632.58,
+      "end": 1637.66,
+      "text": "I needed to do in order to replicate it. So, I mean, it's crazy. I mean, that's, that's how"
+    },
+    {
+      "id": 362,
+      "start": 1637.66,
+      "end": 1641.7,
+      "text": "great technology is. You can literally say, Hey, how did that person make that?"
+    },
+    {
+      "id": 363,
+      "start": 1642.18,
+      "end": 1643.3799999999999,
+      "text": "And it'll tell you how to make it."
+    },
+    {
+      "id": 364,
+      "start": 1647.8799999999999,
+      "end": 1650.58,
+      "text": "Awesome. Appreciate it. This is awesome, dude."
+    },
+    {
+      "id": 365,
+      "start": 1651.48,
+      "end": 1652.1,
+      "text": "Thanks. Yeah."
+    },
+    {
+      "id": 366,
+      "start": 1652.96,
+      "end": 1655.26,
+      "text": "So Ryan, I just want to say one thing is that,"
+    },
+    {
+      "id": 367,
+      "start": 1655.28,
+      "end": 1658.68,
+      "text": "I've noticed that you're doing, I don't know if you've heard this term, but a lot of the way you"
+    },
+    {
+      "id": 368,
+      "start": 1658.68,
+      "end": 1662.92,
+      "text": "describe the build of this is what's called reverse prompting where, you know, instead of saying like,"
+    },
+    {
+      "id": 369,
+      "start": 1662.98,
+      "end": 1666.86,
+      "text": "you know, exactly what you want it to do and you're telling it, go and implement X, Y, Z,"
+    },
+    {
+      "id": 370,
+      "start": 1666.98,
+      "end": 1673.02,
+      "text": "you're instead saying, this is my goal. What do I do? Or do you need to do in order to achieve this?"
+    },
+    {
+      "id": 371,
+      "start": 1673.02,
+      "end": 1678.28,
+      "text": "And then working based off that, which is exactly how I prompt and it's gotten me the best results"
+    },
+    {
+      "id": 372,
+      "start": 1678.28,
+      "end": 1681.5,
+      "text": "so far. So it's really cool to see the kind of like intuitively you pick that up and that's how"
+    },
+    {
+      "id": 373,
+      "start": 1681.5,
+      "end": 1683.34,
+      "text": "you've kind of been, been doing things. It's really, really sick."
+    },
+    {
+      "id": 374,
+      "start": 1684.84,
+      "end": 1685.2,
+      "text": "Thanks,"
+    },
+    {
+      "id": 375,
+      "start": 1685.28,
+      "end": 1690.3799999999999,
+      "text": "Ryan. Yeah, no, that's a, that's a good way to explain it. I think, yeah, the other thing too,"
+    },
+    {
+      "id": 376,
+      "start": 1690.42,
+      "end": 1695.72,
+      "text": "like it's the, the options and the opportunity is literally endless. So like another thing too,"
+    },
+    {
+      "id": 377,
+      "start": 1695.76,
+      "end": 1699.3999999999999,
+      "text": "like you sometimes see those videos, like those twin videos that people do with content where"
+    },
+    {
+      "id": 378,
+      "start": 1699.3999999999999,
+      "end": 1703.94,
+      "text": "it's like, you know, it's like the same person, but he's dressed in two different outfits. And"
+    },
+    {
+      "id": 379,
+      "start": 1703.94,
+      "end": 1708.8799999999999,
+      "text": "he's like, this is how the bad creators make content. And he's, you know, not wearing a hat."
+    },
+    {
+      "id": 380,
+      "start": 1708.8999999999999,
+      "end": 1712.02,
+      "text": "And then the other guy's like, this is how the good guy does it. And it's like side by side."
+    },
+    {
+      "id": 381,
+      "start": 1712.02,
+      "end": 1715.16,
+      "text": "And they're talking back and forth to each other. Well, that was one where I was like, I have no"
+    },
+    {
+      "id": 382,
+      "start": 1715.16,
+      "end": 1715.26,
+      "text": "idea."
+    },
+    {
+      "id": 383,
+      "start": 1715.28,
+      "end": 1720.18,
+      "text": "I have no idea how people make those. And so I went to Claude and I said, Hey, here's an example"
+    },
+    {
+      "id": 384,
+      "start": 1720.18,
+      "end": 1725.66,
+      "text": "of three twin videos. How can I build that for my platform so that I can shoot twin videos? Because"
+    },
+    {
+      "id": 385,
+      "start": 1725.66,
+      "end": 1730.16,
+      "text": "I don't have time to edit that. I have no idea how to edit that, make it happen. And so you'll"
+    },
+    {
+      "id": 386,
+      "start": 1730.16,
+      "end": 1734.78,
+      "text": "see here, I've got a twin option. I haven't had like a twin idea yet. So I haven't even"
+    },
+    {
+      "id": 387,
+      "start": 1734.78,
+      "end": 1740.86,
+      "text": "made one yet, but ultimately how it's supposed to function is you film the first half of you."
+    },
+    {
+      "id": 388,
+      "start": 1740.86,
+      "end": 1745.16,
+      "text": "And it gives you the teleprompter of like what, you know, twin a is supposed to say. And then,"
+    },
+    {
+      "id": 389,
+      "start": 1745.16,
+      "end": 1750.38,
+      "text": "same thing, twin B as you're recording gives you the teleprompter of what to say for what twin B says."
+    },
+    {
+      "id": 390,
+      "start": 1750.38,
+      "end": 1755.3400000000001,
+      "text": "And then it'll do the full editing, add all the B roll in for both twin characters. And you've got,"
+    },
+    {
+      "id": 391,
+      "start": 1755.38,
+      "end": 1759.28,
+      "text": "you know, a fully edited twin video that I'm sure people are paying a lot of money for right now."
+    },
+    {
+      "id": 392,
+      "start": 1760.2,
+      "end": 1765.8000000000002,
+      "text": "But yeah, that, it just shows you like how endless the, you know, the options are for"
+    },
+    {
+      "id": 393,
+      "start": 1765.8000000000002,
+      "end": 1771.9,
+      "text": "what you can accomplish. Incredible. Pretty sick. Daniel, what's up man?"
+    },
+    {
+      "id": 394,
+      "start": 1775.16,
+      "end": 1780.24,
+      "text": "Howdy, howdy. Don't mind my look. I woke up like five minutes before this call"
+    },
+    {
+      "id": 395,
+      "start": 1780.24,
+      "end": 1788.24,
+      "text": "because I did want to get to it. Yeah. Super cool stuff, Ryan. Yeah. Kudos to you for building this."
+    },
+    {
+      "id": 396,
+      "start": 1788.3000000000002,
+      "end": 1793.5400000000002,
+      "text": "It's amazing. I've actually built something kind of similar, except not on the content side,"
+    },
+    {
+      "id": 397,
+      "start": 1793.5400000000002,
+      "end": 1801.52,
+      "text": "but on the just general like business scraping as well as cold calling side. It's really amazing"
+    },
+    {
+      "id": 398,
+      "start": 1801.52,
+      "end": 1805.14,
+      "text": "what you can do with AI. And so my question is for you, Daniel, what are your thoughts on the"
+    },
+    {
+      "id": 399,
+      "start": 1805.14,
+      "end": 1811.3600000000001,
+      "text": "more so? So I know you're an AI automation agency, but your offer is content. What's your"
+    },
+    {
+      "id": 400,
+      "start": 1811.3600000000001,
+      "end": 1816.4,
+      "text": "background with marketing and content? Like when you got started with this, what bottlenecks,"
+    },
+    {
+      "id": 401,
+      "start": 1816.6000000000001,
+      "end": 1819.6000000000001,
+      "text": "both I guess, physical as well as mental did you have to deal with?"
+    },
+    {
+      "id": 402,
+      "start": 1821.48,
+      "end": 1827.4,
+      "text": "Yeah. So a little bit about me. So I own a trucking company, I own a gym. And then there's"
+    },
+    {
+      "id": 403,
+      "start": 1827.4,
+      "end": 1831.66,
+      "text": "like kind of two businesses within that trucking company. So that's what got me started in AI"
+    },
+    {
+      "id": 404,
+      "start": 1831.66,
+      "end": 1835.1200000000001,
+      "text": "automation in general is I'm very lean team. I've got like four,"
+    },
+    {
+      "id": 405,
+      "start": 1835.12,
+      "end": 1839.6799999999998,
+      "text": "four of us and three people in the Philippines. And, you know, we've got business coming in"
+    },
+    {
+      "id": 406,
+      "start": 1839.6799999999998,
+      "end": 1843.82,
+      "text": "and I have no sales reps. And so I had no way to get new business and I had no way to handle"
+    },
+    {
+      "id": 407,
+      "start": 1843.82,
+      "end": 1848.52,
+      "text": "my existing business. And so that's what I got, how I got started in AI automation is, you know,"
+    },
+    {
+      "id": 408,
+      "start": 1848.6399999999999,
+      "end": 1853.3999999999999,
+      "text": "someone showed me like what the capabilities were. And so I started building out full"
+    },
+    {
+      "id": 409,
+      "start": 1853.3999999999999,
+      "end": 1860.34,
+      "text": "studios or full dashboards for my company. Like this is my whole trucking company,"
+    },
+    {
+      "id": 410,
+      "start": 1860.34,
+      "end": 1865.04,
+      "text": "everything. I got a calendar, I got a time off schedule, pretty freaking sick,"
+    },
+    {
+      "id": 411,
+      "start": 1865.12,
+      "end": 1868.9599999999998,
+      "text": "but it's completely transformed like the amount of work that I'm able to take on now. Right."
+    },
+    {
+      "id": 412,
+      "start": 1869.1599999999999,
+      "end": 1873.76,
+      "text": "And so after I created that, I was like, sick, I know how to build stuff with AI,"
+    },
+    {
+      "id": 413,
+      "start": 1873.8999999999999,
+      "end": 1877.54,
+      "text": "but I suck at selling. I have no idea how to get this market to the people. And so when"
+    },
+    {
+      "id": 414,
+      "start": 1877.54,
+      "end": 1882.0,
+      "text": "client Ascension came around and, you know, their ads obviously crushed and got my attention."
+    },
+    {
+      "id": 415,
+      "start": 1882.3,
+      "end": 1887.78,
+      "text": "I joined because a big bottleneck and the biggest problem for me has always been marketing. I had"
+    },
+    {
+      "id": 416,
+      "start": 1887.78,
+      "end": 1894.1799999999998,
+      "text": "no idea how to prospect, no idea how to get more business. I didn't have any of these skills. Right."
+    },
+    {
+      "id": 417,
+      "start": 1895.12,
+      "end": 1901.36,
+      "text": "So I think being in this program now, I can really start chipping away at all those skill sets that I"
+    },
+    {
+      "id": 418,
+      "start": 1901.36,
+      "end": 1906.0,
+      "text": "wasn't great at. Like one content sucked at content, still suck at content. But this has"
+    },
+    {
+      "id": 419,
+      "start": 1906.0,
+      "end": 1911.76,
+      "text": "made me a little bit better because it basically is a instruction manual for how to do it every day."
+    },
+    {
+      "id": 420,
+      "start": 1911.76,
+      "end": 1920.26,
+      "text": "Right. Cold email sucked at it. But like, you know, here in the program, they gave us a skill"
+    },
+    {
+      "id": 421,
+      "start": 1920.26,
+      "end": 1925.06,
+      "text": "set and a copy generator for like base. I'm sure it's pretty close to what they use for list kit."
+    },
+    {
+      "id": 422,
+      "start": 1925.06,
+      "end": 1929.36,
+      "text": "Right. So it's like you have like an enterprise grade content generator at your disposal. So I'm"
+    },
+    {
+      "id": 423,
+      "start": 1929.36,
+      "end": 1933.3799999999999,
+      "text": "like, cool. They gave us the skill set for that. I'm just going to build that into my cold email"
+    },
+    {
+      "id": 424,
+      "start": 1933.3799999999999,
+      "end": 1938.58,
+      "text": "system. So every single time I send a cold email, the copy is just as good as the folks uses list"
+    },
+    {
+      "id": 425,
+      "start": 1938.58,
+      "end": 1947.3999999999999,
+      "text": "kit. Right. So it's like it's because, you know, there's holes or gaps in like our skills and no"
+    },
+    {
+      "id": 426,
+      "start": 1947.3999999999999,
+      "end": 1953.26,
+      "text": "one's going to be good at everything. But with AI, what we can do now is if someone is really good at"
+    },
+    {
+      "id": 427,
+      "start": 1955.06,
+      "end": 1959.5,
+      "text": "their brain and put it into your existing infrastructure. And I think that's how I've"
+    },
+    {
+      "id": 428,
+      "start": 1959.5,
+      "end": 1964.22,
+      "text": "been able to be successful. And I think that's what more and more people are seeing. So like,"
+    },
+    {
+      "id": 429,
+      "start": 1964.22,
+      "end": 1967.54,
+      "text": "you know, cold email. Now I'm as good as the list kit guys for creating copy,"
+    },
+    {
+      "id": 430,
+      "start": 1967.72,
+      "end": 1974.22,
+      "text": "you know, content. Now I'm as good as the top AI automation content creator in the"
+    },
+    {
+      "id": 431,
+      "start": 1974.22,
+      "end": 1978.6599999999999,
+      "text": "on Instagram right now. I forgot what his name is. MavGBT. He's got like"
+    },
+    {
+      "id": 432,
+      "start": 1978.6599999999999,
+      "end": 1983.4199999999998,
+      "text": "three million views on all his videos. So you just got to find someone that's good at it,"
+    },
+    {
+      "id": 433,
+      "start": 1984.22,
+      "end": 1984.78,
+      "text": "replicate them."
+    },
+    {
+      "id": 434,
+      "start": 1985.06,
+      "end": 1988.56,
+      "text": "And put them into your infrastructure. And I think that's what's helped me a lot."
+    },
+    {
+      "id": 435,
+      "start": 1990.28,
+      "end": 1994.6399999999999,
+      "text": "Yeah, that makes a lot of sense. And can you just repeat that last part there about"
+    },
+    {
+      "id": 436,
+      "start": 1994.6399999999999,
+      "end": 1998.8,
+      "text": "the cold email scripts and list kit? I didn't quite understand."
+    },
+    {
+      "id": 437,
+      "start": 2000.2,
+      "end": 2005.46,
+      "text": "Yeah. So there was a time on Slack. I don't know exactly. One of the folks on the team here might"
+    },
+    {
+      "id": 438,
+      "start": 2005.46,
+      "end": 2013.82,
+      "text": "be able to find it, but they shared like what they use to make copy for different offers and"
+    },
+    {
+      "id": 439,
+      "start": 2013.82,
+      "end": 2014.52,
+      "text": "different niches."
+    },
+    {
+      "id": 440,
+      "start": 2015.06,
+      "end": 2021.0,
+      "text": "And I believe there was a skill file there included in the post. And so I pulled down"
+    },
+    {
+      "id": 441,
+      "start": 2021.0,
+      "end": 2026.2,
+      "text": "that skill file and built it into my cold email infrastructure."
+    },
+    {
+      "id": 442,
+      "start": 2028.1,
+      "end": 2032.72,
+      "text": "Okay. Oh, yeah, I know what you're talking about. Gotcha. Cool, man. I appreciate that."
+    },
+    {
+      "id": 443,
+      "start": 2033.78,
+      "end": 2039.44,
+      "text": "Yeah. Thank you, Lucas. I appreciate it again, Ryan, for the chat for the presentation. And"
+    },
+    {
+      "id": 444,
+      "start": 2039.44,
+      "end": 2041.34,
+      "text": "yeah, best of luck to you guys."
+    },
+    {
+      "id": 445,
+      "start": 2042.52,
+      "end": 2044.5,
+      "text": "I think it might have been that one. Yeah."
+    },
+    {
+      "id": 446,
+      "start": 2045.06,
+      "end": 2048.16,
+      "text": "Sick. Jason, what's going on, brother?"
+    },
+    {
+      "id": 447,
+      "start": 2051.14,
+      "end": 2055.82,
+      "text": "Hey, Lucas. Hey, Ryan. Thanks for doing this, man. So I'm going to be catching the replay of this"
+    },
+    {
+      "id": 448,
+      "start": 2055.82,
+      "end": 2059.4,
+      "text": "because I missed just the first part. So you may have already mentioned this. But when you were"
+    },
+    {
+      "id": 449,
+      "start": 2059.4,
+      "end": 2064.54,
+      "text": "building this, I noticed that you had like kind of the like the visual representation of the video,"
+    },
+    {
+      "id": 450,
+      "start": 2064.66,
+      "end": 2069.62,
+      "text": "almost like the like, you know, like if you're in a video editor, how did you just build that"
+    },
+    {
+      "id": 451,
+      "start": 2069.62,
+      "end": 2074.32,
+      "text": "from scratch? Or did you find some kind of library and then you just added that? You know, I'm talking"
+    },
+    {
+      "id": 452,
+      "start": 2074.32,
+      "end": 2075.04,
+      "text": "about like if you're in a video editor, you're like, oh, I'm going to build this. I'm going to"
+    },
+    {
+      "id": 453,
+      "start": 2075.06,
+      "end": 2075.56,
+      "text": "build this. And then you're like, oh, I'm going to build this. And then you're like, oh, I'm going to"
+    },
+    {
+      "id": 454,
+      "start": 2075.56,
+      "end": 2078.34,
+      "text": "If you're looking at the video and like where it says if it's B roll or not."
+    },
+    {
+      "id": 455,
+      "start": 2079.42,
+      "end": 2088.08,
+      "text": "Yeah. So you're talking about the editor itself, right? Like the I still sharing like a like this."
+    },
+    {
+      "id": 456,
+      "start": 2089.5,
+      "end": 2090.32,
+      "text": "Like this one."
+    },
+    {
+      "id": 457,
+      "start": 2091.84,
+      "end": 2097.72,
+      "text": "Yeah. Yeah. Right. Yeah. Like did you again, did you build that from scratch or did you integrate"
+    },
+    {
+      "id": 458,
+      "start": 2097.72,
+      "end": 2099.62,
+      "text": "some existing code to do that?"
+    },
+    {
+      "id": 459,
+      "start": 2100.02,
+      "end": 2104.94,
+      "text": "I honestly wish there was or I wish I would have done it that way. I found like a"
+    },
+    {
+      "id": 460,
+      "start": 2105.06,
+      "end": 2108.7599999999998,
+      "text": "kind of repo or existing infrastructure, but no, it was all from scratch. That's probably why it"
+    },
+    {
+      "id": 461,
+      "start": 2108.7599999999998,
+      "end": 2112.82,
+      "text": "took me so long. Okay. Okay. Yeah. Cause I was looking at that. I was, I was thinking that would"
+    },
+    {
+      "id": 462,
+      "start": 2112.82,
+      "end": 2118.86,
+      "text": "be like, uh, you know, probably a time consuming part of the build. Yeah, no, it's, um, right now,"
+    },
+    {
+      "id": 463,
+      "start": 2118.9,
+      "end": 2123.1,
+      "text": "just full transparency. Like, um, like I think I told you guys, I'm trying to migrate this to a"
+    },
+    {
+      "id": 464,
+      "start": 2123.1,
+      "end": 2128.54,
+      "text": "bigger, more enterprise, um, hosting system. And so that's the biggest piece that I haven't been"
+    },
+    {
+      "id": 465,
+      "start": 2128.54,
+      "end": 2135.9,
+      "text": "able to get finished yet is the editing piece. Um, it was a little easier when I had it on the"
+    },
+    {
+      "id": 466,
+      "start": 2135.9,
+      "end": 2140.86,
+      "text": "end graph, but, um, like just exactly what I'm telling cloud to do, just so you guys have an"
+    },
+    {
+      "id": 467,
+      "start": 2140.86,
+      "end": 2149.04,
+      "text": "idea is I say, Hey, I have this full editing, um, infrastructure on my end graph. Um, can you"
+    },
+    {
+      "id": 468,
+      "start": 2149.04,
+      "end": 2154.18,
+      "text": "migrate this to my cloud version and have full feature parody? That's, that's literally what I"
+    },
+    {
+      "id": 469,
+      "start": 2154.18,
+      "end": 2158.46,
+      "text": "tell it to do. So like, it just goes to show like how little technical"
+    },
+    {
+      "id": 470,
+      "start": 2158.46,
+      "end": 2158.52,
+      "text": "stuff you can do. Um, and so that's, that's, that's, that's, that's, that's, that's, that's"
+    },
+    {
+      "id": 471,
+      "start": 2158.52,
+      "end": 2163.58,
+      "text": "the skill you need to be able to make that happen. Lucas, are you aware of anything that"
+    },
+    {
+      "id": 472,
+      "start": 2163.58,
+      "end": 2168.98,
+      "text": "would be like easy to, to just plug in? Like if, if people didn't want to manually rebuild the"
+    },
+    {
+      "id": 473,
+      "start": 2168.98,
+      "end": 2175.8,
+      "text": "actual editor, like an open source, uh, video editor kind of repo or something like, I know"
+    },
+    {
+      "id": 474,
+      "start": 2175.8,
+      "end": 2179.9,
+      "text": "you have the agentic one that you're using for your videos, but I think that's, I think that's"
+    },
+    {
+      "id": 475,
+      "start": 2179.9,
+      "end": 2184.24,
+      "text": "just for Mac, right? Like you have to have that running on a Mac. So you probably couldn't"
+    },
+    {
+      "id": 476,
+      "start": 2184.96,
+      "end": 2188.36,
+      "text": "necessarily use that on something else, but I was just,"
+    },
+    {
+      "id": 477,
+      "start": 2188.36,
+      "end": 2191.58,
+      "text": "I was just trying to think if that was the one part of the build that could be,"
+    },
+    {
+      "id": 478,
+      "start": 2191.6600000000003,
+      "end": 2199.52,
+      "text": "that could be sped up. Yeah. Uh, I mean, so just looking here briefly, there is a number of like"
+    },
+    {
+      "id": 479,
+      "start": 2199.52,
+      "end": 2205.54,
+      "text": "open source, uh, like kind of cap code alternatives and stuff like that. Uh, so like, for example,"
+    },
+    {
+      "id": 480,
+      "start": 2205.54,
+      "end": 2211.2200000000003,
+      "text": "I'd say if you give a prompt, uh, to like a cloud or whatever saying like, Hey, this is an open"
+    },
+    {
+      "id": 481,
+      "start": 2211.2200000000003,
+      "end": 2216.1200000000003,
+      "text": "source, uh, video editor. I want to create a similar editing timeline in my web app. Let's"
+    },
+    {
+      "id": 482,
+      "start": 2216.1200000000003,
+      "end": 2218.32,
+      "text": "plan out exactly how we're, we would do that."
+    },
+    {
+      "id": 483,
+      "start": 2218.36,
+      "end": 2222.86,
+      "text": "Using existing code from this open source repo, uh, then it would probably do a really good job"
+    },
+    {
+      "id": 484,
+      "start": 2222.86,
+      "end": 2225.36,
+      "text": "of grabbing the code it needs from there in order to kind of speed up that process."
+    },
+    {
+      "id": 485,
+      "start": 2225.7400000000002,
+      "end": 2230.58,
+      "text": "Okay, cool. Nice. Uh, thanks Lucas. And thanks Ryan. Real appreciate you sharing."
+    },
+    {
+      "id": 486,
+      "start": 2231.46,
+      "end": 2234.52,
+      "text": "Yes, sir. Yeah, no, that was actually a really good call out. Cause that's been a,"
+    },
+    {
+      "id": 487,
+      "start": 2234.52,
+      "end": 2238.98,
+      "text": "a problem for me is I think the editor could be way better in my builder. And so if there's"
+    },
+    {
+      "id": 488,
+      "start": 2238.98,
+      "end": 2242.2000000000003,
+      "text": "something existing, that would be great. Was there, was there another, like if you,"
+    },
+    {
+      "id": 489,
+      "start": 2242.26,
+      "end": 2246.3,
+      "text": "so you said that was one part that was like, you know, just a, something you had a little"
+    },
+    {
+      "id": 490,
+      "start": 2246.3,
+      "end": 2248.34,
+      "text": "bit of a struggle during the build. What would you,"
+    },
+    {
+      "id": 491,
+      "start": 2248.36,
+      "end": 2252.28,
+      "text": "what would you say would be like the second or third most time consuming parts of this build"
+    },
+    {
+      "id": 492,
+      "start": 2252.28,
+      "end": 2255.1400000000003,
+      "text": "outside of that? I think you said B roll was one of them, right?"
+    },
+    {
+      "id": 493,
+      "start": 2256.06,
+      "end": 2262.6200000000003,
+      "text": "Yeah. Nailing the B roll and nailing the teleprompter because, um, you don't want it to"
+    },
+    {
+      "id": 494,
+      "start": 2262.6200000000003,
+      "end": 2266.86,
+      "text": "seem like cheesy. Like you want it to seem like real and like someone actually built it and that"
+    },
+    {
+      "id": 495,
+      "start": 2266.86,
+      "end": 2271.78,
+      "text": "AI didn't generate it. So I think fine tuning that that's definitely the going to be the longest"
+    },
+    {
+      "id": 496,
+      "start": 2271.78,
+      "end": 2277.88,
+      "text": "part, fine tuning your voice and fine tuning like your branding and B roll. Um, it's a lot of like,"
+    },
+    {
+      "id": 497,
+      "start": 2277.88,
+      "end": 2278.34,
+      "text": "Hey, I like it. I like it. I like it. I like it. I like it. I like it. I like it. I like it. I like it."
+    },
+    {
+      "id": 498,
+      "start": 2278.34,
+      "end": 2278.5,
+      "text": "I like it. I like it. I like it. I like it. I like it. I like it. I like it. I like it. I like it."
+    },
+    {
+      "id": 499,
+      "start": 2278.5,
+      "end": 2283.8,
+      "text": "I like this, but I don't like that. And, you know, kind of teaching, um, the system exactly what,"
+    },
+    {
+      "id": 500,
+      "start": 2284.1600000000003,
+      "end": 2290.98,
+      "text": "how you want it to operate. Cool. Thanks again, man. Sick. Anyone else got any questions, uh,"
+    },
+    {
+      "id": 501,
+      "start": 2290.98,
+      "end": 2294.7400000000002,
+      "text": "through your hand up? If you got any, or you can, uh, throw a question in the chat. If you're"
+    },
+    {
+      "id": 502,
+      "start": 2294.7400000000002,
+      "end": 2300.1000000000004,
+      "text": "unable to speak right now, uh, I will read it out for you. Uh, if not, I'm going to start asking"
+    },
+    {
+      "id": 503,
+      "start": 2300.1000000000004,
+      "end": 2304.88,
+      "text": "some questions here, Ryan, a second. We'll see if anyone else has any, um, if you don't mind,"
+    },
+    {
+      "id": 504,
+      "start": 2304.88,
+      "end": 2308.08,
+      "text": "um, obviously I know you're using cloud and fable."
+    },
+    {
+      "id": 505,
+      "start": 2308.34,
+      "end": 2312.6800000000003,
+      "text": "With tokens being quite pricey, you could say they use a lot of tokens. Do you think you could"
+    },
+    {
+      "id": 506,
+      "start": 2312.6800000000003,
+      "end": 2317.56,
+      "text": "use this over on Kimi? Obviously another Kimi gives you a better token rate or is it just"
+    },
+    {
+      "id": 507,
+      "start": 2317.56,
+      "end": 2322.04,
+      "text": "fable? Would you think that would only work by building this? I think you could absolutely"
+    },
+    {
+      "id": 508,
+      "start": 2322.04,
+      "end": 2328.44,
+      "text": "build it with Kimi. Yeah. Um, I, I literally went to my Hermes agent and I said, Hey,"
+    },
+    {
+      "id": 509,
+      "start": 2328.56,
+      "end": 2333.06,
+      "text": "build the pieces that you can with Kimi that, and build the pieces that you can with fable."
+    },
+    {
+      "id": 510,
+      "start": 2333.06,
+      "end": 2337.58,
+      "text": "Um, and that's basically what I've been doing since the first day. Right. I told you first"
+    },
+    {
+      "id": 511,
+      "start": 2337.58,
+      "end": 2342.22,
+      "text": "day I started with fable and I said, Hey, give me the full architecture. But after that day one,"
+    },
+    {
+      "id": 512,
+      "start": 2342.22,
+      "end": 2349.02,
+      "text": "I started delegating tasks to the different LLMs based on who could do it. Um, and would be the"
+    },
+    {
+      "id": 513,
+      "start": 2349.02,
+      "end": 2355.52,
+      "text": "least, uh, cost. Right. So I think that you can even trust your, your tools to tell you, um,"
+    },
+    {
+      "id": 514,
+      "start": 2355.62,
+      "end": 2360.7999999999997,
+      "text": "which LLM to use for which piece of the build. And they'll say, Hey, I would say use this one"
+    },
+    {
+      "id": 515,
+      "start": 2360.7999999999997,
+      "end": 2366.52,
+      "text": "because it's really good at copy. Um, and don't use this one to build the editor because it's a,"
+    },
+    {
+      "id": 516,
+      "start": 2366.52,
+      "end": 2367.44,
+      "text": "it's very, you know,"
+    },
+    {
+      "id": 517,
+      "start": 2367.58,
+      "end": 2371.18,
+      "text": "complex and we don't want to trust Kimi for this. You know, it'll probably walk you through that."
+    },
+    {
+      "id": 518,
+      "start": 2371.18,
+      "end": 2374.58,
+      "text": "Okay. Okay, cool. Nice one. Appreciate it."
+    },
+    {
+      "id": 519,
+      "start": 2374.58,
+      "end": 2377.18,
+      "text": "Nick and Daniel. What's up?"
+    },
+    {
+      "id": 520,
+      "start": 2377.18,
+      "end": 2384.2999999999997,
+      "text": "Yeah. So another question you mentioned you used Higgs field amongst other models."
+    },
+    {
+      "id": 521,
+      "start": 2384.86,
+      "end": 2387.2599999999998,
+      "text": "Have you tried a runway? Have you played around with that?"
+    },
+    {
+      "id": 522,
+      "start": 2387.2599999999998,
+      "end": 2392.7,
+      "text": "Yeah. Runway. Sorry. I don't know if I said that, but I use runway also. So it's runway"
+    },
+    {
+      "id": 523,
+      "start": 2392.7,
+      "end": 2397.42,
+      "text": "in addition to Higgs field. Okay. Do you feel that there's a big difference between"
+    },
+    {
+      "id": 524,
+      "start": 2397.58,
+      "end": 2402.42,
+      "text": "the two to use them for different tasks? Different tasks like Higgs field. I use"
+    },
+    {
+      "id": 525,
+      "start": 2402.42,
+      "end": 2408.42,
+      "text": "anything that has like my avatar in it. Like if I want to like show my face and make an AI version"
+    },
+    {
+      "id": 526,
+      "start": 2408.42,
+      "end": 2413.64,
+      "text": "of myself, um, runway pretty much handles everything else. Um, and I do the same thing"
+    },
+    {
+      "id": 527,
+      "start": 2413.64,
+      "end": 2418.96,
+      "text": "that I do kind of with the LLMs where I'll basically tell Claude say, Hey, be the most"
+    },
+    {
+      "id": 528,
+      "start": 2418.96,
+      "end": 2424.7799999999997,
+      "text": "cost-effective and use whatever tool will get the job done with the best quality. Um, and it's"
+    },
+    {
+      "id": 529,
+      "start": 2424.7799999999997,
+      "end": 2427.36,
+      "text": "delegates it in that way. Okay."
+    },
+    {
+      "id": 530,
+      "start": 2427.58,
+      "end": 2428.54,
+      "text": "Got it. Appreciate it."
+    },
+    {
+      "id": 531,
+      "start": 2428.54,
+      "end": 2435.5,
+      "text": "Fantastic. Uh, all right. Who else here? I'm sure that many people here would like to build"
+    },
+    {
+      "id": 532,
+      "start": 2435.5,
+      "end": 2440.38,
+      "text": "something similar for themselves. I'm sure a lot of us are struggling with content creation, uh,"
+    },
+    {
+      "id": 533,
+      "start": 2440.38,
+      "end": 2445.34,
+      "text": "the ideation process, actually recording and stuff like that. Uh, I guarantee you guys got some more"
+    },
+    {
+      "id": 534,
+      "start": 2445.34,
+      "end": 2452.06,
+      "text": "questions, uh, for Ryan here about how he set this up or even, uh, on the, um, uh, technical side,"
+    },
+    {
+      "id": 535,
+      "start": 2452.06,
+      "end": 2456.7799999999997,
+      "text": "the actual development of it. Uh, so who else needs help with this sort of stuff when you throw"
+    },
+    {
+      "id": 536,
+      "start": 2456.7799999999997,
+      "end": 2457.5,
+      "text": "your, your, your hand."
+    },
+    {
+      "id": 537,
+      "start": 2457.5,
+      "end": 2457.5,
+      "text": ""
+    },
+    {
+      "id": 538,
+      "start": 2457.5,
+      "end": 2457.5,
+      "text": ""
+    },
+    {
+      "id": 539,
+      "start": 2457.5,
+      "end": 2457.5,
+      "text": ""
+    },
+    {
+      "id": 540,
+      "start": 2457.5,
+      "end": 2457.54,
+      "text": "Yeah."
+    },
+    {
+      "id": 541,
+      "start": 2457.54,
+      "end": 2462.82,
+      "text": "I'll, uh, so once they kind of opened the drive link, uh, Sabrina."
+    },
+    {
+      "id": 542,
+      "start": 2465.7,
+      "end": 2469.62,
+      "text": "Oh, Hey, sorry. I jumped on a little bit late here. So I'm trying to play catch up."
+    },
+    {
+      "id": 543,
+      "start": 2470.18,
+      "end": 2474.56,
+      "text": "Um, and so from what I understand, if I'm correct, cause I'm going to go back and watch this. So"
+    },
+    {
+      "id": 544,
+      "start": 2474.56,
+      "end": 2479.74,
+      "text": "sorry. I'm getting caught up. So this is you you're manually, you're building this, but you're"
+    },
+    {
+      "id": 545,
+      "start": 2479.74,
+      "end": 2485.62,
+      "text": "manually going in and then doing the edits yourself onto these videos, your content, or is it like"
+    },
+    {
+      "id": 546,
+      "start": 2485.62,
+      "end": 2487.3,
+      "text": "full end to end creating this?"
+    },
+    {
+      "id": 547,
+      "start": 2487.3,
+      "end": 2488.6600000000003,
+      "text": "Um, for you?"
+    },
+    {
+      "id": 548,
+      "start": 2490.1800000000003,
+      "end": 2495.7000000000003,
+      "text": "Uh, so it, it will do it full end to end. Um, the problem is always going to be like,"
+    },
+    {
+      "id": 549,
+      "start": 2495.7000000000003,
+      "end": 2499.78,
+      "text": "you know, how much do you trust the AI, um, or how much, or do you like everything that it put"
+    },
+    {
+      "id": 550,
+      "start": 2499.78,
+      "end": 2504.1000000000004,
+      "text": "together? Right. So sometimes I'll go in there and I'll go, Hey, you know, that B roll clip,"
+    },
+    {
+      "id": 551,
+      "start": 2504.1000000000004,
+      "end": 2509.1400000000003,
+      "text": "it should be another three seconds longer. So it goes over the full topic that I'm saying. Um, so"
+    },
+    {
+      "id": 552,
+      "start": 2509.1400000000003,
+      "end": 2513.54,
+      "text": "I do some minor edits, but I would say like, yeah, 90% of the whole video is shot and edited."
+    },
+    {
+      "id": 553,
+      "start": 2513.54,
+      "end": 2517.2200000000003,
+      "text": "And my only main responsibility is to record the whole video."
+    },
+    {
+      "id": 554,
+      "start": 2517.22,
+      "end": 2526.02,
+      "text": "Um, but then also like to record the teleprompter script of me talking. Um, I have tried, um, doing"
+    },
+    {
+      "id": 555,
+      "start": 2526.02,
+      "end": 2532.02,
+      "text": "automating that too. And like having like an avatar of myself say the words in the teleprompter,"
+    },
+    {
+      "id": 556,
+      "start": 2532.02,
+      "end": 2536.74,
+      "text": "but it's just, it's just, we're not there yet. I don't think. And I also like want to build trust"
+    },
+    {
+      "id": 557,
+      "start": 2536.74,
+      "end": 2540.2599999999998,
+      "text": "with my audience by showing that I'm a real person. So that's why I do it that way."
+    },
+    {
+      "id": 558,
+      "start": 2540.8999999999996,
+      "end": 2545.2999999999997,
+      "text": "Okay. And then I'm going to ask a question again. I don't know if you've hit on this, but Lucas, you've"
+    },
+    {
+      "id": 559,
+      "start": 2545.2999999999997,
+      "end": 2547.14,
+      "text": "given me some tools that I've kind of been using with inside of my cloud code. Um, but then you've"
+    },
+    {
+      "id": 560,
+      "start": 2547.14,
+      "end": 2553.14,
+      "text": "talked about building out like using hyperframes or motion. Does this kind of replace that process"
+    },
+    {
+      "id": 561,
+      "start": 2553.14,
+      "end": 2556.74,
+      "text": "in general and give you like a full end to end because I'm building out and doing some cool"
+    },
+    {
+      "id": 562,
+      "start": 2556.74,
+      "end": 2562.66,
+      "text": "things with, um, like Palomar pro, um, hyperframes and kind of doing the exact same thing and giving"
+    },
+    {
+      "id": 563,
+      "start": 2562.66,
+      "end": 2567.2999999999997,
+      "text": "an example for some of my client videos that I need to be built and it's recreating it."
+    },
+    {
+      "id": 564,
+      "start": 2567.2999999999997,
+      "end": 2572.2599999999998,
+      "text": "They're talking head videos, building it to the same style. Um, is this more like better"
+    },
+    {
+      "id": 565,
+      "start": 2572.2599999999998,
+      "end": 2576.8199999999997,
+      "text": "for like organic, like net new stuff that you're creating and trying to get a vibe for,"
+    },
+    {
+      "id": 566,
+      "start": 2576.82,
+      "end": 2579.1400000000003,
+      "text": "clients to, and again, I'm sorry if these questions are already answered."
+    },
+    {
+      "id": 567,
+      "start": 2580.02,
+      "end": 2586.5,
+      "text": "Yeah. So I built this just for myself. Um, cause I didn't really have a content offer, but I do"
+    },
+    {
+      "id": 568,
+      "start": 2586.5,
+      "end": 2591.38,
+      "text": "see the value in this. I think everyone wants to create content. I think there's a lot of people"
+    },
+    {
+      "id": 569,
+      "start": 2591.38,
+      "end": 2595.46,
+      "text": "that would be interested in something like this. So I'm trying to narrow down how I could exactly"
+    },
+    {
+      "id": 570,
+      "start": 2595.46,
+      "end": 2600.1800000000003,
+      "text": "market this, but as of right now, I'm moving towards making this an offer for my business."
+    },
+    {
+      "id": 571,
+      "start": 2600.1800000000003,
+      "end": 2601.7000000000003,
+      "text": "Got it. Okay. Very cool. Thank you."
+    },
+    {
+      "id": 572,
+      "start": 2604.02,
+      "end": 2606.5800000000004,
+      "text": "Fantastic. So some questions in the chat here from her. So,"
+    },
+    {
+      "id": 573,
+      "start": 2607.2200000000003,
+      "end": 2610.82,
+      "text": "what would be the general advantage of using something like this? So I guess if you were"
+    },
+    {
+      "id": 574,
+      "start": 2610.82,
+      "end": 2614.34,
+      "text": "pitching this rhyme to someone that you were going to sell it, you know, what would be kind"
+    },
+    {
+      "id": 575,
+      "start": 2614.34,
+      "end": 2619.94,
+      "text": "of the pitch you'd make for why they should use it? Yeah. I think this is just a good tool for"
+    },
+    {
+      "id": 576,
+      "start": 2619.94,
+      "end": 2626.34,
+      "text": "someone who doesn't have time to shoot content and knows that that's a main channel for them"
+    },
+    {
+      "id": 577,
+      "start": 2626.34,
+      "end": 2631.38,
+      "text": "to get business. Right? Like I'm seeing med spas. I'm seeing Dennis. I'm seeing all these places"
+    },
+    {
+      "id": 578,
+      "start": 2631.38,
+      "end": 2635.94,
+      "text": "that never really used to shoot content and start to shoot content. Um, but you look at people that"
+    },
+    {
+      "id": 579,
+      "start": 2635.94,
+      "end": 2636.5800000000004,
+      "text": "are doctors. Uh, who are looking at content that they don't use for their business. Um,"
+    },
+    {
+      "id": 580,
+      "start": 2637.06,
+      "end": 2641.14,
+      "text": "um, and you know, they need to be focusing on their patients. They don't want to be,"
+    },
+    {
+      "id": 581,
+      "start": 2641.14,
+      "end": 2646.1,
+      "text": "um, spending three days a week creating content. So I think it's just a time saver."
+    },
+    {
+      "id": 582,
+      "start": 2646.1,
+      "end": 2650.18,
+      "text": "Um, anyone who needs to save time, maybe you have kids and you know,"
+    },
+    {
+      "id": 583,
+      "start": 2650.18,
+      "end": 2655.46,
+      "text": "or like for me getting started and figuring out, Hey, I'm not a creator. I've never,"
+    },
+    {
+      "id": 584,
+      "start": 2655.46,
+      "end": 2660.18,
+      "text": "ever shot stuff on Instagram and tried to get people to watch it. Right?"
+    },
+    {
+      "id": 585,
+      "start": 2660.18,
+      "end": 2665.7,
+      "text": "Like how do I get started? And so, you know, being able to kind of log into the platform every day"
+    },
+    {
+      "id": 586,
+      "start": 2665.7,
+      "end": 2666.5,
+      "text": "and say, here's 10 minutes of content for me to shoot content for my business. Um, but then you're"
+    },
+    {
+      "id": 587,
+      "start": 2666.5,
+      "end": 2670.34,
+      "text": "looking at 10 ideas for you to shoot. They're ready to go. Here's a full script. All you gotta"
+    },
+    {
+      "id": 588,
+      "start": 2670.34,
+      "end": 2675.3,
+      "text": "do is say the words on the script. Like that pretty much spoon feeds content creation for"
+    },
+    {
+      "id": 589,
+      "start": 2675.3,
+      "end": 2680.42,
+      "text": "you. Right? And so it's for people that don't have time that need to create content and"
+    },
+    {
+      "id": 590,
+      "start": 2681.54,
+      "end": 2686.02,
+      "text": "also need help with creativity. Fantastic. Very good."
+    },
+    {
+      "id": 591,
+      "start": 2686.02,
+      "end": 2690.34,
+      "text": "Uh, how has a good question actually. Do you think that you'll be, uh, using this mainly"
+    },
+    {
+      "id": 592,
+      "start": 2690.34,
+      "end": 2695.38,
+      "text": "as like a, uh, selling it to per business as like a service or was this, is this something you"
+    },
+    {
+      "id": 593,
+      "start": 2695.38,
+      "end": 2696.48,
+      "text": "consider turning into like a site? Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh,"
+    },
+    {
+      "id": 594,
+      "start": 2696.48,
+      "end": 2698.16,
+      "text": "yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah. Uh, yeah."
+    },
+    {
+      "id": 595,
+      "start": 2698.16,
+      "end": 2706.32,
+      "text": "Yeah. I think both. Um, I, I'm just so scared of SAS lately just because everyone can make their"
+    },
+    {
+      "id": 596,
+      "start": 2706.32,
+      "end": 2710.8,
+      "text": "own thing. Right? So it's like, do I want to build an entire business around SAS? Probably not. Um,"
+    },
+    {
+      "id": 597,
+      "start": 2710.8,
+      "end": 2715.76,
+      "text": "I think it'll be more like done for you done with you type offers, but I think I'll have a lower"
+    },
+    {
+      "id": 598,
+      "start": 2715.76,
+      "end": 2720.88,
+      "text": "ticket offer also for folks that are comfortable. I'm just logging into a system. Um, you'll see"
+    },
+    {
+      "id": 599,
+      "start": 2720.88,
+      "end": 2725.52,
+      "text": "here, um, as part of the build that I'm doing, let me see if I can go. Here's the top of the"
+    },
+    {
+      "id": 600,
+      "start": 2725.52,
+      "end": 2725.76,
+      "text": "screen. Let me see if I can go to the top of the screen. Let me see if I can go to the top of the"
+    },
+    {
+      "id": 601,
+      "start": 2725.76,
+      "end": 2733.26,
+      "text": "here, switch tenant. So I basically have created like a full wizard, right? So if someone's"
+    },
+    {
+      "id": 602,
+      "start": 2733.26,
+      "end": 2738.2200000000003,
+      "text": "using this as a SaaS product, they could come in here and I got to fine tune this a little more."
+    },
+    {
+      "id": 603,
+      "start": 2738.3,
+      "end": 2742.9,
+      "text": "But the idea is that you come in here and you just answer questions about what you want to do,"
+    },
+    {
+      "id": 604,
+      "start": 2742.96,
+      "end": 2746.4,
+      "text": "right? Like, what do you want your voice to be? It'll ask you questions about like how you would"
+    },
+    {
+      "id": 605,
+      "start": 2746.4,
+      "end": 2752.82,
+      "text": "answer a specific question. It'll ask you content strategy. It'll ask you your goals. It'll ask you"
+    },
+    {
+      "id": 606,
+      "start": 2752.82,
+      "end": 2758.9,
+      "text": "what your offer is. It'll ask you all your API keys. And so I've got it built in a way that if"
+    },
+    {
+      "id": 607,
+      "start": 2758.9,
+      "end": 2764.26,
+      "text": "you are, you want to use this as a SaaS, you can. I just have to really flesh this out."
+    },
+    {
+      "id": 608,
+      "start": 2765.7400000000002,
+      "end": 2770.32,
+      "text": "Fantastic. And Diego asks, have you done long form videos as well or only short form?"
+    },
+    {
+      "id": 609,
+      "start": 2771.5,
+      "end": 2775.56,
+      "text": "Yeah, I've done long form. And this is another thing too, like I talked about"
+    },
+    {
+      "id": 610,
+      "start": 2775.56,
+      "end": 2781.38,
+      "text": "as far as like tweaking along the way, right? So, you know, in theory, it seems pretty easy,"
+    },
+    {
+      "id": 611,
+      "start": 2781.38,
+      "end": 2782.6400000000003,
+      "text": "right? You just have a,"
+    },
+    {
+      "id": 612,
+      "start": 2782.82,
+      "end": 2788.56,
+      "text": "script for a seven minute video and you just talk through the whole script that works. But"
+    },
+    {
+      "id": 613,
+      "start": 2788.56,
+      "end": 2793.88,
+      "text": "the problem that I found, and this might, you know, the open source editor that you provided"
+    },
+    {
+      "id": 614,
+      "start": 2793.88,
+      "end": 2799.2200000000003,
+      "text": "might solve this problem is when I'm recording and I need to do multiple takes, or maybe I record"
+    },
+    {
+      "id": 615,
+      "start": 2799.2200000000003,
+      "end": 2805.1600000000003,
+      "text": "the first 20 seconds and then I screw up and then I want to continue on. I need to come up with a"
+    },
+    {
+      "id": 616,
+      "start": 2805.1600000000003,
+      "end": 2809.04,
+      "text": "solution for that, right? When you have like a 60 second video, you can shoot it all in one take."
+    },
+    {
+      "id": 617,
+      "start": 2809.54,
+      "end": 2812.78,
+      "text": "If you're doing multiple takes on a,"
+    },
+    {
+      "id": 618,
+      "start": 2812.82,
+      "end": 2818.26,
+      "text": "eight minute video, like that's a lot of videos for one video. And so I got to figure out the"
+    },
+    {
+      "id": 619,
+      "start": 2818.26,
+      "end": 2823.1400000000003,
+      "text": "best way to do that. On the 60 second video, I have a way where I can shoot, you know,"
+    },
+    {
+      "id": 620,
+      "start": 2823.56,
+      "end": 2828.26,
+      "text": "five seconds, shoot the next five seconds, shoot the next five seconds. But on a eight minute video,"
+    },
+    {
+      "id": 621,
+      "start": 2828.26,
+      "end": 2831.88,
+      "text": "it's harder to segment that it'll take forever, you know, so just need a solution for that."
+    },
+    {
+      "id": 622,
+      "start": 2833.54,
+      "end": 2838.82,
+      "text": "Sick. To give some insight into that, my video recording process is I'll often record,"
+    },
+    {
+      "id": 623,
+      "start": 2838.82,
+      "end": 2842.8,
+      "text": "you know, big, long tutorials, hour and a half long video. I never stop. I never,"
+    },
+    {
+      "id": 624,
+      "start": 2842.82,
+      "end": 2846.6600000000003,
+      "text": "never cut whatsoever. What I do is if I mess up a line, I just stop saying something for a bit."
+    },
+    {
+      "id": 625,
+      "start": 2846.6600000000003,
+      "end": 2851.46,
+      "text": "And then I say the line again. And then later on, I throw it into an editor like chat code,"
+    },
+    {
+      "id": 626,
+      "start": 2851.46,
+      "end": 2854.94,
+      "text": "which just uses like codex or cloud or whatever. And I'm like, clean this off, remove all the bad"
+    },
+    {
+      "id": 627,
+      "start": 2854.94,
+      "end": 2858.2400000000002,
+      "text": "takes from all the silences, whatever. And it just cuts it off for me. I think you could definitely"
+    },
+    {
+      "id": 628,
+      "start": 2858.2400000000002,
+      "end": 2863.4,
+      "text": "implement something very similar, uh, in, in that as well. Like, uh, it's really just reading the"
+    },
+    {
+      "id": 629,
+      "start": 2863.4,
+      "end": 2867.84,
+      "text": "transcript, looking for the mistakes and then like cutting them out based on the, uh, the, the audio."
+    },
+    {
+      "id": 630,
+      "start": 2868.6800000000003,
+      "end": 2872.6400000000003,
+      "text": "Um, and that makes it a lot easier than of course you can trim it up then with the timeline editor."
+    },
+    {
+      "id": 631,
+      "start": 2872.82,
+      "end": 2874.56,
+      "text": "What's the name of that one?"
+    },
+    {
+      "id": 632,
+      "start": 2874.56,
+      "end": 2879.1800000000003,
+      "text": "I used a chat code is what I use. I'll link it here in the chat. It's free."
+    },
+    {
+      "id": 633,
+      "start": 2879.1800000000003,
+      "end": 2884.46,
+      "text": "Uh, it might be open source. We're able to Jack their shit too. Uh, there it is. Chat code.io."
+    },
+    {
+      "id": 634,
+      "start": 2885.36,
+      "end": 2889.56,
+      "text": "Um, very nice to lay out a video editor. Uh, but, uh, you can definitely take some inspiration from"
+    },
+    {
+      "id": 635,
+      "start": 2889.56,
+      "end": 2894.3,
+      "text": "that. I think Ryan, um, but, uh, yeah, cause that's, that's a very common thing on it. Some"
+    },
+    {
+      "id": 636,
+      "start": 2894.3,
+      "end": 2897.0,
+      "text": "people ask me often when they're recording looms and stuff like that, you know, what do you do when"
+    },
+    {
+      "id": 637,
+      "start": 2897.0,
+      "end": 2899.88,
+      "text": "you mess up and I'm like, you just keep going and then you remove it later. You know, I used"
+    },
+    {
+      "id": 638,
+      "start": 2899.88,
+      "end": 2902.76,
+      "text": "to do it manually. Now I just have this do it. Um, but, uh,"
+    },
+    {
+      "id": 639,
+      "start": 2902.82,
+      "end": 2908.04,
+      "text": "I think that would be a sick way. Um, Jason, I've switched to chat code over Palmier. I was"
+    },
+    {
+      "id": 640,
+      "start": 2908.04,
+      "end": 2912.42,
+      "text": "using Palmier primarily and now he's chat code. Um, but, uh, yeah, Ryan, that's, that's sick."
+    },
+    {
+      "id": 641,
+      "start": 2912.42,
+      "end": 2915.6600000000003,
+      "text": "I think, uh, the, uh, the platform we've built, I think is absolutely phenomenal. I,"
+    },
+    {
+      "id": 642,
+      "start": 2915.6600000000003,
+      "end": 2920.52,
+      "text": "I think that it's, uh, obviously gonna be a huge benefit to your own business. And I think that"
+    },
+    {
+      "id": 643,
+      "start": 2920.52,
+      "end": 2924.0,
+      "text": "you identify as one that we've been seeing from a lot of people in the AI automation space,"
+    },
+    {
+      "id": 644,
+      "start": 2924.0,
+      "end": 2928.32,
+      "text": "which is that trying to sell this overall AI automation as a service is very tough because"
+    },
+    {
+      "id": 645,
+      "start": 2928.32,
+      "end": 2932.6400000000003,
+      "text": "it's a very kind of broad spectrum. And, uh, it puts a lot of the kind of, uh, uh, you know,"
+    },
+    {
+      "id": 646,
+      "start": 2932.64,
+      "end": 2937.98,
+      "text": "um, responsibility on the, uh, potential prospect to kind of figure out what you can do for them"
+    },
+    {
+      "id": 647,
+      "start": 2937.98,
+      "end": 2941.2799999999997,
+      "text": "when you kind of just say, I'll do AI automation. So that's what we've been seeing is a lot of guys"
+    },
+    {
+      "id": 648,
+      "start": 2941.2799999999997,
+      "end": 2944.3399999999997,
+      "text": "kind of focusing down to kind of one sort of specific offer based around something that they,"
+    },
+    {
+      "id": 649,
+      "start": 2944.3399999999997,
+      "end": 2948.9,
+      "text": "they do, whether that be like a piece of software or it be a, an agent or kind of one workflow or"
+    },
+    {
+      "id": 650,
+      "start": 2948.9,
+      "end": 2953.04,
+      "text": "something that they do. And I think this is the most unique one I've seen so far, uh, from, uh,"
+    },
+    {
+      "id": 651,
+      "start": 2953.04,
+      "end": 2957.7799999999997,
+      "text": "any day automation kind of guys before is, uh, you know, this full content studio is a really,"
+    },
+    {
+      "id": 652,
+      "start": 2957.7799999999997,
+      "end": 2961.98,
+      "text": "really cool way, uh, to, you know, uh, pitch this idea to potential clients,"
+    },
+    {
+      "id": 653,
+      "start": 2961.98,
+      "end": 2962.58,
+      "text": "get their,"
+    },
+    {
+      "id": 654,
+      "start": 2962.58,
+      "end": 2962.58,
+      "text": ""
+    },
+    {
+      "id": 655,
+      "start": 2962.58,
+      "end": 2962.62,
+      "text": "uh,"
+    },
+    {
+      "id": 656,
+      "start": 2962.62,
+      "end": 2967.6,
+      "text": "see what it looks like, have them use it and actually automated tone their content. And of"
+    },
+    {
+      "id": 657,
+      "start": 2967.6,
+      "end": 2970.18,
+      "text": "course you can always come in later and offer it to, as you've said, you can do the whole,"
+    },
+    {
+      "id": 658,
+      "start": 2970.18,
+      "end": 2974.3199999999997,
+      "text": "like either full service video editing package or even go. So, you know, we built that software."
+    },
+    {
+      "id": 659,
+      "start": 2974.3199999999997,
+      "end": 2977.7999999999997,
+      "text": "We can build custom software for you guys too, or automations for you guys too, related to this,"
+    },
+    {
+      "id": 660,
+      "start": 2977.7999999999997,
+      "end": 2982.12,
+      "text": "you know? Um, so I think that's a, a really interesting, uh, offer you've got going there."
+    },
+    {
+      "id": 661,
+      "start": 2982.12,
+      "end": 2984.94,
+      "text": "And I'm really excited to see what you do with it going forward."
+    },
+    {
+      "id": 662,
+      "start": 2986.02,
+      "end": 2989.68,
+      "text": "Thanks Lucas. Yeah. Thanks for allowing me to come on and show everyone. I think,"
+    },
+    {
+      "id": 663,
+      "start": 2989.68,
+      "end": 2992.56,
+      "text": "yeah, I agree with you a hundred percent. I think having some kind of intro"
+    },
+    {
+      "id": 664,
+      "start": 2992.56,
+      "end": 2995.74,
+      "text": "to offer is paramount for selling a automation."
+    },
+    {
+      "id": 665,
+      "start": 2996.94,
+      "end": 3000.24,
+      "text": "Yeah, man. I think it's a definitely a hundred percent. I think what you build is really cool"
+    },
+    {
+      "id": 666,
+      "start": 3000.24,
+      "end": 3005.64,
+      "text": "and, uh, very unique. Um, so look forward to seeing how, how it goes, but if anyone, uh,"
+    },
+    {
+      "id": 667,
+      "start": 3005.64,
+      "end": 3009.42,
+      "text": "wants to, uh, like they check out your socials and see some of the content you're posting,"
+    },
+    {
+      "id": 668,
+      "start": 3009.42,
+      "end": 3014.94,
+      "text": "where do they, where do they go to find that? Yep. So it's a make it Ryan dot AI."
+    },
+    {
+      "id": 669,
+      "start": 3016.62,
+      "end": 3018.12,
+      "text": "It's a play on make it rain."
+    },
+    {
+      "id": 670,
+      "start": 3021.2999999999997,
+      "end": 3021.9,
+      "text": "Now,"
+    },
+    {
+      "id": 671,
+      "start": 3021.9,
+      "end": 3027.12,
+      "text": "I wouldn't be an AI guy if I didn't ask AI to come up with something for me. So that was all"
+    },
+    {
+      "id": 672,
+      "start": 3027.6600000000003,
+      "end": 3030.2400000000002,
+      "text": "claw that came up with that. So nice."
+    },
+    {
+      "id": 673,
+      "start": 3031.38,
+      "end": 3035.52,
+      "text": "Sick. Awesome. So all your socials and stuff are on there too, or yeah, my green on Instagram."
+    },
+    {
+      "id": 674,
+      "start": 3035.52,
+      "end": 3038.64,
+      "text": "Yeah. I'll put it in the chat right here. Um, but yeah, they're all on there,"
+    },
+    {
+      "id": 675,
+      "start": 3040.2000000000003,
+      "end": 3045.6600000000003,
+      "text": "but yeah, I just started AI, uh, posting Instagram, um, on my socials. I have 67 posts. I"
+    },
+    {
+      "id": 676,
+      "start": 3045.6600000000003,
+      "end": 3051.42,
+      "text": "got 460 followers. It's been about maybe two weeks, a little longer of posting. Um, so just goes to"
+    },
+    {
+      "id": 677,
+      "start": 3051.42,
+      "end": 3051.84,
+      "text": "show,"
+    },
+    {
+      "id": 678,
+      "start": 3051.9,
+      "end": 3055.14,
+      "text": "you know, staying consistent, how fast you can grow your network."
+    },
+    {
+      "id": 679,
+      "start": 3055.14,
+      "end": 3060.54,
+      "text": "Absolutely. 100%. Uh, and of course I would imagine that if anyone else wanted you to set"
+    },
+    {
+      "id": 680,
+      "start": 3060.54,
+      "end": 3063.36,
+      "text": "something like this up for them, they'd install this system for us and that you'd be able to do"
+    },
+    {
+      "id": 681,
+      "start": 3063.36,
+      "end": 3069.0,
+      "text": "for them too here in CA. Yeah, absolutely. I would love to, um, this, you know, any type of automation"
+    },
+    {
+      "id": 682,
+      "start": 3069.0,
+      "end": 3073.56,
+      "text": "system. I mean, I'm sure there's a lot of folks that help with that, but like the email tool that"
+    },
+    {
+      "id": 683,
+      "start": 3073.56,
+      "end": 3077.82,
+      "text": "I showed you, if you want to automate your full cold email, um, there's, there's lots of different"
+    },
+    {
+      "id": 684,
+      "start": 3077.82,
+      "end": 3080.4,
+      "text": "things you can do and I'm happy to walk anyone through it. Amazing. Sick. Yeah. Yeah. Yeah. Yeah."
+    },
+    {
+      "id": 685,
+      "start": 3080.4,
+      "end": 3085.14,
+      "text": "Amazing. Sick. Fantastic. Well, Ryan, again, thank you so much for this thing. This was super"
+    },
+    {
+      "id": 686,
+      "start": 3085.14,
+      "end": 3089.2200000000003,
+      "text": "valuable. Uh, I think everyone here, everyone here put a one in the chat. If you got value out"
+    },
+    {
+      "id": 687,
+      "start": 3089.2200000000003,
+      "end": 3094.92,
+      "text": "of this call, uh, do it right now, or I'm going to freak out and start screaming, uh, sick, uh,"
+    },
+    {
+      "id": 688,
+      "start": 3094.92,
+      "end": 3100.62,
+      "text": "tons of ones. There you go. A few millions in there. Sick. Awesome. Well, I am very glad this"
+    },
+    {
+      "id": 689,
+      "start": 3100.62,
+      "end": 3104.7000000000003,
+      "text": "was very successful. Ryan, again, thank you so much. Uh, this was super, super helpful. I think"
+    },
+    {
+      "id": 690,
+      "start": 3104.7000000000003,
+      "end": 3109.02,
+      "text": "that you've taught the guys a lot here about AI and development in general, as, uh, well as kind"
+    },
+    {
+      "id": 691,
+      "start": 3109.02,
+      "end": 3109.92,
+      "text": "of how to think about this stuff."
+    },
+    {
+      "id": 692,
+      "start": 3109.92,
+      "end": 3114.0,
+      "text": "And just showing them kind of what's possible when, uh, you just talk to Claude and, uh, you,"
+    },
+    {
+      "id": 693,
+      "start": 3114.0,
+      "end": 3118.32,
+      "text": "uh, describe what you want. So sick, fantastic. Thanks everyone for coming along. Uh, the recall"
+    },
+    {
+      "id": 694,
+      "start": 3118.32,
+      "end": 3122.64,
+      "text": "recording will be posted in the chat and Ryan, thank you again for your time. I really appreciate"
+    },
+    {
+      "id": 695,
+      "start": 3122.64,
+      "end": 3127.44,
+      "text": "it. And, uh, I think everyone else here does too. Thank you guys. Appreciate it. Everyone go follow"
+    },
+    {
+      "id": 696,
+      "start": 3127.44,
+      "end": 3131.16,
+      "text": "Ryan Instagram and, uh, hit him up. You want something like this set up for yourself. See"
+    },
+    {
+      "id": 697,
+      "start": 3131.16,
+      "end": 3133.14,
+      "text": "you guys. Peace everyone. Bye-bye."
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 236.34,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.9,
+      "text": "Okay. Hopping into things. Let's go over how to find jobs. So I'm going to break down the"
+    },
+    {
+      "id": 1,
+      "start": 5.9,
+      "end": 11.28,
+      "text": "keywords by every business model that you should be searching. And then the next thing is frequency,"
+    },
+    {
+      "id": 2,
+      "start": 11.5,
+      "end": 16.740000000000002,
+      "text": "right? So when you are applying, when you are searching these terms, you are want to care"
+    },
+    {
+      "id": 3,
+      "start": 16.740000000000002,
+      "end": 24.68,
+      "text": "about how often a day that this given search term is posted about, right? So this was kind of show"
+    },
+    {
+      "id": 4,
+      "start": 24.68,
+      "end": 29.84,
+      "text": "you the demand in the market for various sorts of things. Next is we're also going to look at pay."
+    },
+    {
+      "id": 5,
+      "start": 30.12,
+      "end": 35.26,
+      "text": "What is the market willing to pay for specific tasks, right? And with this, there's a caveat of"
+    },
+    {
+      "id": 6,
+      "start": 35.26,
+      "end": 41.4,
+      "text": "don't fall in love or don't not apply to a job based on what they pay, because this will be"
+    },
+    {
+      "id": 7,
+      "start": 41.4,
+      "end": 46.96,
+      "text": "determined on the actual sales call that you have with them, right? So they might say it might be"
+    },
+    {
+      "id": 8,
+      "start": 46.96,
+      "end": 51.36,
+      "text": "project-based. It might be hourly based of what they post, but when you actually get on a call"
+    },
+    {
+      "id": 9,
+      "start": 51.36,
+      "end": 57.6,
+      "text": "with them, you can renegotiate this, right? To either pitch for a higher amount or higher hourly"
+    },
+    {
+      "id": 10,
+      "start": 57.6,
+      "end": 59.46,
+      "text": "rate. So after that,"
+    },
+    {
+      "id": 11,
+      "start": 60.0,
+      "end": 64.8,
+      "text": "The next thing is the search schedule, right? So you want to be looking at Upwork. I would recommend"
+    },
+    {
+      "id": 12,
+      "start": 64.8,
+      "end": 68.98,
+      "text": "two times a day, right? Morning and afternoon where you search your favorite terms, right?"
+    },
+    {
+      "id": 13,
+      "start": 69.56,
+      "end": 73.94,
+      "text": "And the reason being that you want to do this twice versus just, you know, once in the morning"
+    },
+    {
+      "id": 14,
+      "start": 73.94,
+      "end": 79.76,
+      "text": "is we want to compete on speed to lead, right? Which I will cover, but in the afternoon,"
+    },
+    {
+      "id": 15,
+      "start": 79.92,
+      "end": 83.94,
+      "text": "more jobs might get posted, right? And then when you see that job, then you'll be able to apply"
+    },
+    {
+      "id": 16,
+      "start": 83.94,
+      "end": 89.0,
+      "text": "for it and have great turnaround time on applying for it. So now I'm going to go over all the"
+    },
+    {
+      "id": 17,
+      "start": 90.0,
+      "end": 91.0,
+      "text": "terms that you can search for. So I'm going to go through all the terms that you can search for."
+    },
+    {
+      "id": 18,
+      "start": 91.0,
+      "end": 92.0,
+      "text": "So I'm going to go through all the terms that you can search for. So I'm going to go through all the"
+    },
+    {
+      "id": 19,
+      "start": 92.0,
+      "end": 94.44,
+      "text": "terms that you can search for. So starting with e-commerce email marketing, I'm going to go"
+    },
+    {
+      "id": 20,
+      "start": 94.44,
+      "end": 99.14,
+      "text": "through these all really quick. There's going to be a PDF linked below that has every business model"
+    },
+    {
+      "id": 21,
+      "start": 99.14,
+      "end": 105.56,
+      "text": "and the keywords there that you can search, right? This is just a brainstormed list, right? So of"
+    },
+    {
+      "id": 22,
+      "start": 105.56,
+      "end": 109.6,
+      "text": "course, these are all great terms to search and to see which terms have the most demand, right?"
+    },
+    {
+      "id": 23,
+      "start": 109.66,
+      "end": 113.26,
+      "text": "And then those will be the ones that you'll repeatedly search. And every now and then you"
+    },
+    {
+      "id": 24,
+      "start": 113.26,
+      "end": 117.38,
+      "text": "might actually want to take some time and search all of these and just see how much demand is in"
+    },
+    {
+      "id": 25,
+      "start": 117.38,
+      "end": 119.26,
+      "text": "there in the, in the marketplace."
+    },
+    {
+      "id": 26,
+      "start": 120.0,
+      "end": 123.84,
+      "text": "But I'm going to go through all of these. You're welcome to pause the video, read through them,"
+    },
+    {
+      "id": 27,
+      "start": 123.92,
+      "end": 128.36,
+      "text": "take a screenshot, do whatever, or like I said, just use the PDF below, right? So e-commerce email"
+    },
+    {
+      "id": 28,
+      "start": 128.36,
+      "end": 133.74,
+      "text": "marketing is here. Next, we have cold email and lead gen in general, right? So here are the core"
+    },
+    {
+      "id": 29,
+      "start": 133.74,
+      "end": 139.0,
+      "text": "terms, right? You might search role-based terms, infrastructure, or tool names, right? Like,"
+    },
+    {
+      "id": 30,
+      "start": 139.16,
+      "end": 147.2,
+      "text": "you know, smart lead, clay, things like that. AI automation, core terms, right? Tool names as well"
+    },
+    {
+      "id": 31,
+      "start": 147.2,
+      "end": 149.98,
+      "text": "works really good here, right? Searching cloud code, see what people,"
+    },
+    {
+      "id": 32,
+      "start": 150.0,
+      "end": 158.1,
+      "text": "what built, things like that. Next ads and funnels, right? So you have things like media"
+    },
+    {
+      "id": 33,
+      "start": 158.1,
+      "end": 165.82,
+      "text": "buying, meta ads, Facebook ads, you get it, creative strategist, content, right? Video"
+    },
+    {
+      "id": 34,
+      "start": 165.82,
+      "end": 172.86,
+      "text": "editing, short form, YouTube, things like that. So we just covered how to find jobs. Next,"
+    },
+    {
+      "id": 35,
+      "start": 172.86,
+      "end": 176.94,
+      "text": "we're going to talk about speed to lead, but just to echo on finding jobs,"
+    },
+    {
+      "id": 36,
+      "start": 177.96,
+      "end": 178.86,
+      "text": "right?"
+    },
+    {
+      "id": 37,
+      "start": 180.0,
+      "end": 184.66,
+      "text": "The frequency, all of those search terms, how often are people posting them? And what is the"
+    },
+    {
+      "id": 38,
+      "start": 184.66,
+      "end": 188.8,
+      "text": "marketplace willing to pay for those given jobs are something you're going to want to take in"
+    },
+    {
+      "id": 39,
+      "start": 188.8,
+      "end": 193.8,
+      "text": "consideration when you're searching these key terms. And ideally you're going to want to put"
+    },
+    {
+      "id": 40,
+      "start": 193.8,
+      "end": 199.66,
+      "text": "yourself in a place where you have a decent amount of post jobs and you know, the market's willing"
+    },
+    {
+      "id": 41,
+      "start": 199.66,
+      "end": 204.54,
+      "text": "to pay a decent amount for that, right? But this is to be taken, pay is to be taken with a caveat"
+    },
+    {
+      "id": 42,
+      "start": 204.54,
+      "end": 209.98,
+      "text": "to reiterate, because you can renegotiate this on the sales call."
+    },
+    {
+      "id": 43,
+      "start": 210.0,
+      "end": 216.0,
+      "text": "Right. And you will notice over time, right? Like an example with AI automation is people might"
+    },
+    {
+      "id": 44,
+      "start": 216.0,
+      "end": 220.8,
+      "text": "pay less for go high level automations, opposed to building custom solutions with cloud code,"
+    },
+    {
+      "id": 45,
+      "start": 220.8,
+      "end": 225.96,
+      "text": "right? So this will also help you niche yourself as you're getting feedback live time from the"
+    },
+    {
+      "id": 46,
+      "start": 225.96,
+      "end": 230.94,
+      "text": "market. So that's that. And then lastly, as we get into speed to lead, just to touch on it one more"
+    },
+    {
+      "id": 47,
+      "start": 230.94,
+      "end": 235.8,
+      "text": "time is your search schedule, right? Recommend morning and afternoon because speed to lead is"
+    },
+    {
+      "id": 48,
+      "start": 235.8,
+      "end": 236.34,
+      "text": "going to be huge."
+    }
+  ]
+}

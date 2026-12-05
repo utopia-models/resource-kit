@@ -1,0 +1,2252 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1064.44,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.32,
+      "end": 3.84,
+      "text": "How's it going guys? Lucas here, the landing page coach inside Client Ascension."
+    },
+    {
+      "id": 1,
+      "start": 3.84,
+      "end": 7.84,
+      "text": "This is gonna be a quick video addressing one of the main topics that comes up when I'm"
+    },
+    {
+      "id": 2,
+      "start": 7.84,
+      "end": 13.84,
+      "text": "talking to people about their landing pages and that is psychology. So this module as I said is"
+    },
+    {
+      "id": 3,
+      "start": 13.84,
+      "end": 17.12,
+      "text": "going to be about psychology. It's going to be kind of going over why it is that we use the"
+    },
+    {
+      "id": 4,
+      "start": 17.12,
+      "end": 22.400000000000002,
+      "text": "framework and the layout that we do in Client Ascension when it comes to landing pages and"
+    },
+    {
+      "id": 5,
+      "start": 22.400000000000002,
+      "end": 28.32,
+      "text": "how it relates to other elements of marketing psychology. So this is the ADA framework. If"
+    },
+    {
+      "id": 6,
+      "start": 28.32,
+      "end": 32.64,
+      "text": "you're a copywriter, you will likely have already heard of this. It stands for attention, interest,"
+    },
+    {
+      "id": 7,
+      "start": 32.64,
+      "end": 38.4,
+      "text": "desire, action, right? So I'm going to break down kind of what this involves. This applies to kind"
+    },
+    {
+      "id": 8,
+      "start": 38.4,
+      "end": 44.64,
+      "text": "of overall your marketing process and how you gather leads and convert customers. But we also"
+    },
+    {
+      "id": 9,
+      "start": 44.64,
+      "end": 50.0,
+      "text": "use the same framework actually on the landing page itself. So on a more broader overall view,"
+    },
+    {
+      "id": 10,
+      "start": 50.0,
+      "end": 54.8,
+      "text": "I'm going to talk about just the concepts behind it. So attention is your prospects becomes aware"
+    },
+    {
+      "id": 11,
+      "start": 54.8,
+      "end": 58.24,
+      "text": "of the existence of your product or service for the first time. On a wider"
+    },
+    {
+      "id": 12,
+      "start": 58.24,
+      "end": 58.24,
+      "text": ""
+    },
+    {
+      "id": 13,
+      "start": 58.24,
+      "end": 58.3,
+      "text": "the other ones. It's a little bit more complex than the other ones. It's a little bit more"
+    },
+    {
+      "id": 14,
+      "start": 58.3,
+      "end": 62.54,
+      "text": "level. This could be your cold email or your ads, where we're getting traffic to your landing page."
+    },
+    {
+      "id": 15,
+      "start": 62.54,
+      "end": 68.46,
+      "text": "It's why I'd copies on cold email copy is so important. It is making them aware of your service"
+    },
+    {
+      "id": 16,
+      "start": 68.46,
+      "end": 73.5,
+      "text": "and reaching out to them and it's connected with them in some way to get them to develop interests."
+    },
+    {
+      "id": 17,
+      "start": 73.5,
+      "end": 77.34,
+      "text": "And interest is your possibly becomes interested in learning more about your product or service."
+    },
+    {
+      "id": 18,
+      "start": 77.34,
+      "end": 81.42,
+      "text": "So you run a cold email campaign, persons interested in your offer, they go to your"
+    },
+    {
+      "id": 19,
+      "start": 81.42,
+      "end": 86.62,
+      "text": "landing page, right? Desire your prospect develops a preference to purchase your product."
+    },
+    {
+      "id": 20,
+      "start": 86.62,
+      "end": 88.22,
+      "text": "So this is throughout the page, you're"
+    },
+    {
+      "id": 21,
+      "start": 88.22,
+      "end": 91.34,
+      "text": "explaining why you should choose you what's so good about what you do, how you do it,"
+    },
+    {
+      "id": 22,
+      "start": 91.34,
+      "end": 95.1,
+      "text": "all the things that we go into on the landing page framework that convinces them that they"
+    },
+    {
+      "id": 23,
+      "start": 95.1,
+      "end": 98.94,
+      "text": "should work with you and action your prospect forms and intend to purchase the product shops"
+    },
+    {
+      "id": 24,
+      "start": 98.94,
+      "end": 103.5,
+      "text": "around and begins a trial or makes a purchase. So they look at you, they look at the other options"
+    },
+    {
+      "id": 25,
+      "start": 103.5,
+      "end": 106.7,
+      "text": "out there and they decide that at the end of the day, you've got the more professional looking"
+    },
+    {
+      "id": 26,
+      "start": 106.7,
+      "end": 111.5,
+      "text": "setup, you're got the better promise, you've got the better features, they should go with you."
+    },
+    {
+      "id": 27,
+      "start": 111.5,
+      "end": 118.14,
+      "text": "So how do we apply this same sort of model to an actual landing page? So I've broken down here,"
+    },
+    {
+      "id": 28,
+      "start": 118.14,
+      "end": 122.54,
+      "text": "you may have seen this before in some of the previous videos, it'll be in the Slack and I"
+    },
+    {
+      "id": 29,
+      "start": 122.54,
+      "end": 128.46,
+      "text": "believe it's in the Kajabi. This is how this layout relates to the ADA framework, right?"
+    },
+    {
+      "id": 30,
+      "start": 128.46,
+      "end": 132.7,
+      "text": "So attention is going to start with your headline, your bold claim and your VSL,"
+    },
+    {
+      "id": 31,
+      "start": 132.7,
+      "end": 137.74,
+      "text": "basically everything above the fold, as we call it, it's everything in the hero section of your page."
+    },
+    {
+      "id": 32,
+      "start": 138.3,
+      "end": 143.58,
+      "text": "You're going to grab their attention with a catchy headline with a bold claim."
+    },
+    {
+      "id": 33,
+      "start": 143.58,
+      "end": 147.58,
+      "text": "So this is, as we've talked about repeatedly, things like wheel X, your Y in Z,"
+    },
+    {
+      "id": 34,
+      "start": 148.22,
+      "end": 154.54,
+      "text": "so you know, we'll double your revenue in 90 days or you don't pay, or whatever it is that your"
+    },
+    {
+      "id": 35,
+      "start": 154.54,
+      "end": 158.54,
+      "text": "headline is. Now I have come across a few of you guys in here who have an offer that doesn't have"
+    },
+    {
+      "id": 36,
+      "start": 158.54,
+      "end": 163.26,
+      "text": "as many tangible results and there's different ways to grab attention with a headline like that."
+    },
+    {
+      "id": 37,
+      "start": 164.05999999999997,
+      "end": 169.01999999999998,
+      "text": "I suggest that if you have a very data focused offer or something that you think doesn't really"
+    },
+    {
+      "id": 38,
+      "start": 169.01999999999998,
+      "end": 173.26,
+      "text": "apply to the bold claim sort of headline, hit me up and I'll kind of help you formulate your"
+    },
+    {
+      "id": 39,
+      "start": 173.98,
+      "end": 177.98,
+      "text": "headline around that. But overall, for a lot of you, it's going to be whatever your"
+    },
+    {
+      "id": 40,
+      "start": 178.14,
+      "end": 181.82,
+      "text": "claim is, whatever your big promises, you know, you'll double their follower count,"
+    },
+    {
+      "id": 41,
+      "start": 181.82,
+      "end": 186.45999999999998,
+      "text": "you'll triple their sales, whatever your actual claim is, that is going to grab their attention."
+    },
+    {
+      "id": 42,
+      "start": 186.45999999999998,
+      "end": 190.14,
+      "text": "They're going to log on, they're going to see a big, you know, bold claim like that,"
+    },
+    {
+      "id": 43,
+      "start": 190.14,
+      "end": 193.01999999999998,
+      "text": "and they're going to want to know more. And then they're going to watch your VSL."
+    },
+    {
+      "id": 44,
+      "start": 193.01999999999998,
+      "end": 198.45999999999998,
+      "text": "Now, Steven Trister goes over the framework and the kind of structure of the VSL repeatedly in"
+    },
+    {
+      "id": 45,
+      "start": 198.45999999999998,
+      "end": 203.73999999999998,
+      "text": "his modules. They again, follows very similar psychological rules. It's all about creating"
+    },
+    {
+      "id": 46,
+      "start": 203.73999999999998,
+      "end": 207.33999999999997,
+      "text": "a story, drawing people in, getting them to follow you along, going on a journey with you."
+    },
+    {
+      "id": 47,
+      "start": 208.14,
+      "end": 212.45999999999998,
+      "text": "So hopefully your big headline and bold claim are going to draw their attention to the VSL."
+    },
+    {
+      "id": 48,
+      "start": 212.45999999999998,
+      "end": 216.85999999999999,
+      "text": "They're going to watch that. They're going to become more interested in the second part in"
+    },
+    {
+      "id": 49,
+      "start": 216.85999999999999,
+      "end": 221.73999999999998,
+      "text": "your product. So after that, they're going to want to go down and see how it down through the page"
+    },
+    {
+      "id": 50,
+      "start": 221.73999999999998,
+      "end": 225.98,
+      "text": "and see how it is that you're going to fix these problems that they have. So that's where you're"
+    },
+    {
+      "id": 51,
+      "start": 225.98,
+      "end": 230.06,
+      "text": "going to hit their pain points. They, as I've previously mentioned, maybe people aren't aware"
+    },
+    {
+      "id": 52,
+      "start": 230.06,
+      "end": 232.85999999999999,
+      "text": "of the issues that they're having. So this is where you're going to hit that. You're going to"
+    },
+    {
+      "id": 53,
+      "start": 232.85999999999999,
+      "end": 237.01999999999998,
+      "text": "read that and go, Oh no, I am actually dealing with a lack of lead flow, you know, poor converting"
+    },
+    {
+      "id": 54,
+      "start": 238.14,
+      "end": 242.14,
+      "text": "whatever it is. Then you're going to go over why they should choose you. We're going to make"
+    },
+    {
+      "id": 55,
+      "start": 242.14,
+      "end": 246.14,
+      "text": "an interest in you, your service and what it is that you do better than everyone else is going"
+    },
+    {
+      "id": 56,
+      "start": 246.14,
+      "end": 249.82,
+      "text": "to make them think, Oh, these guys are different to all the other, you know, lead gen agency have"
+    },
+    {
+      "id": 57,
+      "start": 249.82,
+      "end": 255.82,
+      "text": "looked at over the past week. What, how do they do this? And that's when they get to your process."
+    },
+    {
+      "id": 58,
+      "start": 255.82,
+      "end": 259.18,
+      "text": "Again, one thing that I've, I've, I've talked about with a few people"
+    },
+    {
+      "id": 59,
+      "start": 260.94,
+      "end": 264.86,
+      "text": "is the implementation of flow charts. And I think flow charts are really, really powerful."
+    },
+    {
+      "id": 60,
+      "start": 264.86,
+      "end": 267.9,
+      "text": "I'm going to be doing a module on creating flow charts for your, for your business,"
+    },
+    {
+      "id": 61,
+      "start": 268.14,
+      "end": 273.02,
+      "text": "but I think that a process section can just be three columns, you know, step one, book a call,"
+    },
+    {
+      "id": 62,
+      "start": 273.02,
+      "end": 279.18,
+      "text": "step two, we do X step three, you get Y result. But I think that a flow chart does a few things."
+    },
+    {
+      "id": 63,
+      "start": 279.18,
+      "end": 283.34,
+      "text": "It, it, it looks visually good on a page. If you design it well, if you use a glue,"
+    },
+    {
+      "id": 64,
+      "start": 283.34,
+      "end": 286.86,
+      "text": "a chart or canvas, something like that, and you make sure that the colors match up with the rest"
+    },
+    {
+      "id": 65,
+      "start": 286.86,
+      "end": 291.58,
+      "text": "of your page you can make a really, really nice looking flow chart. If you're using like webflow,"
+    },
+    {
+      "id": 66,
+      "start": 291.58,
+      "end": 294.14,
+      "text": "you know, a bit of animation stuff, it goes, we get a little bit animated,"
+    },
+    {
+      "id": 67,
+      "start": 294.14,
+      "end": 295.34,
+      "text": "make it just look really interesting."
+    },
+    {
+      "id": 68,
+      "start": 295.34,
+      "end": 297.09999999999997,
+      "text": "Um, but, uh,"
+    },
+    {
+      "id": 69,
+      "start": 297.09999999999997,
+      "end": 297.74,
+      "text": "Speaker 2"
+    },
+    {
+      "id": 70,
+      "start": 297.74,
+      "end": 302.94,
+      "text": "it also gives people the idea that you have a repeatable process you go through to get the"
+    },
+    {
+      "id": 71,
+      "start": 302.94,
+      "end": 307.1,
+      "text": "results that you're promising. So a lot of people are going to worry that when they sign up for a,"
+    },
+    {
+      "id": 72,
+      "start": 307.1,
+      "end": 310.62,
+      "text": "uh, a service that you're just kind of, you know, throwing shit at the wall and seeing what sticks"
+    },
+    {
+      "id": 73,
+      "start": 310.62,
+      "end": 314.54,
+      "text": "you're doing, whatever you think will work. Whereas if you show them, no, we have a unique"
+    },
+    {
+      "id": 74,
+      "start": 314.54,
+      "end": 319.42,
+      "text": "mechanism like Don regularly talks about, uh, to achieve this result, here's how it works."
+    },
+    {
+      "id": 75,
+      "start": 319.42,
+      "end": 323.82,
+      "text": "And you give them a breakdown. Even if that flow chart is, you know, like 20 different"
+    },
+    {
+      "id": 76,
+      "start": 323.82,
+      "end": 327.58,
+      "text": "boxes and a ton of extra stuff, and they're done, they might not read every single section of it."
+    },
+    {
+      "id": 77,
+      "start": 327.74,
+      "end": 328.14,
+      "text": "Speaker 2"
+    },
+    {
+      "id": 78,
+      "start": 328.14,
+      "end": 331.66,
+      "text": "It gives them an idea that you have an actual process that you go through. And again,"
+    },
+    {
+      "id": 79,
+      "start": 331.66,
+      "end": 336.46000000000004,
+      "text": "this is going to lead to even more interesting in your, in your service. So when you want to hit"
+    },
+    {
+      "id": 80,
+      "start": 336.46000000000004,
+      "end": 340.06,
+      "text": "the desire points is the benefits and features. This is where you're going to go over the benefits"
+    },
+    {
+      "id": 81,
+      "start": 340.06,
+      "end": 344.94,
+      "text": "of working with you. Uh, you know what it is that they'll get at the, as an end result, why this is,"
+    },
+    {
+      "id": 82,
+      "start": 344.94,
+      "end": 350.94,
+      "text": "is, you know, such a great end point to get to, um, the overall benefits of what you do and features"
+    },
+    {
+      "id": 83,
+      "start": 350.94,
+      "end": 355.98,
+      "text": "is going to be the single individual things that they get with your, uh, your, your, your pro your,"
+    },
+    {
+      "id": 84,
+      "start": 355.98,
+      "end": 356.62,
+      "text": "uh, product. I often refer to this as the benefits of the product. So, um, so, um, so, um, so, um, so,"
+    },
+    {
+      "id": 85,
+      "start": 356.62,
+      "end": 361.5,
+      "text": "I often refer to this as productizing your service. Um, people like to know exactly what"
+    },
+    {
+      "id": 86,
+      "start": 361.5,
+      "end": 365.26,
+      "text": "they're buying. So rather than just, you know, an overall service of we'll run your lead gen,"
+    },
+    {
+      "id": 87,
+      "start": 365.26,
+      "end": 371.58,
+      "text": "you know, no, they get your, uh, you know, uh, specific, uh, specifically developed lead gen"
+    },
+    {
+      "id": 88,
+      "start": 371.58,
+      "end": 376.06,
+      "text": "system, your cold email powerhouse system, you know, uh, whatever sort of unique framework"
+    },
+    {
+      "id": 89,
+      "start": 376.06,
+      "end": 379.18,
+      "text": "you've developed. And you kind of give them a few examples of the things they're going to get"
+    },
+    {
+      "id": 90,
+      "start": 379.18,
+      "end": 382.54,
+      "text": "when they actually purchase your, your service. They feel like they're getting a, an actual"
+    },
+    {
+      "id": 91,
+      "start": 382.54,
+      "end": 385.74,
+      "text": "physical thing rather than just a vague service. Speaker 2"
+    },
+    {
+      "id": 92,
+      "start": 385.74,
+      "end": 386.06,
+      "text": "Uh,"
+    },
+    {
+      "id": 93,
+      "start": 386.62,
+      "end": 390.14,
+      "text": "action. This is where you're gonna want them to take action after they've gone over at this stage,"
+    },
+    {
+      "id": 94,
+      "start": 390.14,
+      "end": 393.34000000000003,
+      "text": "they should have a desire to work with you. If they've gone over all these other points and"
+    },
+    {
+      "id": 95,
+      "start": 393.34000000000003,
+      "end": 396.78000000000003,
+      "text": "they've gotten to the point of looking at the benefits and features of what do you do? That's"
+    },
+    {
+      "id": 96,
+      "start": 396.78000000000003,
+      "end": 401.82,
+      "text": "where your social proof, uh, and your CTA are going to drive them to your Calendly. So social"
+    },
+    {
+      "id": 97,
+      "start": 401.82,
+      "end": 407.34000000000003,
+      "text": "proof, whether it's video testimonials, uh, text testimonials, um, case studies, whatever it is,"
+    },
+    {
+      "id": 98,
+      "start": 407.34000000000003,
+      "end": 411.66,
+      "text": "all of this is going to lead them to, uh, your CTA or CTA being your big button. That's going to be,"
+    },
+    {
+      "id": 99,
+      "start": 411.66,
+      "end": 416.46,
+      "text": "you know, book a free strategy call, book a consultation, uh, you know, what, whatever it is."
+    },
+    {
+      "id": 100,
+      "start": 416.46,
+      "end": 420.06,
+      "text": "And that's going to lead them to your Calendly, which is going to make it easy for them to"
+    },
+    {
+      "id": 101,
+      "start": 420.06,
+      "end": 424.29999999999995,
+      "text": "check out and to, uh, book a call with you. So that's the ADA framework and how it relates to"
+    },
+    {
+      "id": 102,
+      "start": 424.29999999999995,
+      "end": 428.46,
+      "text": "your landing page. We've kind of explained how the ADA framework brings your prospects on a journey."
+    },
+    {
+      "id": 103,
+      "start": 428.46,
+      "end": 432.62,
+      "text": "And I kind of want to go over that journey again. I previously mentioned it on, uh, other videos,"
+    },
+    {
+      "id": 104,
+      "start": 432.62,
+      "end": 438.38,
+      "text": "but it's no help to no harm to go over it again. So your prospects are set out as unaware. That's"
+    },
+    {
+      "id": 105,
+      "start": 438.38,
+      "end": 442.46,
+      "text": "where your headline VSL and pain points come into play. They are not aware that you exist."
+    },
+    {
+      "id": 106,
+      "start": 442.46,
+      "end": 446.29999999999995,
+      "text": "They're not aware of your offer. They may not even be aware they have a problem. So, uh, you're going"
+    },
+    {
+      "id": 107,
+      "start": 446.3,
+      "end": 450.86,
+      "text": "to go over what you offer and what you do. Your VSL will reiterate a lot of the points you're going"
+    },
+    {
+      "id": 108,
+      "start": 450.86,
+      "end": 455.5,
+      "text": "to make throughout your landing page in a video format and your pain points are going to educate"
+    },
+    {
+      "id": 109,
+      "start": 455.5,
+      "end": 459.1,
+      "text": "them on the fact that they have an issue that the pain points always vary depending on what your"
+    },
+    {
+      "id": 110,
+      "start": 459.1,
+      "end": 462.62,
+      "text": "offer is. It could be, uh, you know, they don't, they're not aware they have a lack of lead flow."
+    },
+    {
+      "id": 111,
+      "start": 462.62,
+      "end": 466.38,
+      "text": "They're not aware that their, uh, email designs aren't converting, uh, but they read it and they"
+    },
+    {
+      "id": 112,
+      "start": 466.38,
+      "end": 470.86,
+      "text": "go, Oh yeah, this kind of does relate to me. Uh, that's where the problem where a section comes in."
+    },
+    {
+      "id": 113,
+      "start": 470.86,
+      "end": 474.86,
+      "text": "They're now aware they've got an issue. You've educated them on that fact. You, uh, then show"
+    },
+    {
+      "id": 114,
+      "start": 474.86,
+      "end": 476.22,
+      "text": "that your solution for this is not a problem. You're not aware that you're not aware that your"
+    },
+    {
+      "id": 115,
+      "start": 476.22,
+      "end": 481.98,
+      "text": "deployment setup subject discussion\ufffdvat perspectives peel onto small\u3058\u3083\u3042 kop lamps"
+    },
+    {
+      "id": 116,
+      "start": 483.1,
+      "end": 504.98,
+      "text": "aligned ramp managers reporting christoph merchants listener"
+    },
+    {
+      "id": 117,
+      "start": 505.02000000000004,
+      "end": 506.14000000000004,
+      "text": "salv\uc99d"
+    },
+    {
+      "id": 118,
+      "start": 506.14000000000004,
+      "end": 506.14000000000004,
+      "text": ""
+    },
+    {
+      "id": 119,
+      "start": 506.14000000000004,
+      "end": 506.14000000000004,
+      "text": ""
+    },
+    {
+      "id": 120,
+      "start": 506.14000000000004,
+      "end": 506.18,
+      "text": "kau"
+    },
+    {
+      "id": 121,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 122,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 123,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 124,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 125,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 126,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 127,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 128,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 129,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 130,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 131,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 132,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 133,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 134,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 135,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 136,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 137,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 138,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 139,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 140,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 141,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 142,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 143,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 144,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 145,
+      "start": 506.18,
+      "end": 505.78000000000003,
+      "text": "kau"
+    },
+    {
+      "id": 146,
+      "start": 505.78000000000003,
+      "end": 506.18,
+      "text": "kau"
+    },
+    {
+      "id": 147,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 148,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 149,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 150,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 151,
+      "start": 506.18,
+      "end": 506.06,
+      "text": "kau"
+    },
+    {
+      "id": 152,
+      "start": 506.06,
+      "end": 506.18,
+      "text": "kau"
+    },
+    {
+      "id": 153,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 154,
+      "start": 506.18,
+      "end": 505.1,
+      "text": "kau"
+    },
+    {
+      "id": 155,
+      "start": 505.1,
+      "end": 506.18,
+      "text": "kau"
+    },
+    {
+      "id": 156,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 157,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 158,
+      "start": 506.18,
+      "end": 506.16,
+      "text": "kau"
+    },
+    {
+      "id": 159,
+      "start": 506.16,
+      "end": 505.34000000000003,
+      "text": "kau"
+    },
+    {
+      "id": 160,
+      "start": 505.34000000000003,
+      "end": 505.82000000000005,
+      "text": "kau"
+    },
+    {
+      "id": 161,
+      "start": 505.82000000000005,
+      "end": 506.18,
+      "text": "kau"
+    },
+    {
+      "id": 162,
+      "start": 506.18,
+      "end": 506.18,
+      "text": ""
+    },
+    {
+      "id": 163,
+      "start": 506.18,
+      "end": 506.04,
+      "text": "kau"
+    },
+    {
+      "id": 164,
+      "start": 506.16,
+      "end": 505.82000000000005,
+      "text": "kau"
+    },
+    {
+      "id": 165,
+      "start": 505.82000000000005,
+      "end": 506.02000000000004,
+      "text": "kau"
+    },
+    {
+      "id": 166,
+      "start": 506.1,
+      "end": 506.06,
+      "text": "kau"
+    },
+    {
+      "id": 167,
+      "start": 506.06,
+      "end": 505.42,
+      "text": "kau"
+    },
+    {
+      "id": 168,
+      "start": 504.58000000000004,
+      "end": 505.18,
+      "text": "kau"
+    },
+    {
+      "id": 169,
+      "start": 505.32000000000005,
+      "end": 505.16,
+      "text": "Bau"
+    },
+    {
+      "id": 170,
+      "start": 505.66,
+      "end": 506.02000000000004,
+      "text": "ningar"
+    },
+    {
+      "id": 171,
+      "start": 506.04,
+      "end": 504.48,
+      "text": "\ufffd"
+    },
+    {
+      "id": 172,
+      "start": 504.06,
+      "end": 505.04,
+      "text": "ONEPI"
+    },
+    {
+      "id": 173,
+      "start": 504.08000000000004,
+      "end": 505.1,
+      "text": "glance"
+    },
+    {
+      "id": 174,
+      "start": 504.94000000000005,
+      "end": 505.66,
+      "text": "profits"
+    },
+    {
+      "id": 175,
+      "start": 506.06,
+      "end": 505.32000000000005,
+      "text": "Avenue"
+    },
+    {
+      "id": 176,
+      "start": 505.8,
+      "end": 506.16,
+      "text": "ranking"
+    },
+    {
+      "id": 177,
+      "start": 506.22,
+      "end": 504.64000000000004,
+      "text": "embarrassing"
+    },
+    {
+      "id": 178,
+      "start": 503.90000000000003,
+      "end": 505.08000000000004,
+      "text": "secretary"
+    },
+    {
+      "id": 179,
+      "start": 504.66,
+      "end": 505.32000000000005,
+      "text": "mindset"
+    },
+    {
+      "id": 180,
+      "start": 505.62,
+      "end": 505.34000000000003,
+      "text": "miracle"
+    },
+    {
+      "id": 181,
+      "start": 504.04,
+      "end": 504.20000000000005,
+      "text": "echo"
+    },
+    {
+      "id": 182,
+      "start": 506.22,
+      "end": 511.70000000000005,
+      "text": "is getting results. So the next section I'm going to go over is a number of psychological principles"
+    },
+    {
+      "id": 183,
+      "start": 511.70000000000005,
+      "end": 515.74,
+      "text": "called the principles of persuasion from Dr. Robert C. Aldini. He's a very well-known author"
+    },
+    {
+      "id": 184,
+      "start": 515.74,
+      "end": 519.6600000000001,
+      "text": "and psychologist. You may have read some of his stuff before. So I'm going to switch over to Figma"
+    },
+    {
+      "id": 185,
+      "start": 519.6600000000001,
+      "end": 525.1600000000001,
+      "text": "just to show you guys that now. So this is a quick chart I put together in Figma just to show you"
+    },
+    {
+      "id": 186,
+      "start": 525.1600000000001,
+      "end": 528.6,
+      "text": "guys what I'm talking about when I talk about the principles of persuasion. You can see from the"
+    },
+    {
+      "id": 187,
+      "start": 528.6,
+      "end": 532.9200000000001,
+      "text": "color guide here, purple is a real world example and blue is like a landing page example, but more"
+    },
+    {
+      "id": 188,
+      "start": 532.92,
+      "end": 538.6999999999999,
+      "text": "so over your overall marketing, online marketing effort examples. So these are all the different"
+    },
+    {
+      "id": 189,
+      "start": 538.6999999999999,
+      "end": 544.5,
+      "text": "principles of persuasion here. I'm going to go to each one. So I'm going to start with this one,"
+    },
+    {
+      "id": 190,
+      "start": 544.5799999999999,
+      "end": 550.18,
+      "text": "right? Reciprocity. A real world example is basically what it is, is that people don't like"
+    },
+    {
+      "id": 191,
+      "start": 550.18,
+      "end": 553.74,
+      "text": "owing people. They don't like feeling indebted to someone, right? So if you're at a restaurant,"
+    },
+    {
+      "id": 192,
+      "start": 553.9,
+      "end": 556.9,
+      "text": "you've got a waiter for the night who's with you for the entire night dealing with your table."
+    },
+    {
+      "id": 193,
+      "start": 557.64,
+      "end": 560.5799999999999,
+      "text": "What's the end goal that he wants? You know, he wants you to leave him a tip."
+    },
+    {
+      "id": 194,
+      "start": 561.4399999999999,
+      "end": 562.88,
+      "text": "So the way that he does that,"
+    },
+    {
+      "id": 195,
+      "start": 562.9599999999999,
+      "end": 567.16,
+      "text": "aside from providing great service, is he'll give you something small, mints, chocolate,"
+    },
+    {
+      "id": 196,
+      "start": 567.3,
+      "end": 570.5799999999999,
+      "text": "something at the end of the night that's going to make you feel like he has given you something."
+    },
+    {
+      "id": 197,
+      "start": 570.6999999999999,
+      "end": 574.88,
+      "text": "He has given you a direct benefit. He's handed you something. In relation to your online marketing"
+    },
+    {
+      "id": 198,
+      "start": 574.88,
+      "end": 580.38,
+      "text": "and your landing pages, this could be a lead magnet. This could be a, you know, offering to"
+    },
+    {
+      "id": 199,
+      "start": 580.38,
+      "end": 584.9399999999999,
+      "text": "pop up with, you know, get the 10 secrets to lead generation, whatever it is."
+    },
+    {
+      "id": 200,
+      "start": 585.3199999999999,
+      "end": 589.0,
+      "text": "You've given them something for free and they're going to feel slightly indebted to you,"
+    },
+    {
+      "id": 201,
+      "start": 589.04,
+      "end": 592.14,
+      "text": "like they should do something to give back. So when it gets to your landing page,"
+    },
+    {
+      "id": 202,
+      "start": 592.14,
+      "end": 596.34,
+      "text": "they're going to feel more compelled to actually go ahead and book a call with you."
+    },
+    {
+      "id": 203,
+      "start": 596.6,
+      "end": 601.6999999999999,
+      "text": "This is also the idea behind Twitter auto DMs. You know, you give away something small,"
+    },
+    {
+      "id": 204,
+      "start": 601.84,
+      "end": 607.6,
+      "text": "a guide, a video, so that when you want the prospect to later on book a call or to purchase"
+    },
+    {
+      "id": 205,
+      "start": 607.6,
+      "end": 610.78,
+      "text": "something from you, when you hit them up in a DM later, it doesn't seem like you're coming out of"
+    },
+    {
+      "id": 206,
+      "start": 610.78,
+      "end": 613.64,
+      "text": "nowhere. They already feel like you've done something for them, so they'll want to do"
+    },
+    {
+      "id": 207,
+      "start": 613.64,
+      "end": 621.14,
+      "text": "something for you. The next one, scarcity. So you'll have seen this a ton on websites. So like"
+    },
+    {
+      "id": 208,
+      "start": 621.14,
+      "end": 625.1999999999999,
+      "text": "low stock warnings and shops, you know, unlike like we've, you know, only got 10 MacBooks left"
+    },
+    {
+      "id": 209,
+      "start": 625.1999999999999,
+      "end": 629.96,
+      "text": "come by now at a cheaper price. They've probably got 30 in the back. It's the same idea on a"
+    },
+    {
+      "id": 210,
+      "start": 629.96,
+      "end": 633.68,
+      "text": "website. For instance, a hotel website might have something like only five rooms left at this rate."
+    },
+    {
+      "id": 211,
+      "start": 633.98,
+      "end": 637.64,
+      "text": "It's a huge hotel. They've got a hundred rooms, but they're wanting you to think that there's"
+    },
+    {
+      "id": 212,
+      "start": 637.64,
+      "end": 640.8,
+      "text": "only a certain amount left. You've got to get into this deal as soon as possible. A limited"
+    },
+    {
+      "id": 213,
+      "start": 640.8,
+      "end": 645.9,
+      "text": "supply increases demand. So that's something you can do. I actually, I saw a student here in CA"
+    },
+    {
+      "id": 214,
+      "start": 645.9,
+      "end": 651.06,
+      "text": "do this in a way I thought was really cool. Above their calendar embed, they had put a progress bar."
+    },
+    {
+      "id": 215,
+      "start": 651.14,
+      "end": 657.6,
+      "text": "That said something like 76% of calls booked for the day. So it implies that there's only a certain"
+    },
+    {
+      "id": 216,
+      "start": 657.6,
+      "end": 661.02,
+      "text": "amount of calls you're doing that day. And that if the prospect wants to speak to you, they're"
+    },
+    {
+      "id": 217,
+      "start": 661.02,
+      "end": 664.58,
+      "text": "going to have to get on a quick and they have to book a call right now. So that's an example of how"
+    },
+    {
+      "id": 218,
+      "start": 664.58,
+      "end": 667.74,
+      "text": "you can implement that on your landing page. I think it's a really, really powerful sort of way"
+    },
+    {
+      "id": 219,
+      "start": 667.74,
+      "end": 672.72,
+      "text": "of increasing conversions. The next one is authority. This is very simple. This is kind of"
+    },
+    {
+      "id": 220,
+      "start": 672.72,
+      "end": 679.28,
+      "text": "like your testimonials, your companies that you've worked with in real life, awards and"
+    },
+    {
+      "id": 221,
+      "start": 679.52,
+      "end": 680.62,
+      "text": "accreditations. You know, if someone's in,"
+    },
+    {
+      "id": 222,
+      "start": 681.14,
+      "end": 685.6,
+      "text": "if your friend gives you tax advice, you know, you might be thinking he's really always talking"
+    },
+    {
+      "id": 223,
+      "start": 685.6,
+      "end": 689.8199999999999,
+      "text": "about, but if you know, a registered tax accountant gives you advice, you're going to listen to him."
+    },
+    {
+      "id": 224,
+      "start": 690.38,
+      "end": 693.86,
+      "text": "Same idea. If you've got like an approved partner badge, if you're an email marketing company,"
+    },
+    {
+      "id": 225,
+      "start": 693.86,
+      "end": 696.8199999999999,
+      "text": "and you've got a Klaviyo partner badge, that's going to make you seem like you,"
+    },
+    {
+      "id": 226,
+      "start": 696.86,
+      "end": 700.24,
+      "text": "you really know what you're talking about. If you're a Google ads company, if you've got like"
+    },
+    {
+      "id": 227,
+      "start": 700.24,
+      "end": 704.5,
+      "text": "a Google partner sort of, sort of a badge, something like that, or companies who previously"
+    },
+    {
+      "id": 228,
+      "start": 704.5,
+      "end": 710.2,
+      "text": "trusted you, I was suggesting that little logo section below your first CTA, that's going to"
+    },
+    {
+      "id": 229,
+      "start": 710.2,
+      "end": 711.06,
+      "text": "list all the companies you've worked with."
+    },
+    {
+      "id": 230,
+      "start": 711.14,
+      "end": 714.1999999999999,
+      "text": "Previously. And it just shows you kind of know what you're talking about. And these guys have"
+    },
+    {
+      "id": 231,
+      "start": 714.1999999999999,
+      "end": 719.08,
+      "text": "trusted you. So the, you know, the prospect should trust you as well. Coming over here to consistency."
+    },
+    {
+      "id": 232,
+      "start": 720.86,
+      "end": 725.58,
+      "text": "One thing people like to be is always be consistent. They like to feel like if they state a belief or"
+    },
+    {
+      "id": 233,
+      "start": 725.58,
+      "end": 729.74,
+      "text": "an interest that they will uphold that going forward. And you can use that to your advantage."
+    },
+    {
+      "id": 234,
+      "start": 729.74,
+      "end": 735.84,
+      "text": "So like if you make a small request that leads to a larger request, you know, you ask someone to hold"
+    },
+    {
+      "id": 235,
+      "start": 735.84,
+      "end": 740.02,
+      "text": "a door for you when you're going in somewhere and they do, if you then try and strike up a conversation,"
+    },
+    {
+      "id": 236,
+      "start": 740.02,
+      "end": 741.02,
+      "text": "they're gonna be more likely to want to speak to you."
+    },
+    {
+      "id": 237,
+      "start": 741.14,
+      "end": 745.06,
+      "text": "Again, this is the same online. If you ask someone to, you know, like something, share something,"
+    },
+    {
+      "id": 238,
+      "start": 745.86,
+      "end": 748.98,
+      "text": "when you then later on hit them up with a sales pitch of some sort, they're going to be more"
+    },
+    {
+      "id": 239,
+      "start": 748.98,
+      "end": 753.22,
+      "text": "likely to want to speak to you to show that they've already said they're interested in you and what"
+    },
+    {
+      "id": 240,
+      "start": 753.22,
+      "end": 758.5,
+      "text": "you do by liking and sharing your content. They're going to want to speak to you further on. They'll"
+    },
+    {
+      "id": 241,
+      "start": 758.5,
+      "end": 762.34,
+      "text": "put it. So you believe that they, you know, actually are interested in their remaining"
+    },
+    {
+      "id": 242,
+      "start": 762.34,
+      "end": 767.62,
+      "text": "consistent in their beliefs and they're upholding the reputation they previously established by"
+    },
+    {
+      "id": 243,
+      "start": 767.62,
+      "end": 769.62,
+      "text": "the like to share whatever it is you've asked them to do."
+    },
+    {
+      "id": 244,
+      "start": 771.56,
+      "end": 776.8199999999999,
+      "text": "Down here liking so this is very simple people like to be influenced by people they like or"
+    },
+    {
+      "id": 245,
+      "start": 776.8199999999999,
+      "end": 784.38,
+      "text": "they relate to or that are similar to them. So if you're running a um If your offers medical"
+    },
+    {
+      "id": 246,
+      "start": 784.38,
+      "end": 789.38,
+      "text": "based you should include photos of doctors and hospitals and likes people gonna be targeting"
+    },
+    {
+      "id": 247,
+      "start": 789.38,
+      "end": 795.24,
+      "text": "images of videos on target audience You should also be looking at your audiences trends under"
+    },
+    {
+      "id": 248,
+      "start": 795.24,
+      "end": 799.86,
+      "text": "actions What they do How they act Trying How they speak Trying to emulate all these things hitting"
+    },
+    {
+      "id": 249,
+      "start": 799.86,
+      "end": 798.7,
+      "text": "heads HollywoodaryaYoung floridasblue\u7fd2"
+    },
+    {
+      "id": 250,
+      "start": 798.7,
+      "end": 800.1,
+      "text": "Allez"
+    },
+    {
+      "id": 251,
+      "start": 800.1,
+      "end": 801.06,
+      "text": "kali"
+    },
+    {
+      "id": 252,
+      "start": 801.06,
+      "end": 807.54,
+      "text": "things on your landing page uh you know if you're running a design offer for um i don't know uh just"
+    },
+    {
+      "id": 253,
+      "start": 807.54,
+      "end": 811.16,
+      "text": "to be really cringy a skateboarding brand you know you're going to want to use language that"
+    },
+    {
+      "id": 254,
+      "start": 811.16,
+      "end": 815.5,
+      "text": "skateboarders sort of use you know things like that uh you don't have to if you're obviously"
+    },
+    {
+      "id": 255,
+      "start": 815.5,
+      "end": 819.4399999999999,
+      "text": "running a very professional sided sort of offer make sure all your content and all your your"
+    },
+    {
+      "id": 256,
+      "start": 819.4399999999999,
+      "end": 824.1199999999999,
+      "text": "texts and your copy is extremely uh professional basically try and match the people that it is"
+    },
+    {
+      "id": 257,
+      "start": 824.1199999999999,
+      "end": 828.28,
+      "text": "that you want to work with so that they like you more it's also why i suggest having an about you"
+    },
+    {
+      "id": 258,
+      "start": 828.28,
+      "end": 832.42,
+      "text": "section on your page that kind of gives a bit more uh personality behind uh your business and"
+    },
+    {
+      "id": 259,
+      "start": 832.42,
+      "end": 837.4599999999999,
+      "text": "who you are and what you do um if people feel like they actually like you as a person that they relate"
+    },
+    {
+      "id": 260,
+      "start": 837.4599999999999,
+      "end": 841.36,
+      "text": "to you as a person they're going to want to work with you so that's one of the benefits of having"
+    },
+    {
+      "id": 261,
+      "start": 841.36,
+      "end": 845.5799999999999,
+      "text": "an about us section and then social proof you guys have heard all this before you know what social"
+    },
+    {
+      "id": 262,
+      "start": 845.5799999999999,
+      "end": 850.5799999999999,
+      "text": "proof is uh in real life you know nine out of ten districts recommend this toothpaste or 95%"
+    },
+    {
+      "id": 263,
+      "start": 850.5799999999999,
+      "end": 854.56,
+      "text": "of people would recommend this to a friend uh on your website it's gonna be something like thousands"
+    },
+    {
+      "id": 264,
+      "start": 854.56,
+      "end": 857.38,
+      "text": "of people trust us to do xyz um you're gonna"
+    },
+    {
+      "id": 265,
+      "start": 857.38,
+      "end": 858.26,
+      "text": "back this up"
+    },
+    {
+      "id": 266,
+      "start": 858.28,
+      "end": 863.0799999999999,
+      "text": "with you know video testimonials case studies uh examples of your work all this this sort of stuff"
+    },
+    {
+      "id": 267,
+      "start": 863.0799999999999,
+      "end": 868.12,
+      "text": "um so that's the basics behind the principles of persuasion there are multiple books on this"
+    },
+    {
+      "id": 268,
+      "start": 868.12,
+      "end": 872.4399999999999,
+      "text": "robert cld goes into it very in depth if you really want to get a handle on human psychology"
+    },
+    {
+      "id": 269,
+      "start": 872.4399999999999,
+      "end": 877.72,
+      "text": "and how it is the uh that people do what they do and why it is that they will follow uh certain"
+    },
+    {
+      "id": 270,
+      "start": 877.72,
+      "end": 881.9599999999999,
+      "text": "frameworks and certain frameworks are more likely to get them to take a certain action i would"
+    },
+    {
+      "id": 271,
+      "start": 881.9599999999999,
+      "end": 885.9599999999999,
+      "text": "highly suggest looking into this some more so why do we want you guys inside client ascension to"
+    },
+    {
+      "id": 272,
+      "start": 885.9599999999999,
+      "end": 887.9599999999999,
+      "text": "understand this stuff um the"
+    },
+    {
+      "id": 273,
+      "start": 887.9599999999999,
+      "end": 887.9599999999999,
+      "text": ""
+    },
+    {
+      "id": 274,
+      "start": 887.9599999999999,
+      "end": 887.9599999999999,
+      "text": ""
+    },
+    {
+      "id": 275,
+      "start": 887.9599999999999,
+      "end": 887.9599999999999,
+      "text": ""
+    },
+    {
+      "id": 276,
+      "start": 887.9599999999999,
+      "end": 887.9599999999999,
+      "text": ""
+    },
+    {
+      "id": 277,
+      "start": 887.9599999999999,
+      "end": 887.9599999999999,
+      "text": ""
+    },
+    {
+      "id": 278,
+      "start": 887.9599999999999,
+      "end": 888.04,
+      "text": "um the"
+    },
+    {
+      "id": 279,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 280,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 281,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 282,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 283,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 284,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 285,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 286,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 287,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 288,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 289,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 290,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 291,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 292,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 293,
+      "start": 888.04,
+      "end": 888.04,
+      "text": ""
+    },
+    {
+      "id": 294,
+      "start": 888.04,
+      "end": 893.7199999999999,
+      "text": "basic idea is that once you know the psychology behind why these frameworks are laid out the way"
+    },
+    {
+      "id": 295,
+      "start": 893.7199999999999,
+      "end": 899.0,
+      "text": "they are it'll help you to modify them in order to make your page unique we don't want everyone to"
+    },
+    {
+      "id": 296,
+      "start": 899.0,
+      "end": 903.0799999999999,
+      "text": "have the exact same page from the exact same template we want you guys pages to look different"
+    },
+    {
+      "id": 297,
+      "start": 903.0799999999999,
+      "end": 908.36,
+      "text": "and be specific to your offer and to your service uh so the best way to do that is explain to you"
+    },
+    {
+      "id": 298,
+      "start": 908.36,
+      "end": 912.4399999999999,
+      "text": "why we use these sort of frameworks and then you can kind of add to them yourself"
+    },
+    {
+      "id": 299,
+      "start": 912.4399999999999,
+      "end": 917.56,
+      "text": "and while still following the same sort of uh prospect journey so if i take my own page for"
+    },
+    {
+      "id": 300,
+      "start": 917.56,
+      "end": 917.88,
+      "text": "example and i'm going to go to my website and i'm going to go to my website and i'm going to go to my"
+    },
+    {
+      "id": 301,
+      "start": 917.88,
+      "end": 942.6,
+      "text": "linemu shines contaminata__ \u043f\u0440\u0435\u0432 Biancondled salute"
+    },
+    {
+      "id": 302,
+      "start": 944.28,
+      "end": 945.48,
+      "text": "ooh"
+    },
+    {
+      "id": 303,
+      "start": 945.72,
+      "end": 946.76,
+      "text": "\ufffd\ub85c"
+    },
+    {
+      "id": 304,
+      "start": 946.76,
+      "end": 947.72,
+      "text": "provinces"
+    },
+    {
+      "id": 305,
+      "start": 947.72,
+      "end": 949.34,
+      "text": "examples of a kind of previous worker,"
+    },
+    {
+      "id": 306,
+      "start": 949.46,
+      "end": 951.6,
+      "text": "like, you know, benefits of working with those,"
+    },
+    {
+      "id": 307,
+      "start": 952.4200000000001,
+      "end": 953.76,
+      "text": "our reputation, things like that."
+    },
+    {
+      "id": 308,
+      "start": 954.1800000000001,
+      "end": 955.58,
+      "text": "Then it goes into the process,"
+    },
+    {
+      "id": 309,
+      "start": 955.94,
+      "end": 956.86,
+      "text": "then the pain points,"
+    },
+    {
+      "id": 310,
+      "start": 957.24,
+      "end": 958.32,
+      "text": "then why choose us,"
+    },
+    {
+      "id": 311,
+      "start": 958.9,
+      "end": 959.6,
+      "text": "testimonials,"
+    },
+    {
+      "id": 312,
+      "start": 960.38,
+      "end": 962.44,
+      "text": "productized version of what they get,"
+    },
+    {
+      "id": 313,
+      "start": 963.0,
+      "end": 964.26,
+      "text": "more testimonials,"
+    },
+    {
+      "id": 314,
+      "start": 964.94,
+      "end": 965.7,
+      "text": "about a section,"
+    },
+    {
+      "id": 315,
+      "start": 966.0400000000001,
+      "end": 966.58,
+      "text": "FAQ,"
+    },
+    {
+      "id": 316,
+      "start": 966.9200000000001,
+      "end": 969.26,
+      "text": "and the book a call account."
+    },
+    {
+      "id": 317,
+      "start": 969.8000000000001,
+      "end": 972.46,
+      "text": "So hopefully this gives you an idea"
+    },
+    {
+      "id": 318,
+      "start": 972.46,
+      "end": 974.46,
+      "text": "of kind of like how you can change up these frameworks"
+    },
+    {
+      "id": 319,
+      "start": 974.46,
+      "end": 976.62,
+      "text": "to still follow the same prospect journey,"
+    },
+    {
+      "id": 320,
+      "start": 976.62,
+      "end": 978.26,
+      "text": "but to make your page stand out."
+    },
+    {
+      "id": 321,
+      "start": 978.46,
+      "end": 979.72,
+      "text": "So, you know, some examples would be"
+    },
+    {
+      "id": 322,
+      "start": 979.72,
+      "end": 982.18,
+      "text": "if you wrote a very data-focused offer,"
+    },
+    {
+      "id": 323,
+      "start": 982.26,
+      "end": 984.9,
+      "text": "maybe you've got an interesting way of presenting analytics"
+    },
+    {
+      "id": 324,
+      "start": 984.9,
+      "end": 986.42,
+      "text": "that you could throw in there"
+    },
+    {
+      "id": 325,
+      "start": 986.42,
+      "end": 988.08,
+      "text": "rather than just having a straight up case study."
+    },
+    {
+      "id": 326,
+      "start": 988.92,
+      "end": 992.88,
+      "text": "If you do email design for e-com companies,"
+    },
+    {
+      "id": 327,
+      "start": 993.08,
+      "end": 994.12,
+      "text": "you could have a whole section"
+    },
+    {
+      "id": 328,
+      "start": 994.12,
+      "end": 994.98,
+      "text": "that's just like, you know,"
+    },
+    {
+      "id": 329,
+      "start": 995.04,
+      "end": 996.92,
+      "text": "a cool animation or scrolling row"
+    },
+    {
+      "id": 330,
+      "start": 996.92,
+      "end": 999.02,
+      "text": "of like previous designs you've made."
+    },
+    {
+      "id": 331,
+      "start": 999.58,
+      "end": 1001.34,
+      "text": "These sort of things can be added to the page"
+    },
+    {
+      "id": 332,
+      "start": 1001.34,
+      "end": 1002.1,
+      "text": "to make it stand out."
+    },
+    {
+      "id": 333,
+      "start": 1002.16,
+      "end": 1003.84,
+      "text": "You don't have to rigidly follow the framework"
+    },
+    {
+      "id": 334,
+      "start": 1003.84,
+      "end": 1004.44,
+      "text": "we've given you,"
+    },
+    {
+      "id": 335,
+      "start": 1004.44,
+      "end": 1006.4,
+      "text": "but this framework should"
+    },
+    {
+      "id": 336,
+      "start": 1006.4,
+      "end": 1007.18,
+      "text": "generally be followed"
+    },
+    {
+      "id": 337,
+      "start": 1007.18,
+      "end": 1008.4,
+      "text": "in order to increase conversions."
+    },
+    {
+      "id": 338,
+      "start": 1008.64,
+      "end": 1010.34,
+      "text": "But now hopefully when you've got a better idea"
+    },
+    {
+      "id": 339,
+      "start": 1010.34,
+      "end": 1012.14,
+      "text": "of why we do these things the way we do,"
+    },
+    {
+      "id": 340,
+      "start": 1012.48,
+      "end": 1013.42,
+      "text": "it'll give you some inspiration"
+    },
+    {
+      "id": 341,
+      "start": 1013.42,
+      "end": 1015.48,
+      "text": "on the sort of stuff you can add to certain sections"
+    },
+    {
+      "id": 342,
+      "start": 1015.48,
+      "end": 1017.74,
+      "text": "to kind of add to them"
+    },
+    {
+      "id": 343,
+      "start": 1017.74,
+      "end": 1020.06,
+      "text": "and benefit what that section is aiming to do,"
+    },
+    {
+      "id": 344,
+      "start": 1020.4399999999999,
+      "end": 1022.4599999999999,
+      "text": "but be different and unique"
+    },
+    {
+      "id": 345,
+      "start": 1022.4599999999999,
+      "end": 1024.22,
+      "text": "and stand out a little bit more."
+    },
+    {
+      "id": 346,
+      "start": 1024.6,
+      "end": 1025.9,
+      "text": "So hopefully this helped."
+    },
+    {
+      "id": 347,
+      "start": 1026.18,
+      "end": 1027.36,
+      "text": "If you have any questions,"
+    },
+    {
+      "id": 348,
+      "start": 1027.6,
+      "end": 1028.6399999999999,
+      "text": "please hit me up in Slack."
+    },
+    {
+      "id": 349,
+      "start": 1028.68,
+      "end": 1030.74,
+      "text": "If you are thinking of adding something to a page"
+    },
+    {
+      "id": 350,
+      "start": 1030.74,
+      "end": 1032.1399999999999,
+      "text": "and don't know if it's going to"
+    },
+    {
+      "id": 351,
+      "start": 1032.1399999999999,
+      "end": 1034.26,
+      "text": "still follow the same journey that we've discussed,"
+    },
+    {
+      "id": 352,
+      "start": 1034.72,
+      "end": 1035.78,
+      "text": "feel free to write up by me."
+    },
+    {
+      "id": 353,
+      "start": 1035.78,
+      "end": 1036.04,
+      "text": "I'll,"
+    },
+    {
+      "id": 354,
+      "start": 1036.4,
+      "end": 1037.3400000000001,
+      "text": "I can give you my thoughts on it."
+    },
+    {
+      "id": 355,
+      "start": 1038.02,
+      "end": 1039.98,
+      "text": "If you have any issues with the landing page,"
+    },
+    {
+      "id": 356,
+      "start": 1040.0800000000002,
+      "end": 1041.38,
+      "text": "please book a one-on-one call."
+    },
+    {
+      "id": 357,
+      "start": 1041.96,
+      "end": 1043.5400000000002,
+      "text": "If you want me to review your current one,"
+    },
+    {
+      "id": 358,
+      "start": 1043.6200000000001,
+      "end": 1044.96,
+      "text": "you can submit it via type form."
+    },
+    {
+      "id": 359,
+      "start": 1045.02,
+      "end": 1046.18,
+      "text": "I'll review it in a loom."
+    },
+    {
+      "id": 360,
+      "start": 1046.88,
+      "end": 1048.0600000000002,
+      "text": "And I hope this helped."
+    },
+    {
+      "id": 361,
+      "start": 1048.16,
+      "end": 1049.42,
+      "text": "I love talking about this stuff."
+    },
+    {
+      "id": 362,
+      "start": 1049.5,
+      "end": 1051.16,
+      "text": "Hopefully this is something you guys want to see more of."
+    },
+    {
+      "id": 363,
+      "start": 1051.72,
+      "end": 1052.44,
+      "text": "If you do,"
+    },
+    {
+      "id": 364,
+      "start": 1052.5800000000002,
+      "end": 1053.3400000000001,
+      "text": "please let me know."
+    },
+    {
+      "id": 365,
+      "start": 1053.8400000000001,
+      "end": 1055.0400000000002,
+      "text": "And yeah,"
+    },
+    {
+      "id": 366,
+      "start": 1055.0600000000002,
+      "end": 1056.02,
+      "text": "this is just a brief overview."
+    },
+    {
+      "id": 367,
+      "start": 1056.16,
+      "end": 1057.2,
+      "text": "I hope this gave you a good idea"
+    },
+    {
+      "id": 368,
+      "start": 1057.2,
+      "end": 1058.92,
+      "text": "of the frameworks we use"
+    },
+    {
+      "id": 369,
+      "start": 1058.92,
+      "end": 1059.64,
+      "text": "and why we use them"
+    },
+    {
+      "id": 370,
+      "start": 1059.64,
+      "end": 1061.0600000000002,
+      "text": "and psychological principles behind them."
+    },
+    {
+      "id": 371,
+      "start": 1061.4,
+      "end": 1062.5600000000002,
+      "text": "And if there's anything else I can help you with,"
+    },
+    {
+      "id": 372,
+      "start": 1062.6000000000001,
+      "end": 1063.26,
+      "text": "please let me know."
+    },
+    {
+      "id": 373,
+      "start": 1063.5800000000002,
+      "end": 1064.44,
+      "text": "And good luck."
+    }
+  ]
+}

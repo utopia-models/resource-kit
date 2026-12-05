@@ -1,0 +1,434 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 310.46,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.62,
+      "text": "Okay. Last thing that we will be talking about in proposal mastery is volume and reps. So volume"
+    },
+    {
+      "id": 1,
+      "start": 7.62,
+      "end": 11.540000000000001,
+      "text": "and reps, every one that you do, you get better at it, right? And then I'm going to break this"
+    },
+    {
+      "id": 2,
+      "start": 11.540000000000001,
+      "end": 14.68,
+      "text": "down into the stages, right? Because you're going to be starting off on the learning curve."
+    },
+    {
+      "id": 3,
+      "start": 14.86,
+      "end": 18.5,
+      "text": "Then you're going to be warming up, figuring out your systems, and then what this looks like at"
+    },
+    {
+      "id": 4,
+      "start": 18.5,
+      "end": 24.28,
+      "text": "scale. So in the beginning, proposals will take longer because you're on the learning curve. And"
+    },
+    {
+      "id": 5,
+      "start": 24.28,
+      "end": 29.18,
+      "text": "two things to watch out here for are overthinking and imposter syndrome. If either of these"
+    },
+    {
+      "id": 6,
+      "start": 29.18,
+      "end": 33.0,
+      "text": "pop up or you're procrastinating, or you're coming up with things that aren't necessarily"
+    },
+    {
+      "id": 7,
+      "start": 33.0,
+      "end": 38.96,
+      "text": "needle moving task, then set a timer and give yourself 40 minutes, 45 minutes to bang it out,"
+    },
+    {
+      "id": 8,
+      "start": 39.019999999999996,
+      "end": 45.16,
+      "text": "to get it done. So that's the biggest thing starting out is to just put in the reps right"
+    },
+    {
+      "id": 9,
+      "start": 45.16,
+      "end": 49.3,
+      "text": "away. And then as you start warming up, you'll have a set number of proposals that you will want"
+    },
+    {
+      "id": 10,
+      "start": 49.3,
+      "end": 54.7,
+      "text": "to work for. And I recommend weekly going for 20 or 30 a week. And this might look like having to"
+    },
+    {
+      "id": 11,
+      "start": 54.7,
+      "end": 58.96,
+      "text": "block three to four hour time block daily, or you break that up, right? Two 90 minute"
+    },
+    {
+      "id": 12,
+      "start": 58.96,
+      "end": 59.16,
+      "text": "chunks. And then you're going to have to do a lot of work on that. So you're going to have to"
+    },
+    {
+      "id": 13,
+      "start": 59.16,
+      "end": 63.5,
+      "text": "one in the morning, one in the afternoon, and each day, the goal is to get faster and better."
+    },
+    {
+      "id": 14,
+      "start": 63.81999999999999,
+      "end": 67.72,
+      "text": "So ideally with your SSC, you're going to be logging how many proposals you're putting up."
+    },
+    {
+      "id": 15,
+      "start": 67.94,
+      "end": 72.47999999999999,
+      "text": "And we want to see this number go up with the same amount of effort or same amount of time being put"
+    },
+    {
+      "id": 16,
+      "start": 72.47999999999999,
+      "end": 78.62,
+      "text": "in because you're getting more efficient. So a rule of thumb is for every 10 proposals you send,"
+    },
+    {
+      "id": 17,
+      "start": 78.72,
+      "end": 83.62,
+      "text": "three of them will give you a positive reply. And a third of those positive replies will likely lead"
+    },
+    {
+      "id": 18,
+      "start": 83.62,
+      "end": 88.94,
+      "text": "to a closed deal. So if you send 30 proposals a week with custom videos, you're damn near"
+    },
+    {
+      "id": 19,
+      "start": 88.94,
+      "end": 93.6,
+      "text": "guaranteeing that you're going to make money. So at scale for the students, absolutely crushing"
+    },
+    {
+      "id": 20,
+      "start": 93.6,
+      "end": 99.08,
+      "text": "it on Upwork, they're only putting in, you know, 30 to 60 minutes a day because they have a routine."
+    },
+    {
+      "id": 21,
+      "start": 99.08,
+      "end": 103.28,
+      "text": "They have a standardized process for that. And it's become almost second nature. So in the morning"
+    },
+    {
+      "id": 22,
+      "start": 103.28,
+      "end": 107.78,
+      "text": "they check for jobs that they might want to apply to. If they see something, they apply to those"
+    },
+    {
+      "id": 23,
+      "start": 107.78,
+      "end": 111.47999999999999,
+      "text": "jobs right away. And then they might do it again in the afternoon. And then they go for it. They"
+    },
+    {
+      "id": 24,
+      "start": 111.47999999999999,
+      "end": 116.24,
+      "text": "don't need to be watching the content, seeing if they're doing it right. They've already got some"
+    },
+    {
+      "id": 25,
+      "start": 116.24,
+      "end": 117.6,
+      "text": "success. They've already got deals closed on Upwork. So they're going to be able to do that."
+    },
+    {
+      "id": 26,
+      "start": 117.6,
+      "end": 117.6,
+      "text": ""
+    },
+    {
+      "id": 27,
+      "start": 117.6,
+      "end": 121.11999999999999,
+      "text": "Deals closed on Upwork. So they know the systems works and they're just working it."
+    },
+    {
+      "id": 28,
+      "start": 121.36,
+      "end": 124.97999999999999,
+      "text": "So that's that, you know, in the beginning phase, I understand it might also take a little bit"
+    },
+    {
+      "id": 29,
+      "start": 124.97999999999999,
+      "end": 129.44,
+      "text": "longer because you're also figuring out, all right, which search terms do I like? Which search"
+    },
+    {
+      "id": 30,
+      "start": 129.44,
+      "end": 136.57999999999998,
+      "text": "terms are producing good number of jobs posted that I want to start developing mastery and"
+    },
+    {
+      "id": 31,
+      "start": 136.57999999999998,
+      "end": 140.32,
+      "text": "things like that. And in the warmup phase, you kind of know, all right, these are my search"
+    },
+    {
+      "id": 32,
+      "start": 140.32,
+      "end": 147.26,
+      "text": "terms. I sit down, I do that. And now I just need to grind out a bunch of proposals. So this is it."
+    },
+    {
+      "id": 33,
+      "start": 147.6,
+      "end": 154.22,
+      "text": "The goal is to, you know, zoom out. And if you're doing 30 a week, right, that should be 120 on the"
+    },
+    {
+      "id": 34,
+      "start": 154.22,
+      "end": 159.4,
+      "text": "month. So you're just going to absolutely dominate if you can hit these numbers. And I'm telling you"
+    },
+    {
+      "id": 35,
+      "start": 159.4,
+      "end": 165.92,
+      "text": "right now with my method of doing the custom loom video is your numbers are going to be significantly"
+    },
+    {
+      "id": 36,
+      "start": 165.92,
+      "end": 170.7,
+      "text": "better than this. This is very conservative number here, but this is still should be an aim,"
+    },
+    {
+      "id": 37,
+      "start": 170.78,
+      "end": 176.48,
+      "text": "right? And you should still have the intention to build up, to be able to send 30 proposals a week,"
+    },
+    {
+      "id": 38,
+      "start": 176.56,
+      "end": 177.57999999999998,
+      "text": "working three to four days a week. So that's going to be a very conservative number here."
+    },
+    {
+      "id": 39,
+      "start": 177.6,
+      "end": 184.46,
+      "text": "A day on, on Upwork. So now I'm also going to talk about proposals sent versus your portfolio"
+    },
+    {
+      "id": 40,
+      "start": 184.46,
+      "end": 189.95999999999998,
+      "text": "maxing. So pretty much 80, 20 rule, right? 80% of your time should be sent on sending proposals."
+    },
+    {
+      "id": 41,
+      "start": 190.14,
+      "end": 195.5,
+      "text": "20% of your time should be sent on spec projects. Why sending proposals is our lead indicator."
+    },
+    {
+      "id": 42,
+      "start": 195.6,
+      "end": 199.24,
+      "text": "That's going to lead to us making money. Outreach is everything, right? That's one of the core"
+    },
+    {
+      "id": 43,
+      "start": 199.24,
+      "end": 203.35999999999999,
+      "text": "principles here at client Ascension successfully completing projects on Upwork is the highest"
+    },
+    {
+      "id": 44,
+      "start": 203.35999999999999,
+      "end": 207.57999999999998,
+      "text": "signal because you get five-star reviews and you get your account showing that it's"
+    },
+    {
+      "id": 45,
+      "start": 207.6,
+      "end": 212.38,
+      "text": "made money. I'm not saying spec projects and portfolio maxing aren't important, but the"
+    },
+    {
+      "id": 46,
+      "start": 212.38,
+      "end": 216.7,
+      "text": "biggest ROI is going to be from you actually sending proposals. And I understand in the,"
+    },
+    {
+      "id": 47,
+      "start": 216.76,
+      "end": 220.74,
+      "text": "in the beginning, you might have to build out some spec projects to showcase competence,"
+    },
+    {
+      "id": 48,
+      "start": 220.74,
+      "end": 225.18,
+      "text": "but as vital as these are, this is not excused to not be sending volume daily."
+    },
+    {
+      "id": 49,
+      "start": 225.42,
+      "end": 228.92,
+      "text": "So the biggest thing at the end of it is if you're committed to making money on Upwork"
+    },
+    {
+      "id": 50,
+      "start": 228.92,
+      "end": 234.2,
+      "text": "is that you actually are sending proposals, right? Your SSE, your SSC and me don't want to hear"
+    },
+    {
+      "id": 51,
+      "start": 234.2,
+      "end": 237.44,
+      "text": "that you've been working on spec projects all week. This is the same thing. It comes down to"
+    },
+    {
+      "id": 52,
+      "start": 237.44,
+      "end": 242.52,
+      "text": "time blocking. You set it aside a four hour time window and you map something out. You make a video"
+    },
+    {
+      "id": 53,
+      "start": 242.52,
+      "end": 246.26,
+      "text": "showcasing your competence about it. And now it goes and lives on your Upwork profile."
+    },
+    {
+      "id": 54,
+      "start": 246.54,
+      "end": 249.96,
+      "text": "Or, you know, if you're using in your proposal, a Google doc or mural board,"
+    },
+    {
+      "id": 55,
+      "start": 250.04,
+      "end": 252.48,
+      "text": "you have some sort of diagram that you could talk through quickly."
+    },
+    {
+      "id": 56,
+      "start": 252.6,
+      "end": 256.04,
+      "text": "This goes for the same thing with profile maxing. If we want to revamp our keywords"
+    },
+    {
+      "id": 57,
+      "start": 256.04,
+      "end": 262.04,
+      "text": "or even add certifications, these things are important, but it's not as valuable as proposals."
+    },
+    {
+      "id": 58,
+      "start": 262.04,
+      "end": 265.9,
+      "text": "And these are helpful tips, but I would recommend the way to get to top"
+    },
+    {
+      "id": 59,
+      "start": 265.9,
+      "end": 267.42,
+      "text": "talent or rising stars."
+    },
+    {
+      "id": 60,
+      "start": 267.44,
+      "end": 272.42,
+      "text": "Those badges as quick as possible is going to be by just doing more projects,"
+    },
+    {
+      "id": 61,
+      "start": 272.54,
+      "end": 276.36,
+      "text": "getting more completed projects under your belt. So you're going to have to manage your time,"
+    },
+    {
+      "id": 62,
+      "start": 276.4,
+      "end": 281.24,
+      "text": "right? 80, 20 rolls. So roughly if that broke down into 20 hours, right? 16 of your hours"
+    },
+    {
+      "id": 63,
+      "start": 281.24,
+      "end": 285.34,
+      "text": "should be spent a week on just sending proposals. And during that other four hours,"
+    },
+    {
+      "id": 64,
+      "start": 285.34,
+      "end": 290.56,
+      "text": "you can be revamping your keywords or adding spec projects to your portfolio."
+    },
+    {
+      "id": 65,
+      "start": 290.7,
+      "end": 295.64,
+      "text": "So I want you to be focused on moving the needle task. The intention is to send a hundred to 200"
+    },
+    {
+      "id": 66,
+      "start": 295.64,
+      "end": 297.42,
+      "text": "custom videos on Upwork."
+    },
+    {
+      "id": 67,
+      "start": 297.44,
+      "end": 302.2,
+      "text": "And trust that you will learn through the process of repetition. So your spec projects,"
+    },
+    {
+      "id": 68,
+      "start": 302.36,
+      "end": 305.9,
+      "text": "everything is going to get better. The more reps you do, because you're just going to have more"
+    },
+    {
+      "id": 69,
+      "start": 305.9,
+      "end": 309.92,
+      "text": "eyes on what the market wants and how you're positioning yourself or selling yourself in that"
+    },
+    {
+      "id": 70,
+      "start": 309.92,
+      "end": 310.46,
+      "text": "given market."
+    }
+  ]
+}

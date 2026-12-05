@@ -1,0 +1,368 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 127.4,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.36,
+      "text": "Okay, let's talk about long-term success with Upwork."
+    },
+    {
+      "id": 1,
+      "start": 3.52,
+      "end": 6.36,
+      "text": "This is honestly the simplest thing ever."
+    },
+    {
+      "id": 2,
+      "start": 6.72,
+      "end": 8.84,
+      "text": "And I've probably already covered this multiple times"
+    },
+    {
+      "id": 3,
+      "start": 8.84,
+      "end": 10.6,
+      "text": "in different forms inside this course already."
+    },
+    {
+      "id": 4,
+      "start": 10.94,
+      "end": 12.76,
+      "text": "But let's talk about how to make Upwork"
+    },
+    {
+      "id": 5,
+      "start": 12.76,
+      "end": 14.02,
+      "text": "a cash-producing machine."
+    },
+    {
+      "id": 6,
+      "start": 14.4,
+      "end": 17.66,
+      "text": "So number one is capture that cash and forget the fee."
+    },
+    {
+      "id": 7,
+      "start": 18.0,
+      "end": 20.22,
+      "text": "Like I should make capture that cash a slogan."
+    },
+    {
+      "id": 8,
+      "start": 21.54,
+      "end": 22.88,
+      "text": "It's so important."
+    },
+    {
+      "id": 9,
+      "start": 23.240000000000002,
+      "end": 25.86,
+      "text": "Like don't worry about the 10 to 15% fee that Upwork takes"
+    },
+    {
+      "id": 10,
+      "start": 25.86,
+      "end": 27.900000000000002,
+      "text": "or if the client is gonna become a long-term client."
+    },
+    {
+      "id": 11,
+      "start": 27.9,
+      "end": 30.64,
+      "text": "What I will tell you is so many of the relationships"
+    },
+    {
+      "id": 12,
+      "start": 30.64,
+      "end": 33.46,
+      "text": "that started on Upwork became a long-term retainer client"
+    },
+    {
+      "id": 13,
+      "start": 33.46,
+      "end": 33.739999999999995,
+      "text": "for me."
+    },
+    {
+      "id": 14,
+      "start": 34.32,
+      "end": 36.26,
+      "text": "This platform will make you more money immediately"
+    },
+    {
+      "id": 15,
+      "start": 36.26,
+      "end": 39.12,
+      "text": "if you do it right and will make your profile look stronger"
+    },
+    {
+      "id": 16,
+      "start": 39.12,
+      "end": 41.54,
+      "text": "as total money earned is a stat that Upwork shows off."
+    },
+    {
+      "id": 17,
+      "start": 41.82,
+      "end": 43.62,
+      "text": "So my profile has total money earned"
+    },
+    {
+      "id": 18,
+      "start": 43.62,
+      "end": 45.44,
+      "text": "and yours will continue building"
+    },
+    {
+      "id": 19,
+      "start": 45.44,
+      "end": 47.04,
+      "text": "with higher total money earned"
+    },
+    {
+      "id": 20,
+      "start": 47.04,
+      "end": 49.22,
+      "text": "the more that you get projects on Upwork."
+    },
+    {
+      "id": 21,
+      "start": 49.32,
+      "end": 51.12,
+      "text": "It's very important to continuously do projects"
+    },
+    {
+      "id": 22,
+      "start": 51.12,
+      "end": 51.5,
+      "text": "through Upwork."
+    },
+    {
+      "id": 23,
+      "start": 52.22,
+      "end": 55.16,
+      "text": "Number two is over-deliver on your first three jobs."
+    },
+    {
+      "id": 24,
+      "start": 55.5,
+      "end": 57.5,
+      "text": "These reviews determine your trajectory."
+    },
+    {
+      "id": 25,
+      "start": 57.5,
+      "end": 60.4,
+      "text": "Communicate proactively, deliver before the deadline"
+    },
+    {
+      "id": 26,
+      "start": 60.4,
+      "end": 61.4,
+      "text": "and ask for a review."
+    },
+    {
+      "id": 27,
+      "start": 61.62,
+      "end": 63.72,
+      "text": "Always do this, especially on the first three jobs"
+    },
+    {
+      "id": 28,
+      "start": 63.72,
+      "end": 66.12,
+      "text": "but even no matter the job, always over-deliver."
+    },
+    {
+      "id": 29,
+      "start": 67.18,
+      "end": 69.2,
+      "text": "Number three is never stop sending proposals."
+    },
+    {
+      "id": 30,
+      "start": 69.64,
+      "end": 72.3,
+      "text": "You wanna be chasing the rising star in top talent badges"
+    },
+    {
+      "id": 31,
+      "start": 72.3,
+      "end": 74.92,
+      "text": "which can only happen by continuously using the platform."
+    },
+    {
+      "id": 32,
+      "start": 75.3,
+      "end": 78.76,
+      "text": "So rising star, you have to, I believe,"
+    },
+    {
+      "id": 33,
+      "start": 78.96000000000001,
+      "end": 80.92,
+      "text": "I'd have to look back at the documentation once again."
+    },
+    {
+      "id": 34,
+      "start": 81.0,
+      "end": 82.7,
+      "text": "Again, I have another video in this course on it"
+    },
+    {
+      "id": 35,
+      "start": 82.7,
+      "end": 85.03999999999999,
+      "text": "but I know top talent badge, like the top talent badge"
+    },
+    {
+      "id": 36,
+      "start": 85.03999999999999,
+      "end": 87.32,
+      "text": "and even like the top rated badge"
+    },
+    {
+      "id": 37,
+      "start": 87.32,
+      "end": 87.48,
+      "text": "which is the top rated badge."
+    },
+    {
+      "id": 38,
+      "start": 87.48,
+      "end": 88.46000000000001,
+      "text": "That's what that should say."
+    },
+    {
+      "id": 39,
+      "start": 88.74000000000001,
+      "end": 90.22,
+      "text": "Top rated, I'll change that."
+    },
+    {
+      "id": 40,
+      "start": 90.54,
+      "end": 91.94,
+      "text": "Top rated or top rated plus,"
+    },
+    {
+      "id": 41,
+      "start": 92.06,
+      "end": 94.9,
+      "text": "like those you have to maintain consistency on the platform"
+    },
+    {
+      "id": 42,
+      "start": 94.9,
+      "end": 97.68,
+      "text": "in order to maintain those badges."
+    },
+    {
+      "id": 43,
+      "start": 97.76,
+      "end": 99.18,
+      "text": "So you never stop sending proposals."
+    },
+    {
+      "id": 44,
+      "start": 99.5,
+      "end": 100.32000000000001,
+      "text": "And then think long-term."
+    },
+    {
+      "id": 45,
+      "start": 100.64,
+      "end": 103.02000000000001,
+      "text": "My first job was $250 on the platform"
+    },
+    {
+      "id": 46,
+      "start": 103.02000000000001,
+      "end": 106.62,
+      "text": "but it has led to 75K to 100K plus in retainer value."
+    },
+    {
+      "id": 47,
+      "start": 106.98,
+      "end": 109.44,
+      "text": "One small job can change everything if you treat it right"
+    },
+    {
+      "id": 48,
+      "start": 109.44,
+      "end": 110.38000000000001,
+      "text": "and that's what I did."
+    },
+    {
+      "id": 49,
+      "start": 110.72,
+      "end": 112.86,
+      "text": "When I got that job on Upwork for $250,"
+    },
+    {
+      "id": 50,
+      "start": 113.16,
+      "end": 114.34,
+      "text": "I over-delivered like crazy."
+    },
+    {
+      "id": 51,
+      "start": 114.5,
+      "end": 115.80000000000001,
+      "text": "That got me a great review."
+    },
+    {
+      "id": 52,
+      "start": 115.80000000000001,
+      "end": 117.42,
+      "text": "That review led to the next,"
+    },
+    {
+      "id": 53,
+      "start": 117.48,
+      "end": 118.22,
+      "text": "and the next client,"
+    },
+    {
+      "id": 54,
+      "start": 118.22,
+      "end": 118.78,
+      "text": "and the next client."
+    },
+    {
+      "id": 55,
+      "start": 119.0,
+      "end": 121.64,
+      "text": "The end goal is an asset that produces constant cash flow"
+    },
+    {
+      "id": 56,
+      "start": 121.64,
+      "end": 122.64,
+      "text": "which I know you can get to"
+    },
+    {
+      "id": 57,
+      "start": 122.64,
+      "end": 124.4,
+      "text": "if you use this platform consistently"
+    },
+    {
+      "id": 58,
+      "start": 124.4,
+      "end": 126.16,
+      "text": "and you do great work."
+    },
+    {
+      "id": 59,
+      "start": 126.30000000000001,
+      "end": 127.4,
+      "text": "And that's it."
+    }
+  ]
+}

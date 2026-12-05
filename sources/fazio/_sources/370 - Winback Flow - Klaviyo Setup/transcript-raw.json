@@ -1,0 +1,32 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 91.04,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.16,
+      "text": "you"
+    },
+    {
+      "id": 1,
+      "start": 30.0,
+      "end": 31.04,
+      "text": "you"
+    },
+    {
+      "id": 2,
+      "start": 60.0,
+      "end": 61.04,
+      "text": "you"
+    },
+    {
+      "id": 3,
+      "start": 90.0,
+      "end": 91.04,
+      "text": "you"
+    }
+  ]
+}

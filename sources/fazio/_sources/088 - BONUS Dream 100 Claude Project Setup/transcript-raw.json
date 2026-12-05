@@ -1,0 +1,938 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 1039.0,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.36,
+      "text": "All right guys very simple video for setting up the dream 100 prompting document that I've made"
+    },
+    {
+      "id": 1,
+      "start": 6.04,
+      "end": 9.24,
+      "text": "With Claude so all you're gonna do is take"
+    },
+    {
+      "id": 2,
+      "start": 9.72,
+      "end": 14.280000000000001,
+      "text": "The doc down below in the description of this video open it on your laptop"
+    },
+    {
+      "id": 3,
+      "start": 15.24,
+      "end": 16.98,
+      "text": "copy it"
+    },
+    {
+      "id": 4,
+      "start": 16.98,
+      "end": 24.16,
+      "text": "Go into your Claude go to projects new project call it dream 100 outreach"
+    },
+    {
+      "id": 5,
+      "start": 26.14,
+      "end": 28.14,
+      "text": "Reaching out to"
+    },
+    {
+      "id": 6,
+      "start": 28.14,
+      "end": 29.580000000000002,
+      "text": "ideal"
+    },
+    {
+      "id": 7,
+      "start": 29.580000000000002,
+      "end": 33.2,
+      "text": "Customers to get them interested in my marketing"
+    },
+    {
+      "id": 8,
+      "start": 34.14,
+      "end": 36.14,
+      "text": "services, okay, great"
+    },
+    {
+      "id": 9,
+      "start": 36.42,
+      "end": 43.120000000000005,
+      "text": "Create projects all you're gonna do don't put it in the files put it in the instructions copy paste save and"
+    },
+    {
+      "id": 10,
+      "start": 44.519999999999996,
+      "end": 52.06,
+      "text": "Congratulations, all you're gonna do now is say run step 0 for me. I just named step 0 like the beginning phase of"
+    },
+    {
+      "id": 11,
+      "start": 53.400000000000006,
+      "end": 55.36,
+      "text": "the entire project"
+    },
+    {
+      "id": 12,
+      "start": 55.36,
+      "end": 58.0,
+      "text": "So all you do is say run step 0 and the project"
+    },
+    {
+      "id": 13,
+      "start": 58.14,
+      "end": 61.64,
+      "text": "Is running and it's gonna go ahead and ask you some questions"
+    },
+    {
+      "id": 14,
+      "start": 62.7,
+      "end": 68.76,
+      "text": "Obviously you want to tell it what offer level you're in most of you are in level 2 saturated, but not fully commoditized"
+    },
+    {
+      "id": 15,
+      "start": 69.58,
+      "end": 71.58,
+      "text": "level 2 offering"
+    },
+    {
+      "id": 16,
+      "start": 72.2,
+      "end": 76.26,
+      "text": "People know they need it, but they don't know why they need yours email ads content. That's most of you"
+    },
+    {
+      "id": 17,
+      "start": 77.9,
+      "end": 82.0,
+      "text": "Now they need the rest of our information, so let's say I sell"
+    },
+    {
+      "id": 18,
+      "start": 85.7,
+      "end": 87.7,
+      "text": "Organic YouTube"
+    },
+    {
+      "id": 19,
+      "start": 88.14,
+      "end": 90.14,
+      "text": "content"
+    },
+    {
+      "id": 20,
+      "start": 91.98,
+      "end": 96.26,
+      "text": "Scripting editing and posting videos for business"
+    },
+    {
+      "id": 21,
+      "start": 97.1,
+      "end": 101.08,
+      "text": "Owners ideal client is a marketing agency"
+    },
+    {
+      "id": 22,
+      "start": 102.3,
+      "end": 104.3,
+      "text": "owner or a coaching"
+    },
+    {
+      "id": 23,
+      "start": 105.9,
+      "end": 107.76,
+      "text": "Business"
+    },
+    {
+      "id": 24,
+      "start": 107.76,
+      "end": 112.78,
+      "text": "Lead magnet a free YouTube video posted on their behalf"
+    },
+    {
+      "id": 25,
+      "start": 114.0,
+      "end": 116.48,
+      "text": "script editing thumbnail"
+    },
+    {
+      "id": 26,
+      "start": 118.14,
+      "end": 120.14,
+      "text": "Best case study"
+    },
+    {
+      "id": 27,
+      "start": 120.14,
+      "end": 122.14,
+      "text": "Best case study"
+    },
+    {
+      "id": 28,
+      "start": 123.0,
+      "end": 125.0,
+      "text": "Don't have one yet. I"
+    },
+    {
+      "id": 29,
+      "start": 125.78,
+      "end": 127.78,
+      "text": "am a beginner and"
+    },
+    {
+      "id": 30,
+      "start": 128.96,
+      "end": 130.66,
+      "text": "niche"
+    },
+    {
+      "id": 31,
+      "start": 130.66,
+      "end": 132.26,
+      "text": "Suggest some for me"
+    },
+    {
+      "id": 32,
+      "start": 132.26,
+      "end": 135.64,
+      "text": "The cool part is Claude will go ahead and recommend niches for you"
+    },
+    {
+      "id": 33,
+      "start": 135.64,
+      "end": 141.98,
+      "text": "So you can take out the guesswork because a lot of you watching this probably struggle with who do I target? What's my niche?"
+    },
+    {
+      "id": 34,
+      "start": 141.98,
+      "end": 147.02,
+      "text": "I don't know let Claude go ahead and tell you what your ideal prospect looks like"
+    },
+    {
+      "id": 35,
+      "start": 147.26,
+      "end": 147.98,
+      "text": "marketing agent"
+    },
+    {
+      "id": 36,
+      "start": 147.98,
+      "end": 155.62,
+      "text": "owner already has an offer has a personal brand on one or more platforms has talked about YouTube has an audience on one platform is the"
+    },
+    {
+      "id": 37,
+      "start": 155.62,
+      "end": 157.62,
+      "text": "face of their brand"
+    },
+    {
+      "id": 38,
+      "start": 157.73999999999998,
+      "end": 162.73999999999998,
+      "text": "Signs that they're qualified they're already posting they've appeared as a guest on a show they sell a high ticket offer"
+    },
+    {
+      "id": 39,
+      "start": 163.39999999999998,
+      "end": 168.79999999999998,
+      "text": "Three red flags at this qualify them they're just starting out. They're not the face they already post on YouTube good good and good"
+    },
+    {
+      "id": 40,
+      "start": 170.22,
+      "end": 176.35999999999999,
+      "text": "Where do I find them LinkedIn Instagram look at accounts like client ascension hormones II Dan Henry"
+    },
+    {
+      "id": 41,
+      "start": 176.36,
+      "end": 178.36,
+      "text": "Twitter"
+    },
+    {
+      "id": 42,
+      "start": 178.36,
+      "end": 183.82000000000002,
+      "text": "Follow list curated around agency Twitter coaching Twitter podcast newsletters YouTube communities"
+    },
+    {
+      "id": 43,
+      "start": 184.36,
+      "end": 189.04000000000002,
+      "text": "Here's a scoring system. You guys can go through this on your own time. Once you build out this project on your own"
+    },
+    {
+      "id": 44,
+      "start": 190.20000000000002,
+      "end": 194.4,
+      "text": "Ten types to target. This is really good stuff the LinkedIn agency, bro"
+    },
+    {
+      "id": 45,
+      "start": 194.70000000000002,
+      "end": 201.24,
+      "text": "The podcast coach the dead YouTube channel agency owner the Instagram reels coach who's always on reels and stories"
+    },
+    {
+      "id": 46,
+      "start": 201.98000000000002,
+      "end": 205.66000000000003,
+      "text": "the Twitter X thought leader agency owner the school community coach"
+    },
+    {
+      "id": 47,
+      "start": 206.36,
+      "end": 210.36,
+      "text": "Claude doesn't know anything about I didn't prompt it on what school or Twitter or"
+    },
+    {
+      "id": 48,
+      "start": 210.9,
+      "end": 216.82000000000002,
+      "text": "Agency, bro even means it just knows right Claude is amazing amazing tool the newsletter writer agency owner"
+    },
+    {
+      "id": 49,
+      "start": 216.92000000000002,
+      "end": 224.70000000000002,
+      "text": "Here are niches to focus on lead gen cold email Facebook meta business coaches mindset coaches sales training your next step"
+    },
+    {
+      "id": 50,
+      "start": 225.02,
+      "end": 228.42000000000002,
+      "text": "Pick ten real prospects using the scoring system above"
+    },
+    {
+      "id": 51,
+      "start": 230.3,
+      "end": 234.52,
+      "text": "Can you suggest a list of ten agency owners based on"
+    },
+    {
+      "id": 52,
+      "start": 234.52,
+      "end": 236.52,
+      "text": "LinkedIn or Twitter"
+    },
+    {
+      "id": 53,
+      "start": 236.52,
+      "end": 238.52,
+      "text": "Based on LinkedIn or Twitter"
+    },
+    {
+      "id": 54,
+      "start": 238.52,
+      "end": 240.52,
+      "text": "Based on LinkedIn or Twitter"
+    },
+    {
+      "id": 55,
+      "start": 240.52,
+      "end": 242.52,
+      "text": "Doesn't matter"
+    },
+    {
+      "id": 56,
+      "start": 242.52,
+      "end": 246.72,
+      "text": "How qualified they are right, so I'm just going step by step down the line here"
+    },
+    {
+      "id": 57,
+      "start": 247.36,
+      "end": 255.72,
+      "text": "Until Claude basically has it so I have a messaging template and a dream 100 deliverable pulled up in front of me, right?"
+    },
+    {
+      "id": 58,
+      "start": 255.72,
+      "end": 261.18,
+      "text": "So can you suggest a list of ten agency owners based on LinkedIn or Twitter doesn't matter how qualified?"
+    },
+    {
+      "id": 59,
+      "start": 262.34000000000003,
+      "end": 264.34000000000003,
+      "text": "Claude is gonna go search the web and give me a link"
+    },
+    {
+      "id": 60,
+      "start": 264.34,
+      "end": 266.34,
+      "text": "He'll give me a list of ten"
+    },
+    {
+      "id": 61,
+      "start": 266.38,
+      "end": 271.84,
+      "text": "Agency owners that I can target with my outreach. What do you know right crazy crazy stuff here?"
+    },
+    {
+      "id": 62,
+      "start": 273.46,
+      "end": 275.46,
+      "text": "It is it is fascinating what Claude can do so"
+    },
+    {
+      "id": 63,
+      "start": 276.34,
+      "end": 281.9,
+      "text": "Let me search specifically for agency owners and coaches who are active on social but likely missing out on YouTube"
+    },
+    {
+      "id": 64,
+      "start": 282.35999999999996,
+      "end": 287.5,
+      "text": "So it took its first search said that it wasn't a good enough search and now it's gonna go find a new search"
+    },
+    {
+      "id": 65,
+      "start": 288.15999999999997,
+      "end": 291.59999999999997,
+      "text": "On the web which is crazy. So let's see what we got"
+    },
+    {
+      "id": 66,
+      "start": 294.34,
+      "end": 300.21999999999997,
+      "text": "Here are ten agency owners and coaches that you can start prospecting"
+    },
+    {
+      "id": 67,
+      "start": 301.21999999999997,
+      "end": 303.64,
+      "text": "Daniel Fazio, of course number one"
+    },
+    {
+      "id": 68,
+      "start": 306.08,
+      "end": 309.09999999999997,
+      "text": "List kit coaches for agency owners has a YouTube presence"
+    },
+    {
+      "id": 69,
+      "start": 309.2,
+      "end": 312.96,
+      "text": "He does post very consistently so I wouldn't really pay much attention to that"
+    },
+    {
+      "id": 70,
+      "start": 313.65999999999997,
+      "end": 318.47999999999996,
+      "text": "Founder cold. Yeah, I've never even heard of that tool cold email. That's funny though, Justin Roe impactable"
+    },
+    {
+      "id": 71,
+      "start": 321.21999999999997,
+      "end": 323.21999999999997,
+      "text": "So like all of these are very good"
+    },
+    {
+      "id": 72,
+      "start": 324.34,
+      "end": 326.34,
+      "text": "Patrick dang I've seen him on YouTube"
+    },
+    {
+      "id": 73,
+      "start": 329.32,
+      "end": 333.9,
+      "text": "Pick three to five from this list. Let's start with Daniel"
+    },
+    {
+      "id": 74,
+      "start": 334.71999999999997,
+      "end": 339.47999999999996,
+      "text": "Fazio, obviously we want to start with Daniel so that we know that everything that Claude gives us is legit"
+    },
+    {
+      "id": 75,
+      "start": 339.94,
+      "end": 344.76,
+      "text": "Now it's gonna go ahead and do a deep dive on Daniel and I will sit here and we can fact check"
+    },
+    {
+      "id": 76,
+      "start": 345.23999999999995,
+      "end": 349.67999999999995,
+      "text": "The research that Claude pulls because Daniel is my business partner. He's your coach"
+    },
+    {
+      "id": 77,
+      "start": 351.7,
+      "end": 353.7,
+      "text": "Let's see how accurate Claude is"
+    },
+    {
+      "id": 78,
+      "start": 354.34,
+      "end": 362.23999999999995,
+      "text": "Daniel posted publicly on LinkedIn that he was getting 500 to 1500 views a day on YouTube and signed 43k and clients from it in two months"
+    },
+    {
+      "id": 79,
+      "start": 362.23999999999995,
+      "end": 366.53999999999996,
+      "text": "He also stated on LinkedIn that miss making just two YouTube videos per week"
+    },
+    {
+      "id": 80,
+      "start": 367.09999999999997,
+      "end": 370.82,
+      "text": "Generates an astronomical amount of money and that YouTube is the spearhead of client ascension"
+    },
+    {
+      "id": 81,
+      "start": 371.58,
+      "end": 379.44,
+      "text": "Very true. He spoke on this at our recent event two weeks ago offer summary Daniels the co-founder of client ascension true list kit true"
+    },
+    {
+      "id": 82,
+      "start": 379.44,
+      "end": 383.34,
+      "text": "He created cold email mastery true internet money group. All this is true"
+    },
+    {
+      "id": 83,
+      "start": 383.34,
+      "end": 384.21999999999997,
+      "text": "and"
+    },
+    {
+      "id": 84,
+      "start": 384.22,
+      "end": 386.22,
+      "text": "pain points"
+    },
+    {
+      "id": 85,
+      "start": 387.84000000000003,
+      "end": 392.52000000000004,
+      "text": "Tonality and style direct blunt no BS anybody that knows Daniel knows that this is true"
+    },
+    {
+      "id": 86,
+      "start": 393.26000000000005,
+      "end": 396.32000000000005,
+      "text": "Right did 1.4 3 million in revenue in November 2025"
+    },
+    {
+      "id": 87,
+      "start": 396.90000000000003,
+      "end": 400.58000000000004,
+      "text": "Twitter X bio states that client ascension and list you're doing over a hundred a million a month"
+    },
+    {
+      "id": 88,
+      "start": 401.32000000000005,
+      "end": 405.24,
+      "text": "Based in Tampa same area as you that's hilarious because I'm in Tampa"
+    },
+    {
+      "id": 89,
+      "start": 406.72,
+      "end": 409.92,
+      "text": "All of this research is hyper accurate and"
+    },
+    {
+      "id": 90,
+      "start": 411.82000000000005,
+      "end": 413.82000000000005,
+      "text": "Good so now like now"
+    },
+    {
+      "id": 91,
+      "start": 414.22,
+      "end": 418.78000000000003,
+      "text": "You guys are seeing firsthand the research it's done on Daniel, you know that Claude does good work with the research"
+    },
+    {
+      "id": 92,
+      "start": 420.32000000000005,
+      "end": 425.92,
+      "text": "Now let's move to prompt to so like once you start once you start with"
+    },
+    {
+      "id": 93,
+      "start": 427.38000000000005,
+      "end": 432.58000000000004,
+      "text": "Run step zero. That's you just opened Pandora's box. You say run step zero for me and"
+    },
+    {
+      "id": 94,
+      "start": 433.22,
+      "end": 435.54,
+      "text": "Now we're all the way down to Daniel Fazio"
+    },
+    {
+      "id": 95,
+      "start": 436.16,
+      "end": 439.70000000000005,
+      "text": "Research and now we're writing a dream 100 script for him"
+    },
+    {
+      "id": 96,
+      "start": 439.98,
+      "end": 444.02000000000004,
+      "text": "Please note that the dream 100 script that it's gonna generate is not gonna be"
+    },
+    {
+      "id": 97,
+      "start": 444.22,
+      "end": 446.28000000000003,
+      "text": "Completely up to speed with what you want to send"
+    },
+    {
+      "id": 98,
+      "start": 446.90000000000003,
+      "end": 449.1,
+      "text": "Like you want to take what Claude gives you?"
+    },
+    {
+      "id": 99,
+      "start": 449.8,
+      "end": 452.6,
+      "text": "Train it on how to get better and make your own adjustments, right?"
+    },
+    {
+      "id": 100,
+      "start": 458.24,
+      "end": 461.84000000000003,
+      "text": "Okay, so like saw your LinkedIn post about signing 43k and clients from YouTube"
+    },
+    {
+      "id": 101,
+      "start": 462.64000000000004,
+      "end": 464.64000000000004,
+      "text": "I"
+    },
+    {
+      "id": 102,
+      "start": 465.22,
+      "end": 471.02000000000004,
+      "text": "Would here's a recommendation for how I would change this"
+    },
+    {
+      "id": 103,
+      "start": 475.08000000000004,
+      "end": 477.08000000000004,
+      "text": "Saw your posting on"
+    },
+    {
+      "id": 104,
+      "start": 477.5,
+      "end": 479.46000000000004,
+      "text": "Twitter"
+    },
+    {
+      "id": 105,
+      "start": 479.46000000000004,
+      "end": 481.38000000000005,
+      "text": "Four to five x today"
+    },
+    {
+      "id": 106,
+      "start": 481.38000000000005,
+      "end": 483.38000000000005,
+      "text": "But you only have"
+    },
+    {
+      "id": 107,
+      "start": 486.14000000000004,
+      "end": 488.14000000000004,
+      "text": "Two YouTube videos per week"
+    },
+    {
+      "id": 108,
+      "start": 488.98,
+      "end": 492.76000000000005,
+      "text": "Going out this isn't like two YouTube videos a week for Daniel was amazing"
+    },
+    {
+      "id": 109,
+      "start": 493.44000000000005,
+      "end": 496.06,
+      "text": "It's a tremendously impactful aspect of our business"
+    },
+    {
+      "id": 110,
+      "start": 496.26000000000005,
+      "end": 497.74,
+      "text": "I'm just saying this"
+    },
+    {
+      "id": 111,
+      "start": 497.74,
+      "end": 501.68,
+      "text": "To show you what I would write for somebody who's lacking on YouTube"
+    },
+    {
+      "id": 112,
+      "start": 501.72,
+      "end": 503.48,
+      "text": "Let's say Daniel has a"
+    },
+    {
+      "id": 113,
+      "start": 503.48,
+      "end": 509.08000000000004,
+      "text": "doesn't post on youtube let's just make up a scenario here but i see you've only posted"
+    },
+    {
+      "id": 114,
+      "start": 510.76,
+      "end": 519.48,
+      "text": "once on youtube in the past two months um this is obviously false i'm just saying it for the"
+    },
+    {
+      "id": 115,
+      "start": 519.48,
+      "end": 527.08,
+      "text": "sake of this video i put together a sample youtube script plus thumbnail for your next youtube video"
+    },
+    {
+      "id": 116,
+      "start": 527.08,
+      "end": 540.36,
+      "text": "focused around the funnel strategy you use to grow list kit to one mil a month in 90 days"
+    },
+    {
+      "id": 117,
+      "start": 541.24,
+      "end": 547.32,
+      "text": "mind if i share the resources here so like i'm going to be training claude along the"
+    },
+    {
+      "id": 118,
+      "start": 547.32,
+      "end": 553.32,
+      "text": "way on how to get better at writing so now claude is going to know how to write better"
+    },
+    {
+      "id": 119,
+      "start": 553.32,
+      "end": 555.96,
+      "text": "on the first try rather than me prompting it over and over again"
+    },
+    {
+      "id": 120,
+      "start": 557.08,
+      "end": 559.32,
+      "text": "so i'm going to be training claude along the way on how to get better at writing"
+    },
+    {
+      "id": 121,
+      "start": 559.32,
+      "end": 564.5200000000001,
+      "text": "yes and it just it's just saying do you want me to keep going like yes i do please"
+    },
+    {
+      "id": 122,
+      "start": 565.1600000000001,
+      "end": 566.9200000000001,
+      "text": "go to the next step give me a third base"
+    },
+    {
+      "id": 123,
+      "start": 569.48,
+      "end": 572.76,
+      "text": "hey daniel notice you're posting on twitter like four or five times a day it even gives"
+    },
+    {
+      "id": 124,
+      "start": 572.76,
+      "end": 578.6,
+      "text": "you a voice note or a loom scripts that you can film verbally or record verbally insane follow up"
+    },
+    {
+      "id": 125,
+      "start": 580.12,
+      "end": 587.0,
+      "text": "so like you just got personalized researched scripts almost to home plate like one step away"
+    },
+    {
+      "id": 126,
+      "start": 587.08,
+      "end": 590.6,
+      "text": "just got to make a few edits based on what we teach here at klein ascension and aiaa"
+    },
+    {
+      "id": 127,
+      "start": 592.12,
+      "end": 595.96,
+      "text": "move to prompt three this is the best part it's going to go out and create"
+    },
+    {
+      "id": 128,
+      "start": 598.0400000000001,
+      "end": 604.44,
+      "text": "the actual deliverable for daniel youtube script in his voice plus a thumbnail concept"
+    },
+    {
+      "id": 129,
+      "start": 607.0,
+      "end": 612.12,
+      "text": "what format do you want it in script only i'll handle the thumbnail let's just say five to seven"
+    },
+    {
+      "id": 130,
+      "start": 612.12,
+      "end": 616.5200000000001,
+      "text": "minutes so like it's going to help you craft the dream 100 deliverable"
+    },
+    {
+      "id": 131,
+      "start": 617.08,
+      "end": 626.12,
+      "text": "um and while this is loading i'm gonna get my linkedin profile url ready"
+    },
+    {
+      "id": 132,
+      "start": 629.24,
+      "end": 633.24,
+      "text": "because once we finish with daniel i'm gonna do the same prompting on myself"
+    },
+    {
+      "id": 133,
+      "start": 633.24,
+      "end": 638.12,
+      "text": "to see if it's accurate let me write the script and save it as a clean document okay great"
+    },
+    {
+      "id": 134,
+      "start": 640.12,
+      "end": 643.08,
+      "text": "so really guys like there's no reason why i'm gonna say no because i think i'm gonna make sure i get"
+    },
+    {
+      "id": 135,
+      "start": 643.08,
+      "end": 646.12,
+      "text": "my profile ready i'm gonna use my profile here i'm gonna add my profile here i'm gonna add my profile here"
+    },
+    {
+      "id": 136,
+      "start": 646.12,
+      "end": 647.0,
+      "text": "okay great"
+    },
+    {
+      "id": 137,
+      "start": 647.72,
+      "end": 665.48,
+      "text": "uh Jeff refresh update"
+    },
+    {
+      "id": 138,
+      "start": 673.4,
+      "end": 675.32,
+      "text": "damn"
+    },
+    {
+      "id": 139,
+      "start": 675.32,
+      "end": 676.36,
+      "text": "damn"
+    },
+    {
+      "id": 140,
+      "start": 676.36,
+      "end": 676.68,
+      "text": "damn"
+    },
+    {
+      "id": 141,
+      "start": 676.68,
+      "end": 677.0,
+      "text": "damn"
+    },
+    {
+      "id": 142,
+      "start": 677.0,
+      "end": 706.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 143,
+      "start": 707.0,
+      "end": 736.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 144,
+      "start": 737.0,
+      "end": 766.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 145,
+      "start": 767.0,
+      "end": 796.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 146,
+      "start": 797.0,
+      "end": 826.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 147,
+      "start": 827.0,
+      "end": 856.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 148,
+      "start": 857.0,
+      "end": 886.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 149,
+      "start": 887.0,
+      "end": 916.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 150,
+      "start": 917.0,
+      "end": 946.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 151,
+      "start": 947.0,
+      "end": 976.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 152,
+      "start": 977.0,
+      "end": 1006.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 153,
+      "start": 1007.0,
+      "end": 1036.98,
+      "text": "Thank you."
+    },
+    {
+      "id": 154,
+      "start": 1037.0,
+      "end": 1039.0,
+      "text": "Thank you."
+    }
+  ]
+}

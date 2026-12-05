@@ -1,0 +1,416 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 441.56,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 21.400000000000002,
+      "text": "At some point in your sales experience, you may experience that it gets harder and harder to close deals, where your conversion rate starts lowering, where your pipeline starts drying up, and increasing your prices and pushing back against people just feels uncomfortable."
+    },
+    {
+      "id": 1,
+      "start": 21.4,
+      "end": 34.12,
+      "text": "Is this a market problem? Is this something about the people that you're talking to? Maybe it's your offer, or maybe not. Maybe it's an authority problem. And that's exactly what I want to talk to you about."
+    },
+    {
+      "id": 2,
+      "start": 34.12,
+      "end": 51.379999999999995,
+      "text": "Because if you find yourself over-explaining your process, if you find yourself letting people decide too long if they're going to work with you or not, if the decision maker is not present inside a sales conversation,"
+    },
+    {
+      "id": 3,
+      "start": 51.4,
+      "end": 75.74,
+      "text": "if you're constantly undercutting your value and over-delivering outside the scope, and if you find yourself not being able to stand on your price level or even increase it, then this is not about you being a thoughtful leader who wants to help other people and wants to be kind and nice."
+    },
+    {
+      "id": 4,
+      "start": 75.74,
+      "end": 78.62,
+      "text": "This is about you waiting for permission."
+    },
+    {
+      "id": 5,
+      "start": 79.8,
+      "end": 81.38,
+      "text": "And this is the pattern that we're going to talk about."
+    },
+    {
+      "id": 6,
+      "start": 81.4,
+      "end": 93.18,
+      "text": "We're going to be talking about today, permission seeking, because permission seeking completely weakens and lowers your entire revenue engine across the system."
+    },
+    {
+      "id": 7,
+      "start": 93.18,
+      "end": 107.24000000000001,
+      "text": "And this revenue system that I'm talking about depends on how clear you are positioned, how strong you're communicating, and how well and consistently you're making decisions."
+    },
+    {
+      "id": 8,
+      "start": 107.24000000000001,
+      "end": 110.24000000000001,
+      "text": "But if you find yourself hesitating."
+    },
+    {
+      "id": 9,
+      "start": 111.4,
+      "end": 112.48,
+      "text": "Waiting."
+    },
+    {
+      "id": 10,
+      "start": 113.5,
+      "end": 123.24000000000001,
+      "text": "Softening your approach to the way that you're communicating with people, then your authority just falls down."
+    },
+    {
+      "id": 11,
+      "start": 123.24000000000001,
+      "end": 126.60000000000001,
+      "text": "And as a result, your conversion goes down."
+    },
+    {
+      "id": 12,
+      "start": 126.86000000000001,
+      "end": 129.08,
+      "text": "The quality of your customer goes down."
+    },
+    {
+      "id": 13,
+      "start": 129.4,
+      "end": 131.28,
+      "text": "Your margins start to be eroding."
+    },
+    {
+      "id": 14,
+      "start": 131.78,
+      "end": 137.42000000000002,
+      "text": "And now you're going to be trying to competing at the level of bottom feeders."
+    },
+    {
+      "id": 15,
+      "start": 137.68,
+      "end": 141.24,
+      "text": "You're trying to compete for, hey, I can offer you a cheap."
+    },
+    {
+      "id": 16,
+      "start": 141.4,
+      "end": 150.58,
+      "text": "Or deal because it's going to feel too difficult for you to keep raising your prices and keep also elevating your ICPs."
+    },
+    {
+      "id": 17,
+      "start": 151.72,
+      "end": 163.92000000000002,
+      "text": "The moment you need the other person to say yes or to like you or to be happy with what you're about to say or do, you already lost the deal."
+    },
+    {
+      "id": 18,
+      "start": 164.44,
+      "end": 170.58,
+      "text": "Because whoever has the higher frame of authority inside a conversation holds the frame and therefore controls the outcome."
+    },
+    {
+      "id": 19,
+      "start": 170.58,
+      "end": 172.58,
+      "text": "This usually shows up in three areas."
+    },
+    {
+      "id": 20,
+      "start": 172.58,
+      "end": 190.58,
+      "text": "In a sales conversation, you might be over explaining over talking, talking about the features rather than asking specific questions that drill into the pain and the desire of the person so you can clearly understand the scope of the problem."
+    },
+    {
+      "id": 21,
+      "start": 190.96,
+      "end": 194.92000000000002,
+      "text": "When it comes to delivery, you might be doing too much and you might not be creating boundaries, which means now you have scope creep."
+    },
+    {
+      "id": 22,
+      "start": 194.92000000000002,
+      "end": 196.86,
+      "text": "You might beAUTHORIZED."
+    },
+    {
+      "id": 23,
+      "start": 196.86,
+      "end": 198.86,
+      "text": "You might not be creating boundaries, which means now you have scope creep."
+    },
+    {
+      "id": 24,
+      "start": 198.86,
+      "end": 200.08,
+      "text": "You might not be creating boundaries, which means now you have scope creep."
+    },
+    {
+      "id": 25,
+      "start": 200.08,
+      "end": 207.12,
+      "text": "scope creep. And when it comes to pricing, you tend to lower it. Discount, discount, discount."
+    },
+    {
+      "id": 26,
+      "start": 207.76000000000002,
+      "end": 214.86,
+      "text": "And you're often then not really convicted in the value that you have. So it's too soft. And with"
+    },
+    {
+      "id": 27,
+      "start": 214.86,
+      "end": 220.0,
+      "text": "that, your authority goes down and the other person thinks, why should I pay them more? Because"
+    },
+    {
+      "id": 28,
+      "start": 220.0,
+      "end": 225.94,
+      "text": "they don't see you as a confident leader in what you're actually offering to fix for them. So the"
+    },
+    {
+      "id": 29,
+      "start": 225.94,
+      "end": 233.57999999999998,
+      "text": "fallacy here is thinking that you need to learn how to explain what you do better. But authority"
+    },
+    {
+      "id": 30,
+      "start": 233.57999999999998,
+      "end": 240.96,
+      "text": "is not about explaining what you do better. Authority is about holding the frame that"
+    },
+    {
+      "id": 31,
+      "start": 240.96,
+      "end": 248.44,
+      "text": "controls the conversation. And that is a frame based in truth. What is you not having my solution"
+    },
+    {
+      "id": 32,
+      "start": 248.44,
+      "end": 254.57999999999998,
+      "text": "really costing you? Tell me more. Until you get them to see the truth, oh my god, this is costing"
+    },
+    {
+      "id": 33,
+      "start": 254.57999999999998,
+      "end": 255.54,
+      "text": "me a shit ton of money."
+    },
+    {
+      "id": 34,
+      "start": 255.94,
+      "end": 262.36,
+      "text": "And then by helping them see that if they don't fix it, they're going to be stuck in that same"
+    },
+    {
+      "id": 35,
+      "start": 262.36,
+      "end": 267.02,
+      "text": "problem and how much money that costs them. But if you're too afraid to ask those kind of questions,"
+    },
+    {
+      "id": 36,
+      "start": 267.24,
+      "end": 273.94,
+      "text": "then explaining what you do has no merit here at all, because it doesn't position your clear"
+    },
+    {
+      "id": 37,
+      "start": 273.94,
+      "end": 278.28,
+      "text": "authority where you tell them, this is how much money you're losing. This is how much money you're"
+    },
+    {
+      "id": 38,
+      "start": 278.28,
+      "end": 282.44,
+      "text": "leaving on the table. And this is how much money you could get if you work with me. That's all it"
+    },
+    {
+      "id": 39,
+      "start": 282.44,
+      "end": 285.14,
+      "text": "really takes. So now when you don't do that,"
+    },
+    {
+      "id": 40,
+      "start": 285.94,
+      "end": 292.36,
+      "text": "you now are ending up with lower value customers, the kind of customers that ask for a discount,"
+    },
+    {
+      "id": 41,
+      "start": 292.36,
+      "end": 298.56,
+      "text": "but you have to deliver as if they paid you 10 times as much, which means now your authority"
+    },
+    {
+      "id": 42,
+      "start": 298.56,
+      "end": 304.06,
+      "text": "is now leaking throughout your whole pipeline generation process. Even in the DMs and the"
+    },
+    {
+      "id": 43,
+      "start": 304.06,
+      "end": 308.1,
+      "text": "emails that you'll be sending, you're going to be struggling to establish a higher level authority,"
+    },
+    {
+      "id": 44,
+      "start": 308.1,
+      "end": 313.92,
+      "text": "which means you get a shittier client. And when you're working with shitty clients,"
+    },
+    {
+      "id": 45,
+      "start": 314.54,
+      "end": 315.88,
+      "text": "meaning the wrong clients,"
+    },
+    {
+      "id": 46,
+      "start": 315.94,
+      "end": 320.98,
+      "text": "you end up resenting what you're doing, which means now you're building more pressure,"
+    },
+    {
+      "id": 47,
+      "start": 320.98,
+      "end": 326.48,
+      "text": "which now means it becomes harder and harder for you to scale up. So what it really comes down to"
+    },
+    {
+      "id": 48,
+      "start": 326.48,
+      "end": 332.04,
+      "text": "is not that you're struggling to sell, but it's that you're struggling to lead someone to a"
+    },
+    {
+      "id": 49,
+      "start": 332.04,
+      "end": 339.62,
+      "text": "decision. To fix this, you need to learn to lead conversations instead of just reacting inside of"
+    },
+    {
+      "id": 50,
+      "start": 339.62,
+      "end": 344.44,
+      "text": "them. What you must do is take control very early on."
+    },
+    {
+      "id": 51,
+      "start": 345.24,
+      "end": 345.92,
+      "text": "This is what I'm talking about."
+    },
+    {
+      "id": 52,
+      "start": 345.94,
+      "end": 349.54,
+      "text": "This is what's going to happen in the call. This is what we're going to go over with."
+    },
+    {
+      "id": 53,
+      "start": 350.18,
+      "end": 355.82,
+      "text": "This is your problem. Here's how your problem is currently affecting you economically. Here's"
+    },
+    {
+      "id": 54,
+      "start": 355.82,
+      "end": 361.84,
+      "text": "how much money that is costing you. Here's what you have been doing about that. And here's how"
+    },
+    {
+      "id": 55,
+      "start": 361.84,
+      "end": 369.02,
+      "text": "what you've been doing about that keeps losing you money. Yes? Great. Here's the solution."
+    },
+    {
+      "id": 56,
+      "start": 369.78,
+      "end": 375.38,
+      "text": "Here's what the solution does. And here's how much the solution costs. This is a very clear frame."
+    },
+    {
+      "id": 57,
+      "start": 375.96,
+      "end": 379.54,
+      "text": "Once again, anything results quickly thangradually necessarily tablespoons income compensation"
+    },
+    {
+      "id": 58,
+      "start": 379.8,
+      "end": 399.88,
+      "text": "batch weaknesses Mask exercising"
+    },
+    {
+      "id": 59,
+      "start": 401.5,
+      "end": 404.5,
+      "text": "aroo"
+    },
+    {
+      "id": 60,
+      "start": 405.0,
+      "end": 405.82,
+      "text": "\u03c1\u03ceacao"
+    },
+    {
+      "id": 61,
+      "start": 405.82,
+      "end": 412.65999999999997,
+      "text": "you to apply the process that I just laid out for you to that conversation. You could even use AI."
+    },
+    {
+      "id": 62,
+      "start": 412.9,
+      "end": 418.26,
+      "text": "You can even take what I said, throw it into the AI and then tell it, hey, at that level of"
+    },
+    {
+      "id": 63,
+      "start": 418.26,
+      "end": 424.24,
+      "text": "authority, I want you to show me what I should have done and what I should have said instead of"
+    },
+    {
+      "id": 64,
+      "start": 424.24,
+      "end": 429.84,
+      "text": "what I did. And then what you do is you take that and then you apply it to the next sales call that"
+    },
+    {
+      "id": 65,
+      "start": 429.84,
+      "end": 435.36,
+      "text": "you're in and you watch your authority go up. And with that, you're going to be making more money"
+    },
+    {
+      "id": 66,
+      "start": 435.36,
+      "end": 440.8,
+      "text": "and scaling this business faster than ever before. I hope this video was helpful and I look forward to"
+    },
+    {
+      "id": 67,
+      "start": 440.8,
+      "end": 441.56,
+      "text": "seeing you in the next one."
+    }
+  ]
+}

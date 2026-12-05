@@ -1,0 +1,200 @@
+{
+  "$comment": [
+    "THE SINGLE PLACE COURSE IDENTITY LIVES.",
+    "",
+    "Every pipeline script reads this file. No script may contain a course name, publisher,",
+    "instructor, vendor hostname, platform name, env-var name, or domain vocabulary.",
+    "Course identity is a VALUE, never structure.",
+    "",
+    "Filled in 2026-09-09 from the Phase 0 structure report and the Phase 1 manifest.",
+    "Where a value came from measurement rather than estimate, it says so."
+  ],
+  "course": {
+    "title": "AI Assisted Agency",
+    "publisher": "Client Ascension",
+    "instructor": "Daniel Fazio",
+    "$comment_instructor": "Derived from the caption text of lesson 001, where he self-identifies. Not present anywhere in page markup — see the Phase 0 report.",
+    "source_url": "https://learn.clientascension.com/products/ai-assisted-agency",
+    "platform": "Kajabi",
+    "acquired_at": "2026-09-09",
+    "access_basis": "Shared workspace seat on the publisher's own platform (two seat holders)",
+    "copyright_notice": null,
+    "$comment_copyright_notice": "Deliberately null. When this carries a string, _common.frontmatter() stamps it onto every generated note; null means no such line appears on any note. Advisory in Phase 11, so the gate warns rather than fails — what this field says, or whether it says anything, is the operator's decision about their own material and not the framework's.",
+    "$comment_access_basis": "How this corpus was obtained — a licence, a seat, a purchase. KEEP IT IMPERSONAL: _common.frontmatter() stamps this string onto every generated note, so a name, an email address or an account id written here propagates into hundreds of files and into any archive or public repository made from them. Describe the ARRANGEMENT, not the people: 'single-seat licence', 'shared workspace seat (two holders)'. The point of the field is to record that access was legitimate and of what kind, which needs no identities."
+  },
+  "corpus": {
+    "tenant": "personal",
+    "slug_prefix_width": 3,
+    "$comment_slug_prefix_width": "470 lessons — MUST be 3. Phase 1 already emitted 3-wide slugs ('001 - Welcome Start Here'). Changing this after Phase 3 means renaming every directory and rewriting every wikilink into one.",
+    "base_tags": [
+      "ai-assisted-agency",
+      "client-ascension"
+    ],
+    "$comment_tenant": "The OCP tenant id (ADR-010), stamped into the frontmatter of EVERY artifact the pipeline writes and asserted by Phase 11 against each note's own `tenant:`. It identifies an organization, not a person — keep it impersonal, because a name here propagates into every file and into any archive or public repository built from the corpus."
+  },
+  "auth": {
+    "cookie_env_var": "CA_COOKIE",
+    "cookie_jar_path": null,
+    "$comment_cookie_jar_path": "Prefer a Netscape cookies.txt jar over a raw header here. Phase 0 noted the AWSALBTG/AWSALBTGCORS load-balancer cookies may matter alongside the Kajabi session cookie, so export the whole domain rather than cherry-picking.",
+    "referer": "https://learn.clientascension.com/",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "$comment_user_agent": "REQUIRED on this platform, proven in Phase 5: urllib's default 'Python-urllib/x.y' gets a bare 403 on the /courses/downloads/ route while an identical request with a real browser UA succeeds. The 403 carries no cf-mitigated header, so it reads as an auth failure rather than bot filtering. Copied from the operator's own logged-in browser."
+  },
+  "media": {
+    "keep_video": true,
+    "max_height": 720,
+    "$comment_max_height": "A CEILING, not a target. Phase 0 measured non-standard rendition heights across this course (600/618/620/622/650/670/690/702/704/714/720/800/826/830/974/1056/1080/1342/2110/2112/2160), so selection is by pixel height and never by label. Wistia also exposes a `type: original` master — one measured 3.58 GB for a single lesson. Never fetch it.",
+    "audio_only_fallback": true,
+    "video_filename": "video.mp4",
+    "audio_filename": "audio.m4a",
+    "sleep_between_downloads_seconds": 2,
+    "video_dir": "/Volumes/Seagate/AI Assisted Agency",
+    "$comment_video_dir": "Video lives on the Seagate external drive (1.8 TB, ~295 GB free) rather than the boot volume, which has ~90 GB free against a ~35 GB video forecast. Audio, captions, transcripts and notes stay in the corpus, so it remains self-contained and portable — an absent drive costs rewatching, nothing else. Files are named <slug>.mp4 and kept flat so the drive sorts in lesson order. Phase 4 refuses to run when the volume is not mounted.",
+    "video_pointer_note": true
+  },
+  "transcription": {
+    "prefer_host_captions": true,
+    "$comment_prefer_host_captions": "397 of 470 lessons (84.5%) carry Wistia captions, counted from the manifest — better than the 78.9% Phase 0 estimated by sampling. The remaining 73 lessons are ~21.0 h of audio needing local STT. The endpoint https://fast.wistia.com/embed/medias/<media_id>.json was verified reachable from this machine with no auth and no cookies.",
+    "stt_engine": "auto",
+    "stt_model": "large-v3",
+    "stt_compute_type": "int8",
+    "$comment_stt_engine": "mlx-whisper runs large-v3 on the M1 Max GPU. Measured on lesson 035 (12m54s audio): faster-whisper large-v3 on CPU took 25m44s; mlx-whisper took 1m50s — ~14x, with materially identical output. Across the 68 uncaptioned lessons (~21h audio) that is ~3 hours instead of ~42. Dropping to a smaller model was the alternative and is the wrong lever here: `base` rendered Carrd as 'carried', Webflow as 'web flow' and Client Ascension as 'a client ascension', and this course's value is concentrated in exactly those product names. stt_compute_type applies only to faster-whisper; MLX ignores it.",
+    "paragraph_seconds": 30
+  },
+  "structure": {
+    "is_modular": true,
+    "module_order": [
+      "Introduction",
+      "Offers",
+      "Website & VSL",
+      "Client Acquisition",
+      "Sales",
+      "AI Dashboard",
+      "Ads/Funnels/Copywriting Agency [BUSINESS MODEL]",
+      "Cold Email Lead Gen Agency [BUSINESS MODEL]",
+      "AI Automation Agency [BUSINESS MODEL]",
+      "Content Marketing Agency [BUSINESS MODEL]",
+      "E-Com Email Marketing Agency [BUSINESS MODEL]",
+      "Onboarding, Operations & Systems",
+      "AI Development & Workflows",
+      "Guest Coaching Calls"
+    ],
+    "module_tag_map": {
+      "Introduction": "introduction",
+      "Offers": "offers",
+      "Website & VSL": "website-vsl",
+      "Client Acquisition": "client-acquisition",
+      "Sales": "sales",
+      "AI Dashboard": "ai-dashboard",
+      "Ads/Funnels/Copywriting Agency [BUSINESS MODEL]": "model-ads-funnels-copywriting",
+      "Cold Email Lead Gen Agency [BUSINESS MODEL]": "model-cold-email-leadgen",
+      "AI Automation Agency [BUSINESS MODEL]": "model-ai-automation",
+      "Content Marketing Agency [BUSINESS MODEL]": "model-content-marketing",
+      "E-Com Email Marketing Agency [BUSINESS MODEL]": "model-ecom-email",
+      "Onboarding, Operations & Systems": "onboarding-operations",
+      "AI Development & Workflows": "ai-development-workflows",
+      "Guest Coaching Calls": "guest-coaching-calls"
+    },
+    "$comment_module_tag_map": "Explicit because kebab-casing these titles automatically produces junk — the bracketed [BUSINESS MODEL] suffix on five of them would become part of the tag. The five business-model modules share a 'model-' prefix so they group in Obsidian's tag pane.",
+    "notes_dir": "course",
+    "nest_by_module": true,
+    "$comment_notes_dir": "Lesson notes live at notes/course/<NN - Module>/<NNN - Lesson>/. This is a config VALUE because upgrade-skills.sh copies one set of scripts into every corpus, and the sibling Life Purpose corpus is on a different layout; a forked skeleton would silently revert one of them.",
+    "$comment_nest_by_module": "470 lesson directories in one flat folder is not navigable by a human. The module grouping is the course's own structure. Lesson directory NAMES are unchanged, so every bare [[NNN - Title]] wikilink still resolves by basename.",
+    "module_dir_map": {
+      "Ads/Funnels/Copywriting Agency [BUSINESS MODEL]": "Ads Funnels Copywriting Agency [BUSINESS MODEL]"
+    }
+  },
+  "synthesis": {
+    "template": "_system/synthesis-template.md",
+    "variant": "business-operations",
+    "$comment_variant": "This is an agency operations course: the load-bearing content is procedures, scripts, tool stacks and numbers, not philosophy. The default personal-development shape (Key Distinctions / Common Misconceptions / Notable Quotes) would systematically discard what matters here. Chosen before the Phase 3 pilot, per the framework — one template governs all 470 lessons.",
+    "preserve_vocabulary": true,
+    "word_budget_bands": [
+      {
+        "max_source_words": 600,
+        "min": 150,
+        "max": 500
+      },
+      {
+        "max_source_words": 1800,
+        "min": 250,
+        "max": 1100
+      },
+      {
+        "max_source_words": 4500,
+        "min": 350,
+        "max": 1400
+      },
+      {
+        "max_source_words": 12000,
+        "min": 500,
+        "max": 1900
+      },
+      {
+        "max_source_words": null,
+        "min": 700,
+        "max": 2600
+      }
+    ]
+  },
+  "concepts": {
+    "derive": true,
+    "min_lessons_for_page": 8,
+    "$comment_min_lessons_for_page": "Raised from the default 3. At 470 lessons a threshold of 3 would produce hundreds of near-empty concept pages. Tune with `python 08_extract_concepts.py --discover` against the finished syntheses before committing.",
+    "registry": {
+      "GoHighLevel": [
+        "GoHighLevel",
+        "GHL"
+      ],
+      "Gamma": [
+        "Gamma"
+      ],
+      "Google Docs": [
+        "Google Docs?"
+      ],
+      "Google Sheets": [
+        "Google Sheets?"
+      ],
+      "Cold Email": [
+        "Cold Email"
+      ],
+      "Pattern Interrupt": [
+        "Pattern Interrupt"
+      ]
+    },
+    "stopwords": [
+      "Links",
+      "Files",
+      "Resources",
+      "Tools",
+      "Stack",
+      "Pitfalls",
+      "The Play",
+      "Related Lessons",
+      "Numbers",
+      "Benchmarks",
+      "Scripts",
+      "Templates",
+      "Prompts",
+      "Note",
+      "Notes",
+      "Example",
+      "Examples",
+      "Step",
+      "Steps",
+      "Why",
+      "What",
+      "How"
+    ],
+    "$comment_stopwords": "Template section labels that appear bolded in every synthesis and would otherwise dominate the derived set — 'Links' alone surfaced in 168 lessons. These describe the note's own structure, not the course's vocabulary.",
+    "$comment_registry": "Curated remainder merged OVER the derived set, to collapse near-duplicates the frequency pass reports separately (GoHighLevel vs 'GoHighLevel (GHL)', Gamma vs 'Gamma Doc', singular vs plural). Derivation handles the bulk; this fixes only what it cannot know."
+  },
+  "resources": {
+    "capture_external_links": true,
+    "build_link_appendix": true,
+    "build_localization_index": true,
+    "localized_dir": "resources/localized",
+    "exercise_keywords": [],
+    "$comment_resources": "437 external links and 15 attachments recorded in the manifest, overwhelmingly Google Drive / Docs / Gamma. Attachment URLs are site-relative durable routes (/courses/downloads/<id>/<slug>) that Phase 5 resolves against each lesson's source_url — Phase 0 measured them as 7-day presigned redirects, NOT the ~1 minute the platform's own docs claim."
+  }
+}

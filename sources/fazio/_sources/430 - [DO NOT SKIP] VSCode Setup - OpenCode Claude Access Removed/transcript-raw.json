@@ -1,0 +1,890 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 500.04,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 6.92,
+      "text": "Okay, welcome to the Cloud Code course. Now, this is a video I'm recording actually after I finished"
+    },
+    {
+      "id": 1,
+      "start": 6.92,
+      "end": 15.16,
+      "text": "the rest of the modules because, as you probably know, AI news and updates and changes have been"
+    },
+    {
+      "id": 2,
+      "start": 15.16,
+      "end": 21.34,
+      "text": "happening at a rapid pace in recent weeks and months. Nowadays, it seems that, you know, even"
+    },
+    {
+      "id": 3,
+      "start": 21.34,
+      "end": 26.080000000000002,
+      "text": "within 24 hours, a method that worked before will not work the next day, or there's a new update or"
+    },
+    {
+      "id": 4,
+      "start": 26.08,
+      "end": 30.259999999999998,
+      "text": "a new feature, something like that. So what happened with this course is that I instructed"
+    },
+    {
+      "id": 5,
+      "start": 30.259999999999998,
+      "end": 36.739999999999995,
+      "text": "everyone to use the OpenCode IDE as their main driver for accessing Cloud Code. The OpenCode IDE"
+    },
+    {
+      "id": 6,
+      "start": 36.739999999999995,
+      "end": 43.739999999999995,
+      "text": "is still very, very good and I use regularly, but there is a major update that happened in the past,"
+    },
+    {
+      "id": 7,
+      "start": 43.879999999999995,
+      "end": 49.879999999999995,
+      "text": "I'd say, 48 hours or so over the weekend or so, and that is that Cloud has pulled support for"
+    },
+    {
+      "id": 8,
+      "start": 49.879999999999995,
+      "end": 56.06,
+      "text": "using its subscription within the OpenCode IDE. You can still access Cloud using the API key,"
+    },
+    {
+      "id": 9,
+      "start": 56.08,
+      "end": 59.98,
+      "text": "which is significantly more expensive, but your own Cloud subscription will not work."
+    },
+    {
+      "id": 10,
+      "start": 60.6,
+      "end": 65.66,
+      "text": "So as a result, I'm not going to re-record all the videos. It still works the exact same way as"
+    },
+    {
+      "id": 11,
+      "start": 65.66,
+      "end": 70.25999999999999,
+      "text": "the alternative I'm going to show you now. We need to use a different IDE and I'm going to break that"
+    },
+    {
+      "id": 12,
+      "start": 70.25999999999999,
+      "end": 74.88,
+      "text": "down in a moment, but follow the exact same methods that are outlined in the video and you'll be"
+    },
+    {
+      "id": 13,
+      "start": 74.88,
+      "end": 79.56,
+      "text": "totally fine. And now I'm going to run through setting this up with a different IDE. So what"
+    },
+    {
+      "id": 14,
+      "start": 79.56,
+      "end": 84.38,
+      "text": "we're going to be using is going to be Visual Studio Code. Now, why am I more confident this"
+    },
+    {
+      "id": 15,
+      "start": 84.38,
+      "end": 85.72,
+      "text": "will not suffer the same fate?"
+    },
+    {
+      "id": 16,
+      "start": 86.08,
+      "end": 89.46,
+      "text": "Well, for a few different reasons. Visual Studio Code has been around for quite a bit longer"
+    },
+    {
+      "id": 17,
+      "start": 89.46,
+      "end": 95.46,
+      "text": "and is made by Microsoft and is largely supported by all the AI coding models out there."
+    },
+    {
+      "id": 18,
+      "start": 95.46,
+      "end": 101.92,
+      "text": "The way you access Cloud via this is not by a built-in system, but by a extension made by"
+    },
+    {
+      "id": 19,
+      "start": 101.92,
+      "end": 106.46,
+      "text": "Cloud themselves. So I don't expect that they will remove support for that anytime soon."
+    },
+    {
+      "id": 20,
+      "start": 106.58,
+      "end": 113.08,
+      "text": "Also, you can very easily access the official Cloud code harness via the terminal in VS Code,"
+    },
+    {
+      "id": 21,
+      "start": 113.2,
+      "end": 116.06,
+      "text": "meaning that that 100% will never lose access because you are still using the"
+    },
+    {
+      "id": 22,
+      "start": 116.08,
+      "end": 121.64,
+      "text": "Cloud product via VS Code. So the reason this is happening, I think, is that Anthropic really"
+    },
+    {
+      "id": 23,
+      "start": 121.64,
+      "end": 126.22,
+      "text": "wants to crack down on people using their models outside of their own apps. This wouldn't be a"
+    },
+    {
+      "id": 24,
+      "start": 126.22,
+      "end": 131.07999999999998,
+      "text": "major problem except for the fact that the Cloud desktop app sucks ass and Cloud code runs in the"
+    },
+    {
+      "id": 25,
+      "start": 131.07999999999998,
+      "end": 134.82,
+      "text": "terminal, which most people are scared of. So instead, we're going to show you how to set this"
+    },
+    {
+      "id": 26,
+      "start": 134.82,
+      "end": 139.06,
+      "text": "up via Visual Studio Code. I don't expect this to change anytime soon in terms of not being able to"
+    },
+    {
+      "id": 27,
+      "start": 139.06,
+      "end": 143.72,
+      "text": "access Cloud via VS Code. It should be totally fine. If that does happen, I'll make a new video."
+    },
+    {
+      "id": 28,
+      "start": 143.72,
+      "end": 146.06,
+      "text": "But for now, let's get started."
+    },
+    {
+      "id": 29,
+      "start": 146.08,
+      "end": 151.54000000000002,
+      "text": "So you're going to go to the link in the description, which is for Visual Studio Code,"
+    },
+    {
+      "id": 30,
+      "start": 151.64000000000001,
+      "end": 157.32000000000002,
+      "text": "code.visualstudio.com. I'm on Mac, so we're going to download from Mac OS, but there is obviously"
+    },
+    {
+      "id": 31,
+      "start": 157.32000000000002,
+      "end": 162.70000000000002,
+      "text": "support for Windows and other platforms out there. So we're going to walk through the actual install"
+    },
+    {
+      "id": 32,
+      "start": 162.70000000000002,
+      "end": 166.44,
+      "text": "here. I've purposely uninstalled VS Code, so I can install it here with you guys now."
+    },
+    {
+      "id": 33,
+      "start": 166.82000000000002,
+      "end": 171.52,
+      "text": "So we're going to open the download link, and we're going to drag this into our applications."
+    },
+    {
+      "id": 34,
+      "start": 171.52,
+      "end": 175.84,
+      "text": "And then I should be able to type Visual Studio Code."
+    },
+    {
+      "id": 35,
+      "start": 176.08,
+      "end": 176.8,
+      "text": "Still copying."
+    },
+    {
+      "id": 36,
+      "start": 179.16000000000003,
+      "end": 183.9,
+      "text": "All right."
+    },
+    {
+      "id": 37,
+      "start": 184.64000000000001,
+      "end": 185.58,
+      "text": "Now we're going to open."
+    },
+    {
+      "id": 38,
+      "start": 206.08,
+      "end": 213.32000000000002,
+      "text": "Visual Studio Code is supposed to be found in your applications folder."
+    },
+    {
+      "id": 39,
+      "start": 213.32000000000002,
+      "end": 215.56,
+      "text": "Just going into applications."
+    },
+    {
+      "id": 40,
+      "start": 215.56,
+      "end": 217.56,
+      "text": "Click Open."
+    },
+    {
+      "id": 41,
+      "start": 217.56,
+      "end": 221.02,
+      "text": "And let's get rid of this by doing File."
+    },
+    {
+      "id": 42,
+      "start": 221.02,
+      "end": 225.02,
+      "text": "Object."
+    },
+    {
+      "id": 43,
+      "start": 225.02,
+      "end": 226.22000000000003,
+      "text": "Great."
+    },
+    {
+      "id": 44,
+      "start": 226.22000000000003,
+      "end": 227.26000000000002,
+      "text": "OK."
+    },
+    {
+      "id": 45,
+      "start": 227.26000000000002,
+      "end": 230.46,
+      "text": "So this is Visual Studio Code."
+    },
+    {
+      "id": 46,
+      "start": 230.46,
+      "end": 234.36,
+      "text": "Now as you can see on the right here, they have their own chat style situation here."
+    },
+    {
+      "id": 47,
+      "start": 234.36,
+      "end": 235.56,
+      "text": "You can choose the different..."
+    },
+    {
+      "id": 48,
+      "start": 235.56,
+      "end": 238.56,
+      "text": "Agents and models and things like that."
+    },
+    {
+      "id": 49,
+      "start": 238.56,
+      "end": 240.56,
+      "text": "But we're not going to use that."
+    },
+    {
+      "id": 50,
+      "start": 240.56,
+      "end": 245.06,
+      "text": "We are going to use Claude within Visual Studio Code."
+    },
+    {
+      "id": 51,
+      "start": 245.06,
+      "end": 245.84,
+      "text": "So how do we do that?"
+    },
+    {
+      "id": 52,
+      "start": 245.84,
+      "end": 251.8,
+      "text": "We're going to go over to the left here to the bottom of these five icons."
+    },
+    {
+      "id": 53,
+      "start": 251.8,
+      "end": 255.24,
+      "text": "And we're going to click Manage Extensions."
+    },
+    {
+      "id": 54,
+      "start": 255.24,
+      "end": 259.88,
+      "text": "Then here, we're simply going to type in Claude."
+    },
+    {
+      "id": 55,
+      "start": 259.88,
+      "end": 265.04,
+      "text": "And you'll see here the first one, Claude Code for VS Code, as you see, is actually the creator is Anthropic themselves."
+    },
+    {
+      "id": 56,
+      "start": 265.04,
+      "end": 269.28000000000003,
+      "text": "This is why I'm more confident this will not be affected by any updates."
+    },
+    {
+      "id": 57,
+      "start": 269.28000000000003,
+      "end": 270.86,
+      "text": "We're going to click Install."
+    },
+    {
+      "id": 58,
+      "start": 270.86,
+      "end": 273.36,
+      "text": "We're going to trust the publisher and install."
+    },
+    {
+      "id": 59,
+      "start": 273.36,
+      "end": 273.98,
+      "text": "There we go."
+    },
+    {
+      "id": 60,
+      "start": 273.98,
+      "end": 278.16,
+      "text": "It actually has a walkthrough then explaining to you how to use this."
+    },
+    {
+      "id": 61,
+      "start": 278.16,
+      "end": 278.40000000000003,
+      "text": "Right."
+    },
+    {
+      "id": 62,
+      "start": 278.40000000000003,
+      "end": 282.52000000000004,
+      "text": "But you can see basically up here now we have a little Claude Code symbol."
+    },
+    {
+      "id": 63,
+      "start": 282.52000000000004,
+      "end": 290.68,
+      "text": "And before we go through and click that, what we're going to do is we're going to go over here to the search and click the little settings gear here."
+    },
+    {
+      "id": 64,
+      "start": 290.68,
+      "end": 292.04,
+      "text": "We're going to go into settings."
+    },
+    {
+      "id": 65,
+      "start": 292.04,
+      "end": 293.04,
+      "text": "And we're going to turn on this first one."
+    },
+    {
+      "id": 66,
+      "start": 293.04,
+      "end": 294.04,
+      "text": "And we're going to go into settings."
+    },
+    {
+      "id": 67,
+      "start": 294.04,
+      "end": 295.04,
+      "text": "And we're going to turn on this first one."
+    },
+    {
+      "id": 68,
+      "start": 295.04,
+      "end": 297.04,
+      "text": "Allow dangerously skipped permissions."
+    },
+    {
+      "id": 69,
+      "start": 297.04,
+      "end": 298.04,
+      "text": "Right."
+    },
+    {
+      "id": 70,
+      "start": 298.04,
+      "end": 300.04,
+      "text": "That's the only thing we need to set up."
+    },
+    {
+      "id": 71,
+      "start": 300.04,
+      "end": 308.04,
+      "text": "That is the this allows us to basically use Claude without having to constantly approve every single thing that it wants to do."
+    },
+    {
+      "id": 72,
+      "start": 308.04,
+      "end": 309.04,
+      "text": "Right."
+    },
+    {
+      "id": 73,
+      "start": 309.04,
+      "end": 310.04,
+      "text": "So that's the only setting we need to change."
+    },
+    {
+      "id": 74,
+      "start": 310.04,
+      "end": 313.04,
+      "text": "And now we can click the little Claude button."
+    },
+    {
+      "id": 75,
+      "start": 313.04,
+      "end": 315.04,
+      "text": "And we can actually close this here."
+    },
+    {
+      "id": 76,
+      "start": 315.04,
+      "end": 317.04,
+      "text": "And we should be good to go."
+    },
+    {
+      "id": 77,
+      "start": 317.04,
+      "end": 318.04,
+      "text": "Now, I don't know if I need to log in."
+    },
+    {
+      "id": 78,
+      "start": 318.04,
+      "end": 319.04,
+      "text": "We can just check."
+    },
+    {
+      "id": 79,
+      "start": 319.04,
+      "end": 320.04,
+      "text": "There we go."
+    },
+    {
+      "id": 80,
+      "start": 320.04,
+      "end": 321.04,
+      "text": "So we click slash login."
+    },
+    {
+      "id": 81,
+      "start": 321.04,
+      "end": 324.04,
+      "text": "We're going to use our Claude.ai subscription."
+    },
+    {
+      "id": 82,
+      "start": 324.04,
+      "end": 325.04,
+      "text": "We're going to click this."
+    },
+    {
+      "id": 83,
+      "start": 325.04,
+      "end": 327.04,
+      "text": "It'll ask us to open this website."
+    },
+    {
+      "id": 84,
+      "start": 327.04,
+      "end": 328.04,
+      "text": "Open."
+    },
+    {
+      "id": 85,
+      "start": 328.04,
+      "end": 331.04,
+      "text": "It'll bring you to a page like this."
+    },
+    {
+      "id": 86,
+      "start": 331.04,
+      "end": 332.04,
+      "text": "It might ask you to sign in."
+    },
+    {
+      "id": 87,
+      "start": 332.04,
+      "end": 334.04,
+      "text": "If you're not signed in, I'm signed in already."
+    },
+    {
+      "id": 88,
+      "start": 334.04,
+      "end": 338.04,
+      "text": "So I just click authorize."
+    },
+    {
+      "id": 89,
+      "start": 338.04,
+      "end": 339.04,
+      "text": "And we're all good."
+    },
+    {
+      "id": 90,
+      "start": 339.04,
+      "end": 341.04,
+      "text": "We're now logged in."
+    },
+    {
+      "id": 91,
+      "start": 341.04,
+      "end": 345.04,
+      "text": "I just type test."
+    },
+    {
+      "id": 92,
+      "start": 345.04,
+      "end": 346.04,
+      "text": "There we go."
+    },
+    {
+      "id": 93,
+      "start": 346.04,
+      "end": 347.04,
+      "text": "We're good to go."
+    },
+    {
+      "id": 94,
+      "start": 347.04,
+      "end": 350.04,
+      "text": "So quick explainer then of Visual Studio code."
+    },
+    {
+      "id": 95,
+      "start": 350.04,
+      "end": 352.04,
+      "text": "I'm going to close this settings pane."
+    },
+    {
+      "id": 96,
+      "start": 352.04,
+      "end": 354.04,
+      "text": "We've got Claude on the right here."
+    },
+    {
+      "id": 97,
+      "start": 354.04,
+      "end": 357.04,
+      "text": "And over here in the left, we have our file explorer."
+    },
+    {
+      "id": 98,
+      "start": 357.04,
+      "end": 359.04,
+      "text": "As you can see, this has not yet opened a folder."
+    },
+    {
+      "id": 99,
+      "start": 359.04,
+      "end": 366.04,
+      "text": "So if I click open folder, I can go to our Claude workspace that we'll set up in the second part of the video."
+    },
+    {
+      "id": 100,
+      "start": 366.04,
+      "end": 368.04,
+      "text": "And click open."
+    },
+    {
+      "id": 101,
+      "start": 368.04,
+      "end": 371.04,
+      "text": "And I'll click yes, I trust the authors."
+    },
+    {
+      "id": 102,
+      "start": 371.04,
+      "end": 374.04,
+      "text": "And now over here, we can just go to Claude code."
+    },
+    {
+      "id": 103,
+      "start": 374.04,
+      "end": 376.04,
+      "text": "And Claude code is now running here."
+    },
+    {
+      "id": 104,
+      "start": 376.04,
+      "end": 383.04,
+      "text": "In order to turn on the bypass permissions mode so it doesn't keep asking you to approve things, just click down here."
+    },
+    {
+      "id": 105,
+      "start": 383.04,
+      "end": 385.04,
+      "text": "And click bypass permissions."
+    },
+    {
+      "id": 106,
+      "start": 385.04,
+      "end": 388.04,
+      "text": "You can also set the effort level for the thinking."
+    },
+    {
+      "id": 107,
+      "start": 388.04,
+      "end": 391.04,
+      "text": "I just set that to max or high."
+    },
+    {
+      "id": 108,
+      "start": 391.04,
+      "end": 393.04,
+      "text": "And you're good to go."
+    },
+    {
+      "id": 109,
+      "start": 393.04,
+      "end": 401.04,
+      "text": "Now you can operate inside this folder and this project as you would normally in open code."
+    },
+    {
+      "id": 110,
+      "start": 401.04,
+      "end": 403.04,
+      "text": "But you've got Claude set up here."
+    },
+    {
+      "id": 111,
+      "start": 403.04,
+      "end": 407.04,
+      "text": "Now later on the video, I talk about using other AI providers like Kimmy Code and Minimax."
+    },
+    {
+      "id": 112,
+      "start": 407.04,
+      "end": 409.04,
+      "text": "Some of these are extensions pre-made."
+    },
+    {
+      "id": 113,
+      "start": 409.04,
+      "end": 412.04,
+      "text": "So if I go to extensions and I type in Kimmy."
+    },
+    {
+      "id": 114,
+      "start": 412.04,
+      "end": 417.04,
+      "text": "You can see here there's one from Moonshot AI themselves."
+    },
+    {
+      "id": 115,
+      "start": 417.04,
+      "end": 418.04,
+      "text": "We're the makers of Kimmy Code."
+    },
+    {
+      "id": 116,
+      "start": 418.04,
+      "end": 420.04,
+      "text": "And we can click install."
+    },
+    {
+      "id": 117,
+      "start": 420.04,
+      "end": 422.04,
+      "text": "And trust publisher and install."
+    },
+    {
+      "id": 118,
+      "start": 422.04,
+      "end": 424.04,
+      "text": "And it'll take a moment."
+    },
+    {
+      "id": 119,
+      "start": 424.04,
+      "end": 428.04,
+      "text": "And then over here in the left, you can actually see we have a little Kimmy Code icon."
+    },
+    {
+      "id": 120,
+      "start": 428.04,
+      "end": 430.04,
+      "text": "And if I click that, here we go."
+    },
+    {
+      "id": 121,
+      "start": 430.04,
+      "end": 432.04,
+      "text": "It'll take a few seconds to start up."
+    },
+    {
+      "id": 122,
+      "start": 432.04,
+      "end": 437.04,
+      "text": "And then we'll have access to Kimmy Code, which is an alternative model to Claude code that is much cheaper."
+    },
+    {
+      "id": 123,
+      "start": 437.04,
+      "end": 439.04,
+      "text": "Also within our projects."
+    },
+    {
+      "id": 124,
+      "start": 439.04,
+      "end": 441.04,
+      "text": "Now Kimmy Code is set up."
+    },
+    {
+      "id": 125,
+      "start": 441.04,
+      "end": 444.04,
+      "text": "So a lot of this might not make sense to be talking about these different models and things like that."
+    },
+    {
+      "id": 126,
+      "start": 444.04,
+      "end": 446.04,
+      "text": "Because you haven't watched the rest of the course yet."
+    },
+    {
+      "id": 127,
+      "start": 446.04,
+      "end": 449.04,
+      "text": "So what you need to do is go through, watch the rest of the course."
+    },
+    {
+      "id": 128,
+      "start": 449.04,
+      "end": 451.04,
+      "text": "See how I use open code."
+    },
+    {
+      "id": 129,
+      "start": 451.04,
+      "end": 455.04,
+      "text": "And have VS Code set up and installed, ready to go."
+    },
+    {
+      "id": 130,
+      "start": 455.04,
+      "end": 459.04,
+      "text": "And follow the same steps that I follow using open code using VS Code."
+    },
+    {
+      "id": 131,
+      "start": 459.04,
+      "end": 461.04,
+      "text": "It's very similar."
+    },
+    {
+      "id": 132,
+      "start": 461.04,
+      "end": 469.04,
+      "text": "You're literally only going to be opening folders and using Claude code or one of the alternatives to perform certain actions instead of workflows and things."
+    },
+    {
+      "id": 133,
+      "start": 469.04,
+      "end": 471.04,
+      "text": "So simply follow through with that."
+    },
+    {
+      "id": 134,
+      "start": 471.04,
+      "end": 473.04,
+      "text": "And you should be good to go."
+    },
+    {
+      "id": 135,
+      "start": 473.04,
+      "end": 475.04,
+      "text": "Any questions, please come to my calls."
+    },
+    {
+      "id": 136,
+      "start": 475.04,
+      "end": 481.04,
+      "text": "I'm happy to go through all this with you guys on our weekly Q&A's and the AI Automations call."
+    },
+    {
+      "id": 137,
+      "start": 481.04,
+      "end": 483.04,
+      "text": "And yeah, this is the basic idea behind it."
+    },
+    {
+      "id": 138,
+      "start": 483.04,
+      "end": 485.04,
+      "text": "Again, this is very annoying."
+    },
+    {
+      "id": 139,
+      "start": 485.04,
+      "end": 486.04,
+      "text": "Should have happened."
+    },
+    {
+      "id": 140,
+      "start": 486.04,
+      "end": 487.04,
+      "text": "Open code should work."
+    },
+    {
+      "id": 141,
+      "start": 487.04,
+      "end": 489.04,
+      "text": "But unfortunately, Anthropic has been getting very, very strict lately."
+    },
+    {
+      "id": 142,
+      "start": 489.04,
+      "end": 493.04,
+      "text": "So hopefully we won't face this again in the future."
+    },
+    {
+      "id": 143,
+      "start": 493.04,
+      "end": 496.04,
+      "text": "And we should be safe now using VS Code as our primary IDE."
+    },
+    {
+      "id": 144,
+      "start": 496.04,
+      "end": 498.04,
+      "text": "So let me know if there's any issues."
+    },
+    {
+      "id": 145,
+      "start": 498.04,
+      "end": 499.04,
+      "text": "And I'll see you guys in the next one."
+    },
+    {
+      "id": 146,
+      "start": 499.04,
+      "end": 500.04,
+      "text": "Peace."
+    }
+  ]
+}

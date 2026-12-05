@@ -1,0 +1,272 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 286.36,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.44,
+      "text": "Most founders struggle to scale, not because they lack the right strategy, the right information,"
+    },
+    {
+      "id": 1,
+      "start": 5.44,
+      "end": 11.78,
+      "text": "or even the right skills. They get stuck because something in the way they operate under pressure"
+    },
+    {
+      "id": 2,
+      "start": 11.78,
+      "end": 18.84,
+      "text": "keeps breaking down. And when you're not aware of that, when you don't know that it's the internal"
+    },
+    {
+      "id": 3,
+      "start": 18.84,
+      "end": 23.56,
+      "text": "patterns in the way you execute, in the way you make decisions, in the way you lead, actually"
+    },
+    {
+      "id": 4,
+      "start": 23.56,
+      "end": 29.080000000000002,
+      "text": "create the structural bottlenecks inside your business, you will end up thinking, oh, I just"
+    },
+    {
+      "id": 5,
+      "start": 29.08,
+      "end": 35.08,
+      "text": "need another hack. I need a better marketing strategy. I just need to invest more effort."
+    },
+    {
+      "id": 6,
+      "start": 35.5,
+      "end": 41.54,
+      "text": "But in reality, it's the way they make decisions, it's the way they execute under pressure, and it's"
+    },
+    {
+      "id": 7,
+      "start": 41.54,
+      "end": 46.7,
+      "text": "the way they lead themselves and other people, which really scales a business effectively."
+    },
+    {
+      "id": 8,
+      "start": 47.459999999999994,
+      "end": 52.28,
+      "text": "But if you're not aware of that, you're going to end up trying to fix the wrong problem."
+    },
+    {
+      "id": 9,
+      "start": 52.4,
+      "end": 58.26,
+      "text": "And that's what I'm here to help you prevent. My name is Mario Lanzarote. I run a business"
+    },
+    {
+      "id": 10,
+      "start": 58.26,
+      "end": 59.06,
+      "text": "advisory firm."
+    },
+    {
+      "id": 11,
+      "start": 59.08,
+      "end": 65.58,
+      "text": "And I help founders scale to multi seven and eight figures without chaos. And what I do is I help you"
+    },
+    {
+      "id": 12,
+      "start": 65.58,
+      "end": 71.28,
+      "text": "identify and fix the operating patterns that are keeping your business stuck. Because it's those"
+    },
+    {
+      "id": 13,
+      "start": 71.28,
+      "end": 76.5,
+      "text": "patterns that really determine whether your business is going to scale or whether the business"
+    },
+    {
+      "id": 14,
+      "start": 76.5,
+      "end": 81.62,
+      "text": "is going to get stuck and has you think about getting a nine to five job, which obviously we"
+    },
+    {
+      "id": 15,
+      "start": 81.62,
+      "end": 87.5,
+      "text": "don't want. So if the only thing you do is look at the business strategy and look at the systems"
+    },
+    {
+      "id": 16,
+      "start": 87.5,
+      "end": 89.06,
+      "text": "and look at the skills you need to be able to do that, then you're going to end up with a lot of"
+    },
+    {
+      "id": 17,
+      "start": 89.08,
+      "end": 89.58,
+      "text": "problems."
+    },
+    {
+      "id": 18,
+      "start": 89.58,
+      "end": 100.16,
+      "text": "So if you're not aware of the internal patterns that control the way you decide the way you lead"
+    },
+    {
+      "id": 19,
+      "start": 100.16,
+      "end": 105.9,
+      "text": "and the way you execute, then none of those things are actually going to be helping you, because"
+    },
+    {
+      "id": 20,
+      "start": 105.9,
+      "end": 112.66,
+      "text": "you'll have all that information. But somehow you're not able to consistently execute on the"
+    },
+    {
+      "id": 21,
+      "start": 112.66,
+      "end": 118.92,
+      "text": "right information, even though you know better. And you may even have experienced that when"
+    },
+    {
+      "id": 22,
+      "start": 119.08,
+      "end": 124.06,
+      "text": "you've done something really simple and you've tried it yourself. But when you actually start"
+    },
+    {
+      "id": 23,
+      "start": 124.06,
+      "end": 129.56,
+      "text": "doing something new and you come back and you realize that you've done something really simple and"
+    },
+    {
+      "id": 24,
+      "start": 129.56,
+      "end": 135.04,
+      "text": "that you've done something really simple and that you've done something really simple and that you"
+    },
+    {
+      "id": 25,
+      "start": 135.04,
+      "end": 140.5,
+      "text": "actually know exactly what you need to do. You know, your student success coach has laid out for you"
+    },
+    {
+      "id": 26,
+      "start": 140.5,
+      "end": 146.12,
+      "text": "what you need to do. The expert coach has told you exactly what levers you need to pull on. But for"
+    },
+    {
+      "id": 27,
+      "start": 146.12,
+      "end": 149.06,
+      "text": "some reason you keep pushing it away. You're getting super busy or you tell yourself, Well, it just doesn't make sense for me to do that. I need to get another client and it sounds like the right thing to do. But then if you zoom out for a moment you realize, hey, my business isn't really moving forward."
+    },
+    {
+      "id": 28,
+      "start": 149.08,
+      "end": 178.10000000000002,
+      "text": "I tend to operate between a certain level of revenue and that's what I want to prevent because I've seen it myself. I started out by building and founding my first business in New York City and ecommerce brand called All In Sundry. We exited that brand and after that I delivered a TEDx talk on overcoming self doubt with nearly three million views. I've coached over 2000 founders among them being Andre Hayek and"
+    },
+    {
+      "id": 29,
+      "start": 178.10000000000002,
+      "end": 179.06,
+      "text": "Andrea Hayek and"
+    },
+    {
+      "id": 30,
+      "start": 179.06,
+      "end": 209.04,
+      "text": "Michael Hakel Jr. who I took from low six figures to multi seven figures. Many of the expert coaches that you get to experience inside client ascension have been guided by myself and also you student success coach team is being coached by me and what I see in them what I have seen in myself and many of the clients that I work in. It's not the thing that you know that determines whether you're going to build a successful business or not. It's the way you're able to"
+    },
+    {
+      "id": 31,
+      "start": 209.04,
+      "end": 236.85999999999999,
+      "text": "ber liner quantitative nhi\u1ec1u"
+    },
+    {
+      "id": 32,
+      "start": 236.94,
+      "end": 238.95999999999998,
+      "text": "dla"
+    },
+    {
+      "id": 33,
+      "start": 238.95999999999998,
+      "end": 239.01999999999998,
+      "text": "Vas Danielle"
+    },
+    {
+      "id": 34,
+      "start": 239.02,
+      "end": 243.70000000000002,
+      "text": "to move the needle and start to execute at a different level because that's"
+    },
+    {
+      "id": 35,
+      "start": 243.70000000000002,
+      "end": 247.36,
+      "text": "gonna make you money and that's why you're here in the coming videos I'm"
+    },
+    {
+      "id": 36,
+      "start": 247.36,
+      "end": 252.28,
+      "text": "going to point directly to some of those inner patterns I'm gonna challenge the"
+    },
+    {
+      "id": 37,
+      "start": 252.28,
+      "end": 256.46000000000004,
+      "text": "way you think and it's probably gonna make you uncomfortable but that's why we"
+    },
+    {
+      "id": 38,
+      "start": 256.46000000000004,
+      "end": 259.98,
+      "text": "are here because when you're uncomfortable there's room for growth and"
+    },
+    {
+      "id": 39,
+      "start": 259.98,
+      "end": 266.36,
+      "text": "my invitation is go through all of the videos not from an information sake but"
+    },
+    {
+      "id": 40,
+      "start": 266.36,
+      "end": 271.7,
+      "text": "for you to act differently to take action and then come to the sessions I"
+    },
+    {
+      "id": 41,
+      "start": 271.7,
+      "end": 277.22,
+      "text": "run the bottleneck breaker sessions inside client ascension and there we do"
+    },
+    {
+      "id": 42,
+      "start": 277.22,
+      "end": 281.2,
+      "text": "life coaching and that's where you get most of the value so look forward to"
+    },
+    {
+      "id": 43,
+      "start": 281.2,
+      "end": 286.36,
+      "text": "seeing you on one of those sessions and I hope you enjoy the next videos"
+    }
+  ]
+}

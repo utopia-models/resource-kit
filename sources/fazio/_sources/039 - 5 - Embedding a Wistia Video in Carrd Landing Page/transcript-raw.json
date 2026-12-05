@@ -1,0 +1,344 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 149.96,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.88,
+      "end": 2.48,
+      "text": "Hey, how's it going guys?"
+    },
+    {
+      "id": 1,
+      "start": 2.48,
+      "end": 6.84,
+      "text": "This is a quick video I want to do on an issue that I think you guys have come across a bit."
+    },
+    {
+      "id": 2,
+      "start": 6.84,
+      "end": 8.52,
+      "text": "This may help you, Emily."
+    },
+    {
+      "id": 3,
+      "start": 8.52,
+      "end": 11.84,
+      "text": "Embedding a Wistia video inside of a card website."
+    },
+    {
+      "id": 4,
+      "start": 11.84,
+      "end": 13.68,
+      "text": "So I've made just a test website here."
+    },
+    {
+      "id": 5,
+      "start": 13.68,
+      "end": 17.68,
+      "text": "The page width is set to 70."
+    },
+    {
+      "id": 6,
+      "start": 17.68,
+      "end": 18.76,
+      "text": "This is a super simple way to audit."
+    },
+    {
+      "id": 7,
+      "start": 18.76,
+      "end": 25.16,
+      "text": "So what you want to do is just get your video open in Wistia."
+    },
+    {
+      "id": 8,
+      "start": 25.16,
+      "end": 28.96,
+      "text": "You want to in card, add a new container."
+    },
+    {
+      "id": 9,
+      "start": 28.96,
+      "end": 31.0,
+      "text": "So you never got a page with a container."
+    },
+    {
+      "id": 10,
+      "start": 31.0,
+      "end": 33.76,
+      "text": "You can adjust the width of the container and stuff here."
+    },
+    {
+      "id": 11,
+      "start": 33.76,
+      "end": 35.8,
+      "text": "Adjust the width of the contents and things."
+    },
+    {
+      "id": 12,
+      "start": 35.8,
+      "end": 40.660000000000004,
+      "text": "You want to add, instead of adding a video, add an embed, right?"
+    },
+    {
+      "id": 13,
+      "start": 40.660000000000004,
+      "end": 41.660000000000004,
+      "text": "Name this embed, whatever."
+    },
+    {
+      "id": 14,
+      "start": 41.660000000000004,
+      "end": 42.660000000000004,
+      "text": "I'm just going to call it BSL."
+    },
+    {
+      "id": 15,
+      "start": 42.660000000000004,
+      "end": 45.56,
+      "text": "You don't have to name it at all, but just make sure the style is set to inline."
+    },
+    {
+      "id": 16,
+      "start": 45.56,
+      "end": 49.72,
+      "text": "You want to go into Wistia, click embed and share."
+    },
+    {
+      "id": 17,
+      "start": 49.72,
+      "end": 50.72,
+      "text": "Keep all these the same."
+    },
+    {
+      "id": 18,
+      "start": 50.72,
+      "end": 52.28,
+      "text": "I think you had these set this way, Emily."
+    },
+    {
+      "id": 19,
+      "start": 52.28,
+      "end": 53.96,
+      "text": "These are totally fine."
+    },
+    {
+      "id": 20,
+      "start": 53.96,
+      "end": 58.8,
+      "text": "Copy and in the code section here on the left, you want to paste this in."
+    },
+    {
+      "id": 21,
+      "start": 58.96,
+      "end": 61.72,
+      "text": "Right now, that is your embed."
+    },
+    {
+      "id": 22,
+      "start": 61.72,
+      "end": 64.04,
+      "text": "That's you're going to be your BSL is going to be there."
+    },
+    {
+      "id": 23,
+      "start": 64.04,
+      "end": 66.08,
+      "text": "This is your container."
+    },
+    {
+      "id": 24,
+      "start": 66.08,
+      "end": 70.3,
+      "text": "You can set the spacing and the alignment of your contents and things here."
+    },
+    {
+      "id": 25,
+      "start": 70.3,
+      "end": 74.52,
+      "text": "Going to publish this."
+    },
+    {
+      "id": 26,
+      "start": 74.52,
+      "end": 76.6,
+      "text": "Click View site."
+    },
+    {
+      "id": 27,
+      "start": 76.6,
+      "end": 78.1,
+      "text": "There it is, right?"
+    },
+    {
+      "id": 28,
+      "start": 78.1,
+      "end": 82.76,
+      "text": "And then if you want to make that bigger or smaller, you can bring down the size of this"
+    },
+    {
+      "id": 29,
+      "start": 82.76,
+      "end": 87.76,
+      "text": "container."
+    },
+    {
+      "id": 30,
+      "start": 88.96,
+      "end": 90.46,
+      "text": "See it's smaller again."
+    },
+    {
+      "id": 31,
+      "start": 90.46,
+      "end": 91.46,
+      "text": "That was it before."
+    },
+    {
+      "id": 32,
+      "start": 91.46,
+      "end": 92.46,
+      "text": "That's it after."
+    },
+    {
+      "id": 33,
+      "start": 92.46,
+      "end": 96.46,
+      "text": "So you can use that then to adjust the size of your video."
+    },
+    {
+      "id": 34,
+      "start": 96.46,
+      "end": 98.46,
+      "text": "So that's basically it."
+    },
+    {
+      "id": 35,
+      "start": 98.46,
+      "end": 104.74,
+      "text": "Rather than putting a video embed in or using video and card, you don't want to click video."
+    },
+    {
+      "id": 36,
+      "start": 104.74,
+      "end": 110.24,
+      "text": "You want to select embed and paste the Wistia embed code in there."
+    },
+    {
+      "id": 37,
+      "start": 110.24,
+      "end": 114.6,
+      "text": "Just put it inside a container so you can adjust the size and things like that."
+    },
+    {
+      "id": 38,
+      "start": 114.6,
+      "end": 115.6,
+      "text": "And yeah, that's basically it."
+    },
+    {
+      "id": 39,
+      "start": 115.6,
+      "end": 116.6,
+      "text": "I hope that helps."
+    },
+    {
+      "id": 40,
+      "start": 116.6,
+      "end": 117.6,
+      "text": "I have done a..."
+    },
+    {
+      "id": 41,
+      "start": 117.6,
+      "end": 118.6,
+      "text": "I've actually developed a Wistia embed."
+    },
+    {
+      "id": 42,
+      "start": 118.6,
+      "end": 118.6,
+      "text": ""
+    },
+    {
+      "id": 43,
+      "start": 118.96,
+      "end": 121.96,
+      "text": "I've developed a full card template for you guys to work from."
+    },
+    {
+      "id": 44,
+      "start": 121.96,
+      "end": 124.46,
+      "text": "We're going to be doing a video on that later today."
+    },
+    {
+      "id": 45,
+      "start": 124.46,
+      "end": 126.67999999999999,
+      "text": "You'll be able to duplicate it, edit it however you want."
+    },
+    {
+      "id": 46,
+      "start": 126.67999999999999,
+      "end": 130.2,
+      "text": "I'll be doing a video going over exactly how to do that, what to do."
+    },
+    {
+      "id": 47,
+      "start": 130.2,
+      "end": 133.48,
+      "text": "And I will make sure to cover this again in that video showing you how to embed this video"
+    },
+    {
+      "id": 48,
+      "start": 133.48,
+      "end": 137.06,
+      "text": "from YouTube or uploading it or how to embed it from somewhere like Wistia."
+    },
+    {
+      "id": 49,
+      "start": 137.06,
+      "end": 139.42,
+      "text": "So I hope this answers your question."
+    },
+    {
+      "id": 50,
+      "start": 139.42,
+      "end": 141.18,
+      "text": "Any more issues, please hit me up."
+    },
+    {
+      "id": 51,
+      "start": 141.18,
+      "end": 145.51999999999998,
+      "text": "You can book a one-on-one or submit a review via Typeform or just hit me up on the line"
+    },
+    {
+      "id": 52,
+      "start": 145.51999999999998,
+      "end": 146.64,
+      "text": "of page talk in Slack."
+    },
+    {
+      "id": 53,
+      "start": 146.64,
+      "end": 147.45999999999998,
+      "text": "So hope that helps and good luck."
+    },
+    {
+      "id": 54,
+      "start": 148.96,
+      "end": 149.96,
+      "text": "Bye."
+    },
+    {
+      "id": 55,
+      "start": 149.96,
+      "end": 149.96,
+      "text": ""
+    }
+  ]
+}

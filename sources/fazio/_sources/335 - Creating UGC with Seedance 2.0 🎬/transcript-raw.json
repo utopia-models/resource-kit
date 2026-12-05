@@ -1,0 +1,1160 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 809.5,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 7.88,
+      "text": "Okay, so step one is we're going to go to the link in the description down below and you're going to download the Claude skill that I created."
+    },
+    {
+      "id": 1,
+      "start": 8.1,
+      "end": 13.74,
+      "text": "Then you're going to go to Claude on desktop and you're going to click the three lines on the side chat."
+    },
+    {
+      "id": 2,
+      "start": 13.88,
+      "end": 23.84,
+      "text": "Go to customize skills plus create skill upload skill and you're going to drag in the zip file that I provided for you."
+    },
+    {
+      "id": 3,
+      "start": 23.84,
+      "end": 31.8,
+      "text": "And you're going to see once it's installed, we have a Seed Dance 2.0 UGC ad director with all these rules that it's going to follow."
+    },
+    {
+      "id": 4,
+      "start": 31.939999999999998,
+      "end": 36.64,
+      "text": "And if you want to give us a try immediately, you can just click these three dots and click try in chat."
+    },
+    {
+      "id": 5,
+      "start": 37.2,
+      "end": 41.7,
+      "text": "But in general, if you want to just access it, you click slash Seed Dance and you do that."
+    },
+    {
+      "id": 6,
+      "start": 41.879999999999995,
+      "end": 49.06,
+      "text": "Now, what we're going to be doing is actually giving it one of our scripts that we have for a UGC video."
+    },
+    {
+      "id": 7,
+      "start": 49.54,
+      "end": 53.64,
+      "text": "We're going to treat Seed Dance 2.0 like an actual UGC creator."
+    },
+    {
+      "id": 8,
+      "start": 54.32,
+      "end": 62.02,
+      "text": "And so what I'm going to do is I'm going to just very simply upload this UGC script and make sure you're on Opus 4.7."
+    },
+    {
+      "id": 9,
+      "start": 62.400000000000006,
+      "end": 72.98,
+      "text": "If I click run, you know this is working when it's doing reading Seed Dance 2.0 ad skill director to understand structure."
+    },
+    {
+      "id": 10,
+      "start": 73.30000000000001,
+      "end": 77.66,
+      "text": "It needs to do that. If it's not doing that and it's just giving you an output, it's wrong. You need to try again."
+    },
+    {
+      "id": 11,
+      "start": 77.84,
+      "end": 83.06,
+      "text": "Now, if you watch my last video, I talked about how you need to use creators referenced from Pinterest"
+    },
+    {
+      "id": 12,
+      "start": 83.06,
+      "end": 83.82000000000001,
+      "text": "to launch your ad."
+    },
+    {
+      "id": 13,
+      "start": 83.84,
+      "end": 85.84,
+      "text": "So you can see that it's going to lock in that realistic result."
+    },
+    {
+      "id": 14,
+      "start": 85.84,
+      "end": 99.84,
+      "text": "So what it's going to do is give you links for this specific UGC video where you can click on it and it's going to open Pinterest for you to find creators and lock in that format, that style."
+    },
+    {
+      "id": 15,
+      "start": 99.84,
+      "end": 106.84,
+      "text": "So for this specific script, you can see it's a video where somebody is doing a taste test and it's a challenge."
+    },
+    {
+      "id": 16,
+      "start": 106.84,
+      "end": 111.84,
+      "text": "My Italian husband bet me $100 I couldn't tell the difference between this fancy bottle and boxed wine."
+    },
+    {
+      "id": 17,
+      "start": 111.84,
+      "end": 113.36,
+      "text": "So you can see if you read this."
+    },
+    {
+      "id": 18,
+      "start": 113.36,
+      "end": 118.36,
+      "text": "It's giving you four links to find the woman that we're going to have as our character."
+    },
+    {
+      "id": 19,
+      "start": 118.36,
+      "end": 120.36,
+      "text": "It tells you what to pick."
+    },
+    {
+      "id": 20,
+      "start": 120.36,
+      "end": 123.36,
+      "text": "Only use clean photos, no emojis, no watermarks, nothing."
+    },
+    {
+      "id": 21,
+      "start": 123.36,
+      "end": 124.36,
+      "text": "Okay."
+    },
+    {
+      "id": 22,
+      "start": 124.36,
+      "end": 130.36,
+      "text": "So first we're going to go through all of these and we're going to find what our creator is going to look like."
+    },
+    {
+      "id": 23,
+      "start": 130.36,
+      "end": 136.36,
+      "text": "So we're basically thinking like a director and we're thinking, cool, let's find somebody who's going to be our creator."
+    },
+    {
+      "id": 24,
+      "start": 136.36,
+      "end": 137.36,
+      "text": "Like this girl looks pretty good."
+    },
+    {
+      "id": 25,
+      "start": 137.36,
+      "end": 139.36,
+      "text": "Make sure that she is."
+    },
+    {
+      "id": 26,
+      "start": 139.36,
+      "end": 141.36,
+      "text": "This could be one."
+    },
+    {
+      "id": 27,
+      "start": 141.36,
+      "end": 142.36,
+      "text": "Actually, I think the best one is going to be someone else."
+    },
+    {
+      "id": 28,
+      "start": 142.36,
+      "end": 144.36,
+      "text": "This one is going to be someone like this."
+    },
+    {
+      "id": 29,
+      "start": 144.36,
+      "end": 146.36,
+      "text": "And you can see this is shot on an iPhone."
+    },
+    {
+      "id": 30,
+      "start": 146.36,
+      "end": 148.36,
+      "text": "You can see the ray of light here."
+    },
+    {
+      "id": 31,
+      "start": 148.36,
+      "end": 150.36,
+      "text": "You can see the quality of everything."
+    },
+    {
+      "id": 32,
+      "start": 150.36,
+      "end": 152.36,
+      "text": "We want to lock in this style."
+    },
+    {
+      "id": 33,
+      "start": 152.36,
+      "end": 159.36,
+      "text": "And the thing about Pinterest is when you click on an image and you scroll down, it gives you other suggestions of similar ones."
+    },
+    {
+      "id": 34,
+      "start": 159.36,
+      "end": 161.36,
+      "text": "So I've decided to go with this one here."
+    },
+    {
+      "id": 35,
+      "start": 161.36,
+      "end": 166.36,
+      "text": "And I'm going to click Save Image As and I'm going to save the name as Creator."
+    },
+    {
+      "id": 36,
+      "start": 166.36,
+      "end": 168.36,
+      "text": "You have to be very organized with this."
+    },
+    {
+      "id": 37,
+      "start": 168.36,
+      "end": 171.36,
+      "text": "Now, what we're going to do next is go to setting and product references."
+    },
+    {
+      "id": 38,
+      "start": 171.36,
+      "end": 175.36,
+      "text": "So we're going to now for the hook, which is the $100 bet set up."
+    },
+    {
+      "id": 39,
+      "start": 175.36,
+      "end": 179.36,
+      "text": "We're going to find image references for each of the scenes."
+    },
+    {
+      "id": 40,
+      "start": 179.36,
+      "end": 181.36,
+      "text": "You can see there's four scenes."
+    },
+    {
+      "id": 41,
+      "start": 181.36,
+      "end": 188.36,
+      "text": "And if we scroll down, there's segment one of four, two of four, three of four, three of four and four of four."
+    },
+    {
+      "id": 42,
+      "start": 188.36,
+      "end": 197.36,
+      "text": "Because this skill has broken up our script into four 15 second sections because there's a 15 second limit on Seed Dance."
+    },
+    {
+      "id": 43,
+      "start": 197.36,
+      "end": 201.36,
+      "text": "So for the first one, I'm going to click here and I'm going to find image references."
+    },
+    {
+      "id": 44,
+      "start": 201.36,
+      "end": 204.36,
+      "text": "And I'm going to find a reference for the location."
+    },
+    {
+      "id": 45,
+      "start": 204.36,
+      "end": 206.36,
+      "text": "For example, we can do something like this."
+    },
+    {
+      "id": 46,
+      "start": 206.36,
+      "end": 208.36,
+      "text": "For example, this is perfect."
+    },
+    {
+      "id": 47,
+      "start": 208.36,
+      "end": 214.36,
+      "text": "Now I'm going to click this, save it and do kitchen counter reference."
+    },
+    {
+      "id": 48,
+      "start": 214.36,
+      "end": 225.36,
+      "text": "And for the $100 bill slapped on kitchen counter, because it's following our script, I'm going to do something like this $100 bill."
+    },
+    {
+      "id": 49,
+      "start": 225.36,
+      "end": 229.36,
+      "text": "So now we're basically thinking like a director who's given a team of."
+    },
+    {
+      "id": 50,
+      "start": 229.36,
+      "end": 235.36,
+      "text": "A Hollywood production team, literally what we want to create."
+    },
+    {
+      "id": 51,
+      "start": 235.36,
+      "end": 237.36,
+      "text": "Now, this is just for scene one."
+    },
+    {
+      "id": 52,
+      "start": 237.36,
+      "end": 240.36,
+      "text": "Now if we scroll down, it's given us the prompt and also some direction."
+    },
+    {
+      "id": 53,
+      "start": 240.36,
+      "end": 246.36,
+      "text": "So we're not going to head into Max Fusion and we're going to go to videos."
+    },
+    {
+      "id": 54,
+      "start": 246.36,
+      "end": 249.36,
+      "text": "We're going to do Seed Dance 2.0."
+    },
+    {
+      "id": 55,
+      "start": 249.36,
+      "end": 254.36,
+      "text": "And you can see here you can upload up to nine images for reference."
+    },
+    {
+      "id": 56,
+      "start": 254.36,
+      "end": 256.36,
+      "text": "I'm going to click this upload image."
+    },
+    {
+      "id": 57,
+      "start": 256.36,
+      "end": 258.36,
+      "text": "Going to upload our creator."
+    },
+    {
+      "id": 58,
+      "start": 258.36,
+      "end": 263.36,
+      "text": "We're going to upload our kitchen counter reference."
+    },
+    {
+      "id": 59,
+      "start": 263.36,
+      "end": 267.36,
+      "text": "And we're going to upload our $100 bill."
+    },
+    {
+      "id": 60,
+      "start": 267.36,
+      "end": 272.36,
+      "text": "The goal of this video was to do some kind of like box testing thing like this."
+    },
+    {
+      "id": 61,
+      "start": 272.36,
+      "end": 276.36,
+      "text": "I will use this as a reference if it doesn't come out exactly how I want it."
+    },
+    {
+      "id": 62,
+      "start": 276.36,
+      "end": 280.36,
+      "text": "But for now, I'm going to just see what happens with the skill as it is."
+    },
+    {
+      "id": 63,
+      "start": 280.36,
+      "end": 284.36,
+      "text": "So I'm going to basically click copy here."
+    },
+    {
+      "id": 64,
+      "start": 284.36,
+      "end": 286.36,
+      "text": "I'm going to paste it."
+    },
+    {
+      "id": 65,
+      "start": 286.36,
+      "end": 287.36,
+      "text": "And you can see inside."
+    },
+    {
+      "id": 66,
+      "start": 287.36,
+      "end": 290.36,
+      "text": "Seed Dance in Max Fusion."
+    },
+    {
+      "id": 67,
+      "start": 290.36,
+      "end": 294.36,
+      "text": "You can reference specific images with an at sign."
+    },
+    {
+      "id": 68,
+      "start": 294.36,
+      "end": 298.36,
+      "text": "So you can see iPhone handheld UGC video at image one."
+    },
+    {
+      "id": 69,
+      "start": 298.36,
+      "end": 300.36,
+      "text": "This one is the creator."
+    },
+    {
+      "id": 70,
+      "start": 300.36,
+      "end": 301.36,
+      "text": "That's correct."
+    },
+    {
+      "id": 71,
+      "start": 301.36,
+      "end": 304.36,
+      "text": "She's standing behind the white quartz kitchen counter."
+    },
+    {
+      "id": 72,
+      "start": 304.36,
+      "end": 305.36,
+      "text": "Blah, blah, blah."
+    },
+    {
+      "id": 73,
+      "start": 305.36,
+      "end": 311.36,
+      "text": "Her right hand slaps a crisp $100 bill with a small grin on the counter in front of her."
+    },
+    {
+      "id": 74,
+      "start": 311.36,
+      "end": 315.36,
+      "text": "A rectangular piece of cardboard with four boxes cut out in a row."
+    },
+    {
+      "id": 75,
+      "start": 315.36,
+      "end": 316.36,
+      "text": "Four plastic straws."
+    },
+    {
+      "id": 76,
+      "start": 316.36,
+      "end": 318.36,
+      "text": "Poking up through the holes."
+    },
+    {
+      "id": 77,
+      "start": 318.36,
+      "end": 320.36,
+      "text": "It's exactly what we want to have."
+    },
+    {
+      "id": 78,
+      "start": 320.36,
+      "end": 324.36,
+      "text": "And it also has the actual script of what she's going to say."
+    },
+    {
+      "id": 79,
+      "start": 324.36,
+      "end": 327.36,
+      "text": "And that's directly from the script that we gave her."
+    },
+    {
+      "id": 80,
+      "start": 327.36,
+      "end": 331.36,
+      "text": "Once you're reading this, you kind of want to imagine if this is exactly how you want to do it."
+    },
+    {
+      "id": 81,
+      "start": 331.36,
+      "end": 332.36,
+      "text": "And you can make changes later."
+    },
+    {
+      "id": 82,
+      "start": 332.36,
+      "end": 334.36,
+      "text": "But let me just start with this and see how it goes."
+    },
+    {
+      "id": 83,
+      "start": 334.36,
+      "end": 335.36,
+      "text": "One thing as well."
+    },
+    {
+      "id": 84,
+      "start": 335.36,
+      "end": 337.36,
+      "text": "If you want to put the product image in here."
+    },
+    {
+      "id": 85,
+      "start": 337.36,
+      "end": 339.36,
+      "text": "Like maybe have it on the counter on the side."
+    },
+    {
+      "id": 86,
+      "start": 339.36,
+      "end": 341.36,
+      "text": "I can go and find an image of the product."
+    },
+    {
+      "id": 87,
+      "start": 341.36,
+      "end": 345.36,
+      "text": "And somewhere here I can say on the side of the counter."
+    },
+    {
+      "id": 88,
+      "start": 345.36,
+      "end": 350.36,
+      "text": "We have the boxed wine from at."
+    },
+    {
+      "id": 89,
+      "start": 350.36,
+      "end": 352.36,
+      "text": "And I can reference it."
+    },
+    {
+      "id": 90,
+      "start": 352.36,
+      "end": 358.36,
+      "text": "And next to it is a bottle of wine with a white label with three dollar signs on it."
+    },
+    {
+      "id": 91,
+      "start": 358.36,
+      "end": 365.36,
+      "text": "And now the last thing I want to do is make sure this is 15 seconds and 720p."
+    },
+    {
+      "id": 92,
+      "start": 365.36,
+      "end": 367.36,
+      "text": "We don't want it to look too high definition."
+    },
+    {
+      "id": 93,
+      "start": 367.36,
+      "end": 371.36,
+      "text": "And it's 15 seconds because this whole section should last 15 seconds."
+    },
+    {
+      "id": 94,
+      "start": 371.36,
+      "end": 373.36,
+      "text": "Again, it took the script and it separated it out."
+    },
+    {
+      "id": 95,
+      "start": 373.36,
+      "end": 374.36,
+      "text": "And now we're going to look at the other side."
+    },
+    {
+      "id": 96,
+      "start": 374.36,
+      "end": 376.36,
+      "text": "And now we're going to hit generate."
+    },
+    {
+      "id": 97,
+      "start": 376.36,
+      "end": 377.36,
+      "text": "And let it roll."
+    },
+    {
+      "id": 98,
+      "start": 377.36,
+      "end": 379.36,
+      "text": "Alright, now after waiting here's what we have."
+    },
+    {
+      "id": 99,
+      "start": 379.36,
+      "end": 384.36,
+      "text": "Okay, so my Italian husband just bet me 100 docks."
+    },
+    {
+      "id": 100,
+      "start": 384.36,
+      "end": 390.36,
+      "text": "I can't tell the difference between his fancy bottle wine and boxed wine."
+    },
+    {
+      "id": 101,
+      "start": 390.36,
+      "end": 393.36,
+      "text": "So we're doing this."
+    },
+    {
+      "id": 102,
+      "start": 393.36,
+      "end": 394.36,
+      "text": "So actually it worked."
+    },
+    {
+      "id": 103,
+      "start": 394.36,
+      "end": 396.36,
+      "text": "It didn't work exactly how we wanted it."
+    },
+    {
+      "id": 104,
+      "start": 396.36,
+      "end": 399.36,
+      "text": "But we have a very realistic iPhone looking shot."
+    },
+    {
+      "id": 105,
+      "start": 399.36,
+      "end": 402.36,
+      "text": "We have it ahead to what we said."
+    },
+    {
+      "id": 106,
+      "start": 402.36,
+      "end": 403.36,
+      "text": "We said we want the wine box."
+    },
+    {
+      "id": 107,
+      "start": 403.36,
+      "end": 404.36,
+      "text": "So let's go ahead and hit generate."
+    },
+    {
+      "id": 108,
+      "start": 404.36,
+      "end": 407.36,
+      "text": "Alright so try putting moneyill connects 15 cents over star penny thousands dollar deals"
+    },
+    {
+      "id": 109,
+      "start": 407.36,
+      "end": 431.96000000000004,
+      "text": "fine $400 \u0434\u043e\u043c"
+    },
+    {
+      "id": 110,
+      "start": 432.36,
+      "end": 433.6,
+      "text": "lil"
+    },
+    {
+      "id": 111,
+      "start": 433.6,
+      "end": 438.52000000000004,
+      "text": "about Max Fusion is you can just quickly is you can quickly click these remix button and it's"
+    },
+    {
+      "id": 112,
+      "start": 438.52000000000004,
+      "end": 443.56,
+      "text": "going to generate everything as it was before without having to add things again so what we're"
+    },
+    {
+      "id": 113,
+      "start": 443.56,
+      "end": 450.12,
+      "text": "going to do is when it says single continuous shot UGC I might I might change this multiple"
+    },
+    {
+      "id": 114,
+      "start": 450.12,
+      "end": 460.70000000000005,
+      "text": "multiple shots clips UGC style okay iPhone handheld so it starts with the medium shot"
+    },
+    {
+      "id": 115,
+      "start": 460.7,
+      "end": 471.32,
+      "text": "phone held at eye level about three feet a hand puts a 100 dollar bill like in and I'm going to"
+    },
+    {
+      "id": 116,
+      "start": 471.32,
+      "end": 483.15999999999997,
+      "text": "use this image reference three on the table camera pans up to the creator from image one"
+    },
+    {
+      "id": 117,
+      "start": 483.15999999999997,
+      "end": 490.0,
+      "text": "she's standing behind the white quartz kitchen counter wearing a cream linen button-up shirt"
+    },
+    {
+      "id": 118,
+      "start": 490.0,
+      "end": 490.62,
+      "text": "sleeves rolled out"
+    },
+    {
+      "id": 119,
+      "start": 490.62,
+      "end": 490.68,
+      "text": "with a"
+    },
+    {
+      "id": 120,
+      "start": 490.68,
+      "end": 494.5,
+      "text": "double line make a little that's fine a rectangular piece of cardboard with four"
+    },
+    {
+      "id": 121,
+      "start": 494.5,
+      "end": 502.08,
+      "text": "holes cut in a row like and I'm going to find a reference of how I want it to look I think"
+    },
+    {
+      "id": 122,
+      "start": 502.08,
+      "end": 513.9,
+      "text": "we'll have it look like this or we'll do Pinterest I'm gonna do blind drinking blind drink taste"
+    },
+    {
+      "id": 123,
+      "start": 513.9,
+      "end": 518.52,
+      "text": "test ah exactly this is what we want as a reference"
+    },
+    {
+      "id": 124,
+      "start": 518.52,
+      "end": 535.34,
+      "text": "so I'm going to click here and I'm just going to screenshot this I'll bring this one as a reference"
+    },
+    {
+      "id": 125,
+      "start": 535.34,
+      "end": 542.6999999999999,
+      "text": "image each rolling onto a different different clear wine glass we have the box wine next to it"
+    },
+    {
+      "id": 126,
+      "start": 542.6999999999999,
+      "end": 548.38,
+      "text": "is a bottle of wine with a white label and three dollar signs on it okay so now we're gonna add our"
+    },
+    {
+      "id": 127,
+      "start": 548.38,
+      "end": 549.38,
+      "text": "wine to the box wine and we're going to add our wine to the box wine and we're going to add our wine to the box wine"
+    },
+    {
+      "id": 128,
+      "start": 549.38,
+      "end": 554.9,
+      "text": "okay she looks at the phone camera tilts her head and gestures with her left hand to the cardboard"
+    },
+    {
+      "id": 129,
+      "start": 554.9,
+      "end": 560.42,
+      "text": "box and straws okay so now we've done is added a bit more references and given a bit more direction"
+    },
+    {
+      "id": 130,
+      "start": 561.14,
+      "end": 567.38,
+      "text": "and let's see how it looks okay and here's the attempt to okay so my Italian husband just bet me"
+    },
+    {
+      "id": 131,
+      "start": 567.38,
+      "end": 575.86,
+      "text": "a hundred bucks I can't tell the difference between his fancy bottle wine and boxed wine so"
+    },
+    {
+      "id": 132,
+      "start": 576.82,
+      "end": 578.22,
+      "text": "I mean it looks fantastic"
+    },
+    {
+      "id": 133,
+      "start": 578.38,
+      "end": 585.04,
+      "text": "obviously we're having some product consistency issues we have some glasses without stems there's"
+    },
+    {
+      "id": 134,
+      "start": 585.04,
+      "end": 590.2,
+      "text": "no wine in it and so we do need to be a bit more specific and I think I'm gonna just keep it simple"
+    },
+    {
+      "id": 135,
+      "start": 590.2,
+      "end": 598.04,
+      "text": "I not having these boxes here I think I'll even convert a better in the video because we're not"
+    },
+    {
+      "id": 136,
+      "start": 598.04,
+      "end": 603.28,
+      "text": "having product placements and instead just try and get that first shot perfect all right so let's"
+    },
+    {
+      "id": 137,
+      "start": 603.28,
+      "end": 607.78,
+      "text": "give this another go so I'm gonna click remix and I'm gonna change some stuff so but a little bum"
+    },
+    {
+      "id": 138,
+      "start": 608.42,
+      "end": 634.08,
+      "text": "description lets again quote Umm Albert.*"
+    },
+    {
+      "id": 139,
+      "start": 635.28,
+      "end": 637.54,
+      "text": "Sher jus"
+    },
+    {
+      "id": 140,
+      "start": 637.54,
+      "end": 638.26,
+      "text": "Andrea"
+    },
+    {
+      "id": 141,
+      "start": 638.26,
+      "end": 644.78,
+      "text": "That looks insane. Like it looks so fucking real. I want to do the same thing again."
+    },
+    {
+      "id": 142,
+      "start": 645.26,
+      "end": 650.72,
+      "text": "My Italian husband just bet me a hundred dollars. Oh fuck. I need a hundred dollar bill."
+    },
+    {
+      "id": 143,
+      "start": 655.78,
+      "end": 658.7,
+      "text": "Okay. So we made a few changes. Let's see how that looks."
+    },
+    {
+      "id": 144,
+      "start": 659.4399999999999,
+      "end": 661.74,
+      "text": "And here is the video that I said we should get."
+    },
+    {
+      "id": 145,
+      "start": 668.26,
+      "end": 678.34,
+      "text": "The only thing here is they need to be pressing the thing where one hand is pressing the valve"
+    },
+    {
+      "id": 146,
+      "start": 678.34,
+      "end": 689.78,
+      "text": "and the other hand is holding the box. The wine glass is on the table for that."
+    },
+    {
+      "id": 147,
+      "start": 690.1,
+      "end": 695.28,
+      "text": "The thing I'm realizing about C-DAN Superno is that it follows everything to the T. Everything"
+    },
+    {
+      "id": 148,
+      "start": 695.28,
+      "end": 698.14,
+      "text": "about the prompt, it absolutely follows, which is insane."
+    },
+    {
+      "id": 149,
+      "start": 698.26,
+      "end": 703.16,
+      "text": "If I go to this one here, I can go to this one that was one shot."
+    },
+    {
+      "id": 150,
+      "start": 703.86,
+      "end": 707.74,
+      "text": "My Italian husband bet me a hundred dollars. I couldn't tell the difference"
+    },
+    {
+      "id": 151,
+      "start": 707.74,
+      "end": 711.52,
+      "text": "between his fancy bottle and boxed wine."
+    },
+    {
+      "id": 152,
+      "start": 711.72,
+      "end": 714.28,
+      "text": "And we did this a lot of different times, different examples."
+    },
+    {
+      "id": 153,
+      "start": 714.8,
+      "end": 719.66,
+      "text": "My Italian husband bet me a hundred dollars. I couldn't tell the difference between his"
+    },
+    {
+      "id": 154,
+      "start": 719.66,
+      "end": 721.88,
+      "text": "fancy bottle and boxed wine."
+    },
+    {
+      "id": 155,
+      "start": 721.88,
+      "end": 724.92,
+      "text": "All right. With all those changes, let's see how this turned out."
+    },
+    {
+      "id": 156,
+      "start": 725.96,
+      "end": 727.88,
+      "text": "Okay. So my Italian husband..."
+    },
+    {
+      "id": 157,
+      "start": 728.26,
+      "end": 733.26,
+      "text": "My Italian husband just bet me a hundred dollars. I can't tell the difference between his..."
+    },
+    {
+      "id": 158,
+      "start": 733.26,
+      "end": 738.66,
+      "text": "So what you do next is for the next part of the video, you'll go down to segment two or four,"
+    },
+    {
+      "id": 159,
+      "start": 738.66,
+      "end": 743.7,
+      "text": "where she's tasting the videos. But the thing is we need to use the same consistency throughout."
+    },
+    {
+      "id": 160,
+      "start": 743.7,
+      "end": 749.88,
+      "text": "So inside Max Fusion, I just go to extract frame and I go to drag a shot here."
+    },
+    {
+      "id": 161,
+      "start": 749.88,
+      "end": 752.48,
+      "text": "I'm going to do send to save images."
+    },
+    {
+      "id": 162,
+      "start": 752.48,
+      "end": 756.98,
+      "text": "Can go to C-DAN 2.0 references, select image. I click this image."
+    },
+    {
+      "id": 163,
+      "start": 756.98,
+      "end": 756.98,
+      "text": ""
+    },
+    {
+      "id": 164,
+      "start": 756.98,
+      "end": 756.98,
+      "text": ""
+    },
+    {
+      "id": 165,
+      "start": 756.98,
+      "end": 758.16,
+      "text": "And that's basically the correct image. And that's basically the correct image."
+    },
+    {
+      "id": 166,
+      "start": 758.16,
+      "end": 763.16,
+      "text": "So now we're going to create this image and then we're going to copy it and paste it to our website."
+    },
+    {
+      "id": 167,
+      "start": 763.16,
+      "end": 766.98,
+      "text": "So let's say this image is our creator that we're starting with."
+    },
+    {
+      "id": 168,
+      "start": 766.98,
+      "end": 771.04,
+      "text": "And then I can go here. I can copy and paste and this image one is the creator."
+    },
+    {
+      "id": 169,
+      "start": 771.04,
+      "end": 773.54,
+      "text": "Same person slightly closer than me to show up."
+    },
+    {
+      "id": 170,
+      "start": 773.54,
+      "end": 775.9,
+      "text": "She leans forward to take sips of the wine."
+    },
+    {
+      "id": 171,
+      "start": 775.9,
+      "end": 777.48,
+      "text": "All right. Let's see the shot."
+    },
+    {
+      "id": 172,
+      "start": 778.88,
+      "end": 780.28,
+      "text": "Yeah, it's fine."
+    },
+    {
+      "id": 173,
+      "start": 780.28,
+      "end": 781.18,
+      "text": "Nice."
+    },
+    {
+      "id": 174,
+      "start": 781.18,
+      "end": 783.6999999999999,
+      "text": "Not sure it's very dry and strong."
+    },
+    {
+      "id": 175,
+      "start": 783.6999999999999,
+      "end": 786.18,
+      "text": "Let me just finally show you final ad look like."
+    },
+    {
+      "id": 176,
+      "start": 786.18,
+      "end": 787.86,
+      "text": "No freaking way."
+    },
+    {
+      "id": 177,
+      "start": 788.16,
+      "end": 789.66,
+      "text": "We're doing this."
+    },
+    {
+      "id": 178,
+      "start": 789.66,
+      "end": 791.4,
+      "text": "Yeah, it's fine."
+    },
+    {
+      "id": 179,
+      "start": 791.4,
+      "end": 793.98,
+      "text": "Not sure it's very dry and strong."
+    },
+    {
+      "id": 180,
+      "start": 793.98,
+      "end": 795.52,
+      "text": "Ooh, I like this one."
+    },
+    {
+      "id": 181,
+      "start": 795.52,
+      "end": 797.04,
+      "text": "Ooh, this one is also good."
+    },
+    {
+      "id": 182,
+      "start": 797.04,
+      "end": 798.24,
+      "text": "No, absolutely not that one."
+    },
+    {
+      "id": 183,
+      "start": 798.24,
+      "end": 799.16,
+      "text": "I love number three."
+    },
+    {
+      "id": 184,
+      "start": 799.16,
+      "end": 800.0,
+      "text": "That's my favorite."
+    },
+    {
+      "id": 185,
+      "start": 800.0,
+      "end": 800.92,
+      "text": "And number four."
+    },
+    {
+      "id": 186,
+      "start": 800.92,
+      "end": 802.5,
+      "text": "Number three is boxed wine."
+    },
+    {
+      "id": 187,
+      "start": 802.5,
+      "end": 805.3199999999999,
+      "text": "And number four is 150 bottle of wine."
+    },
+    {
+      "id": 188,
+      "start": 805.3199999999999,
+      "end": 806.88,
+      "text": "No."
+    },
+    {
+      "id": 189,
+      "start": 806.88,
+      "end": 807.8199999999999,
+      "text": "That's it. Enjoy."
+    },
+    {
+      "id": 190,
+      "start": 807.8199999999999,
+      "end": 808.66,
+      "text": "Have fun."
+    },
+    {
+      "id": 191,
+      "start": 808.66,
+      "end": 809.5,
+      "text": "Make some cool stuff."
+    }
+  ]
+}

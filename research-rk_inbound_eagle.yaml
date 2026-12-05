@@ -1,0 +1,425 @@
+# Resource kit improvements: domains inbound, roosts, voice, desks, eagle. Checked 2026-11-29 (HTTP 200 via curl -L; GitHub stars/pushed from API).
+# Failing links found and dropped: techcrunch Poke article (403, bot block only; keep as ref), element-hq/conduit, Kludex/awesome-computer-use, kzahel/beeper-mcp,
+# mautrix/bridgev2, telnyx/telnyx-ai, ultravox-ai/ultravox-examples (all 404; not used).
+add:
+- id: inbound-mautrix-bridge-set
+  domain: inbound
+  target: mautrix bridges beyond WhatsApp/gmessages/LinkedIn (Signal, Telegram, Meta, Discord)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: [https://github.com/mautrix/signal, https://github.com/mautrix/telegram, https://github.com/mautrix/meta, https://github.com/mautrix/discord]
+    docs: https://docs.mau.fi/bridges/
+  copy: same puppeting-bridge deploy shape as the three chosen bridges (one appservice registration per network); add a network only when a person-thread needs it. All active (pushed 2026-11-27..29), AGPL-3.0 so run unmodified
+  decided_where: RN/inbound_copy_target.md (extension)
+  last_checked: 2026-11-29
+  owner: ops
+  how: run
+- id: inbound-beeper-bridge-manager
+  domain: inbound
+  target: Beeper bridge-manager (self-hosted bridge runner)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/beeper/bridge-manager
+    docs: https://developers.beeper.com/desktop-api
+  copy: how Beeper runs the same mautrix bridges on the user's own box and registers them with a hosted Matrix server; config layout and update flow. Not used if we host Synapse ourselves
+  decided_where: RN/inbound_copy_target.md (extension)
+  last_checked: 2026-11-29
+  owner: ops
+  how: copy
+- id: inbound-beeper-desktop-api
+  domain: inbound
+  target: Beeper Desktop API and MCP (local API over the user's Beeper accounts)
+  kind: system
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://developers.beeper.com/desktop-api
+    repo: https://github.com/beeper/desktop-api-mcp
+  copy: the tool surface an agent sees over a unified inbox (list chats, search messages, send, reminders). Copy the verb set for Eagle's inbox MCP; do not depend on it
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: ops
+  how: copy
+- id: inbound-texts-com
+  domain: inbound
+  target: Texts.com (TextsHQ, unified inbox client)
+  kind: company
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://texts.com/
+    repo: https://github.com/TextsHQ
+  copy: "client UX only: one thread list across networks, keyboard-first, snooze and reminders per thread. Confirms the Beeper-class pattern; not a second target"
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: ops
+  how: copy
+- id: inbound-matrix-bridges-list
+  domain: inbound
+  target: Matrix bridges ecosystem index
+  kind: doc
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://matrix.org/ecosystem/bridges/
+  copy: the lookup for any network we have not bridged yet (check here before writing a connector)
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: ops
+  how: copy
+- id: inbound-matrix-nio-sdk
+  domain: inbound
+  target: matrix-nio and matrix-rust-sdk (bot clients)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/matrix-nio/matrix-nio, https://github.com/matrix-org/matrix-rust-sdk]
+  copy: client library for agents as Matrix bot users (the MindRoom pattern without adopting MindRoom). Pick nio for Python workers
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: ops
+  how: run
+- id: roosts-openclaw-alternatives
+  domain: roosts
+  target: OpenClaw-class personal agents (Hermes Agent, NanoClaw, nanobot, ZeroClaw, IronClaw, PicoClaw)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/NousResearch/hermes-agent, https://github.com/nanocoai/nanoclaw, https://github.com/HKUDS/nanobot, https://github.com/zeroclaw-labs/zeroclaw, https://github.com/nearai/ironclaw, https://github.com/sipeed/picoclaw]
+  copy: per-agent container isolation (NanoClaw), memory that grows from use (Hermes, MIT, 266k stars, pushed 2026-11-29), tiny-footprint gateway (nanobot/PicoClaw). Mine for ideas when OpenClaw lacks one; fork stays OpenClaw. All pushed within 3 weeks
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: architect
+  how: copy
+- id: roosts-clawhub
+  domain: roosts
+  target: ClawHub (OpenClaw skill and plugin registry)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/openclaw/clawhub
+    docs: https://hub.openclaw.ai
+  copy: registry shape for per-roost skills; vet before installing anything from it
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: architect
+  how: copy
+- id: roosts-claude-cowork
+  domain: roosts
+  target: Claude Cowork
+  kind: system
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://claude.com/product/cowork
+  copy: Anthropic's own non-coder agent surface; on the Anthropic spine, so check it before building any friend-facing agent UI
+  decided_where: new (spine rule in README)
+  last_checked: 2026-11-29
+  owner: architect
+  how: copy
+- id: roosts-personal-crm-monica
+  domain: roosts
+  target: Monica and Twenty (personal CRM, relationship records)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/monicahq/monica, https://github.com/twentyhq/twenty]
+  copy: Monica data model for a person (relationship, last-contact, reminders, gifts, activities) as the shape of the per-person memory block; Twenty only overlaps domain_sales_pipeline_crm. Monica is AGPL (read, do not embed). Chandler is archived, skip
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: architect
+  how: copy
+- id: roosts-memory-layers
+  domain: roosts
+  target: Mem0 and Graphiti (agent memory layers)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/mem0ai/mem0, https://github.com/getzep/graphiti]
+  copy: Graphiti temporal facts (a fact has valid-from/to, so "moved to Austin" supersedes) for the per-person memory; Mem0 as the simpler alternative to Letta blocks
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: architect
+  how: copy
+- id: eagle-meeting-capture-vexa
+  domain: eagle
+  target: Vexa (open-source meeting bot and transcription API)
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: https://github.com/vexa-ai/vexa
+  copy: self-hosted bot that joins Meet/Teams/Zoom and streams a transcript by API; Apache-2.0, 3.0k stars, pushed 2026-11-28. Candidate for "Eagle takes calls and records" without paying Recall.ai per hour
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: run
+- id: eagle-recall-ai
+  domain: eagle
+  target: Recall.ai (meeting bot API)
+  kind: company
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://docs.recall.ai
+    pricing: https://www.recall.ai
+  copy: "bot-per-meeting API shape: create bot, webhook on status, transcript and recording fetched after. Paid per hour, so the benchmark Vexa must match, not a target"
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: eagle-granola-fireflies
+  domain: eagle
+  target: Granola and Fireflies (meeting notes products)
+  kind: company
+  status: reference
+  evidence: read
+  pointers:
+    docs: [https://www.granola.ai, https://docs.fireflies.ai]
+  copy: Granola = no-bot capture from the device plus the user's own notes steering the summary; Fireflies = action items and CRM push after the call. Output shape of Eagle's post-call card
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: eagle-meetily-screenpipe
+  domain: eagle
+  target: Meetily and Screenpipe (local capture)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/Zackriya-Solutions/meetily, https://github.com/screenpipe/screenpipe]
+  copy: Meetily = local, no-bot call transcription (33k stars); Screenpipe = continuous screen+audio recording indexed for agents (22k stars; license NOASSERTION, read-only). Ideas for Eagle on the Ra desk recording
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: desks-anthropic-computer-use
+  domain: desks
+  target: Anthropic computer use tool and quickstart
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
+    repo: https://github.com/anthropics/claude-quickstarts/tree/main/computer-use-demo
+  copy: screenshot -> action loop with real cursor and keys on a real display; matches "drive desks like a human" and the Anthropic spine. Spine wins over every other desks entry
+  decided_where: README spine decision; Tyler 11-29 desks
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: desks-openai-cua
+  domain: desks
+  target: OpenAI computer use / CUA (Operator)
+  kind: doc
+  status: reference
+  evidence: read
+  pointers:
+    docs: https://developers.openai.com/api/docs/guides/tools-computer-use
+    repo: https://github.com/openai/openai-cua-sample-app
+  copy: per-environment adapters (browser, Docker desktop, VM) and the safety-check acknowledgment step before sensitive actions
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: desks-omniparser-ui-tars
+  domain: desks
+  target: OmniParser and UI-TARS (screen grounding)
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/microsoft/OmniParser, https://github.com/bytedance/UI-TARS-desktop]
+  copy: "OmniParser = turn a screenshot into labelled clickable boxes for a vision model (pushed 2026-11-25). UI-TARS-desktop is ARCHIVED (2026-10-09): read only"
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: desks-playwright-mcp-agent-browser
+  domain: desks
+  target: Playwright MCP and agent-browser
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: [https://github.com/microsoft/playwright-mcp, https://github.com/vercel-labs/agent-browser]
+  copy: accessibility-tree snapshots as the cheap path for web desks before falling back to pixels (both Apache-2.0, pushed 2026-11-27)
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: run
+- id: desks-steel-browser
+  domain: desks
+  target: Steel Browser
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: https://github.com/steel-dev/steel-browser
+  copy: self-hosted browser API with sessions, profile persistence and live view; replaces the Kernel idea in desks-kernel-neko-selkies (8k stars, pushed 2026-11-28)
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: ops
+  how: run
+- id: voice-livekit-sip-telephony
+  domain: voice
+  target: LiveKit SIP and LiveKit server
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: [https://github.com/livekit/sip, https://github.com/livekit/livekit]
+    docs: https://docs.livekit.io/sip/
+  copy: SIP trunk to WebRTC room so Eagle takes real phone calls (the 571 line) through the same agent as web voice
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: run
+- id: voice-pipecat-flows-smart-turn
+  domain: voice
+  target: Pipecat Flows and Smart Turn
+  kind: repo
+  status: candidate
+  evidence: read
+  pointers:
+    repo: [https://github.com/pipecat-ai/pipecat-flows, https://github.com/pipecat-ai/smart-turn]
+  copy: Flows = call as a state machine (collect, confirm, hand off); Smart Turn = open end-of-turn model, so we stop cutting Tyler off
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: run
+- id: voice-hosted-platforms
+  domain: voice
+  target: Vapi, Retell, Ultravox (hosted voice agent platforms)
+  kind: company
+  status: reference
+  evidence: read
+  pointers:
+    docs: [https://docs.vapi.ai, https://docs.retellai.com, https://docs.ultravox.ai]
+  copy: assistant config schema (voice, first message, tools, end-call and transfer rules, call-analysis fields). Paid per minute, so benchmarks for our own pipeline, not targets
+  decided_where: new
+  last_checked: 2026-11-29
+  owner: eagle
+  how: copy
+- id: voice-local-speech-parts
+  domain: voice
+  target: faster-whisper, speaches, Piper, Kyutai Unmute
+  kind: repo
+  status: reference
+  evidence: read
+  pointers:
+    repo: [https://github.com/SYSTRAN/faster-whisper, https://github.com/speaches-ai/speaches, https://github.com/rhasspy/piper, https://github.com/kyutai-labs/unmute]
+  copy: self-hosted STT/TTS behind an OpenAI-compatible API (speaches) for the cascaded pipeline; Unmute is the cascade-with-Moshi-latency reference
+  decided_where: new (supports voice-livekit-pipecat)
+  last_checked: 2026-11-29
+  owner: ops
+  how: run
+
+change:
+- id: inbound-matrix-mautrix
+  fields:
+    target: Beeper architecture = Matrix Synapse + mautrix bridges (RUN mautrix-gmessages for the 571 line)
+    how: "clone   # keep: clone = recreate Beeper's behavior; individual pieces are RUN"
+    copy: room per person-thread, agents as Matrix bot users; RUN Synapse and mautrix-gmessages (571 SMS/RCS), mautrix-whatsapp, mautrix-linkedin unmodified (AGPL). beeper/chatwoot is a mirror bot, pushed 2026-01-19, reference only
+    pointers.repo: remove https://github.com/beeper/chatwoot (move to inbound-chatwoot-front)
+    pointers.docs: add https://docs.mau.fi/bridges/
+  why: Tyler's decision already says RUN gmessages; the pointer list mixed a stale mirror bot into the chosen target.
+- id: inbound-chatwoot-front
+  fields:
+    target: Chatwoot (agent-bot and assignee model), Front, HubSpot
+    pointers.repo: add https://github.com/beeper/chatwoot
+    copy: bots as first-class assignees; ownership API shape; beeper/chatwoot shows Matrix<->Chatwoot mirroring if we need a support desk view. Chatwoot is runner-up (40k stars, pushed 2026-11-28), not target
+    pointers.docs: none to add; the guessed agent-bots help URL returned 404, find the live page before citing
+- id: inbound-mindroom
+  fields:
+    status: reference
+    copy: agents as real Matrix users in shared rooms; read how it maps agent to room. Only 411 stars, Apache-2.0, pushed 2026-11-29; do not adopt, matrix-nio suffices
+- id: inbound-eagle-event-filter
+  fields:
+    domain: eagle
+    copy: deterministic SQL filter and dedupe before waking the Claude Code session (PagerDuty dedup_key, Alertmanager grouping); 5 to 15 wakes a day, not 6,500 events an hour
+  why: "this is Eagle's wake mechanism, not an inbound-channel pattern; domain moves to eagle (domain counts: inbound 5->... keep >=1 via new adds)."
+- id: inbound-intercom-fin-handoff
+  fields:
+    domain: roosts
+    id: roosts-fin-handoff
+  why: "same vendor and same decided_where as roosts-fin-guidance; handoff is a roost behavior. Alternative if Tyler wants it kept: leave in inbound, no change."
+- id: roosts-poke-lindy-sierra
+  fields:
+    target: Poke, Lindy, Sierra, Decagon, Ada, Zendesk AI (closed personal-agent and CX products)
+    status: rejected
+    pointers.docs: add https://poke.com ; add https://www.lindy.ai ; keep techcrunch (403 to bots only, opens in a browser)
+    copy: "closed or approval-gated; only ideas: Poke = agent reached by plain text message (our friend-roost UX), Lindy = triggers + actions per agent, Decagon/Ada = persona as a written spec and explicit escalation policy"
+  why: sharpened; added the two product homepages (both 200).
+- id: roosts-openclaw
+  fields:
+    pointers.docs: add https://docs.openclaw.ai ; add https://docs.openclaw.ai/channels
+    copy: FORK gateway with per-sender dmPolicy/allowFrom, per-binding systemPrompt, voice-call plugin (Telnyx), openclaw doctor; track upstream releases weekly because it moves fast (pushed daily); install nothing from ClawHub unvetted
+- id: roosts-weclone-letta
+  fields:
+    pointers.docs: replace https://forum.letta.com/ with https://docs.letta.com/guides/agents/memory-blocks ; add repo https://github.com/letta-ai/letta
+    status: candidate
+    copy: Letta = one memory block per person (pushed 2026-10-18, Apache-2.0); WeClone = offline LoRA trainer only if retrieval prompting is not enough (AGPL, separate process, pushed 2026-11-16). Compare Graphiti/Mem0 (roosts-memory-layers) before committing to Letta
+  why: a forum is not documentation; the docs URL answered 200.
+- id: roosts-levitate
+  fields:
+    kind: company
+    copy: message only with a new fact, max 3 a day, ask at most every 90 days after 2 give-touches. Relationship-nurture benchmark; Monica (roosts-personal-crm-monica) is the open data-model counterpart
+    pointers.people: keep [Levitate]
+- id: desks-cua
+  fields:
+    status: chosen
+    how: run
+    copy: RUN cua-driver MCP over stdio (validated on Sway) for real cursor and keys on Ra/ETH desks; existing-Chrome-profile attach. 33k stars, MIT, pushed 2026-11-29
+  why: Tyler decided desks drive like a human with vision and a real cursor, and this is the only entry that does it on Linux desktops; candidate with how=copy under-states it.
+- id: desks-stagehand-skyvern-browseruse
+  fields:
+    status: candidate
+    how: run
+    copy: "for WEB desks only: plan once, batch actions, perceive on change, cache the resolved plan. Skyvern pushed 2026-11-29, browser-use 122k stars, Stagehand pushed 2026-11-27. Desktop apps go through desks-cua"
+  why: "The chosen status over-claims after the human-style desk decision; demote to candidate and scope to web."
+- id: desks-agent-s
+  fields:
+    copy: planner/grounder split and reflection; Apache-2.0, pushed 2026-11-29, still active so keep as reference
+- id: desks-kernel-neko-selkies
+  fields:
+    target: Neko, Selkies (Kernel dropped, no pointer)
+    status: reference
+    copy: live view and session replay for watching a desk remotely; profile persistence now comes from desks-steel-browser. Neko/Selkies are the stream-the-real-desktop options
+  why: target named Kernel but no pointer for it existed.
+- id: eagle-rebuild
+  fields:
+    target: "Eagle rebuild (Tyler's hands and eyes: Claude Code session woken by a SQL filter)"
+    status: chosen
+    copy: Eagle is a Claude Code session, woken by the deterministic filter (inbound-eagle-event-filter), that reads live state at SessionStart (context pack, feature index, owner model) instead of a static brief; takes calls via voice-* entries, records via eagle-meeting-capture-*, drives desks via desks-cua
+    how: copy
+  why: the rebuild is decided, not a candidate; the copy line now names the pieces so a card can cite them.
+- id: eagle-vizier
+  fields:
+    status: reference
+    copy: merge the Vizier surface into Eagle Eye as one product; superseded in scope by eagle-rebuild, read for surface inventory only
+- id: voice-livekit-pipecat
+  fields:
+    copy: RUN the cascaded STT-LLM-TTS pipeline (no open speech-to-speech model has full-duplex plus tool calling plus small VRAM); LiveKit for rooms and SIP, Pipecat for flows and turn detection. LiveKit agents pushed 2026-11-29
+    pointers.docs: add https://docs.livekit.io/agents/ ; add https://docs.pipecat.ai
+- id: voice-delegation
+  fields:
+    pointers.docs: change https://code.claude.com/docs/en/headless.md to https://code.claude.com/docs/en/headless (the .md form works too; keep one canonical form)
+- id: voice-moshi-qwen-omni
+  fields:
+    pointers.repo: add https://github.com/kyutai-labs/moshi ; add https://github.com/QwenLM/Qwen3-Omni ; add https://github.com/NVIDIA/personaplex
+    copy: "rejected: lowest latency but no function calling, or too big for our CPU. Revisit only if a full-duplex model gains tool calls"
+  why: the only pointer was an arXiv paper; the three named projects had none (all 200).
+notes:
+  dedupe: no exact duplicate ids; two overlaps resolved above (Fin handoff vs Fin guidance; Kernel in desks-kernel-neko-selkies). desks-agent-s and desks-cua are not duplicates (planner pattern vs driver).
+  how_labels: relabelled desks-cua copy->run, inbound-chatwoot/mindroom stay copy; no entry in these domains uses fork except roosts-openclaw.
+  domain_counts_after: "{inbound: 8, roosts: 12, voice: 7, desks: 9, eagle: 7}"

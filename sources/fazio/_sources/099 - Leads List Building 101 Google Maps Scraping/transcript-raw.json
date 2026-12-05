@@ -1,0 +1,830 @@
+{
+  "engine": "mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "en",
+  "duration": 438.14,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 8.34,
+      "text": "Hey guys, okay so in a previous video I talked a little bit about how to scrape"
+    },
+    {
+      "id": 1,
+      "start": 8.34,
+      "end": 13.68,
+      "text": "from Google Maps from Appify and there's also a few other ones out there if you"
+    },
+    {
+      "id": 2,
+      "start": 13.68,
+      "end": 29.0,
+      "text": "just go to you know just go to Google and just do Google Maps scraper and you"
+    },
+    {
+      "id": 3,
+      "start": 29.0,
+      "end": 39.8,
+      "text": "have a ton. Appify, outscraper, map scraper, gmap scraper, scrap IO, there's a"
+    },
+    {
+      "id": 4,
+      "start": 39.8,
+      "end": 48.86,
+      "text": "ton of different options and so what I did was I have a lead list of six"
+    },
+    {
+      "id": 5,
+      "start": 48.86,
+      "end": 55.78,
+      "text": "million businesses scraped from Google Maps so you can see here this is a list"
+    },
+    {
+      "id": 6,
+      "start": 55.78,
+      "end": 58.980000000000004,
+      "text": "full of other lists and you can see here that I have a list of other lists and you can see here this is a list full of other lists and you can"
+    },
+    {
+      "id": 7,
+      "start": 58.98,
+      "end": 64.1,
+      "text": "see how this like categorized so you can see here this list was scraped from"
+    },
+    {
+      "id": 8,
+      "start": 64.1,
+      "end": 69.03999999999999,
+      "text": "kind of earlier this year so it's not super fresh depending on when you're"
+    },
+    {
+      "id": 9,
+      "start": 69.03999999999999,
+      "end": 73.47999999999999,
+      "text": "watching this video but that's why you always run your emails through a"
+    },
+    {
+      "id": 10,
+      "start": 73.47999999999999,
+      "end": 78.03999999999999,
+      "text": "verification and you should be fine so unique domains total emails here's the"
+    },
+    {
+      "id": 11,
+      "start": 78.03999999999999,
+      "end": 82.53999999999999,
+      "text": "G Drive link here's the status so you can see there's a lot on here there's a"
+    },
+    {
+      "id": 12,
+      "start": 82.53999999999999,
+      "end": 88.97999999999999,
+      "text": "lot of different niches and so if you're gonna do this if you're gonna use"
+    },
+    {
+      "id": 13,
+      "start": 88.98,
+      "end": 95.60000000000001,
+      "text": "this so I'm gonna post the link for this in this Kajabi and this is free for"
+    },
+    {
+      "id": 14,
+      "start": 95.60000000000001,
+      "end": 101.4,
+      "text": "you guys to use so there's no excuses that you know you can't spend you know"
+    },
+    {
+      "id": 15,
+      "start": 101.4,
+      "end": 106.0,
+      "text": "that data is too expensive or you don't have enough money like I wanted to put"
+    },
+    {
+      "id": 16,
+      "start": 106.0,
+      "end": 111.86,
+      "text": "this out there so that the barrier to entry to actually start booking calls is"
+    },
+    {
+      "id": 17,
+      "start": 111.86,
+      "end": 118.48,
+      "text": "like close to zero so this list works I've used this list for"
+    },
+    {
+      "id": 18,
+      "start": 118.48,
+      "end": 121.82000000000001,
+      "text": "many different campaigns and I've booked calls and I've gotten clients from this"
+    },
+    {
+      "id": 19,
+      "start": 121.82000000000001,
+      "end": 126.7,
+      "text": "so so what does this actually look like once you download this list so I'm going"
+    },
+    {
+      "id": 20,
+      "start": 126.7,
+      "end": 134.34,
+      "text": "to show you so here is just a example medspas so you can see it's pretty messy"
+    },
+    {
+      "id": 21,
+      "start": 134.34,
+      "end": 144.3,
+      "text": "what is this all what does all this mean and what should you care about so oh and"
+    },
+    {
+      "id": 22,
+      "start": 144.3,
+      "end": 148.1,
+      "text": "just quickly going back just make a copy so file"
+    },
+    {
+      "id": 23,
+      "start": 148.48,
+      "end": 152.32,
+      "text": "Make a copy and then you can just use it on your own."
+    },
+    {
+      "id": 24,
+      "start": 154.78,
+      "end": 155.26,
+      "text": "Okay."
+    },
+    {
+      "id": 25,
+      "start": 156.79999999999998,
+      "end": 158.0,
+      "text": "What you care about."
+    },
+    {
+      "id": 26,
+      "start": 158.38,
+      "end": 162.72,
+      "text": "Name, description, reviews, rating."
+    },
+    {
+      "id": 27,
+      "start": 163.26,
+      "end": 164.85999999999999,
+      "text": "So obviously you want the company name."
+    },
+    {
+      "id": 28,
+      "start": 164.85999999999999,
+      "end": 169.92,
+      "text": "You want a description to understand whether or not it's actually a med spa."
+    },
+    {
+      "id": 29,
+      "start": 170.45999999999998,
+      "end": 172.14,
+      "text": "So caveat here."
+    },
+    {
+      "id": 30,
+      "start": 172.38,
+      "end": 176.04,
+      "text": "So scraping Google Maps is going to give you a lot of noise."
+    },
+    {
+      "id": 31,
+      "start": 176.04,
+      "end": 180.14,
+      "text": "Like don't be surprised if 50% of your list is noise."
+    },
+    {
+      "id": 32,
+      "start": 181.0,
+      "end": 182.84,
+      "text": "But it's just part of the game."
+    },
+    {
+      "id": 33,
+      "start": 183.68,
+      "end": 186.79999999999998,
+      "text": "So reviews depending on."
+    },
+    {
+      "id": 34,
+      "start": 187.01999999999998,
+      "end": 190.56,
+      "text": "So reviews and rating depending on your niche."
+    },
+    {
+      "id": 35,
+      "start": 190.89999999999998,
+      "end": 193.57999999999998,
+      "text": "You want to have a certain number of reviews."
+    },
+    {
+      "id": 36,
+      "start": 193.57999999999998,
+      "end": 197.29999999999998,
+      "text": "And you want to have a certain rating above a certain threshold."
+    },
+    {
+      "id": 37,
+      "start": 198.0,
+      "end": 202.6,
+      "text": "So if you're reaching out to like HVAC guys or like electricians."
+    },
+    {
+      "id": 38,
+      "start": 202.6,
+      "end": 205.5,
+      "text": "Or like the really like blue collar stuff."
+    },
+    {
+      "id": 39,
+      "start": 205.5,
+      "end": 208.3,
+      "text": "You want to make sure that they have a lot of reviews."
+    },
+    {
+      "id": 40,
+      "start": 208.3,
+      "end": 209.9,
+      "text": "Otherwise it's going to be a bad time."
+    },
+    {
+      "id": 41,
+      "start": 209.9,
+      "end": 214.0,
+      "text": "So for the really like blue collar stuff."
+    },
+    {
+      "id": 42,
+      "start": 214.0,
+      "end": 216.7,
+      "text": "I would say at least a couple hundred reviews."
+    },
+    {
+      "id": 43,
+      "start": 216.7,
+      "end": 220.9,
+      "text": "And you'd want the reviews to be I would say at least 3.5 and above."
+    },
+    {
+      "id": 44,
+      "start": 220.9,
+      "end": 224.2,
+      "text": "If you're reaching out to people with no reviews and no rating."
+    },
+    {
+      "id": 45,
+      "start": 224.2,
+      "end": 228.0,
+      "text": "Your responses are going to be pretty crazy."
+    },
+    {
+      "id": 46,
+      "start": 228.0,
+      "end": 231.5,
+      "text": "So this is total number of views."
+    },
+    {
+      "id": 47,
+      "start": 231.5,
+      "end": 234.64,
+      "text": "This is the average rating of all those reviews."
+    },
+    {
+      "id": 48,
+      "start": 234.64,
+      "end": 235.14,
+      "text": "So you want to make sure that they have a lot of reviews."
+    },
+    {
+      "id": 49,
+      "start": 235.14,
+      "end": 238.44,
+      "text": "So that this is data that you'll need."
+    },
+    {
+      "id": 50,
+      "start": 238.44,
+      "end": 240.94,
+      "text": "Website obviously you need this."
+    },
+    {
+      "id": 51,
+      "start": 240.94,
+      "end": 243.14,
+      "text": "So if you can't get a description."
+    },
+    {
+      "id": 52,
+      "start": 243.14,
+      "end": 250.64,
+      "text": "I would set up some kind of a scraper where you do quad code or whatever you want to use."
+    },
+    {
+      "id": 53,
+      "start": 250.64,
+      "end": 255.64,
+      "text": "And say please go to this website and give me a description for the ones that don't have a description."
+    },
+    {
+      "id": 54,
+      "start": 255.64,
+      "end": 257.64,
+      "text": "Because there's a lot that are just going to be empty."
+    },
+    {
+      "id": 55,
+      "start": 257.64,
+      "end": 261.14,
+      "text": "Phone number that can be helpful later."
+    },
+    {
+      "id": 56,
+      "start": 261.14,
+      "end": 262.64,
+      "text": "Owner profile."
+    },
+    {
+      "id": 57,
+      "start": 262.64,
+      "end": 264.64,
+      "text": "Categories."
+    },
+    {
+      "id": 58,
+      "start": 265.14,
+      "end": 267.14,
+      "text": "So this stuff is miscategorized."
+    },
+    {
+      "id": 59,
+      "start": 267.14,
+      "end": 269.14,
+      "text": "Link."
+    },
+    {
+      "id": 60,
+      "start": 269.14,
+      "end": 271.14,
+      "text": "Query."
+    },
+    {
+      "id": 61,
+      "start": 271.14,
+      "end": 273.14,
+      "text": "And then emails."
+    },
+    {
+      "id": 62,
+      "start": 273.14,
+      "end": 275.14,
+      "text": "This is what you care about."
+    },
+    {
+      "id": 63,
+      "start": 275.14,
+      "end": 277.14,
+      "text": "So you care about emails."
+    },
+    {
+      "id": 64,
+      "start": 277.14,
+      "end": 279.14,
+      "text": "Because this is going to give you the."
+    },
+    {
+      "id": 65,
+      "start": 279.14,
+      "end": 281.14,
+      "text": "Usually this will give you the general info email."
+    },
+    {
+      "id": 66,
+      "start": 281.14,
+      "end": 283.14,
+      "text": "Sometimes it will have someone's name."
+    },
+    {
+      "id": 67,
+      "start": 283.14,
+      "end": 287.14,
+      "text": "But for this just use these emails."
+    },
+    {
+      "id": 68,
+      "start": 287.14,
+      "end": 289.14,
+      "text": "And in your copy just don't include someone's name."
+    },
+    {
+      "id": 69,
+      "start": 289.14,
+      "end": 293.14,
+      "text": "So you can either put hi, hello."
+    },
+    {
+      "id": 70,
+      "start": 293.14,
+      "end": 295.14,
+      "text": "And then just go straight into your copy."
+    },
+    {
+      "id": 71,
+      "start": 295.14,
+      "end": 299.14,
+      "text": "Or you can say something like hey bold beauty bar team."
+    },
+    {
+      "id": 72,
+      "start": 299.14,
+      "end": 301.14,
+      "text": "Or something like that."
+    },
+    {
+      "id": 73,
+      "start": 301.14,
+      "end": 303.14,
+      "text": "So once you have all that data."
+    },
+    {
+      "id": 74,
+      "start": 303.14,
+      "end": 305.14,
+      "text": "You can download."
+    },
+    {
+      "id": 75,
+      "start": 305.14,
+      "end": 307.14,
+      "text": "You'll have the CSV."
+    },
+    {
+      "id": 76,
+      "start": 307.14,
+      "end": 311.14,
+      "text": "Then you'll upload the CSV into some sort of a verifier."
+    },
+    {
+      "id": 77,
+      "start": 311.14,
+      "end": 313.14,
+      "text": "Or if you're using quad code you can just use their API."
+    },
+    {
+      "id": 78,
+      "start": 313.14,
+      "end": 316.14,
+      "text": "You go over to million verifier."
+    },
+    {
+      "id": 79,
+      "start": 316.14,
+      "end": 318.14,
+      "text": "You upload it."
+    },
+    {
+      "id": 80,
+      "start": 318.14,
+      "end": 319.14,
+      "text": "You verify them."
+    },
+    {
+      "id": 81,
+      "start": 319.14,
+      "end": 321.14,
+      "text": "Only keep the good leads."
+    },
+    {
+      "id": 82,
+      "start": 321.14,
+      "end": 323.14,
+      "text": "And then from there."
+    },
+    {
+      "id": 83,
+      "start": 323.14,
+      "end": 325.14,
+      "text": "You just start sending."
+    },
+    {
+      "id": 84,
+      "start": 325.14,
+      "end": 327.14,
+      "text": "You upload that to your."
+    },
+    {
+      "id": 85,
+      "start": 327.14,
+      "end": 329.14,
+      "text": "Whatever sending tool you're doing."
+    },
+    {
+      "id": 86,
+      "start": 329.14,
+      "end": 331.14,
+      "text": "You upload it to a campaign."
+    },
+    {
+      "id": 87,
+      "start": 331.14,
+      "end": 335.14,
+      "text": "And if you have segmented this properly."
+    },
+    {
+      "id": 88,
+      "start": 335.14,
+      "end": 337.14,
+      "text": "You're reaching out to med spas."
+    },
+    {
+      "id": 89,
+      "start": 337.14,
+      "end": 341.14,
+      "text": "You shouldn't need too much more."
+    },
+    {
+      "id": 90,
+      "start": 341.14,
+      "end": 343.14,
+      "text": "Personalization."
+    },
+    {
+      "id": 91,
+      "start": 343.14,
+      "end": 345.14,
+      "text": "One thing I would do is I would."
+    },
+    {
+      "id": 92,
+      "start": 345.14,
+      "end": 347.14,
+      "text": "I would create a prompt."
+    },
+    {
+      "id": 93,
+      "start": 347.14,
+      "end": 352.14,
+      "text": "Where you normalize the company name."
+    },
+    {
+      "id": 94,
+      "start": 352.14,
+      "end": 354.14,
+      "text": "So otherwise you're going to say."
+    },
+    {
+      "id": 95,
+      "start": 354.14,
+      "end": 356.14,
+      "text": "The spot."
+    },
+    {
+      "id": 96,
+      "start": 356.14,
+      "end": 358.14,
+      "text": "Pocatello wellness clinic."
+    },
+    {
+      "id": 97,
+      "start": 358.14,
+      "end": 360.14,
+      "text": "Formally the lat."
+    },
+    {
+      "id": 98,
+      "start": 360.14,
+      "end": 362.14,
+      "text": "So you want to create a prompt."
+    },
+    {
+      "id": 99,
+      "start": 362.14,
+      "end": 364.14,
+      "text": "Where it goes through this column."
+    },
+    {
+      "id": 100,
+      "start": 364.14,
+      "end": 366.14,
+      "text": "And it normalizes a company name."
+    },
+    {
+      "id": 101,
+      "start": 366.14,
+      "end": 368.14,
+      "text": "So that it sounds like a human wrote it."
+    },
+    {
+      "id": 102,
+      "start": 368.14,
+      "end": 370.14,
+      "text": "And you want to get rid of LTD."
+    },
+    {
+      "id": 103,
+      "start": 370.14,
+      "end": 372.14,
+      "text": "LLC."
+    },
+    {
+      "id": 104,
+      "start": 372.14,
+      "end": 374.14,
+      "text": "You know."
+    },
+    {
+      "id": 105,
+      "start": 374.14,
+      "end": 376.14,
+      "text": "PC."
+    },
+    {
+      "id": 106,
+      "start": 376.14,
+      "end": 378.14,
+      "text": "Like all these extra words."
+    },
+    {
+      "id": 107,
+      "start": 378.14,
+      "end": 380.14,
+      "text": "You want it to sound like a human actually wrote it."
+    },
+    {
+      "id": 108,
+      "start": 380.14,
+      "end": 382.14,
+      "text": "So."
+    },
+    {
+      "id": 109,
+      "start": 382.14,
+      "end": 384.14,
+      "text": "You know there's no."
+    },
+    {
+      "id": 110,
+      "start": 384.14,
+      "end": 386.14,
+      "text": "There's nothing else stopping you from sending."
+    },
+    {
+      "id": 111,
+      "start": 386.14,
+      "end": 388.14,
+      "text": "So for this."
+    },
+    {
+      "id": 112,
+      "start": 388.14,
+      "end": 390.14,
+      "text": "Your only expense is."
+    },
+    {
+      "id": 113,
+      "start": 390.14,
+      "end": 392.14,
+      "text": "For verifying leads."
+    },
+    {
+      "id": 114,
+      "start": 392.14,
+      "end": 394.14,
+      "text": "So you have."
+    },
+    {
+      "id": 115,
+      "start": 394.14,
+      "end": 396.14,
+      "text": "Six million leads."
+    },
+    {
+      "id": 116,
+      "start": 396.14,
+      "end": 398.14,
+      "text": "To choose from."
+    },
+    {
+      "id": 117,
+      "start": 398.14,
+      "end": 400.14,
+      "text": "And the only cost you're going to have."
+    },
+    {
+      "id": 118,
+      "start": 400.14,
+      "end": 402.14,
+      "text": "Is."
+    },
+    {
+      "id": 119,
+      "start": 402.14,
+      "end": 404.14,
+      "text": "Verifying the leads in million verifier."
+    },
+    {
+      "id": 120,
+      "start": 404.14,
+      "end": 406.14,
+      "text": "And then maybe your cloud code."
+    },
+    {
+      "id": 121,
+      "start": 406.14,
+      "end": 408.14,
+      "text": "Subscription."
+    },
+    {
+      "id": 122,
+      "start": 408.14,
+      "end": 410.14,
+      "text": "So this should."
+    },
+    {
+      "id": 123,
+      "start": 410.14,
+      "end": 412.14,
+      "text": "Move any barriers to entry."
+    },
+    {
+      "id": 124,
+      "start": 412.14,
+      "end": 414.14,
+      "text": "And this should get you sending."
+    },
+    {
+      "id": 125,
+      "start": 414.14,
+      "end": 416.14,
+      "text": "ASAP."
+    },
+    {
+      "id": 126,
+      "start": 416.14,
+      "end": 418.14,
+      "text": "So."
+    },
+    {
+      "id": 127,
+      "start": 418.14,
+      "end": 420.14,
+      "text": "You could legitimately build."
+    },
+    {
+      "id": 128,
+      "start": 420.14,
+      "end": 422.14,
+      "text": "You know."
+    },
+    {
+      "id": 129,
+      "start": 422.14,
+      "end": 424.14,
+      "text": "Your agency from zero to 10K."
+    },
+    {
+      "id": 130,
+      "start": 424.14,
+      "end": 426.14,
+      "text": "With only using this list."
+    },
+    {
+      "id": 131,
+      "start": 426.14,
+      "end": 428.14,
+      "text": "So go through this list."
+    },
+    {
+      "id": 132,
+      "start": 428.14,
+      "end": 430.14,
+      "text": "And look."
+    },
+    {
+      "id": 133,
+      "start": 430.14,
+      "end": 432.14,
+      "text": "Find some niches that look interesting."
+    },
+    {
+      "id": 134,
+      "start": 432.14,
+      "end": 434.14,
+      "text": "Start sending."
+    },
+    {
+      "id": 135,
+      "start": 434.14,
+      "end": 436.14,
+      "text": "Start getting some data."
+    },
+    {
+      "id": 136,
+      "start": 436.14,
+      "end": 438.14,
+      "text": "And start booking some calls."
+    }
+  ]
+}
