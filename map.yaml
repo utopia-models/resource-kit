@@ -7470,6 +7470,25 @@ entries:
   ring: trial
   role: copied_design
   tags: [team topologies, stream-aligned, platform team, thinnest viable platform, verticals, horizontals, domain, system, business area, hunt system]
+- id: startupcredits-fyi-directory
+  title: 'StartupCredits.fyi: directory of startup credit programs with open data'
+  target: 'StartupCredits.fyi: directory of startup credit programs with open data'
+  domain: finance
+  kind: doc
+  evidence: read
+  copy: 'RUN: read its open data weekly as the candidate list for funding applications; verify each program on the official page before applying'
+  where: https://startupcredits.fyi; https://startupcredits.fyi/data/
+  pointers:
+    docs:
+    - https://startupcredits.fyi
+    - https://startupcredits.fyi/data/
+  decided_where: 'post-research 2026-12-05-what-if-your-startup-could-get-5-3-million-in-cr; goal: 3 funding applications a week (company goals 12-04); fleet#10950'
+  last_checked: '2026-12-05'
+  owner: architect
+  how: run
+  ring: assess
+  role: runs
+  tags: [startup credits, funding applications, credit programs, open data, directory, cloud credits, perks]
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
