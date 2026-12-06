@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """map.yaml checks for the guard workflow: it parses, entry ids are unique and kebab-case, every entry's domain is listed in
 `domains`, every domain holds an entry, and `fleet_domains` maps each kit domain to exactly one of the seven ADR-0049 domains
-(the grouping Eagle Eye's Playbooks view shows). copy_kinds name real ids. Exit 1 lists every problem."""
+(the grouping Eagle Eye's Playbooks view shows). copy_kinds name real ids. Every entry names a `how` verb (copy|clone|fork|run) and `feeds:` (the ADR-0049 domains it feeds), and an `aliases:`
+slug (a merged duplicate) never collides with a live id (fleet#2926). Exit 1 lists every problem."""
 import re
 import sys
 from pathlib import Path
@@ -22,6 +23,14 @@ for e in entries:
         bad.append(f"{e.get('id')}: domain {e.get('domain')!r} not in domains")
     if e.get("fleet_domain") and e["fleet_domain"] not in ADR_0049:
         bad.append(f"{e.get('id')}: fleet_domain {e['fleet_domain']!r} is not an ADR-0049 domain")
+for e in entries:
+    if e.get("how") not in ("copy", "clone", "fork", "run"):
+        bad.append(f"{e.get('id')}: how {e.get('how')!r} is not copy|clone|fork|run")
+    if not e.get("feeds") or any(f not in ADR_0049 for f in e["feeds"]):
+        bad.append(f"{e.get('id')}: feeds must list ADR-0049 domains, got {e.get('feeds')!r}")
+    for a in e.get("aliases") or []:
+        if a in ids:
+            bad.append(f"{e.get('id')}: alias {a} is also a live entry id")
 for d in domains:
     if not any(e.get("domain") == d for e in entries):
         bad.append(f"domain {d} holds no entry")
