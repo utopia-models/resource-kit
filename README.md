@@ -48,6 +48,8 @@ domains: [engine, ci_cd, ...]          # every domain must hold at least one ent
 entries:
 - id: engine-k8s-job                   # unique, kebab-case; cards and plans cite this id ("Prior art: engine-k8s-job")
   domain: engine                       # one of `domains`
+  feeds: [platform]                    # required: the ADR-0049 domain(s) this entry feeds (hunts|universe|funnel|roosts|finance|life|platform); default = the `fleet_domains` row of `domain`
+  aliases: [old-merged-id]             # optional: slugs of duplicates merged into this entry; `kit lookup` and "Prior art:" still resolve them
   target: Kubernetes Job               # what we take from; quote it if it has a comma
   kind: system | repo | doc | company | person
   status: chosen | candidate | reference | rejected
@@ -100,3 +102,6 @@ See `ARCHITECTURE.md` for how the map, filing code, pointer check and weekly ref
 
 ## Moved out of the fleet repository (2026-11-30)
 The kit left `docs/resource-kit/` so that it can be public. In the fleet: `control/filing/copymap.py` and `eagle/kit/kit.py` find the map at `$FLEET_RESOURCE_KIT`, else `/srv/resource-kit/map.yaml` (a gitops checkout of this repository on both servers), and fail loudly when it is missing; the weekly refresh (`tools/copy_map/refresh.py`) clones this repository, edits `map.yaml` and opens one pull request here; `control/fazio_reapply` reads `sources/fazio/notes/course/` and `fazio-applied/` from the checkout.
+
+## Optimize pass (2026-12-06, fleet#2926)
+428 entries to 375. 11 duplicates (same upstream URL) merged into the stronger entry, each old slug kept as `aliases:` on the keeper; 41 entries nothing referenced (fleet repo, specs, this kit) and one dead one (archived bors-ng) deleted; 3 dead or archived pointers dropped; the 2 entries with `how: null` fixed; every entry now carries `feeds:`. `scripts/check-map.py` enforces `how`, `feeds` and alias hygiene.

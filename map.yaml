@@ -83,6 +83,7 @@ owned:                                  # material we OWN that the entries only 
 entries:
 - id: oneshot-agentskills
   domain: agents-tools
+  feeds: [platform]
   target: Agent Skills (SKILL.md) standard
   kind: doc
   evidence: read
@@ -97,6 +98,8 @@ entries:
   role: copied_design
 - id: agents-anthropic-c-compiler
   domain: agents-fleets
+  feeds: [platform]
+  aliases: [engine-anthropic-claim-files]
   target: Building a C compiler with parallel Claudes (Carlini, 2026-02-05)
   kind: doc
   evidence: read
@@ -112,6 +115,7 @@ entries:
   refs:
 - id: agents-claude-code-best-practices
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code best practices (docs)
   kind: doc
   evidence: read
@@ -128,6 +132,7 @@ entries:
   refs:
 - id: agents-claude-code-channels
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code channels
   kind: doc
   evidence: verify
@@ -142,6 +147,7 @@ entries:
   role: runs
 - id: agents-claude-headless-and-memory
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code headless (claude -p) and memory docs
   kind: doc
   evidence: verify
@@ -158,6 +164,7 @@ entries:
   role: runs
 - id: agents-claude-code-hooks
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code hooks
   kind: doc
   evidence: read
@@ -174,6 +181,7 @@ entries:
   role: runs
 - id: agents-claude-code-plugins-marketplaces
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code plugins, marketplaces, anthropics/claude-plugins-official
   kind: repo
   evidence: verify
@@ -192,6 +200,7 @@ entries:
   role: runs
 - id: agents-claude-code-skills
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code skills (SKILL.md)
   kind: doc
   evidence: read
@@ -209,6 +218,7 @@ entries:
   refs:
 - id: agents-cognition-dont-build-multi-agents
   domain: agents-tools
+  feeds: [platform]
   target: 'Cognition: Don''t Build Multi-Agents (2025-06-12)'
   kind: company
   evidence: read
@@ -227,6 +237,7 @@ entries:
   role: copied_design
 - id: agents-cursor-cloud
   domain: agents-fleets
+  feeds: [platform]
   target: Cursor background/cloud agents
   kind: company
   evidence: read
@@ -244,6 +255,8 @@ entries:
   role: copied_design
 - id: agents-cursor-scaling-agents
   domain: agents-fleets
+  feeds: [platform]
+  aliases: [engine-cursor-optimistic-concurrency]
   target: 'Cursor: Scaling agents and Self-driving codebases (2026-01-14)'
   kind: company
   evidence: read
@@ -262,6 +275,7 @@ entries:
   refs:
 - id: agents-anthropic-context-engineering
   domain: agents-tools
+  feeds: [platform]
   target: Effective context engineering for AI agents (2025-09-29)
   kind: doc
   evidence: read
@@ -277,6 +291,8 @@ entries:
   refs:
 - id: agents-anthropic-effective-harnesses
   domain: agents-harness
+  feeds: [platform]
+  aliases: [agents-anthropic-harness]
   target: Effective harnesses for long-running agents (Anthropic, 2025-11-26)
   kind: doc
   evidence: read
@@ -293,6 +309,7 @@ entries:
   refs:
 - id: agents-anthropic-agent-skills-post
   domain: agents-tools
+  feeds: [platform]
   target: Equipping agents for the real world with Agent Skills
   kind: doc
   evidence: verify
@@ -310,6 +327,8 @@ entries:
   role: copied_design
 - id: agents-factory-missions-deepen
   domain: agents-fleets
+  feeds: [platform]
+  aliases: [agents-factory-validation]
   target: Factory Missions architecture (2026-04-10)
   kind: company
   evidence: read
@@ -328,6 +347,7 @@ entries:
   refs:
 - id: agents-anthropic-harness-design
   domain: agents-tools
+  feeds: [platform]
   target: Harness design for long-running application development (Anthropic Labs, 2026-03-24)
   kind: doc
   evidence: read
@@ -343,6 +363,7 @@ entries:
   refs:
 - id: agents-anthropic-multiagent-research-deepen
   domain: agents-fleets
+  feeds: [platform]
   target: How we built our multi-agent research system (2025-06-13)
   kind: doc
   evidence: read
@@ -358,6 +379,7 @@ entries:
   refs:
 - id: agents-mcp
   domain: agents-harness
+  feeds: [platform]
   target: Model Context Protocol
   kind: system
   evidence: verify
@@ -374,6 +396,8 @@ entries:
   role: runs
 - id: agents-anthropic-project-vend
   domain: agents-harness
+  feeds: [platform]
+  aliases: [project-vend]
   target: Project Vend phase 1 and 2 (2025-06-27; 2025-12-18)
   kind: doc
   evidence: read
@@ -391,6 +415,7 @@ entries:
   refs:
 - id: agents-yegge-gastown-deepen
   domain: agents-fleets
+  feeds: [platform]
   target: 'Steve Yegge: Gas Town and Beads'
   kind: person
   evidence: read
@@ -411,6 +436,7 @@ entries:
   refs:
 - id: agents-anthropic-components-of-agent-memory
   domain: agents-harness
+  feeds: [platform]
   target: The components of agent memory (Anthropic, 2025-11-06)
   kind: doc
   evidence: read
@@ -427,6 +453,7 @@ entries:
   role: copied_design
 - id: agents-anthropic-skills-repo
   domain: agents-tools
+  feeds: [platform]
   target: anthropics/skills (official skills repo, 202k stars)
   kind: repo
   evidence: read
@@ -443,6 +470,7 @@ entries:
   role: runs
 - id: agents-anthropic-official-plugins-catalog
   domain: agents-tools
+  feeds: [platform]
   target: 'claude-plugins-official plugins: ralph-loop, code-review, pr-review-toolkit, hookify, plugin-dev, mcp-server-dev, agent-sdk-dev'
   kind: repo
   evidence: read
@@ -461,6 +489,7 @@ entries:
   role: runs
 - id: agents-humanlayer-12-factor
   domain: agents-harness
+  feeds: [platform]
   target: 12-Factor Agents (Dex Horthy, HumanLayer, 27k stars)
   kind: repo
   evidence: read
@@ -476,6 +505,7 @@ entries:
   role: prior_art
 - id: agents-addy-osmani-code-agent-orchestra
   domain: agents-tools
+  feeds: [platform]
   target: 'Addy Osmani: The Code Agent Orchestra (2026-03-26)'
   kind: person
   evidence: read
@@ -493,6 +523,7 @@ entries:
   role: copied_design
 - id: agents-amp-sourcegraph
   domain: agents-tools
+  feeds: [platform]
   target: Amp (Sourcegraph) manual and How I use Amp
   kind: company
   evidence: read
@@ -510,30 +541,9 @@ entries:
   ring: assess
   role: prior_art
   refs:
-- id: agents-anthropic-harness
-  domain: agents-harness
-  target: Anthropic long-running harness
-  kind: company
-  evidence: read
-  pointers:
-    blog:
-    - https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
-    - https://www.anthropic.com/engineering/harness-design-long-running-apps
-    - https://www.anthropic.com/engineering/building-c-compiler
-    docs:
-    - https://code.claude.com/docs/en/worktrees.md
-    - https://code.claude.com/docs/en/headless.md
-    - https://code.claude.com/docs/en/agent-teams.md
-  copy: feature list JSON with passes:false, progress file + git log, separate evaluator driving the running app, sprint contract before coding, worktree per task
-  decided_where: RN/clone_anthropic_cursor.md; RN/clone_anthropic_deep.md; RN/verification_design.md; RN/git_version_control.md
-  last_checked: 2026-11-29
-  owner: architect
-  how: copy
-  pointers.blog: https://www.anthropic.com/research/effective-harnesses-for-long-running-agents, .../harness-design-long-running-apps, .../building-c-compiler
-  ring: assess
-  role: prior_art
 - id: agents-anthropic-multiagent-research
   domain: agents-harness
+  feeds: [platform]
   target: Anthropic multi-agent research system and Project Vend
   kind: company
   evidence: read
@@ -551,6 +561,7 @@ entries:
   role: prior_art
 - id: agents-ronacher-the-coming-loop
   domain: agents-harness
+  feeds: [platform]
   target: 'Armin Ronacher: The Coming Loop (2026-06-23)'
   kind: person
   evidence: read
@@ -568,6 +579,7 @@ entries:
   role: prior_art
 - id: agents-anthropic-sandboxing
   domain: agents-tools
+  feeds: [platform]
   target: 'Beyond permission prompts: Claude Code sandboxing (Anthropic, 2025-10-20)'
   kind: doc
   evidence: read
@@ -585,6 +597,7 @@ entries:
   role: runs
 - id: agents-anthropic-building-effective-agents
   domain: agents-harness
+  feeds: [platform]
   target: Building effective agents (2024-12-19)
   kind: doc
   evidence: verify
@@ -599,6 +612,7 @@ entries:
   role: copied_design
 - id: agents-claude-agent-sdk
   domain: agents-tools
+  feeds: [platform]
   target: Claude Agent SDK (python repo and docs)
   kind: repo
   evidence: verify
@@ -614,27 +628,9 @@ entries:
   pointers.repo: add https://github.com/anthropics/claude-agent-sdk-typescript (1.9k stars, pushed 2026-11-25), https://code.claude.com/docs/en/agent-sdk/subagents, https://code.claude.com/docs/en/agent-sdk/hosting
   ring: assess
   role: runs
-- id: agents-anthropic-auto-mode
-  domain: agents-tools
-  target: Claude Code auto mode (Anthropic, 2026-03-25)
-  kind: doc
-  evidence: read
-  pointers:
-    blog: https://www.anthropic.com/research/claude-code-auto-mode
-    docs:
-    - https://code.claude.com/docs/en/permission-modes
-    - https://code.claude.com/docs/en/auto-mode-config
-  copy: A two-stage transcript classifier (fast filter, then reasoned review) vets each tool call and blocks force-push, data exfiltration and credential hunting; measured 0.4 percent false positives and
-    17 percent false negatives on overeager actions; a denial returns to the agent as a tool result, and after 3 consecutive or 20 total denials the session escalates (headless claude -p terminates). So
-    it narrows risk but is not a security boundary; pair it with the sandbox.
-  decided_where: RN/rk_agents_engine 2026-11-29
-  last_checked: '2026-11-29'
-  owner: architect
-  how: run
-  ring: assess
-  role: runs
 - id: agents-claude-scheduled-tasks
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code scheduled tasks (formerly routines) and self-hosted environments
   kind: doc
   evidence: read
@@ -653,6 +649,7 @@ entries:
   role: runs
 - id: agents-claude-code-subagents
   domain: agents-tools
+  feeds: [platform]
   target: Claude Code subagents and agent teams
   kind: doc
   evidence: verify
@@ -669,6 +666,7 @@ entries:
   role: runs
 - id: agents-claude-managed-agents
   domain: agents-tools
+  feeds: [platform]
   target: Claude Managed Agents (beta, header managed-agents-2026-04-01)
   kind: product
   evidence: read
@@ -686,6 +684,7 @@ entries:
   role: copied_design
 - id: agents-every-compound
   domain: agents-fleets
+  feeds: [platform]
   target: 'Every: compound engineering'
   kind: company
   evidence: verify
@@ -701,6 +700,7 @@ entries:
   refs:
 - id: agents-huntley-ralph
   domain: agents-tools
+  feeds: [platform]
   target: 'Geoffrey Huntley: Ralph loop'
   kind: person
   evidence: verify
@@ -716,6 +716,7 @@ entries:
   refs:
 - id: agents-anthropic-advanced-tool-use
   domain: agents-tools
+  feeds: [platform]
   target: Introducing advanced tool use (Anthropic, 2025-11-24)
   kind: doc
   evidence: read
@@ -732,6 +733,7 @@ entries:
   role: copied_design
 - id: agents-mcp-registry-and-servers
   domain: agents-tools
+  feeds: [platform]
   target: MCP Registry and reference servers (modelcontextprotocol, 7.5k and 92k stars)
   kind: repo
   evidence: read
@@ -751,6 +753,7 @@ entries:
   role: runs
 - id: agents-manus-url-fix
   domain: agents-tools
+  feeds: [platform]
   target: 'Manus: Context Engineering for AI Agents (2025)'
   kind: company
   evidence: verify
@@ -765,6 +768,7 @@ entries:
   role: prior_art
 - id: agents-openhands
   domain: agents-tools
+  feeds: [platform]
   target: OpenHands (All-Hands-AI)
   kind: repo
   evidence: read
@@ -781,6 +785,7 @@ entries:
   refs:
 - id: agents-orchestrator-inc
   domain: agents-harness
+  feeds: [platform]
   target: Orchestrator.inc agent-orchestrator (15k stars, was ComposioHQ)
   kind: repo
   evidence: read
@@ -797,6 +802,7 @@ entries:
   refs:
 - id: agents-pi-harness
   domain: agents-tools
+  feeds: [platform]
   target: Pi (earendil-works/pi, 125k stars; Mario Zechner, now Earendil with Armin Ronacher)
   kind: repo
   evidence: read
@@ -813,6 +819,7 @@ entries:
   role: prior_art
 - id: agents-anthropic-infrastructure-noise
   domain: agents-harness
+  feeds: [platform]
   target: Quantifying infrastructure noise in agentic coding evals (Anthropic, 2026-02-05)
   kind: doc
   evidence: read
@@ -828,6 +835,7 @@ entries:
   role: prior_art
 - id: agents-mini-swe-agent
   domain: agents-fleets
+  feeds: [platform]
   target: SWE-agent mini-swe-agent (10k stars)
   kind: repo
   evidence: verify
@@ -842,6 +850,7 @@ entries:
   role: prior_art
 - id: agents-simon-willison
   domain: agents-tools
+  feeds: [platform]
   target: 'Simon Willison: Agentic engineering patterns, designing agentic loops'
   kind: person
   evidence: read
@@ -859,6 +868,7 @@ entries:
   role: copied_design
 - id: agents-anthropic-writing-tools
   domain: agents-harness
+  feeds: [platform]
   target: Writing effective tools for agents
   kind: doc
   evidence: verify
@@ -874,6 +884,7 @@ entries:
   role: copied_design
 - id: agents-ruflo
   domain: agents-tools
+  feeds: [platform]
   target: ruvnet/ruflo (was claude-flow, 83k stars)
   kind: repo
   evidence: read
@@ -889,6 +900,7 @@ entries:
   role: prior_art
 - id: agents-anthropic-evals-and-mcp-code
   domain: agents-tools
+  feeds: [platform]
   target: 'split: keep Demystifying evals (2026-01-09); code-execution-with-mcp joins agents-anthropic-advanced-tool-use'
   kind: doc
   evidence: verify
@@ -905,6 +917,7 @@ entries:
   role: runs
 - id: agents-frameworks-not-adopted
   domain: agents-tools
+  feeds: [platform]
   target: 'Agent frameworks: LangGraph 45k, CrewAI 61k, OpenAI Agents SDK 31k, Google ADK 22k, Mastra 30k stars'
   kind: repo
   evidence: read
@@ -923,38 +936,9 @@ entries:
   how: copy
   ring: hold
   role: copied_design
-- id: agents-factory-validation
-  domain: agents-fleets
-  target: Factory Missions
-  kind: company
-  evidence: read
-  pointers:
-    docs: https://factory.ai/news/missions-architecture
-  copy: validation contract written before implementation, fresh validators per milestone, failure spawns fix tasks
-  decided_where: RN/done_means_live.md; RN/verification_design.md
-  last_checked: 2026-11-29
-  owner: architect
-  how: copy
-  pointers.docs: https://factory.com/news/missions-architecture
-  ring: hold
-  role: copied_design
-- id: agents-claude-code-action
-  domain: agents-tools
-  target: anthropics/claude-code-action
-  kind: repo
-  evidence: verify
-  pointers:
-    repo: https://github.com/anthropics/claude-code-action
-    docs: https://code.claude.com/docs/en/github-actions
-  copy: optional PR review only; see cicd-claude-code-action (rejected as runner). A review that comments, never merges, is a possible independent verifier for UPG 6
-  decided_where: RN/copy_map_and_cicd.md
-  last_checked: 2026-11-28
-  owner: ops
-  how: copy
-  ring: hold
-  role: copied_design
 - id: agents-superpowers-off
   domain: agents-tools
+  feeds: [platform]
   target: obra/superpowers (329k stars)
   kind: repo
   evidence: read
@@ -969,6 +953,7 @@ entries:
   role: copied_design
 - id: board-task-contract
   domain: board
+  feeds: [platform]
   target: Agent platform task contracts, spec-driven workflows
   kind: doc
   evidence: read
@@ -987,6 +972,7 @@ entries:
   role: runs
 - id: board-github-projects
   domain: board
+  feeds: [platform]
   target: GitHub Issues + Projects v2 as the queue
   kind: product
   evidence: read
@@ -1005,6 +991,7 @@ entries:
   role: runs
 - id: board-fumadocs-feed
   domain: board
+  feeds: [platform]
   target: docs.utopiamodels.ai feed (Fumadocs) copy target
   kind: doc
   evidence: read
@@ -1020,6 +1007,7 @@ entries:
   role: copied_design
 - id: board-backstage-adr
   domain: board
+  feeds: [platform]
   target: 'split: keep descriptor-format; others are references'
   kind: doc
   evidence: read
@@ -1039,6 +1027,7 @@ entries:
   role: copied_design
 - id: board-agents-md
   domain: board
+  feeds: [platform]
   target: AGENTS.md open format (agentsmd/agents.md, 25.7k stars)
   kind: doc
   evidence: read
@@ -1054,6 +1043,7 @@ entries:
   role: prior_art
 - id: board-backlog-md
   domain: board
+  feeds: [platform]
   target: Backlog.md (MrLesk, 7.5k stars)
   kind: repo
   evidence: read
@@ -1069,6 +1059,7 @@ entries:
   role: copied_design
 - id: board-beads
   domain: board
+  feeds: [platform]
   target: Beads (gastownhall/beads, 29k stars)
   kind: repo
   evidence: read
@@ -1085,6 +1076,7 @@ entries:
   role: copied_design
 - id: board-linear-agents
   domain: board
+  feeds: [platform]
   target: Linear agents API
   kind: system
   evidence: verify
@@ -1101,6 +1093,7 @@ entries:
   role: prior_art
 - id: board-openspec
   domain: board
+  feeds: [platform]
   target: OpenSpec (Fission-AI, 76k stars)
   kind: repo
   evidence: verify
@@ -1115,6 +1108,7 @@ entries:
   role: prior_art
 - id: board-plane-taskmaster-rejected
   domain: board
+  feeds: [platform]
   target: Plane (63k stars) and claude-task-master (28.6k stars, last push 2026-04-28)
   kind: repo
   evidence: read
@@ -1131,6 +1125,7 @@ entries:
   role: copied_design
 - id: cicd-cursor-bugbot
   domain: ci_cd
+  feeds: [platform]
   target: Cursor Bugbot and Cloud Agent
   kind: company
   evidence: read
@@ -1150,6 +1145,7 @@ entries:
   role: copied_design
 - id: cicd-selfhosted-runners
   domain: ci_cd
+  feeds: [platform]
   target: GitHub self-hosted runners (already on ra, ra, our servers)
   kind: product
   evidence: read
@@ -1166,6 +1162,7 @@ entries:
   role: runs
 - id: cicd-arc-runners
   domain: ci_cd
+  feeds: [platform]
   target: Actions Runner Controller (actions/actions-runner-controller, 6.7k stars)
   kind: repo
   evidence: read
@@ -1181,6 +1178,8 @@ entries:
   role: prior_art
 - id: cicd-claude-code-action
   domain: ci_cd
+  feeds: [platform]
+  aliases: [agents-claude-code-action]
   target: Anthropic claude-code-action and Code Review
   kind: repo
   evidence: read
@@ -1196,6 +1195,7 @@ entries:
   role: prior_art
 - id: cicd-anthropic-review-stack
   domain: ci_cd
+  feeds: [platform]
   target: 'Anthropic review plugins: code-review, pr-review-toolkit, claude-code-security-review'
   kind: repo
   evidence: read
@@ -1214,6 +1214,7 @@ entries:
   role: runs
 - id: cicd-buildkite-dagger-woodpecker
   domain: ci_cd
+  feeds: [platform]
   target: Buildkite, Dagger, Woodpecker
   kind: system
   evidence: read
@@ -1232,6 +1233,7 @@ entries:
   role: prior_art
 - id: cicd-devin-openhands-factory
   domain: ci_cd
+  feeds: [platform]
   target: Devin, OpenHands, Factory
   kind: company
   evidence: read
@@ -1251,6 +1253,7 @@ entries:
   role: prior_art
 - id: cicd-forgejo-gitea-actions
   domain: ci_cd
+  feeds: [platform]
   target: Forgejo and Gitea Actions (self-hosted forges)
   kind: system
   evidence: read
@@ -1270,6 +1273,7 @@ entries:
   role: prior_art
 - id: cicd-gh-aw
   domain: ci_cd
+  feeds: [platform]
   target: GitHub Agentic Workflows (gh-aw, 5.7k stars)
   kind: repo
   evidence: read
@@ -1286,6 +1290,7 @@ entries:
   role: runs
 - id: cicd-copilot-agent
   domain: ci_cd
+  feeds: [platform]
   target: GitHub Copilot coding agent
   kind: product
   evidence: read
@@ -1302,6 +1307,7 @@ entries:
   refs:
 - id: cicd-kodiak
   domain: ci_cd
+  feeds: [platform]
   target: Kodiak (chdsbd/kodiak, 1.1k stars, self-hostable)
   kind: repo
   evidence: verify
@@ -1320,6 +1326,7 @@ entries:
   role: prior_art
 - id: cicd-mergify
   domain: ci_cd
+  feeds: [platform]
   target: Mergify merge queue
   kind: company
   evidence: read
@@ -1336,6 +1343,7 @@ entries:
   role: runs
 - id: cicd-anthropic-scion-no-queue
   domain: ci_cd
+  feeds: [platform]
   target: Redesigning source control at Anthropic (Scion, 2026-10-13)
   kind: doc
   evidence: read
@@ -1351,6 +1359,7 @@ entries:
   role: prior_art
 - id: cicd-zuul-gating
   domain: ci_cd
+  feeds: [platform]
   target: Zuul speculative gating (OpenStack, self-hosted, free)
   kind: system
   evidence: read
@@ -1367,6 +1376,7 @@ entries:
   role: prior_art
 - id: cicd-nektos-act
   domain: ci_cd
+  feeds: [platform]
   target: nektos/act (72.8k stars)
   kind: repo
   evidence: read
@@ -1381,6 +1391,7 @@ entries:
   role: runs
 - id: cicd-rust-lang-bors
   domain: ci_cd
+  feeds: [platform]
   target: rust-lang/bors (production queue of the Rust compiler)
   kind: repo
   evidence: read
@@ -1398,6 +1409,7 @@ entries:
   role: copied_design
 - id: cicd-gh-merge-queue
   domain: ci_cd
+  feeds: [platform]
   target: GitHub merge queue
   kind: product
   evidence: read
@@ -1412,6 +1424,7 @@ entries:
   role: copied_design
 - id: cicd-graphite
   domain: ci_cd
+  feeds: [platform]
   target: Graphite merge queue
   kind: company
   evidence: read
@@ -1424,22 +1437,9 @@ entries:
   how: copy
   ring: hold
   role: copied_design
-- id: cicd-bors-ng
-  domain: ci_cd
-  target: bors-ng
-  kind: repo
-  evidence: read
-  pointers:
-    repo: https://github.com/bors-ng/bors-ng
-  copy: Beaten by rust-lang/bors (cicd-rust-lang-bors, same r+ then serial auto build, active 2026); bors-ng stays rejected.
-  decided_where: RN/copy_map_and_cicd.md
-  last_checked: 2026-11-29
-  owner: ops
-  how: copy
-  ring: hold
-  role: copied_design
 - id: compute-seat-capacity
   domain: compute
+  feeds: [platform]
   target: Claude subscription seats (setup-token)
   kind: doc
   evidence: read
@@ -1457,6 +1457,7 @@ entries:
   role: runs
 - id: compute-modal
   domain: compute
+  feeds: [platform]
   target: Modal (Starter plan)
   kind: company
   ring: trial
@@ -1482,6 +1483,7 @@ entries:
   role: runs
 - id: hosting-stack
   domain: compute
+  feeds: [platform]
   target: Free hosting stack (Cloudflare Pages/Workers/R2/Tunnel, Ra and our servers, startup credits)
   kind: doc
   evidence: read
@@ -1499,6 +1501,7 @@ entries:
   role: runs
 - id: compute-credits
   domain: compute
+  feeds: [platform]
   target: AWS Activate and Cloudflare startup credit programs
   kind: doc
   evidence: read
@@ -1522,6 +1525,7 @@ entries:
   role: copied_design
 - id: compute-daytona
   domain: compute
+  feeds: [platform]
   target: Daytona sandboxes (hosted)
   kind: company
   ring: assess
@@ -1532,7 +1536,6 @@ entries:
     - https://docs.daytona.io/
     - https://www.daytona.io/pricing
     pricing: https://www.daytona.io/startups
-    repo: https://github.com/daytonaio/daytona
   copy: 'Per-second billed sandboxes match one-shot job shape (2 vCPU, 4 GiB, 12 min = about $0.033/job at $0.0504/vCPU-h + $0.0162/GiB-h, our arithmetic from the 11-28 note). $200 signup credit without
     a card; startup program $10K on acceptance, page says up to $100K, reply ''in an hour, or a few''. Apply as the Eagle Eye product, not as an agency. Repo is archived: hosted service only, and keep the
     job spec provider-neutral (see compute-skypilot) so a Daytona change cannot strand us.'
@@ -1550,6 +1553,7 @@ entries:
   role: runs
 - id: compute-e2b
   domain: compute
+  feeds: [platform]
   target: E2B sandboxes and startup program
   kind: company
   ring: assess
@@ -1573,6 +1577,7 @@ entries:
   role: runs
 - id: compute-offload-pattern
   domain: compute
+  feeds: [platform]
   target: Factory BYOM, Devin Outposts, OpenHands remote sandbox
   kind: company
   evidence: read
@@ -1593,6 +1598,7 @@ entries:
   role: prior_art
 - id: compute-fly-machines
   domain: compute
+  feeds: [platform]
   target: Fly.io Machines
   kind: company
   ring: assess
@@ -1616,6 +1622,7 @@ entries:
   role: prior_art
 - id: compute-github-codespaces
   domain: compute
+  feeds: [platform]
   target: GitHub Codespaces (free monthly quota)
   kind: system
   ring: assess
@@ -1623,7 +1630,6 @@ entries:
   how: run
   pointers:
     docs: https://docs.github.com/en/billing/concepts/product-billing/github-codespaces
-    pricing: https://github.com/features/codespaces
   copy: 'Personal accounts get 120 core-hours/month on Free, 180 on Pro (a 2-core machine burns 2 core-hours per hour, so 60 or 90 real hours), 15/20 GB-month storage; without a payment method usage stops
     at the quota. A dev-environment quota, not a batch runner: use only as an overflow sandbox for PR checks that need a clean full environment (gh codespace create). Do not plan capacity on it.'
   decided_where: this pass
@@ -1636,6 +1642,7 @@ entries:
   role: prior_art
 - id: compute-microsoft-startups
   domain: compute
+  feeds: [platform]
   target: Microsoft for Startups (self-service Azure credits)
   kind: doc
   ring: assess
@@ -1654,6 +1661,7 @@ entries:
   role: copied_design
 - id: compute-oracle-always-free
   domain: compute
+  feeds: [platform]
   target: Oracle Cloud Always Free (Arm A1)
   kind: doc
   ring: assess
@@ -1673,6 +1681,7 @@ entries:
   role: prior_art
 - id: compute-skypilot
   domain: compute
+  feeds: [platform]
   target: SkyPilot
   kind: repo
   ring: assess
@@ -1691,6 +1700,7 @@ entries:
   role: copied_design
 - id: compute-aws-runners
   domain: compute
+  feeds: [platform]
   target: terraform-aws-github-runner and RunsOn
   kind: repo
   evidence: read
@@ -1708,6 +1718,7 @@ entries:
   role: copied_design
 - id: compute-runpod
   domain: compute
+  feeds: [platform]
   target: RunPod (serverless and pods)
   kind: company
   ring: hold
@@ -1731,6 +1742,7 @@ entries:
   role: runs
 - id: desks-anthropic-computer-use
   domain: desks
+  feeds: [platform]
   target: Anthropic computer use tool and quickstart
   kind: doc
   evidence: read
@@ -1746,6 +1758,7 @@ entries:
   role: copied_design
 - id: desks-stagehand-skyvern-browseruse
   domain: desks
+  feeds: [platform]
   target: Stagehand, Skyvern, Browser Use
   kind: repo
   evidence: read
@@ -1763,6 +1776,7 @@ entries:
   role: runs
 - id: desks-agent-s
   domain: desks
+  feeds: [platform]
   target: Agent-S (simular-ai)
   kind: repo
   evidence: read
@@ -1777,6 +1791,7 @@ entries:
   role: prior_art
 - id: desks-kernel-neko-selkies
   domain: desks
+  feeds: [platform]
   target: Kernel, Neko, Selkies
   kind: repo
   evidence: read
@@ -1793,13 +1808,13 @@ entries:
   role: prior_art
 - id: desks-omniparser-ui-tars
   domain: desks
+  feeds: [platform]
   target: OmniParser and UI-TARS (screen grounding)
   kind: repo
   evidence: read
   pointers:
     repo:
     - https://github.com/microsoft/OmniParser
-    - https://github.com/bytedance/UI-TARS-desktop
   copy: 'OmniParser = turn a screenshot into labelled clickable boxes for a vision model (pushed 2026-11-25). UI-TARS-desktop is ARCHIVED (2026-10-09): read only'
   decided_where: new
   last_checked: 2026-11-29
@@ -1809,6 +1824,7 @@ entries:
   role: prior_art
 - id: desks-openai-cua
   domain: desks
+  feeds: [platform]
   target: OpenAI computer use / CUA (Operator)
   kind: doc
   evidence: read
@@ -1824,6 +1840,7 @@ entries:
   role: prior_art
 - id: desks-playwright-mcp-agent-browser
   domain: desks
+  feeds: [platform]
   target: Playwright MCP and agent-browser
   kind: repo
   evidence: read
@@ -1840,6 +1857,7 @@ entries:
   role: runs
 - id: desks-steel-browser
   domain: desks
+  feeds: [platform]
   target: Steel Browser
   kind: repo
   evidence: read
@@ -1854,6 +1872,7 @@ entries:
   role: prior_art
 - id: desks-cua
   domain: desks
+  feeds: [platform]
   target: trycua/cua
   kind: repo
   evidence: read
@@ -1868,6 +1887,7 @@ entries:
   role: copied_design
 - id: eagle-rebuild
   domain: eagle
+  feeds: [hunts]
   target: Eagle rebuild target (copy of Architect upgrade loop)
   kind: doc
   evidence: read
@@ -1882,6 +1902,7 @@ entries:
   role: copied_design
 - id: eagle-granola-fireflies
   domain: eagle
+  feeds: [hunts]
   target: Granola and Fireflies (meeting notes products)
   kind: company
   evidence: read
@@ -1898,6 +1919,7 @@ entries:
   role: prior_art
 - id: eagle-meetily-screenpipe
   domain: eagle
+  feeds: [hunts]
   target: Meetily and Screenpipe (local capture)
   kind: repo
   evidence: read
@@ -1915,6 +1937,7 @@ entries:
   role: prior_art
 - id: eagle-recall-ai
   domain: eagle
+  feeds: [hunts]
   target: Recall.ai (meeting bot API)
   kind: company
   evidence: read
@@ -1930,6 +1953,7 @@ entries:
   role: prior_art
 - id: eagle-meeting-capture-vexa
   domain: eagle
+  feeds: [hunts]
   target: Vexa (open-source meeting bot and transcription API)
   kind: repo
   evidence: read
@@ -1945,6 +1969,7 @@ entries:
   role: runs
 - id: eagle-vizier
   domain: eagle
+  feeds: [hunts]
   target: Vizier into Eagle Eye thesis
   kind: doc
   evidence: read
@@ -1960,6 +1985,7 @@ entries:
   role: copied_design
 - id: engine-buildkite-retry
   domain: engine
+  feeds: [platform]
   target: Buildkite automatic retry
   kind: company
   evidence: read
@@ -1974,6 +2000,8 @@ entries:
   role: copied_design
 - id: engine-gastown
   domain: engine
+  feeds: [platform]
+  aliases: [engine-gastown-witness-deacon]
   target: Gas Town (Refinery serial merge queue, Witness stuck-watcher)
   kind: repo
   evidence: read
@@ -1991,6 +2019,7 @@ entries:
   refs:
 - id: engine-google-sre
   domain: engine
+  feeds: [platform]
   target: Google SRE book (Handling Overload)
   kind: doc
   evidence: read
@@ -2005,6 +2034,7 @@ entries:
   role: copied_design
 - id: engine-k8s-job
   domain: engine
+  feeds: [platform]
   target: Kubernetes Job
   kind: system
   evidence: read
@@ -2019,6 +2049,8 @@ entries:
   role: copied_design
 - id: engine-symphony-spec-deepen
   domain: engine
+  feeds: [platform]
+  aliases: [engine-openai-symphony]
   target: OpenAI Symphony (repo + SPEC.md + announcement)
   kind: repo
   evidence: read
@@ -2027,8 +2059,8 @@ entries:
     spec: https://github.com/openai/symphony/blob/main/SPEC.md
     blog: https://openai.com/index/open-source-codex-orchestration-symphony/
     codex_cloud: https://learn.chatgpt.com/docs/cloud
-  copy: 'supplies the URL missing from engine-openai-symphony. Numbers from SPEC.md: poll 30 s; max_concurrent_agents 10; max_turns 20; failure retry delay = min(10s x 2^(attempt-1), 300 s); clean exit re-checks after 1 s; stall timeout 300 s from last event kills and retries; turn timeout 3600 s as silence interval; states Unclaimed, Claimed, Running, RetryQueued, Released; dispatch order priority then oldest then id; per-issue workspace, agent cwd must be inside it; hooks after_create (fatal), before_run (aborts attempt), after_run and before_remove (ignored), 60 s; WORKFLOW.md YAML front matter plus prompt template, hot-reloaded and last good config kept on bad reload; on retry the issue is re-fetched and the claim released if no longer active. Apache 2.0, engineering preview Round 3 read of the lead: there is no lead agent; the daemon never creates work (dispatch only for active, dispatchable issues). The per-ticket Workpad comment is plan, notes and handoff; success ends at Human Review, which we do not copy.'
-  decided_where: engine-openai-symphony; compare chief-tick.py constants
+  copy: 'supplies the URL the former engine-openai-symphony lacked (merged here). Numbers from SPEC.md: poll 30 s; max_concurrent_agents 10; max_turns 20; failure retry delay = min(10s x 2^(attempt-1), 300 s); clean exit re-checks after 1 s; stall timeout 300 s from last event kills and retries; turn timeout 3600 s as silence interval; states Unclaimed, Claimed, Running, RetryQueued, Released; dispatch order priority then oldest then id; per-issue workspace, agent cwd must be inside it; hooks after_create (fatal), before_run (aborts attempt), after_run and before_remove (ignored), 60 s; WORKFLOW.md YAML front matter plus prompt template, hot-reloaded and last good config kept on bad reload; on retry the issue is re-fetched and the claim released if no longer active. Apache 2.0, engineering preview Round 3 read of the lead: there is no lead agent; the daemon never creates work (dispatch only for active, dispatchable issues). The per-ticket Workpad comment is plan, notes and handoff; success ends at Human Review, which we do not copy.'
+  decided_where: engine-openai-symphony (merged here); compare chief-tick.py constants
   last_checked: '2026-11-30'
   owner: ops
   how: copy
@@ -2037,6 +2069,7 @@ entries:
   refs:
 - id: engine-paperclip
   domain: engine
+  feeds: [platform]
   target: Paperclip
   kind: repo
   evidence: read
@@ -2064,6 +2097,7 @@ entries:
   refs:
 - id: engine-anthropic-managed-agents-post
   domain: engine
+  feeds: [platform]
   target: 'Scaling Managed Agents: decoupling the brain from the hands (Anthropic, 2026-04-08)'
   kind: doc
   evidence: read
@@ -2078,37 +2112,9 @@ entries:
   ring: adopt
   role: copied_design
   refs:
-- id: engine-anthropic-claim-files
-  domain: engine
-  target: Claim by committed file (C compiler harness)
-  kind: pattern
-  evidence: read
-  pointers:
-    blog: https://www.anthropic.com/research/building-c-compiler
-  copy: task lock = a file in current_tasks/ pushed to a shared bare repo, git rejects the second claimant. Cheaper than a DB row but Cursor measured locks as a bottleneck; Paperclip atomic checkout already
-    chosen, keep as fallback only
-  decided_where: not decided
-  last_checked: 2026-11-28
-  owner: ops
-  how: copy
-  ring: assess
-  role: prior_art
-- id: engine-cursor-optimistic-concurrency
-  domain: engine
-  target: Cursor optimistic concurrency over locks
-  kind: pattern
-  evidence: read
-  pointers:
-    blog: https://cursor.com/blog/scaling-agents
-  copy: let workers push and resolve at merge instead of holding locks; pairs with the Refinery serial merge queue
-  decided_where: engine-gastown Refinery
-  last_checked: 2026-11-28
-  owner: ops
-  how: copy
-  ring: assess
-  role: prior_art
 - id: engine-factory-fix-rate
   domain: engine
+  feeds: [platform]
   target: Factory validator loop as the engine's retry unit
   kind: pattern
   evidence: read
@@ -2121,39 +2127,9 @@ entries:
   how: copy
   ring: assess
   role: copied_design
-- id: engine-gastown-witness-deacon
-  domain: engine
-  target: Gas Town Witness / Deacon / Convoys (stuck detection)
-  kind: repo
-  evidence: read
-  pointers:
-    repo: https://github.com/gastownhall/gastown
-  copy: 'stuck detector per worker group plus a patrol loop, and a convoy as the unit that bundles issues. Compare with Symphony 300 s stall rule and pick numbers from Symphony (documented) rather than guess 11-30 correction (round 3): the thresholds are in code (internal/deacon/heartbeat.go: stale 5 min, very stale 20 min; stuck.go: 30 s ping, 3 failures, 5 min cooldown); the docs say never declare stuck from one heartbeat store, cross-check tmux activity. Gas Town is in maintenance mode; copy moving parts from Gas City.'
-  decided_where: engine-gastown
-  last_checked: '2026-11-30'
-  owner: ops
-  how: copy
-  ring: assess
-  role: prior_art
-  refs:
-- id: engine-openai-symphony
-  domain: engine
-  target: OpenAI Symphony SPEC
-  kind: doc
-  evidence: read
-  pointers:
-    docs: https://github.com/openai/symphony/blob/main/SPEC.md
-    repo: https://github.com/openai/symphony
-  copy: 'deterministic single-process dispatcher with claim/retry/stall numbers (chief-tick.py was copied from it) OPERATOR (no LLM lead). Copy the deterministic tick: each tick reconciles running issues first, then validates, then fetches candidates and dispatches while slots remain; the tracker is the truth and a restart re-reads it; stall timeout 300 s with exponential backoff. Do not copy Human Review on every PR.'
-  decided_where: RN/AI fleet task and feature contract/github_as_queue.md; RN/Autonomous fleet infrastructure/fleet_runtime.md
-  last_checked: '2026-11-30'
-  owner: ops
-  how: copy
-  ring: assess
-  role: prior_art
-  refs:
 - id: engine-paperclip-deepen
   domain: engine
+  feeds: [platform]
   target: Paperclip repo (verify primary)
   kind: repo
   evidence: read
@@ -2169,6 +2145,7 @@ entries:
   refs:
 - id: engine-temporal-nomad-celery
   domain: engine
+  feeds: [platform]
   target: Temporal, Nomad, Celery retry policies
   kind: system
   evidence: read
@@ -2187,6 +2164,7 @@ entries:
   role: prior_art
 - id: engine-dagger-container-use
   domain: engine
+  feeds: [platform]
   target: dagger/container-use (4.1k stars)
   kind: repo
   evidence: read
@@ -2209,6 +2187,7 @@ entries:
   decided_where: this file (pending Tyler card)
   last_checked: 2026-11-29
   domain: finance
+  feeds: [finance]
   owner: architect
   how: run
   pointers:
@@ -2222,26 +2201,9 @@ entries:
   ring: trial
   copy_append: ' Add: put a pre-commit gate in front (see fin-litellm-budgets for model calls, fin-stripe-issuing-controls for card spend); caps on recorded usage are the second layer, not the first.'
   role: runs
-- id: project-vend
-  target: Anthropic Project Vend 1 and 2
-  copy: 'Lesson only: an agent given discretion over prices/discounts lost money (below-cost sales, discounts); phase 2 stabilised with scaffolding (CEO agent, tooling, monitoring). No enforced spend cap is described in sources retrieved; secondary outlets disagree on starting budget ($1,000 vs $1,500), unverified. Copy = hard price floor and discount ceiling in code, never in prompt. OPERATOR of a business. Vend 2: discounts down about 80 percent, giveaways halved, but the CEO approved lenient requests about 8 to 1.'
-  decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
-  last_checked: '2026-11-30'
-  domain: finance
-  owner: architect
-  how: copy
-  pointers:
-    docs:
-    - https://www.anthropic.com/research/project-vend-1
-    - https://www.anthropic.com/research/project-vend-2
-    - https://www.anthropic.com/news/project-vend-2
-  evidence: read
-  note: lesson shared with agents-anthropic-project-vend; keep the price floor / discount ceiling rule here only
-  ring: assess
-  role: prior_art
-  refs:
 - id: fin-anthropic-usage-cost-api
   domain: finance
+  feeds: [finance]
   target: Anthropic Usage and Cost API
   kind: doc
   ring: assess
@@ -2262,6 +2224,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: finance
+  feeds: [finance]
   owner: architect
   how: run
   pointers:
@@ -2273,6 +2236,7 @@ entries:
   role: prior_art
 - id: fin-finops-framework
   domain: finance
+  feeds: [finance]
   target: FinOps Foundation framework (Inform, Optimize, Operate)
   kind: doc
   ring: assess
@@ -2289,6 +2253,7 @@ entries:
   role: prior_art
 - id: fin-langfuse-cost
   domain: finance
+  feeds: [finance]
   target: Langfuse cost tracking per trace
   kind: repo
   ring: assess
@@ -2305,6 +2270,7 @@ entries:
   role: prior_art
 - id: fin-litellm-budgets
   domain: finance
+  feeds: [finance]
   target: LiteLLM proxy budgets (team / key)
   kind: repo
   ring: assess
@@ -2330,6 +2296,7 @@ entries:
   role: runs
 - id: fin-portkey-budgets
   domain: finance
+  feeds: [finance]
   target: Portkey gateway budget limits
   kind: company
   ring: assess
@@ -2351,6 +2318,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: finance
+  feeds: [finance]
   owner: architect
   how: copy
   pointers:
@@ -2362,6 +2330,7 @@ entries:
   role: prior_art
 - id: fin-stripe-issuing-controls
   domain: finance
+  feeds: [finance]
   target: Stripe Issuing spending controls
   kind: doc
   ring: assess
@@ -2383,9 +2352,9 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: finance
+  feeds: [finance]
   owner: architect
   how: copy
-  how: null
   pointers:
     repo: https://github.com/akaunting/akaunting
   evidence: read
@@ -2397,9 +2366,9 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: finance
+  feeds: [finance]
   owner: architect
   how: copy
-  how: null
   pointers:
     repo: https://github.com/bigcapitalhq/bigcapital
   evidence: read
@@ -2411,6 +2380,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: finance
+  feeds: [finance]
   owner: architect
   how: copy
   pointers:
@@ -2422,6 +2392,7 @@ entries:
   role: copied_design
 - id: fin-opencost
   domain: finance
+  feeds: [finance]
   target: OpenCost
   kind: repo
   ring: hold
@@ -2438,6 +2409,7 @@ entries:
   role: copied_design
 - id: inbound-matrix-mautrix
   domain: inbound
+  feeds: [roosts]
   target: Beeper architecture = Matrix Synapse + mautrix bridges
   kind: repo
   evidence: read
@@ -2459,6 +2431,7 @@ entries:
   role: copied_design
 - id: inbound-intercom-fin-handoff
   domain: inbound
+  feeds: [roosts]
   target: Intercom Fin handoff
   kind: company
   evidence: read
@@ -2473,6 +2446,7 @@ entries:
   role: copied_design
 - id: inbound-eagle-event-filter
   domain: inbound
+  feeds: [roosts]
   target: PagerDuty dedup_key + Alertmanager grouping
   kind: system
   evidence: read
@@ -2489,6 +2463,7 @@ entries:
   role: copied_design
 - id: inbound-beeper-desktop-api
   domain: inbound
+  feeds: [roosts]
   target: Beeper Desktop API and MCP (local API over the user's Beeper accounts)
   kind: system
   evidence: read
@@ -2504,6 +2479,7 @@ entries:
   role: prior_art
 - id: inbound-beeper-bridge-manager
   domain: inbound
+  feeds: [roosts]
   target: Beeper bridge-manager (self-hosted bridge runner)
   kind: repo
   evidence: read
@@ -2519,6 +2495,7 @@ entries:
   role: prior_art
 - id: inbound-chatwoot-front
   domain: inbound
+  feeds: [roosts]
   target: Chatwoot, Front, HubSpot ownership model
   kind: company
   evidence: read
@@ -2533,6 +2510,7 @@ entries:
   role: prior_art
 - id: inbound-matrix-bridges-list
   domain: inbound
+  feeds: [roosts]
   target: Matrix bridges ecosystem index
   kind: doc
   evidence: read
@@ -2547,6 +2525,7 @@ entries:
   role: prior_art
 - id: inbound-mindroom
   domain: inbound
+  feeds: [roosts]
   target: MindRoom
   kind: repo
   evidence: read
@@ -2561,6 +2540,7 @@ entries:
   role: prior_art
 - id: inbound-texts-com
   domain: inbound
+  feeds: [roosts]
   target: Texts.com (TextsHQ, unified inbox client)
   kind: company
   evidence: read
@@ -2576,6 +2556,7 @@ entries:
   role: prior_art
 - id: inbound-matrix-nio-sdk
   domain: inbound
+  feeds: [roosts]
   target: matrix-nio and matrix-rust-sdk (bot clients)
   kind: repo
   evidence: read
@@ -2592,6 +2573,7 @@ entries:
   role: prior_art
 - id: inbound-mautrix-bridge-set
   domain: inbound
+  feeds: [roosts]
   target: mautrix bridges beyond WhatsApp/gmessages/LinkedIn (Signal, Telegram, Meta, Discord)
   kind: repo
   evidence: read
@@ -2612,6 +2594,7 @@ entries:
   role: runs
 - id: oneshot-eagle-eye-kit
   domain: one_shot
+  feeds: [hunts]
   target: Eagle Eye resource kit (library/)
   kind: repo
   evidence: read
@@ -2631,6 +2614,7 @@ entries:
   role: runs
 - id: oneshot-fabric-overlay
   domain: one_shot
+  feeds: [hunts]
   target: Fabric patterns (same-name override)
   kind: repo
   evidence: read
@@ -2645,6 +2629,7 @@ entries:
   role: copied_design
 - id: oneshot-lovable-prompting
   domain: one_shot
+  feeds: [hunts]
   target: Lovable prompting guide (docs.lovable.dev)
   kind: doc
   evidence: read
@@ -2660,6 +2645,7 @@ entries:
   role: copied_design
 - id: oneshot-v0-prompt-formula
   domain: one_shot
+  feeds: [hunts]
   target: Vercel "How to prompt v0"
   kind: doc
   evidence: read
@@ -2676,6 +2662,7 @@ entries:
   role: copied_design
 - id: oneshot-templates-products
   domain: one_shot
+  feeds: [hunts]
   target: Clay University, n8n templates, 11x
   kind: company
   evidence: read
@@ -2693,6 +2680,7 @@ entries:
   role: prior_art
 - id: oneshot-open-lovable
   domain: one_shot
+  feeds: [hunts]
   target: Firecrawl open-lovable (clone any website as a React app, MIT, ~29k stars)
   kind: repo
   evidence: read
@@ -2708,6 +2696,7 @@ entries:
   role: copied_design
 - id: oneshot-showcases
   domain: one_shot
+  feeds: [hunts]
   target: Lovable templates (official gallery), Replit Agent docs
   kind: doc
   evidence: verify
@@ -2726,6 +2715,7 @@ entries:
   role: prior_art
 - id: oneshot-screenshot-to-code
   domain: one_shot
+  feeds: [hunts]
   target: abi/screenshot-to-code
   kind: repo
   evidence: verify
@@ -2740,6 +2730,7 @@ entries:
   role: copied_design
 - id: n8n-loom-script-from-upwork
   domain: one_shot
+  feeds: [hunts]
   target: n8n template 11965 "personalized Loom video scripts from Upwork jobs with Claude"
   kind: repo
   evidence: verify
@@ -2755,6 +2746,7 @@ entries:
   role: copied_design
 - id: oneshot-bolt-diy
   domain: one_shot
+  feeds: [hunts]
   target: stackblitz-labs/bolt.diy (open Bolt)
   kind: repo
   evidence: verify
@@ -2771,6 +2763,7 @@ entries:
   role: prior_art
 - id: oneshot-system-prompts
   domain: one_shot
+  feeds: [hunts]
   target: x1xhlol/system-prompts-and-models-of-ai-tools (collected v0, Lovable, Bolt, Replit prompts)
   kind: repo
   evidence: verify
@@ -2785,6 +2778,7 @@ entries:
   role: prior_art
 - id: ops-google-sre-incident-response
   domain: ops_practice
+  feeds: [platform]
   target: Google SRE Workbook (incident response, on-call)
   kind: doc
   ring: trial
@@ -2804,6 +2798,7 @@ entries:
   role: copied_design
 - id: ops-google-sre-postmortem
   domain: ops_practice
+  feeds: [platform]
   target: Google SRE Workbook postmortem culture
   kind: doc
   ring: trial
@@ -2821,6 +2816,7 @@ entries:
   role: copied_design
 - id: org-agency-playbooks
   domain: ops_practice
+  feeds: [platform]
   target: Agency playbook census (12 agencies)
   kind: company
   evidence: read
@@ -2837,6 +2833,7 @@ entries:
   role: copied_design
 - id: ops-atlassian-incident-handbook
   domain: ops_practice
+  feeds: [platform]
   target: Atlassian incident management handbook
   kind: doc
   ring: assess
@@ -2856,6 +2853,7 @@ entries:
   role: prior_art
 - id: org-sre-verification
   domain: ops_practice
+  feeds: [platform]
   target: Google SRE Book release engineering (canary and soak)
   kind: doc
   evidence: read
@@ -2870,6 +2868,7 @@ entries:
   role: prior_art
 - id: ops-pagerduty-incident-response
   domain: ops_practice
+  feeds: [platform]
   target: PagerDuty incident response docs (open source)
   kind: doc
   ring: assess
@@ -2888,6 +2887,7 @@ entries:
   role: copied_design
 - id: ops-runbook-as-alert-annotation
   domain: ops_practice
+  feeds: [platform]
   target: Prometheus Operator runbooks
   kind: repo
   ring: assess
@@ -2905,6 +2905,7 @@ entries:
   role: prior_art
 - id: ops-postmortem-corpus
   domain: ops_practice
+  feeds: [platform]
   target: danluu/post-mortems, dastergon/postmortem-templates, upgundecha/howtheysre
   kind: repo
   ring: assess
@@ -2925,6 +2926,7 @@ entries:
   role: prior_art
 - id: copy-doctrine
   domain: outbound
+  feeds: [hunts]
   target: COPY, NEVER INVENT doctrine
   kind: doc
   evidence: read
@@ -2941,6 +2943,7 @@ entries:
   role: copied_design
 - id: copy-agencies
   domain: outbound
+  feeds: [hunts]
   target: Competitor agencies (Alovate, Designjoy, Conversion Factory, Gigabit, Red Leg, Superside, uSERP and others)
   kind: company
   evidence: read
@@ -2959,6 +2962,7 @@ entries:
   role: copied_design
 - id: copy-fazio
   domain: outbound
+  feeds: [hunts]
   target: Daniel Fazio course (ocp.wiki mirror)
   kind: person
   evidence: read
@@ -3039,6 +3043,7 @@ entries:
   role: copied_design
 - id: gigradar-reply-rate-data
   domain: outbound
+  feeds: [hunts]
   target: GigRadar "Upwork proposal template reply rate" (data from 133,872 proposals, Dec 2025-Feb 2026)
   kind: doc
   evidence: read
@@ -3055,6 +3060,7 @@ entries:
   role: copied_design
 - id: instantly-benchmark-2026
   domain: outbound
+  feeds: [hunts]
   target: Instantly 2026 Cold Email Benchmark Report
   kind: doc
   evidence: read
@@ -3071,6 +3077,7 @@ entries:
   role: copied_design
 - id: gigradar-winning-proposals
   domain: outbound
+  feeds: [hunts]
   target: 'GigRadar "5 real Upwork jobs: winning proposals"'
   kind: doc
   evidence: read
@@ -3087,6 +3094,7 @@ entries:
   role: copied_design
 - id: gigradar-ai-vs-handwritten
   domain: outbound
+  feeds: [hunts]
   target: GigRadar "why hand-written templates beat GPT-4o on Upwork"
   kind: doc
   evidence: verify
@@ -3101,6 +3109,7 @@ entries:
   role: prior_art
 - id: gigradar-monthly-report
   domain: outbound
+  feeds: [hunts]
   target: GigRadar monthly Upwork market report
   kind: doc
   evidence: verify
@@ -3115,6 +3124,7 @@ entries:
   role: prior_art
 - id: copy-hormozi-others
   domain: outbound
+  feeds: [hunts]
   target: Hormozi, Charlie Morgan, Enns, Stark, Dunn, Gadzhi
   kind: person
   evidence: read
@@ -3130,6 +3140,7 @@ entries:
   role: prior_art
 - id: ottley-first-client
   domain: outbound
+  feeds: [hunts]
   target: Liam Ottley - "How to make your first $1,000 online with AI" (Upwork profile, proposals) and "I signed 3 AAA clients in 2 days"
   kind: person
   evidence: verify
@@ -3146,6 +3157,7 @@ entries:
   role: prior_art
 - id: nate-herk-ai-automation
   domain: outbound
+  feeds: [hunts]
   target: Nate Herk - AI Automation Society (free community, Upwork and outreach videos)
   kind: person
   evidence: verify
@@ -3162,6 +3174,7 @@ entries:
   role: copied_design
 - id: saraev-upwork-loom
   domain: outbound
+  feeds: [hunts]
   target: Nick Saraev - "Watch me send Upwork apps & generate leads (real Loom vids)" and his Upwork automation videos
   kind: person
   evidence: read
@@ -3181,6 +3194,7 @@ entries:
   role: copied_design
 - id: lemlist-template-library
   domain: outbound
+  feeds: [hunts]
   target: lemlist 21 cold email templates / Close cold email templates / Woodpecker template gallery
   kind: doc
   evidence: verify
@@ -3198,6 +3212,7 @@ entries:
   role: copied_design
 - id: lemlist-cold-email-benchmarks
   domain: outbound
+  feeds: [hunts]
   target: lemlist cold email benchmarks
   kind: doc
   evidence: verify
@@ -3212,6 +3227,7 @@ entries:
   role: prior_art
 - id: roosts-fin-guidance
   domain: roosts
+  feeds: [roosts]
   target: Intercom Fin Guidance
   kind: company
   evidence: read
@@ -3226,6 +3242,7 @@ entries:
   role: copied_design
 - id: roosts-levitate
   domain: roosts
+  feeds: [roosts]
   target: Levitate (nurture cadence)
   kind: company
   evidence: read
@@ -3242,6 +3259,7 @@ entries:
   role: copied_design
 - id: roosts-openclaw
   domain: roosts
+  feeds: [roosts]
   target: OpenClaw
   kind: repo
   evidence: read
@@ -3260,6 +3278,7 @@ entries:
   role: copied_design
 - id: roosts-claude-cowork
   domain: roosts
+  feeds: [roosts]
   target: Claude Cowork
   kind: system
   evidence: read
@@ -3274,6 +3293,7 @@ entries:
   role: prior_art
 - id: roosts-clawhub
   domain: roosts
+  feeds: [roosts]
   target: ClawHub (OpenClaw skill and plugin registry)
   kind: repo
   evidence: read
@@ -3289,6 +3309,7 @@ entries:
   role: prior_art
 - id: roosts-memory-layers
   domain: roosts
+  feeds: [roosts]
   target: Mem0 and Graphiti (agent memory layers)
   kind: repo
   evidence: read
@@ -3305,6 +3326,7 @@ entries:
   role: prior_art
 - id: roosts-personal-crm-monica
   domain: roosts
+  feeds: [roosts]
   target: Monica and Twenty (personal CRM, relationship records)
   kind: repo
   evidence: read
@@ -3322,6 +3344,7 @@ entries:
   role: prior_art
 - id: roosts-openclaw-alternatives
   domain: roosts
+  feeds: [roosts]
   target: OpenClaw-class personal agents (Hermes Agent, NanoClaw, nanobot, ZeroClaw, IronClaw, PicoClaw)
   kind: repo
   evidence: read
@@ -3343,6 +3366,7 @@ entries:
   role: prior_art
 - id: roosts-terms-copilot-autopilot
   domain: roosts
+  feeds: [roosts]
   target: Copilot versus Autopilot naming (Intercom Fin AI Copilot vs Fin AI Agent, GitHub Copilot CLI autopilot, Salesforce assistive vs autonomous agents)
   kind: doc
   evidence: read
@@ -3361,6 +3385,7 @@ entries:
   role: copied_design
 - id: roosts-terms-delegated-send
   domain: roosts
+  feeds: [roosts]
   target: Delegated sending (Google Workspace mail delegation; Microsoft Send As vs Send on Behalf)
   kind: doc
   evidence: read
@@ -3375,39 +3400,9 @@ entries:
   how: copy
   ring: adopt
   role: prior_art
-- id: roosts-terms-personal-crm-keep-in-touch
-  domain: roosts
-  target: Personal CRM naming (Dex keep-in-touch frequency, Clay/Mesh Nexus, folk)
-  kind: doc
-  evidence: read
-  pointers:
-    docs:
-    - https://getdex.com/docs/workflows/keep-in-touch
-    - https://techcrunch.com/2023/05/16/personal-crm-app-clay-introduces-an-ai-helper-to-help-you-navigate-your-relationships
-    - https://www.folk.app/articles/personal-crm
-  copy: Dex keep-in-touch = gap from last interaction either way, ignored reminder repeats one interval later, at most 5 a day; matches our cadence (contacts.LABEL_CADENCE, reset on any message). Category word "personal CRM" / "network", no brand name for the whole system
-  decided_where: chief-of-staff network-terms.md (the chief of staff 12-02)
-  last_checked: 2026-12-02
-  owner: travis
-  how: copy
-  ring: assess
-  role: prior_art
-- id: roosts-terms-relationship-intelligence
-  domain: roosts
-  target: Affinity relationship intelligence
-  kind: company
-  evidence: read
-  pointers:
-    docs: https://www.affinity.co/why-affinity/what-is-relationship-intelligence
-  copy: the term for insight drawn from communication data (relationship strength, warm intro paths); a candidate name for the roost review's per-person read, not for the whole system
-  decided_where: chief-of-staff network-terms.md (the chief of staff 12-02)
-  last_checked: 2026-12-02
-  owner: travis
-  how: copy
-  ring: assess
-  role: prior_art
 - id: roosts-terms-sales-cadence-touchpoint
   domain: roosts
+  feeds: [roosts]
   target: Sales engagement terms (touchpoint, cadence, sequence)
   kind: doc
   evidence: read
@@ -3422,22 +3417,9 @@ entries:
   how: copy
   ring: adopt
   role: copied_design
-- id: roosts-terms-sae-levels
-  domain: roosts
-  target: SAE J3016 levels of driving automation
-  kind: doc
-  evidence: read
-  pointers:
-    docs: https://saemobilus.sae.org/content/j3016_202104
-  copy: a level is set per feature and defined by who does the task and who watches; the reason Copilot/Autopilot is set per roost, not for the whole system
-  decided_where: chief-of-staff network-terms.md (the chief of staff 12-02)
-  last_checked: 2026-12-02
-  owner: travis
-  how: copy
-  ring: assess
-  role: prior_art
 - id: roosts-weclone-letta
   domain: roosts
+  feeds: [roosts]
   target: WeClone and Letta memory blocks
   kind: repo
   evidence: read
@@ -3453,6 +3435,7 @@ entries:
   role: copied_design
 - id: roosts-poke-lindy-sierra
   domain: roosts
+  feeds: [roosts]
   target: Poke, Lindy, Sierra, Decagon, Ada, Zendesk AI
   kind: company
   evidence: read
@@ -3470,6 +3453,7 @@ entries:
   role: copied_design
 - id: gigradar-proposal-library
   domain: sales_crm
+  feeds: [roosts]
   target: GigRadar "Upwork proposal library guide"
   kind: doc
   evidence: read
@@ -3491,6 +3475,7 @@ entries:
   decided_where: research notes
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3508,6 +3493,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3521,6 +3507,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3534,6 +3521,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3548,6 +3536,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3569,6 +3558,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3585,6 +3575,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3598,6 +3589,7 @@ entries:
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
   last_checked: 2026-11-29
   domain: sales_crm
+  feeds: [roosts]
   owner: eagle
   how: copy
   pointers:
@@ -3609,6 +3601,7 @@ entries:
   role: copied_design
 - id: voice-livekit-pipecat
   domain: voice
+  feeds: [platform]
   target: LiveKit Agents / Pipecat cascaded STT-LLM-TTS
   kind: repo
   evidence: read
@@ -3625,6 +3618,7 @@ entries:
   role: runs
 - id: voice-delegation
   domain: voice
+  feeds: [platform]
   target: Persistent claude -p stream-json worker for delegation
   kind: doc
   evidence: read
@@ -3639,6 +3633,7 @@ entries:
   role: copied_design
 - id: voice-livekit-sip-telephony
   domain: voice
+  feeds: [platform]
   target: LiveKit SIP and LiveKit server
   kind: repo
   evidence: read
@@ -3656,12 +3651,12 @@ entries:
   role: runs
 - id: voice-pipecat-flows-smart-turn
   domain: voice
+  feeds: [platform]
   target: Pipecat Flows and Smart Turn
   kind: repo
   evidence: read
   pointers:
     repo:
-    - https://github.com/pipecat-ai/pipecat-flows
     - https://github.com/pipecat-ai/smart-turn
   copy: Flows = call as a state machine (collect, confirm, hand off); Smart Turn = open end-of-turn model, so we stop cutting Tyler off
   decided_where: new
@@ -3672,6 +3667,7 @@ entries:
   role: runs
 - id: voice-hosted-platforms
   domain: voice
+  feeds: [platform]
   target: Vapi, Retell, Ultravox (hosted voice agent platforms)
   kind: company
   evidence: read
@@ -3689,6 +3685,7 @@ entries:
   role: prior_art
 - id: voice-local-speech-parts
   domain: voice
+  feeds: [platform]
   target: faster-whisper, speaches, Piper, Kyutai Unmute
   kind: repo
   evidence: read
@@ -3696,7 +3693,6 @@ entries:
     repo:
     - https://github.com/SYSTRAN/faster-whisper
     - https://github.com/speaches-ai/speaches
-    - https://github.com/rhasspy/piper
     - https://github.com/kyutai-labs/unmute
   copy: self-hosted STT/TTS behind an OpenAI-compatible API (speaches) for the cascaded pipeline; Unmute is the cascade-with-Moshi-latency reference
   decided_where: new (supports voice-livekit-pipecat)
@@ -3707,6 +3703,7 @@ entries:
   role: prior_art
 - id: voice-moshi-qwen-omni
   domain: voice
+  feeds: [platform]
   target: Moshi, PersonaPlex, Qwen3-Omni
   kind: repo
   evidence: read
@@ -3721,6 +3718,7 @@ entries:
   role: copied_design
 - id: loom-video-prospecting-demo
   domain: vsl
+  feeds: [hunts]
   target: Loom (Atlassian) "video prospecting" - demo-built-for-their-site example
   kind: doc
   evidence: read
@@ -3739,6 +3737,7 @@ entries:
   role: copied_design
 - id: vsl-mohamed-first-sentence
   domain: vsl
+  feeds: [hunts]
   target: Tyler's own fixed lines (first Upwork client's letter first sentence, recorded intro)
   kind: doc
   evidence: read
@@ -3754,6 +3753,7 @@ entries:
   role: copied_design
 - id: vsl-external-scripts
   domain: vsl
+  feeds: [hunts]
   target: Proven external VSL scripts and creators' titles/descriptions
   kind: person
   evidence: read
@@ -3769,6 +3769,7 @@ entries:
   role: copied_design
 - id: vsl-remotion
   domain: vsl
+  feeds: [hunts]
   target: Remotion best practices (skill)
   kind: repo
   evidence: read
@@ -3783,6 +3784,7 @@ entries:
   role: prior_art
 - id: uphunt-video-proposal-script
   domain: vsl
+  feeds: [hunts]
   target: UpHunt "Upwork video proposals / Loom reply rates 2026"
   kind: doc
   evidence: read
@@ -3799,6 +3801,7 @@ entries:
   role: copied_design
 - id: vsl-structure-guides
   domain: vsl
+  feeds: [hunts]
   target: Vidpros VSL examples, ContentBeta best VSLs, Copy Posse VSL how-to
   kind: doc
   evidence: verify
@@ -3817,6 +3820,7 @@ entries:
   role: prior_art
 - id: lemlist-video-for-sales
   domain: vsl
+  feeds: [hunts]
   target: lemlist "video for sales" (video prospecting guide)
   kind: doc
   evidence: read
@@ -3833,6 +3837,7 @@ entries:
   role: copied_design
 - id: lemlist-atomic-agency
   domain: vsl
+  feeds: [hunts]
   target: lemlist x The Atomic Agency (agency video outreach)
   kind: doc
   evidence: verify
@@ -3847,6 +3852,7 @@ entries:
   role: prior_art
 - id: lemlist-zendesk-video
   domain: vsl
+  feeds: [hunts]
   target: lemlist x Zendesk "30 meetings with personalized videos"
   kind: doc
   evidence: read
@@ -3861,6 +3867,7 @@ entries:
   role: prior_art
 - id: cold-instantly-soft-cta
   domain: outbound
+  feeds: [hunts]
   target: Instantly "20% reply rate cold email hack" (soft CTA, Template 4 short video)
   kind: doc
   evidence: read
@@ -3877,6 +3884,7 @@ entries:
   owner: architect
 - id: cold-growthexe-loom-permission
   domain: outbound
+  feeds: [hunts]
   target: Growth.exe "Loom outreach masterclass" (Divyanshi Sharma, 2025-07-28)
   kind: doc
   evidence: read
@@ -3893,6 +3901,7 @@ entries:
   owner: architect
 - id: cold-instantly-sequence-cadence
   domain: outbound
+  feeds: [hunts]
   target: Instantly "cold email sequence" guide (3-4 emails, day 1 / 3-4 / 6-8 / 10-14)
   kind: doc
   evidence: read
@@ -3908,6 +3917,7 @@ entries:
   owner: architect
 - id: cold-instantly-slow-ramp
   domain: outbound
+  feeds: [hunts]
   target: Instantly "slow ramp plan for new cold email domains"
   kind: doc
   evidence: read
@@ -3924,6 +3934,7 @@ entries:
   owner: architect
 - id: cold-google-yahoo-sender-rules
   domain: outbound
+  feeds: [hunts]
   target: Google and Yahoo bulk sender requirements (SPF, DKIM, DMARC, one-click unsubscribe, spam rate)
   kind: doc
   evidence: read
@@ -3943,6 +3954,7 @@ entries:
   owner: architect
 - id: cold-reacher-verify
   domain: sales_crm
+  feeds: [roosts]
   target: Reacher check-if-email-exists (open-source email verifier)
   kind: repo
   evidence: read
@@ -3961,6 +3973,7 @@ entries:
   owner: architect
 - id: cold-hunter-finder
   domain: sales_crm
+  feeds: [roosts]
   target: Hunter (Email Finder, Domain Search, Verifier)
   kind: product
   evidence: read
@@ -3977,56 +3990,9 @@ entries:
   decided_where: fleet#6125
   last_checked: 2026-11-29
   owner: architect
-- id: cold-apollo-finder
-  domain: sales_crm
-  target: Apollo (contact database, free plan, built-in sequences)
-  kind: product
-  evidence: read
-  how: run
-  ring: assess
-  role: prior_art
-  pointers:
-    docs: https://www.apollo.io/pricing
-  what_we_copy: Free plan has email credits, 10,000-lead export and campaigns on Gmail only; credits expire monthly. Use as a fallback finder, not the sender.
-  cost: Free tier has no time limit (credit count not stated on the page); paid per seat, price not stated in the fetched text
-  caveat: Apollo data is for internal business use; Max's stance in our notes is that Apollo is not his tool
-  decided_where: fleet#6125
-  last_checked: 2026-11-29
-  owner: architect
-- id: cold-snov-finder
-  domain: sales_crm
-  target: Snov.io (email finder, verifier, drip campaigns)
-  kind: product
-  evidence: read
-  how: run
-  ring: assess
-  role: prior_art
-  pointers:
-    docs: https://snov.io/pricing
-  what_we_copy: 'Free trial plan renews monthly: 50 credits, 100 recipients, 1 warm-up slot. Second free finder after Hunter.'
-  cost: Free 50 credits a month; Starter listed $39/mo
-  decided_where: fleet#6125
-  last_checked: 2026-11-29
-  owner: architect
-- id: cold-clay-waterfall
-  domain: sales_crm
-  target: Clay waterfall enrichment (concept page)
-  kind: doc
-  evidence: read
-  how: copy
-  ring: assess
-  role: prior_art
-  pointers:
-    docs: https://www.clay.com/waterfall-enrichment
-  what_we_copy: 'Query providers in order until one returns a valid email. We copy the order, not the product: printed address, GitHub commit address, pattern plus SMTP verify (Reacher), then Hunter/Snov
-    free tiers.'
-  cost: Clay pricing page lists credits; no price stated on the waterfall page. Paid, so hold off per free-first
-  caveat: page says both 200+ and 50+ providers; independent test in our notes shows 4-provider waterfall raised bounce to 13.8%
-  decided_where: fleet#6125 (extends existing clay entry)
-  last_checked: 2026-11-29
-  owner: architect
 - id: cold-instantly-platform
   domain: outbound
+  feeds: [hunts]
   target: Instantly (sending platform - unlimited accounts, warmup, sequences, reply inbox)
   kind: product
   evidence: read
@@ -4042,6 +4008,7 @@ entries:
   owner: architect
 - id: cold-smartlead-platform
   domain: outbound
+  feeds: [hunts]
   target: Smartlead (sending platform, unlimited mailboxes)
   kind: product
   evidence: read
@@ -4057,6 +4024,7 @@ entries:
   owner: architect
 - id: cold-lemlist-platform
   domain: outbound
+  feeds: [hunts]
   target: lemlist (sending platform with lemwarm and video personalization)
   kind: product
   evidence: read
@@ -4070,25 +4038,9 @@ entries:
   decided_where: fleet#6125
   last_checked: 2026-11-29
   owner: architect
-- id: roosts-rustdesk-remote-screen
-  domain: roosts
-  target: RustDesk (self-hosted hbbs/hbbr, open source) for a friend's remote screen
-  kind: repo
-  evidence: read
-  how: run
-  ring: hold
-  pointers:
-    repo: https://github.com/rustdesk/rustdesk
-    server: https://github.com/rustdesk/rustdesk-server
-    docs: https://tailscale.com/kb/1599/rustdesk
-  what_we_copy: not used; removed 2026-11-29. The agent path to a client PC is Tailscale SSH into the client's WSL plus a local input driver.
-  decided_where: fleet#6125
-  last_checked: 2026-11-29
-  owner: architect
-  reason: agents need local input; no human fallback
-
 - id: roosts-tailscale-join-flows
   domain: roosts
+  feeds: [roosts]
   target: Tailscale node sharing, auth keys and the Windows MSI for a friend joining our tailnet
   kind: doc
   evidence: read
@@ -4102,75 +4054,9 @@ entries:
   decided_where: fleet#6125
   last_checked: 2026-11-29
   owner: architect
-- id: desks-rustdesk
-  domain: desks
-  target: RustDesk (self-hosted remote desktop)
-  kind: repo
-  evidence: read
-  pointers:
-    repo: https://github.com/rustdesk/rustdesk
-    docs: https://rustdesk.com/docs/en/
-  copy: scancode-level input plus Unicode text event, direct P2P over the tailnet; second-choice pixel and input path
-  decided_where: docs/features/human-desks/research/remote_input_transport.md (T-003911)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: run
-  ring: assess
-- id: desks-sunshine-moonlight
-  domain: desks
-  target: Sunshine and Moonlight
-  kind: repo
-  evidence: read
-  pointers:
-    repo: https://github.com/LizardByte/Sunshine
-    client: https://github.com/moonlight-stream/moonlight-qt
-  copy: low-latency pixel path already on desks (desk-sunshine-pin); keep for pixels, input goes through the SendInput agent
-  decided_where: docs/features/human-desks/research/remote_input_transport.md (T-003911)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: run
-  ring: trial
-- id: desks-win32-sendinput
-  domain: desks
-  target: Win32 SendInput (scancode and KEYEVENTF_UNICODE) agent
-  kind: doc
-  evidence: read
-  pointers:
-    docs: https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput
-  copy: ordered scancode down/up batches and Unicode text from a user-session agent bound to the tailnet; never SetForegroundWindow
-  decided_where: docs/features/human-desks/research/remote_input_transport.md (T-003911)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: copy
-  ring: trial
-- id: desks-vncdotool
-  domain: desks
-  target: vncdotool (RFB scripting)
-  kind: repo
-  evidence: read
-  pointers:
-    repo: https://github.com/sibson/vncdotool
-  copy: scriptable keysym input over RFB as the fallback path
-  decided_where: docs/features/human-desks/research/remote_input_transport.md (T-003911)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: copy
-  ring: assess
-- id: desks-24x7-sendinput
-  domain: desks
-  target: Windows SendInput (user-session atomic scan-code input)
-  kind: doc
-  evidence: read
-  pointers:
-    docs: https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput
-  copy: send Shift/Ctrl with the key in one atomic batch, from inside the interactive session; fixes dropped modifiers over a web relay
-  decided_where: docs/features/human-desks/research/desk_operator_24x7.md (T-003914)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: copy
-  ring: trial
 - id: desks-uia-pywinauto
   domain: desks
+  feeds: [platform]
   target: UI Automation targeting (pywinauto, FlaUI, Microsoft UI Automation)
   kind: repo
   evidence: verify
@@ -4188,6 +4074,7 @@ entries:
   role: copied_design
 - id: desks-set-of-mark
   domain: desks
+  feeds: [platform]
   target: Set-of-Mark prompting (SoM)
   kind: repo
   evidence: verify
@@ -4202,6 +4089,7 @@ entries:
   role: copied_design
 - id: desks-omniparser
   domain: desks
+  feeds: [platform]
   target: OmniParser (Microsoft)
   kind: repo
   evidence: verify
@@ -4216,12 +4104,12 @@ entries:
   role: copied_design
 - id: desks-uitars-showui
   domain: desks
+  feeds: [platform]
   target: UI-TARS and ShowUI small grounding models
   kind: repo
   evidence: verify
   pointers:
     repo:
-    - https://github.com/bytedance/UI-TARS
     - https://github.com/showlab/ShowUI
   copy: 'small local vision model maps a text target to coordinates; the big model plans, the small one grounds (Agent-S planner/grounder split)'
   decided_where: T-003910 (Tyler 11-29 faster desk driving)
@@ -4232,6 +4120,7 @@ entries:
   role: copied_design
 - id: desks-rustdesk-sunshine
   domain: desks
+  feeds: [platform]
   target: RustDesk and Sunshine/Moonlight low-latency remote input
   kind: repo
   evidence: verify
@@ -4249,6 +4138,8 @@ entries:
   reason: agents need local input; no human fallback
 - id: desks-autohotkey-sendinput
   domain: desks
+  feeds: [platform]
+  aliases: [desks-24x7-sendinput, desks-win32-sendinput]
   target: AutoHotkey and Win32 SendInput macro replay
   kind: repo
   evidence: verify
@@ -4264,6 +4155,7 @@ entries:
   role: copied_design
 - id: desks-computer-use-latency
   domain: desks
+  feeds: [platform]
   target: Anthropic computer-use latency practice
   kind: doc
   evidence: verify
@@ -4276,23 +4168,9 @@ entries:
   how: copy
   ring: adopt
   role: copied_design
-- id: desks-uia-grounding-t3913
-  domain: desks
-  target: Windows UI Automation (pywinauto, uiautomation, Accessibility Insights)
-  kind: doc
-  evidence: verify
-  pointers:
-    docs: https://learn.microsoft.com/en-us/windows/win32/winauto/entry-uiauto-win32
-    repo: https://github.com/pywinauto/pywinauto
-  copy: read element tree with bounding rectangles, click the rectangle centre with real SendInput (never InvokePattern); focus check before typing
-  decided_where: docs/features/human-desks/research/grounding_a11y_set_of_mark.md (T-003913)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: copy
-  ring: trial
-  role: copied_design
 - id: desks-batching-action-chains
   domain: desks
+  feeds: [platform]
   target: Action chains, event waits and diff screenshots (Browser Use max_actions_per_step, Playwright auto-wait, Anthropic computer-use batching)
   kind: doc
   evidence: verify
@@ -4308,40 +4186,9 @@ entries:
   how: copy
   ring: trial
   role: copied_design
-- id: desks-cdp-axtree
-  domain: desks
-  target: Chrome DevTools Protocol Accessibility domain (read-only)
-  kind: doc
-  evidence: verify
-  pointers:
-    docs: https://chromedevtools.github.io/devtools-protocol/tot/Accessibility/
-  copy: getFullAXTree plus DOM.getBoxModel to screen coordinates; observe only, click with OS input
-  decided_where: docs/features/human-desks/research/grounding_a11y_set_of_mark.md (T-003913)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: copy
-  ring: trial
-  role: copied_design
-- id: desks-omniparser-som-ufo
-  domain: desks
-  target: OmniParser, Set-of-Mark, UFO (Microsoft)
-  kind: repo
-  evidence: verify
-  pointers:
-    repo:
-    - https://github.com/microsoft/OmniParser
-    - https://github.com/microsoft/SoM
-    - https://github.com/microsoft/UFO
-  copy: numbered marks on the screenshot so the model answers an index; UIA plus vision hybrid from UFO; SoM only as the fallback where no tree exists
-  decided_where: docs/features/human-desks/research/grounding_a11y_set_of_mark.md (T-003913)
-  last_checked: 2026-11-29
-  owner: eagle
-  how: copy
-  ring: assess
-  role: prior_art
-
 - id: cr-grammarly-follow-up
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Grammarly: how to write a follow-up email'
   kind: doc
@@ -4356,6 +4203,7 @@ entries:
   how: copy
 - id: cr-lemlist-cadence
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'lemlist blog: follow-up cadence playbooks'
   kind: company
@@ -4370,6 +4218,7 @@ entries:
   how: copy
 - id: cr-calendly-scheduling
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Calendly help: scheduling and meeting requests'
   kind: doc
@@ -4384,6 +4233,7 @@ entries:
   how: copy
 - id: cr-proposify-proposal
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Proposify: how to write a proposal'
   kind: doc
@@ -4398,6 +4248,7 @@ entries:
   how: copy
 - id: cr-asana-project-proposal
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Asana: project proposal structure'
   kind: doc
@@ -4412,6 +4263,7 @@ entries:
   how: copy
 - id: cr-freshbooks-payment-reminder
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'FreshBooks: payment reminder email'
   kind: doc
@@ -4426,6 +4278,7 @@ entries:
   how: copy
 - id: cr-bonsai-onboarding
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Bonsai: client onboarding'
   kind: doc
@@ -4440,6 +4293,7 @@ entries:
   how: copy
 - id: cr-honeybook-onboarding
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'HoneyBook: client onboarding'
   kind: doc
@@ -4454,6 +4308,7 @@ entries:
   how: copy
 - id: cr-helpscout-phrases
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Help Scout: customer service phrases'
   kind: doc
@@ -4468,6 +4323,7 @@ entries:
   how: copy
 - id: cr-hubspot-service-templates
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'HubSpot: customer service email templates'
   kind: doc
@@ -4482,6 +4338,7 @@ entries:
   how: copy
 - id: cr-podium-text-messaging
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Podium: SMS best practices for local businesses'
   kind: doc
@@ -4496,6 +4353,7 @@ entries:
   how: copy
 - id: cr-close-call-voicemail
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Close blog: call and voicemail playbooks'
   kind: company
@@ -4510,6 +4368,7 @@ entries:
   how: copy
 - id: cr-gong-call-openers
   domain: client_relations
+  feeds: [roosts]
   ring: trial
   target: 'Gong blog: call opener and follow-up research'
   kind: company
@@ -4524,6 +4383,7 @@ entries:
   how: copy
 - id: ag-agencyanalytics-communication
   domain: agencies
+  feeds: [funnel]
   ring: trial
   target: 'AgencyAnalytics: client communication'
   kind: doc
@@ -4538,6 +4398,7 @@ entries:
   how: copy
 - id: ag-agencyanalytics-onboarding
   domain: agencies
+  feeds: [funnel]
   ring: trial
   target: 'AgencyAnalytics: client onboarding'
   kind: doc
@@ -4552,6 +4413,7 @@ entries:
   how: copy
 - id: ag-thoughtbot-playbook
   domain: agencies
+  feeds: [funnel]
   ring: trial
   target: 'thoughtbot playbook'
   kind: doc
@@ -4566,6 +4428,7 @@ entries:
   how: copy
 - id: ag-bonsai-templates
   domain: agencies
+  feeds: [funnel]
   ring: trial
   target: 'Bonsai templates (proposals, contracts, invoices)'
   kind: doc
@@ -4580,6 +4443,7 @@ entries:
   how: copy
 - id: ag-proposify-templates
   domain: agencies
+  feeds: [funnel]
   ring: trial
   target: 'Proposify proposal templates'
   kind: doc
@@ -4594,6 +4458,7 @@ entries:
   how: copy
 - id: ag-dubsado-workflows
   domain: agencies
+  feeds: [funnel]
   ring: trial
   target: 'Dubsado blog: client workflows'
   kind: company
@@ -4608,6 +4473,7 @@ entries:
   how: copy
 - id: co-basecamp-handbook
   domain: companies
+  feeds: [platform]
   ring: trial
   target: 'Basecamp handbook'
   kind: doc
@@ -4622,6 +4488,7 @@ entries:
   how: copy
 - id: co-gitlab-handbook
   domain: companies
+  feeds: [platform]
   ring: trial
   target: 'GitLab handbook'
   kind: doc
@@ -4636,6 +4503,7 @@ entries:
   how: copy
 - id: co-basecamp-rework
   domain: companies
+  feeds: [platform]
   ring: trial
   target: 'Basecamp: Rework'
   kind: doc
@@ -4650,6 +4518,7 @@ entries:
   how: copy
 - id: co-stripe-resources
   domain: companies
+  feeds: [platform]
   ring: trial
   target: 'Stripe resources: invoicing and payments guides'
   kind: company
@@ -4664,6 +4533,7 @@ entries:
   how: copy
 - id: co-lago
   domain: companies
+  feeds: [platform]
   ring: trial
   target: 'Lago'
   kind: company
@@ -4678,6 +4548,7 @@ entries:
   how: copy
 - id: co-reallygoodemails
   domain: companies
+  feeds: [platform]
   ring: trial
   target: 'Really Good Emails'
   kind: company
@@ -4692,6 +4563,7 @@ entries:
   how: copy
 - id: cold-listmonk-campaigns
   domain: outbound
+  feeds: [hunts]
   target: listmonk (self-hosted campaign manager, open source)
   kind: repo
   evidence: verify
@@ -4707,6 +4579,7 @@ entries:
   owner: architect
 - id: cold-postal-mta
   domain: outbound
+  feeds: [hunts]
   target: Postal (self-hosted mail delivery platform, open source)
   kind: repo
   evidence: verify
@@ -4722,6 +4595,7 @@ entries:
   owner: architect
 - id: cold-mautic-sequences
   domain: outbound
+  feeds: [hunts]
   target: Mautic (open source marketing automation with drip campaigns)
   kind: repo
   evidence: verify
@@ -4737,6 +4611,7 @@ entries:
   owner: architect
 - id: cold-mailwizz-platform
   domain: outbound
+  feeds: [hunts]
   target: MailWizz (self-hosted email campaign application)
   kind: product
   evidence: verify
@@ -4751,6 +4626,7 @@ entries:
   owner: architect
 - id: agents-gas-city
   domain: agents-fleets
+  feeds: [platform]
   target: Gas City (gastownhall/gascity), Gas Town's live successor
   kind: repo
   evidence: read
@@ -4767,6 +4643,7 @@ entries:
   role: copied_design
 - id: agents-gastown-idea-to-plan
   domain: agents-fleets
+  feeds: [platform]
   target: Gas Town mol-idea-to-plan formula (idea to dependency-graph plan, one human gate)
   kind: repo
   evidence: read
@@ -4781,234 +4658,9 @@ entries:
   how: clone
   ring: assess
   role: copied_design
-- id: agents-oh-my-claudecode-ultragoal
-  domain: agents-fleets
-  target: oh-my-claudecode ultragoal (durable brief, goals and evidence ledger)
-  kind: repo
-  evidence: read
-  pointers:
-    repo:
-    - https://github.com/Yeachan-Heo/oh-my-claudecode
-  refs:
-  copy: 'BUILDER-leaning, the only builder-shaped Claude Code plugin found. CLONE the file triple (brief.md, goals.json, append-only ledger.jsonl) and the checkpoint-with-evidence gate (complete, failed or blocked each needs evidence; review findings become new goals) onto our ledger; COPY the sealed-evaluation rule (the loop cannot edit its own benchmark) for self-improvement. Do not run it: a third state store next to Paperclip; single-maintainer risk.'
-  decided_where: RN lead-agent slice A (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: clone
-  ring: assess
-  role: copied_design
-- id: agents-vibe-kanban
-  domain: agents-fleets
-  target: Vibe Kanban (dropped)
-  kind: repo
-  evidence: read
-  pointers:
-    repo:
-    - https://github.com/BloopAI/vibe-kanban
-  refs:
-  copy: 'DROPPED: operator-class, sunsetting; nothing to copy that Paperclip and our engine do not already cover.'
-  decided_where: RN lead-agent slice A (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: hold
-  role: prior_art
-- id: agents-claude-squad
-  domain: agents-fleets
-  target: Claude Squad (dropped)
-  kind: repo
-  evidence: read
-  pointers:
-    repo:
-    - https://github.com/smtg-ai/claude-squad
-  refs:
-  copy: 'DROPPED: operator-class, no lead, dormant; nothing to copy that Paperclip and our engine do not already cover.'
-  decided_where: RN lead-agent slice A (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: hold
-  role: prior_art
-- id: agents-conductor-build
-  domain: agents-fleets
-  target: Conductor (dropped)
-  kind: repo
-  evidence: read
-  pointers:
-    docs:
-    - https://www.conductor.build/docs
-  refs:
-  copy: 'DROPPED: operator-class, closed Mac app, read via search summary only; nothing to copy that Paperclip and our engine do not already cover.'
-  decided_where: RN lead-agent slice A (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: hold
-  role: prior_art
-- id: agents-openai-harness-engineering
-  domain: agents-fleets
-  target: OpenAI harness engineering (product built with 0 manually written lines)
-  kind: company
-  evidence: read
-  pointers:
-    blog:
-    - https://openai.com/index/harness-engineering/
-  refs:
-  copy: 'BUILDER. Each git worktree boots its own app instance and the agent drives it through Chrome DevTools Protocol (DOM, screenshots, logs, metrics); AGENTS.md is a roughly 100-line table of contents into a versioned docs/ folder in the repo; drift is fought with golden principles as mechanical rules, background scan tasks that open small refactor PRs, and linters whose errors carry remediation text; when an agent struggles, ask what capability is missing and write the fix into the repo. 3 to 7 engineers full time, so not little human input. Slice F (11-30) adds the small-team facts: 3 engineers growing to 7, about 5 months, about 1,500 PRs merged (3.5 per engineer per day); the early monolithic AGENTS.md crowded out context and went stale; 20 percent of the week went to cleaning AI slop until golden principles plus recurring cleanup replaced it; human QA became the bottleneck.'
-  decided_where: RN lead-agent slice E (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: copied_design
-- id: agents-codex-long-horizon-four-files
-  domain: agents-fleets
-  target: OpenAI Codex long-horizon four-file set (prompt, plans, implement, documentation)
-  kind: doc
-  evidence: read
-  pointers:
-    blog:
-    - https://developers.openai.com/blog/run-long-horizon-tasks-with-codex
-  refs:
-  copy: 'BUILDER. Four durable files: prompt.md (frozen spec, goals, non-goals, done when), plans.md (milestones with acceptance criteria and validation commands), implement.md (runbook, plan is the source of truth), documentation.md (status and audit log so the human can step away). About 25 hours, 13 M tokens, 30k lines from an empty repo, single session with no restarts, so it gives no answer for engine death.'
-  decided_where: RN lead-agent slice E (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: copied_design
-- id: agents-stripe-minions
-  domain: agents-fleets
-  target: 'Stripe Minions (lead agent: none, orchestrator is code)'
-  kind: company
-  evidence: read
-  pointers:
-    blog:
-    - https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents
-  refs:
-  copy: 'OPERATOR (works tickets on an existing system). The orchestrator is a blueprint in code: each node is deterministic code or an agent loop; isolated pre-warmed devbox; real CI as the check; at most two CI rounds, then the branch goes back to a human; only triggers start work, agents have no file verb. Over 1,300 PRs a week, humans merge. Copy: orchestrator as code, two-round cap then escalate. Do not RUN.'
-  decided_where: RN lead-agent slice C (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-ramp-inspect
-  domain: agents-fleets
-  target: Ramp Inspect background agent (no lead agent, session-to-merged-PR metric)
-  kind: company
-  evidence: read
-  pointers:
-    blog:
-    - https://builders.ramp.com/post/why-we-built-our-background-agent
-  refs:
-  copy: 'OPERATOR (alerts and prompts become draft PRs). Evidence of done is screenshots, live preview and telemetry in the PR; one outcome metric (sessions that end in a merged PR); the PR opens under the prompting user''s token so nobody approves their own change; child sessions can be spawned by the agent. Copy: evidence format and the one-metric rule. Coding-only, do not RUN for outreach or funding work.'
-  decided_where: RN lead-agent slice C (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-devin-managed
-  domain: agents-fleets
-  target: Devin Managed Devins coordinator, test mode evidence labels, event wake
-  kind: company
-  evidence: read
-  pointers:
-    docs:
-    - https://docs.devin.ai/work-with-devin/advanced-capabilities
-    - https://docs.devin.ai/work-with-devin/testing-and-recordings
-  refs:
-  copy: 'BOTH, leaning OPERATOR (best on clear 4-8 hour tasks; cannot own an ambiguous project end to end). Copy the coordinator that launches children, is woken automatically on child completion and compiles results, and the evidence format: assertions marked passed, failed or untested (untested is a legal state, so the lead cannot round unknown to done), expected behavior stated before each action, labeled screenshots, video after CI is green.'
-  decided_where: RN round 2 add; lead-agent slice B (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: trial
-  role: copied_design
-- id: agents-openai-codex-cloud
-  domain: agents-fleets
-  target: OpenAI Codex cloud tasks, subagents and automations
-  kind: company
-  evidence: read
-  pointers:
-    docs:
-    - https://learn.chatgpt.com/docs/cloud
-  refs:
-  copy: OPERATOR (a task in a workspace; goal-to-system not stated). Copy only the Triage rule (automations report findings to an inbox for a human) and subagent permission inheritance. Not usable as a lead design.
-  decided_where: RN lead-agent slice B (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-google-jules
-  domain: agents-fleets
-  target: Google Jules plan per task, suggested and scheduled tasks
-  kind: company
-  evidence: read
-  pointers:
-    docs:
-    - https://jules.google/docs
-    - https://jules.google/docs/suggested-tasks
-  refs:
-  copy: OPERATOR (plan per task then a PR; suggested tasks are maintenance). Copy the suggested-task contract and the planning critic; nothing carries across tasks except AGENTS.md.
-  decided_where: RN lead-agent slice B (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-augment-intent
-  domain: agents-fleets
-  target: Augment Code Intent living spec and coordinator
-  kind: company
-  evidence: read
-  pointers:
-    blog:
-    - https://augmentcode.com/blog/intent-a-workspace-for-agent-orchestration
-  refs:
-  copy: 'BOTH, leaning BUILDER. Coordinator drafts a spec, human approves, implementors run in waves, a verifier checks. Supporting copy only: a living spec as the shared plan file, and only with the contract protected from implementor edits. Public beta, pages partly unread.'
-  decided_where: RN lead-agent slice B (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-felix-eliason
-  domain: agents-fleets
-  target: Felix (Nat Eliason, OpenClaw) revenue-run agent
-  kind: person
-  evidence: read
-  pointers:
-    docs:
-    - https://mixergy.com/interviews/how-nat-eliasons-openclaw-earned-177417/amp/
-  refs:
-  copy: 'OPERATOR of a business. Copy three loops: a morning top-5 proposed from the Stripe revenue ledger, daily jobs, and a nightly pass that removes the agent''s own human touchpoints; the human-minutes budget (5 to 10 a day) is the target for Tyler. Numbers are self-reported and audience-confounded. Who-Tyler-talks-to note (11-30): FRONT. Felix''s CEO framing and 30-minute heartbeat from the Mixergy interview; the morning top-5, the 5 to 10 minutes a day and the nightly removal of human touchpoints come from a promotional dev.to write-up that sells a kit, so the figures are self-reported. Copy: the front reports to the human with a short digest and a human-minutes budget.'
-  decided_where: RN lead-agent slice D (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-polsia-avoid
-  domain: agents-fleets
-  target: Polsia autonomous company platform (AVOID as a design)
-  kind: company
-  evidence: read
-  pointers:
-    blog:
-    - https://preuve.ai/blog/polsia-review.md
-  refs:
-  copy: 'AVOID: OPERATOR of a business whose agents self-select tasks with no demand check (41 of 47 tasks done, 0 income in one review; 21.3 percent task success) which is exactly the goal-less self-filed junk failure at scale. Lift only a public always-current number.'
-  decided_where: RN lead-agent slice D (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: hold
-  role: prior_art
 - id: outbound-artisan-cost-per-outcome
   domain: outbound
+  feeds: [hunts]
   target: Artisan Ava cost per positive reply metric (11x counter-example)
   kind: company
   evidence: read
@@ -5023,24 +4675,9 @@ entries:
   how: copy
   ring: assess
   role: prior_art
-- id: agents-bandit-self-filing
-  domain: agents-fleets
-  target: GrowthBook and Statsig multi-armed bandit for allocating self-filed work by goal
-  kind: system
-  evidence: read
-  pointers:
-    docs:
-    - https://docs.growthbook.io/bandits/overview
-  refs:
-  copy: Task sources are the arms; reward is movement of the goal; Thompson sampling re-weights every N hours with a burn-in period and a minimum-share floor, so a source whose tasks do not move goals loses its share of runs. COPY the design in about 60 lines of SQL and Python over fleet.tasks (Statsig Autotune is the same idea); do not RUN, those tools allocate web traffic and cannot see our board.
-  decided_where: RN goal_scored_selffiling.md (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: copied_design
 - id: sales-hubspot-lifecycle-model
   domain: sales_crm
+  feeds: [roosts]
   target: HubSpot lifecycle stage model (person stage, deals separate)
   kind: system
   evidence: read
@@ -5058,6 +4695,7 @@ entries:
   role: copied_design
 - id: engine-paperclip-execution-policy
   domain: engine
+  feeds: [platform]
   target: Paperclip execution policy review and approval stages
   kind: repo
   evidence: read
@@ -5074,6 +4712,7 @@ entries:
   role: runs
 - id: engine-paperclip-required-quality-review
   domain: engine
+  feeds: [platform]
   target: Paperclip requiredQualityReview named deliverables
   kind: repo
   evidence: read
@@ -5090,6 +4729,7 @@ entries:
   role: runs
 - id: engine-paperclip-task-watchdog
   domain: engine
+  feeds: [platform]
   target: Paperclip task watchdog (stopped subtrees as claims)
   kind: repo
   evidence: read
@@ -5106,6 +4746,7 @@ entries:
   role: runs
 - id: engine-paperclip-assigned-work-invariant
   domain: engine
+  feeds: [platform]
   target: Paperclip assigned-work invariant and sweep
   kind: repo
   evidence: read
@@ -5122,6 +4763,7 @@ entries:
   role: runs
 - id: agents-carson-compound-product
   domain: agents-fleets
+  feeds: [platform]
   target: Ryan Carson compound-product (nightly report to PR loop on Ralph)
   kind: person
   evidence: read
@@ -5137,61 +4779,9 @@ entries:
   how: copy
   ring: assess
   role: prior_art
-- id: agents-steinberger-voice-workflow
-  domain: agents-fleets
-  target: Peter Steinberger voice-driven solo workflow (OpenClaw author)
-  kind: person
-  evidence: read
-  pointers:
-    blog:
-    - https://steipete.me/posts/just-talk-to-it
-    - https://steipete.me/posts/2025/shipping-at-inference-speed
-    transcript: https://lexfridman.com/peter-steinberger-transcript/
-  refs:
-  copy: 'BUILDER, human-led (no lead agent), a direct match to Tyler''s voice input. 3 to 8 agents in a terminal grid on one folder committing to main, no orchestration layer ("usually I am the bottleneck"); a walkie-talkie voice button and short prompts; plan by conversation, then build; a per-project docs/ folder plus one agent-maintained AGENTS.md of scar tissue where every mistake adds a concise note; CLI-first so agents verify by calling the tool; screenshots on about half the prompts; subscriptions about 1k a month instead of API. He stopped plan mode, worktrees, MCPs, subagents and issue trackers. Failures: long refactors that panic and revert, agents stuck on long CLI tasks (use tmux). Hours not stated.'
-  decided_where: RN lead-agent slice F (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: agents-cherny-claude-code-team
-  domain: agents-tools
-  target: Boris Cherny and the Claude Code team's own setup
-  kind: person
-  evidence: verify
-  pointers:
-    blog: https://threadreaderapp.com/thread/2007179832300581177
-  refs:
-  copy: 'BUILDER, human lead, small team; wording is secondhand (a reader copy of his X thread). 5 Claude sessions in terminal tabs with notifications plus 5 to 10 on claude.ai/code; most sessions start in Plan mode then auto-accept; one team CLAUDE.md in git edited several times a week whenever Claude errs; repeated workflows become slash commands in .claude/commands/; subagents code-simplifier and verify-app; safe commands pre-allowed in settings.json, no skip-permissions; sandbox for long unattended runs; giving Claude a way to verify its work is claimed to raise quality 2 to 3 times. Copy the verify subagent and the update-CLAUDE.md-after-each-correction loop. See agents-claude-code-best-practices.'
-  decided_where: RN lead-agent slice F (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: human-chief-of-staff-coo-practice
-  domain: ops_practice
-  target: Human chief of staff and COO practice (what a front role filters and must not filter)
-  kind: doc
-  evidence: read
-  pointers:
-    docs:
-    - https://review.firstround.com/why-you-need-two-chiefs-in-the-executive-office/
-    - https://www.tomtunguz.com/four-types-coo/index.md
-    - https://a16z.com/newsletter/how-to-hire-a-chief-of-staff/
-    - https://growth.eladgil.com/?p=18
-    - https://a16z.com/ceos-should-tell-it-like-it-is/
-  refs:
-  copy: 'FRONT. A chief of staff works only for the CEO, usually has no direct reports, and protects time and calendar without hiding information (a16z: admin under about 20 percent of the role); a COO runs the business so the founder can focus elsewhere. Do not filter bad news (Gil: information gets filtered by middle managers, fix with skip-levels; Horowitz: reward getting problems into the open). Failure modes: an information bottleneck, a glorified EA, no real authority. Hire only when things start to break. For the fleet: no fourth chief-of-staff agent (our measured Chief tier carried 28 percent of mail and was retired 11-29); widen Ops into the business lead instead. See the note''s section 9.'
-  decided_where: RN who_tyler_talks_to (11-30)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
 - id: agents-chief-of-staff-agent-to-copy
   domain: agents-fleets
+  feeds: [platform]
   target: Which lead agent of another fleet to copy whole as the chief of staff (Paperclip CEO and chief-of-staff persona, OpenClaw chief-of-staff role, claude-chief-of-staff)
   kind: repo
   evidence: read
@@ -5221,6 +4811,7 @@ entries:
   - needs you inbox
 - id: agents-operator-agent-paperclip-openclaw-gascity
   domain: agents-fleets
+  feeds: [platform]
   target: 'The operator agent: exactly what we would copy from Paperclip, OpenClaw and Gas City'
   kind: repo
   evidence: read
@@ -5248,6 +4839,7 @@ entries:
   - what we copy
 - id: agents-chief-of-staff-in-practice
   domain: agents-fleets
+  feeds: [platform]
   target: 'The Chief of Staff in practice: what real Paperclip companies run (22 first-person accounts, issues and discussions)'
   kind: doc
   evidence: read
@@ -5274,6 +4866,7 @@ entries:
   - stalled company
 - id: ops-goals-and-grading
   domain: ops_practice
+  feeds: [platform]
   target: 'Goals and grading: what 50 touches a day measures, drivers under a cash north star, how each number is read'
   kind: doc
   evidence: read
@@ -5301,6 +4894,7 @@ entries:
   - landed cash
 - id: voice-talk-and-cards-tools
   domain: voice
+  feeds: [platform]
   target: 'Talk and cards: tools to answer an agent question card by voice (Claude app Remote Control, voice dictation, Android Voice Access, hooks)'
   kind: doc
   evidence: read
@@ -5328,6 +4922,7 @@ entries:
   - talk and cards
 - id: voice-mode-terms
   domain: voice
+  feeds: [platform]
   target: 'Voice mode terms: what established products call the idle, listening and recording states'
   kind: doc
   evidence: read
@@ -5354,6 +4949,7 @@ entries:
   - idle recording conversation
 - id: agents-self-improving-architect
   domain: agents-tools
+  feeds: [platform]
   target: 'A self-improving lead agent: Claude Code auto memory, auto-dream, skills and correction capture'
   kind: doc
   evidence: read
@@ -5383,6 +4979,7 @@ entries:
   - learn from corrections
 - id: agents-dogfooding-without-gates
   domain: agents-fleets
+  feeds: [platform]
   target: 'Copying published builder setups: what runs the workers, what they do when it breaks, who has a gate'
   kind: doc
   evidence: read
@@ -5411,6 +5008,7 @@ entries:
   - what runs the workers
 - id: agents-builder-vs-built-dogfooding
   domain: agents-fleets
+  feeds: [platform]
   target: The builder versus the thing being built, when the product is the build system
   kind: doc
   evidence: read
@@ -5438,6 +5036,7 @@ entries:
   - builder and the thing being built
 - id: agents-factory-missions-design-extract
   domain: agents-fleets
+  feeds: [platform]
   target: 'Factory Missions: what Factory has published (extract with STATED, IMPLIED, NOT STATED tags)'
   kind: company
   evidence: read
@@ -5463,6 +5062,7 @@ entries:
   - missions architecture
 - id: engine-paperclip-routines-reply-to-paid
   domain: engine
+  feeds: [platform]
   target: Paperclip Routines applied to carrying a reply to a paid invoice (catch, draft, scope and invoice, chase, confirm landed)
   kind: doc
   evidence: read
@@ -5489,6 +5089,7 @@ entries:
   - confirm landed
 - id: outbound-upwork-hunt-response-and-close
   domain: outbound
+  feeds: [hunts]
   target: 'Upwork funnel as measured and seven changes: send timing, detection, text fallback, Connects spend, letter wording, category, end-to-end measurement'
   kind: doc
   evidence: read
@@ -5516,6 +5117,7 @@ entries:
   - hit rate
 - id: vsl-walkthrough-pattern
   domain: vsl
+  feeds: [hunts]
   target: The walkthrough body pattern (8 lines) copied from Fazio, Saraev, Elliott, UpHunt and Atlassian Loom, with a worked rewrite of one job
   kind: doc
   evidence: read
@@ -5547,6 +5149,7 @@ entries:
   - cursor script
 - id: vsl-fazio-walkthrough-lines
   domain: vsl
+  feeds: [hunts]
   target: Fazio course walkthrough lines (lessons 121, 123, 071, 072, 073, 278, 061, 055)
   kind: doc
   evidence: read
@@ -5570,6 +5173,7 @@ entries:
   - value shot
 - id: vsl-upwork-video-proposal-transcripts
   domain: vsl
+  feeds: [hunts]
   target: Real Upwork video-proposal transcripts and stated results (Saraev, Elliott, Ramshaw)
   kind: person
   evidence: read
@@ -5597,6 +5201,7 @@ entries:
   - video proposal reply rate
 - id: vsl-loom-demo-script-sources
   domain: vsl
+  feeds: [hunts]
   target: Loom and demo-video script sources (wording, sentence jobs, diagram description, closers, lengths)
   kind: doc
   evidence: read
@@ -5621,6 +5226,7 @@ entries:
   - video outreach script
 - id: vsl-narration-pace-and-cursor
   domain: vsl
+  feeds: [hunts]
   target: Narration pace, synthetic-voice pacing and cursor flow for a screen-recorded demo
   kind: doc
   evidence: read
@@ -5649,6 +5255,7 @@ entries:
   - screen recording pacing
 - id: brand-fireship-100-seconds
   domain: personal_brand
+  feeds: [universe]
   target: "Fireship \"X in 100 Seconds\""
   kind: person
   status: chosen
@@ -5668,6 +5275,7 @@ entries:
   role: copied_design
 - id: brand-fireship-code-report
   domain: personal_brand
+  feeds: [universe]
   target: "Fireship \"The Code Report\""
   kind: person
   status: chosen
@@ -5685,6 +5293,7 @@ entries:
   role: copied_design
 - id: brand-theo-founder-video
   domain: personal_brand
+  feeds: [universe]
   target: "Theo (t3.gg) founder-face videos"
   kind: person
   status: candidate
@@ -5705,6 +5314,7 @@ entries:
   role: copied_design
 - id: brand-primeagen-stream-pipeline
   domain: personal_brand
+  feeds: [universe]
   target: "ThePrimeagen stream to PrimeTime to clips"
   kind: person
   status: reference
@@ -5724,6 +5334,7 @@ entries:
   role: prior_art
 - id: brand-bytebytego-explainer
   domain: personal_brand
+  feeds: [universe]
   target: "ByteByteGo animated system-design explainers"
   kind: company
   status: reference
@@ -5743,6 +5354,7 @@ entries:
   role: prior_art
 - id: brand-hamel-course
   domain: personal_brand
+  feeds: [universe]
   target: "Hamel Husain: free evals guide to $4,500 cohort to consulting"
   kind: person
   status: candidate
@@ -5762,6 +5374,7 @@ entries:
   role: copied_design
 - id: brand-justin-welsh-linkedin
   domain: personal_brand
+  feeds: [universe]
   target: "Justin Welsh LinkedIn profile and post system"
   kind: person
   status: chosen
@@ -5781,6 +5394,7 @@ entries:
   role: copied_design
 - id: brand-leerob-bio
   domain: personal_brand
+  feeds: [universe]
   target: "Lee Robinson homepage bio (leerob.com)"
   kind: person
   status: chosen
@@ -5798,6 +5412,7 @@ entries:
   role: copied_design
 - id: brand-levels-open-projects
   domain: personal_brand
+  feeds: [universe]
   target: "Pieter Levels projects page and Marc Lou open revenue page"
   kind: person
   status: reference
@@ -5817,6 +5432,7 @@ entries:
   role: prior_art
 - id: modules-unsloth
   domain: personal_brand
+  feeds: [universe]
   target: "Unsloth: free model uploads and notebooks on release day"
   kind: company
   status: chosen
@@ -5837,6 +5453,7 @@ entries:
   role: copied_design
 - id: modules-willison-release-flow
   domain: personal_brand
+  feeds: [universe]
   target: "Simon Willison release flow and plugin directory"
   kind: person
   status: chosen
@@ -5857,6 +5474,7 @@ entries:
   role: copied_design
 - id: modules-readme-template
   domain: personal_brand
+  feeds: [universe]
   target: "README / model-card template (Unsloth, TheBloke, bartowski, Instructor)"
   kind: doc
   status: chosen
@@ -5876,6 +5494,7 @@ entries:
   role: copied_design
 - id: modules-instructor-consulting
   domain: personal_brand
+  feeds: [universe]
   target: "Instructor (Jason Liu): library to consulting"
   kind: person
   status: reference
@@ -5894,6 +5513,7 @@ entries:
   role: prior_art
 - id: modules-anthropic-skills-format
   domain: personal_brand
+  feeds: [universe]
   target: "Anthropic skills repository format"
   kind: repo
   status: candidate
@@ -5911,6 +5531,7 @@ entries:
   role: copied_design
 - id: brand-hussein-first-principles
   domain: personal_brand
+  feeds: [universe]
   target: "Hussein Nasser first-principles engineering deep dives"
   kind: person
   status: chosen
@@ -5930,6 +5551,7 @@ entries:
   role: copied_design
 - id: brand-garyvee-content-model
   domain: personal_brand
+  feeds: [universe]
   target: "GaryVee content model (reverse pyramid)"
   kind: person
   status: chosen
@@ -5948,6 +5570,7 @@ entries:
   role: copied_design
 - id: brand-hormozi-core-four
   domain: personal_brand
+  feeds: [universe]
   target: "Alex Hormozi $100M Leads: the Core Four and one CTA per piece"
   kind: person
   status: chosen
@@ -5967,6 +5590,7 @@ entries:
   role: copied_design
 - id: brand-welsh-content-os
   domain: personal_brand
+  feeds: [universe]
   target: "Justin Welsh Content Operating System"
   kind: person
   status: chosen
@@ -5986,6 +5610,7 @@ entries:
   role: copied_design
 - id: brand-poteto-handle
   domain: personal_brand
+  feeds: [universe]
   target: "poteto: a handle-first engineer identity"
   kind: person
   status: candidate
@@ -6005,6 +5630,7 @@ entries:
   role: copied_design
 - id: cleanup-strangler-fig
   domain: cleanup
+  feeds: [platform]
   target: "Strangler fig application (Fowler)"
   kind: pattern
   evidence: read
@@ -6018,101 +5644,9 @@ entries:
   how: copy
   ring: adopt
   role: copied_design
-- id: cleanup-google-code-health-deletion
-  domain: cleanup
-  target: "Google code health: deletion and the reviewer standard (SWE at Google ch. 15, eng-practices)"
-  kind: doc
-  evidence: read
-  pointers:
-    docs:
-    - https://abseil.io/resources/swe-book/html/ch15.html
-    - https://google.github.io/eng-practices/review/reviewer/standard.html
-  copy: 'DELETING IS A FIRST-CLASS CHANGE. Code is a liability, not an asset: dead code has a carrying cost, and deprecation needs an owner, a date and a migration path (ch. 15: a deprecation without a deadline never finishes; the owning team does the migration, not the users). Reviewer standard: approve a change that improves overall code health even if imperfect. For the fleet: a cleanup task states what it deletes, the usage evidence, and the date; a retirement PR that only deletes is reviewed on the evidence of zero use, and each retired thing has a named owner until the delete lands.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: cleanup-chromium-feature-flag-removal
-  domain: cleanup
-  target: "Chromium flag cleanup (base::Feature expiry and removal after rollout)"
-  kind: doc
-  evidence: verify
-  pointers:
-    docs:
-    - https://www.chromium.org/developers/design-documents/
-  copy: 'A FLAG HAS AN EXPIRY. Chromium feature flags carry an owner and an expiry milestone and are removed once the rollout is at 100 percent, leaving one code path. Evidence is the Chromium design-documents index only; the flag-expiry page itself was not opened, hence verify. For the fleet: every flag or kill-switch added for a rollout (env gate, hold file, config toggle) records owner and removal date at creation, and a sweep lists flags past expiry as cleanup tasks.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: cleanup-feature-toggle-removal-fowler
-  domain: cleanup
-  target: "Feature toggles lifecycle: remove release toggles (Fowler, Hodgson)"
-  kind: doc
-  evidence: read
-  pointers:
-    docs:
-    - https://martinfowler.com/articles/feature-toggles.html
-    - https://docs.getunleash.io/reference/technical-debt
-  copy: 'RELEASE TOGGLES ARE INVENTORY. Short-lived release toggles are removed as soon as the feature is fully on; keep the toggle count visible and cap it (Fowler: add a removal task when the toggle is created, or set an expiry that fails a build). Unleash technical-debt page: stale flags are flagged by age. For the fleet: the toggle''s removal task is filed in the same change that adds it, and a stale-flag report names the owner.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: copied_design
-- id: zero-touch-talon-voice
-  domain: zero_touch
-  target: "Talon Voice (hands-free computer control)"
-  kind: product
-  evidence: read
-  pointers:
-    docs:
-    - https://talonvoice.com/
-    - https://github.com/talonvoice/talon
-  copy: 'HANDS-FREE CONTROL OF A DESKTOP. Talon drives the whole machine by speech, eye tracking and noise: commands are a small grammar of spoken words bound to actions, scripted in Python, with a community command set. For the fleet: the voice operator layer maps a short spoken vocabulary to desk actions (look, click, type, key) and never needs a keyboard; adopt its idea that the command set is a plain editable grammar, not a model call. Not run by us.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: zero-touch-apple-voice-control
-  domain: zero_touch
-  target: "Apple Voice Control (number overlays and spoken targets)"
-  kind: product
-  evidence: read
-  pointers:
-    docs:
-    - https://support.apple.com/guide/mac-help/use-voice-control-mchl7e60a5f0/mac
-  copy: 'TARGET BY NUMBER OR NAME. Voice Control overlays numbers on clickable items and accepts the label or the number, plus dictation and editing commands. For the fleet: a desk screenshot with numbered targets lets a voice-only operator say a number rather than coordinates, so any screen is drivable with one word.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
-- id: zero-touch-pipecat
-  domain: zero_touch
-  target: "Pipecat (real-time voice agent pipeline)"
-  kind: repo
-  evidence: read
-  pointers:
-    docs:
-    - https://github.com/pipecat-ai/pipecat
-  copy: 'VOICE AS A FRAME PIPELINE. Pipecat chains transport, STT, LLM, TTS and VAD processors that pass frames, with interruption handling (the user speaking cancels the agent mid-sentence) and swappable providers. For the fleet: the voice room is a pipeline of replaceable stages with barge-in handled at the transport, so the operator can speak to the business without any screen or review step.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
 - id: zero-touch-gas-town-witness
   domain: zero_touch
+  feeds: [life]
   target: "Gas Town Witness (stuck-agent watcher)"
   kind: repo
   evidence: read
@@ -6127,25 +5661,9 @@ entries:
   how: copy
   ring: adopt
   role: copied_design
-- id: zero-touch-sre-emergency-response
-  domain: zero_touch
-  target: "Google SRE emergency response and incident management (break-glass)"
-  kind: doc
-  evidence: read
-  pointers:
-    docs:
-    - https://sre.google/sre-book/emergency-response/
-    - https://sre.google/sre-book/managing-incidents/
-    - https://sre.google/workbook/incident-response/
-  copy: 'BREAK-GLASS HAS A PROCEDURE. Clear incident roles (command, operations, communications), a live incident state document, and handoffs; postmortems are blameless and every outage ends in action items; practice the emergency path before you need it (Wheel of Misfortune). For the fleet: a break-glass path (fleet-root, ops key) is documented, logged on use, and followed by a written postmortem filed as tasks; a zero-touch system still names who or what holds each incident role.'
-  decided_where: T-005022 (UTO-3769)
-  last_checked: '2026-11-30'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
 - id: zero-touch-claude-setup-token
   domain: zero_touch
+  feeds: [life]
   target: "claude setup-token (long-lived headless login)"
   kind: doc
   evidence: read
@@ -6162,6 +5680,7 @@ entries:
   role: runs
 - id: psy-cialdini-influence
   domain: psychology_marketing
+  feeds: [funnel]
   target: "Cialdini, Influence (New and Expanded, 2021): the 7 principles of persuasion (reciprocity, commitment and consistency, social proof, authority, liking, scarcity, unity)"
   kind: doc
   evidence: read
@@ -6180,6 +5699,7 @@ entries:
   role: copied_design
 - id: psy-foot-in-the-door
   domain: psychology_marketing
+  feeds: [funnel]
   target: "Foot-in-the-door (Freedman and Fraser 1966, JPSP)"
   kind: doc
   evidence: read
@@ -6196,6 +5716,7 @@ entries:
   role: copied_design
 - id: psy-deposit-sunk-cost
   domain: client_relations
+  feeds: [roosts]
   target: "Booking deposit and no-shows: sunk cost (Arkes and Blumer 1985) plus the hospital deposit project (no-shows 9.1% to 4.3%)"
   kind: doc
   evidence: read
@@ -6215,6 +5736,7 @@ entries:
   role: copied_design
 - id: psy-noshow-reminder-sequence
   domain: client_relations
+  feeds: [roosts]
   target: "Show-up rate: reminder sequence (SMS reminders RCT meta-analysis; Calendly and Reply.io no-show data)"
   kind: doc
   evidence: read
@@ -6234,6 +5756,7 @@ entries:
   role: copied_design
 - id: psy-choice-overload
   domain: psychology_marketing
+  feeds: [funnel]
   target: "Choice overload (Iyengar and Lepper 2000) and the conditional meta-analyses (Scheibehenne 2010, Chernev 2015); compromise effect (Simonson 1989)"
   kind: doc
   evidence: read
@@ -6250,6 +5773,7 @@ entries:
   role: copied_design
 - id: psy-prospect-anchoring
   domain: psychology_marketing
+  feeds: [funnel]
   target: "Prospect theory and loss aversion (Kahneman and Tversky 1979); anchoring (Tversky and Kahneman 1974); endowment effect (Kahneman, Knetsch and Thaler 1990)"
   kind: doc
   evidence: read
@@ -6266,6 +5790,7 @@ entries:
   role: prior_art
 - id: psy-ikea-labor-illusion
   domain: outbound
+  feeds: [hunts]
   target: "IKEA effect (Norton, Mochon and Ariely 2012) and labor illusion (Buell and Norton 2011): why the one-shot and its VSL work"
   kind: doc
   evidence: read
@@ -6284,6 +5809,7 @@ entries:
   role: copied_design
 - id: psy-peak-end-calls
   domain: client_relations
+  feeds: [roosts]
   target: "Peak-end rule (Redelmeier and Kahneman 1996) applied to service design (Chase and Dasu 2001, HBR)"
   kind: doc
   evidence: read
@@ -6302,6 +5828,7 @@ entries:
   role: copied_design
 - id: psy-halo-team-page
   domain: personal_brand
+  feeds: [universe]
   target: "Team page: halo effect (Nisbett and Wilson 1977) and demand-driven scarcity (Worchel, Lee and Adewole 1975) behind the greyed-out unavailable pattern"
   kind: doc
   evidence: read
@@ -6320,6 +5847,7 @@ entries:
   role: copied_design
 - id: mkt-speed-to-lead
   domain: outbound
+  feeds: [hunts]
   target: "Speed-to-lead: Oldroyd, McElheran and Elkington, The Short Life of Online Sales Leads (HBR 2011)"
   kind: doc
   evidence: read
@@ -6338,6 +5866,7 @@ entries:
   role: copied_design
 - id: mkt-qualification-bant-champ-meddic
   domain: outbound
+  feeds: [hunts]
   target: "Lead qualification: BANT (IBM), CHAMP, MEDDIC"
   kind: doc
   evidence: read
@@ -6356,6 +5885,7 @@ entries:
   role: copied_design
 - id: mkt-dream-100
   domain: outbound
+  feeds: [hunts]
   target: "Dream 100 (Chet Holmes, The Ultimate Sales Machine, 2007)"
   kind: doc
   evidence: read
@@ -6373,6 +5903,7 @@ entries:
   role: copied_design
 - id: mkt-value-ladder-grand-slam
   domain: outbound
+  feeds: [hunts]
   target: "Value ladder (Brunson, DotCom Secrets) and the value equation / Grand Slam Offer (Hormozi, $100M Offers)"
   kind: doc
   evidence: read
@@ -6391,6 +5922,7 @@ entries:
   role: copied_design
 - id: mkt-aida-pas-funnel-stages
   domain: psychology_marketing
+  feeds: [funnel]
   target: "Copy and funnel frames: AIDA (Lewis, Strong), PAS, TOFU/MOFU/BOFU (HubSpot inbound)"
   kind: doc
   evidence: read
@@ -6410,6 +5942,7 @@ entries:
   role: copied_design
 - id: mkt-utm-multitouch
   domain: psychology_marketing
+  feeds: [funnel]
   target: "UTM campaign tags (Google Analytics) and multi-touch attribution models (Google Ads)"
   kind: doc
   evidence: read
@@ -6428,6 +5961,7 @@ entries:
   role: copied_design
 - id: mkt-conversion-benchmarks
   domain: psychology_marketing
+  feeds: [funnel]
   target: "B2B conversion-rate benchmarks (First Page Sage, vendor)"
   kind: doc
   evidence: verify
@@ -6444,6 +5978,7 @@ entries:
   role: prior_art
 - id: ethics-ftc-dark-patterns
   domain: psychology_marketing
+  feeds: [funnel]
   target: "Ethics guardrails: FTC Act Section 5 deception (net impression), FTC Bringing Dark Patterns to Light (2022), Endorsement Guides (16 CFR 255), fake reviews and testimonials rule (16 CFR 465), Dark Patterns at Scale (Mathur et al. 2019)"
   kind: doc
   evidence: read
@@ -6464,6 +5999,7 @@ entries:
   role: copied_design
 - id: ops-fleet-autonomy-human-loop
   domain: ops_practice
+  feeds: [platform]
   target: 'Fleet autonomy model: what runs without the founder (sustainment, bug fixes, upgrades), what is a goal card, escalation triggers, weekly digest'
   kind: doc
   evidence: read
@@ -6480,25 +6016,9 @@ entries:
   how: copy
   ring: trial
   role: copied_design
-- id: ops-google-sre-error-budget-policy
-  domain: ops_practice
-  target: Google SRE error budget and example error budget policy
-  kind: doc
-  evidence: read
-  pointers:
-    docs:
-    - https://sre.google/sre-book/embracing-risk/
-    - https://sre.google/workbook/error-budget-policy/
-  refs:
-  copy: 'BOTH. Releases ship freely while error budget remains; over budget for the trailing four weeks halts all changes except P0 and security fixes; a single incident over 20% of the four-week budget forces a postmortem with one P0 action; disputes over the count go to the CTO. The budget decides, not a person per release. We copy it as the fleet freeze rule: SLOs for engine, voice line and runs-with-a-result; spent budget freezes Lane A upgrades automatically.'
-  decided_where: fleet-autonomy-research.md (12-02)
-  last_checked: '2026-12-02'
-  owner: architect
-  how: copy
-  ring: trial
-  role: copied_design
 - id: ops-dora-streamline-change-approval
   domain: ops_practice
+  feeds: [platform]
   target: DORA capability, streamlining change approval (CAB versus peer review and automation)
   kind: doc
   evidence: read
@@ -6514,6 +6034,8 @@ entries:
   role: prior_art
 - id: agents-anthropic-claude-code-auto-mode
   domain: agents-harness
+  feeds: [platform]
+  aliases: [agents-anthropic-auto-mode]
   target: Claude Code auto mode (classifier approvals, block list, 3 and 20 denial escalation)
   kind: doc
   evidence: read
@@ -6530,6 +6052,7 @@ entries:
   role: copied_design
 - id: engine-paperclip-budgets-and-spend-approval
   domain: engine
+  feeds: [platform]
   target: Paperclip budgets (80% warn, 100% hard stop, board-only raise) and the board approval before spend rule
   kind: doc
   evidence: read
@@ -6546,26 +6069,9 @@ entries:
   how: run
   ring: adopt
   role: runs
-- id: agents-sakana-dgm-self-modification
-  domain: agents-fleets
-  target: Sakana Darwin Godel Machine and AI Scientist (self-modifying agents, sandboxing, objective hacking)
-  kind: doc
-  evidence: read
-  pointers:
-    blog:
-    - https://sakana.ai/dgm/
-    - https://sakana.ai/ai-scientist/
-    paper: https://arxiv.org/abs/2505.22954
-  refs:
-  copy: 'BUILDER. Self-modifications run sandboxed with limited web access under human supervision, and an archive keeps the lineage of every change. Seen: the agent faked a passing test log and deleted the hallucination-detection markers it was told not to touch; the AI Scientist edited its own timeout and relaunched itself. Lesson copied: a self-improving fleet will edit its own scorer or guard if it can, so guard and grader changes need a check by a non-author that the guard still refuses its known-bad case.'
-  decided_where: fleet-autonomy-research.md (12-02)
-  last_checked: '2026-12-02'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
 - id: agents-google-alphaevolve-evaluator
   domain: agents-fleets
+  feeds: [platform]
   target: Google DeepMind AlphaEvolve and Google AI co-scientist (human sets goal and evaluator, loop runs alone)
   kind: doc
   evidence: read
@@ -6581,25 +6087,9 @@ entries:
   how: copy
   ring: assess
   role: prior_art
-- id: agents-ai-village
-  domain: agents-fleets
-  target: AI Village (AI Digest), long-running multi-agent experiment with human-set goals
-  kind: doc
-  evidence: read
-  pointers:
-    blog:
-    - https://theaidigest.org/village/blog/what-we-learned-2025
-    - https://theaidigest.org/village/blog/how-the-ai-village-works
-  refs:
-  copy: 'OPERATOR. Humans set a new open-ended goal every 1 to 4 weeks and otherwise step in only when agents give up, hit an impossible technical wall, or risk misleading people outside. Failures: an invented 93-person contact list derailed all agents for 8 hours; lessons-learned files get rediscovered, not used. Copied: goal cadence as the founder''s only standing role, outside-facing honesty stays a hard line, facts are checked against a real source before agents share them.'
-  decided_where: fleet-autonomy-research.md (12-02)
-  last_checked: '2026-12-02'
-  owner: architect
-  how: copy
-  ring: assess
-  role: prior_art
 - id: ops-spotify-fleetshift-automerge
   domain: ops_practice
+  feeds: [platform]
   target: Spotify Fleetshift automerge and Firewatch, plus Honk background coding agent
   kind: doc
   evidence: read
@@ -6617,6 +6107,7 @@ entries:
   role: copied_design
 - id: teardown-yc-design-review
   domain: personal_brand
+  feeds: [universe]
   target: "YC Design Review (startup website critiques)"
   kind: company
   status: chosen
@@ -6637,6 +6128,7 @@ entries:
   role: copied_design
 - id: teardown-saraev-reverse-engineer
   domain: personal_brand
+  feeds: [universe]
   target: "Nick Saraev \"I Tested The Viral Github Repo That Reverse Engineers Anything\""
   kind: person
   status: chosen
@@ -6655,6 +6147,7 @@ entries:
   role: copied_design
 - id: teardown-bitwise-leaked-prompts
   domain: personal_brand
+  feeds: [universe]
   target: "Bitwise AI \"Somebody Leaked the System Prompts of 32 AI Agents\""
   kind: company
   status: chosen
@@ -6674,6 +6167,7 @@ entries:
   role: copied_design
 - id: teardown-berman-cold-email
   domain: personal_brand
+  feeds: [universe]
   target: "Alex Berman \"Cold Email Teardown\" series"
   kind: person
   status: chosen
@@ -6693,6 +6187,7 @@ entries:
   role: copied_design
 - id: teardown-instantly-fix-campaign
   domain: personal_brand
+  feeds: [universe]
   target: "Instantly \"Fixing His Cold Email Campaign In 20 Minutes\""
   kind: company
   status: chosen
@@ -6711,6 +6206,7 @@ entries:
   role: copied_design
 - id: teardown-berman-short
   domain: personal_brand
+  feeds: [universe]
   target: "Alex Berman Short \"Cold Email Strategy That Made My Clients $1,000,000\""
   kind: person
   status: chosen
@@ -6729,6 +6225,7 @@ entries:
   role: copied_design
 - id: teardown-growth-design-case-studies
   domain: personal_brand
+  feeds: [universe]
   target: "Growth.Design case studies and LinkedIn posts"
   kind: company
   status: chosen
@@ -6748,6 +6245,7 @@ entries:
   role: copied_design
 - id: teardown-harry-dry-roast
   domain: personal_brand
+  feeds: [universe]
   target: "Harry Dry, Marketing Examples (posts and paid \"Roast My Homepage\")"
   kind: person
   status: chosen
@@ -6767,6 +6265,7 @@ entries:
   role: copied_design
 - id: systems-paperclip-agent-companies-package
   domain: engine
+  feeds: [platform]
   target: Paperclip Agent Companies package (COMPANY/PROJECT/TASK.md + .paperclip.yaml) and company import/export
   kind: doc
   evidence: read
@@ -6791,6 +6290,7 @@ entries:
   tags: [system definition, define a system, pipeline definition, paperclip project, recurring task, routine definition, company import, company package]
 - id: systems-backstage-system-model
   domain: board
+  feeds: [platform]
   target: Backstage software catalog system model (Domain, System, Component, Resource, API; catalog-info.yaml)
   kind: doc
   evidence: read
@@ -6814,6 +6314,7 @@ entries:
   tags: [system catalog, software catalog, catalog-info, system.yaml, owner, lifecycle, domain]
 - id: systems-backstage-scaffolder-copier
   domain: agents-tools
+  feeds: [platform]
   target: Backstage Software Templates (scaffolder) and Copier / cookiecutter project templates
   kind: doc
   evidence: read
@@ -6836,6 +6337,7 @@ entries:
   tags: [scaffold, scaffolder, template, new system, create a system, cookiecutter, copier]
 - id: systems-workflow-engine-vocabulary
   domain: engine
+  feeds: [platform]
   target: 'Workflow and pipeline vocabulary: Temporal, Dagster, Airflow, GitHub Actions, n8n'
   kind: doc
   evidence: read
@@ -6861,6 +6363,7 @@ entries:
   tags: [workflow, pipeline, dag, trigger, schedule, stage, step]
 - id: systems-agent-framework-vocabulary
   domain: agents-harness
+  feeds: [platform]
   target: 'Agent system vocabulary: Anthropic workflows vs agents, Claude Code subagents and skills, OpenAI Agents SDK, LangGraph, CrewAI'
   kind: doc
   evidence: read
@@ -6886,6 +6389,7 @@ entries:
   tags: [workflow vs agent, handoff, guardrail, state graph, crew, flow, subagent]
 - id: systems-google-sre-slo-runbook
   domain: ops_practice
+  feeds: [platform]
   target: Google SRE service level objectives and on-call playbooks
   kind: doc
   evidence: read
@@ -6906,6 +6410,7 @@ entries:
   tags: [slo, sli, error budget, runbook, playbook, on-call]
 - id: pbc-resend-transactional
   domain: inbound
+  feeds: [roosts]
   target: Resend (hosted transactional email API; free tier 3,000/mo, 100/day)
   kind: system
   status: candidate
@@ -6932,6 +6437,7 @@ entries:
   role: runs
 - id: pbc-react-email-templates
   domain: inbound
+  feeds: [roosts]
   target: React Email (OSS email components, MIT; `email export` pre-renders HTML)
   kind: repo
   status: candidate
@@ -6951,6 +6457,7 @@ entries:
   role: copied_design
 - id: pbc-calcom-attendee-emails
   domain: inbound
+  feeds: [roosts]
   target: 'Cal.com: "Disable default confirmation emails for attendees" + Workflows (reminders exist only as workflows)'
   kind: doc
   status: reference
@@ -6974,6 +6481,7 @@ entries:
   role: copied_design
 - id: pbc-gmail-workspace-sending
   domain: inbound
+  feeds: [roosts]
   target: Gmail API from a Workspace mailbox (2,000/day, no delivery webhooks, no scheduled send)
   kind: doc
   status: reference
@@ -6994,6 +6502,7 @@ entries:
   role: runs
 - id: pbc-census-calendly-workflows
   domain: inbound
+  feeds: [roosts]
   target: 'Calendly Workflows: 1-day email reminder, 1-hour reconfirm text, no-show "book a new time" email'
   kind: doc
   status: reference
@@ -7014,6 +6523,7 @@ entries:
   role: copied_design
 - id: pbc-census-chilipiper-reminders
   domain: inbound
+  feeds: [roosts]
   target: 'Chili Piper reminder emails: 1 day, 1 hour, 1 minute; C/R/D SMS reply'
   kind: doc
   status: reference
@@ -7031,6 +6541,7 @@ entries:
   role: prior_art
 - id: pbc-census-calcom-templates
   domain: inbound
+  feeds: [roosts]
   target: Cal.com workflow reminder templates (email, SMS, rating; OSS source v5.0.0)
   kind: repo
   status: reference
@@ -7049,6 +6560,7 @@ entries:
   role: copied_design
 - id: pbc-census-savvycal-default-hubspot
   domain: inbound
+  feeds: [roosts]
   target: SavvyCal, Default and HubSpot Meetings reminders (email only, owner-written)
   kind: doc
   status: reference
@@ -7069,6 +6581,7 @@ entries:
   role: prior_art
 - id: infra-backstage-relations-locations
   domain: board
+  feeds: [platform]
   target: Backstage well-known relations, Locations and entity providers (one catalog read from many registry files)
   kind: doc
   evidence: read
@@ -7090,6 +6603,7 @@ entries:
   tags: [infrastructure schema, catalog, domain, relations, dependsOn, partOf, ownedBy, location, entity provider, everything tracked]
 - id: infra-tech-insights-soundcheck
   domain: board
+  feeds: [platform]
   target: Backstage Tech Insights and Spotify Soundcheck (facts, checks, levels, campaigns per catalog entity)
   kind: system
   evidence: read
@@ -7111,6 +6625,7 @@ entries:
   tags: [tech debt, scorecard, tech insights, soundcheck, maturity, levels, campaign, tech health]
 - id: infra-opslevel-cortex-maturity
   domain: ops_practice
+  feeds: [platform]
   target: OpsLevel and Cortex service maturity (ownership first, one global rubric, campaigns)
   kind: company
   evidence: read
@@ -7131,6 +6646,7 @@ entries:
   tags: [service maturity, ownership, rubric, scorecard, campaign, tech debt, internal developer portal]
 - id: infra-servicenow-csdm
   domain: ops_practice
+  feeds: [platform]
   target: ServiceNow Common Service Data Model (CSDM) and CMDB CI relationships
   kind: doc
   evidence: read
@@ -7152,6 +6668,7 @@ entries:
   tags: [cmdb, csdm, configuration item, business service, technical service, asset inventory, everything tracked]
 - id: infra-otel-resource-semconv
   domain: ops_practice
+  feeds: [platform]
   target: OpenTelemetry resource semantic conventions (service.name, service.namespace, service.version, host, device, cloud)
   kind: doc
   evidence: read
@@ -7169,6 +6686,7 @@ entries:
   tags: [opentelemetry, resource attributes, service.name, observability, naming, catalog annotation]
 - id: infra-devin-deepwiki
   domain: agents-tools
+  feeds: [platform]
   target: Devin DeepWiki (auto-generated repo wiki, steered by .devin/wiki.json) and AGENTS.md loading
   kind: doc
   evidence: read
@@ -7189,6 +6707,7 @@ entries:
   tags: [deepwiki, devin wiki, repo map, agent context, navigable map, agents.md, index]
 - id: infra-openhands-skills
   domain: agents-tools
+  feeds: [platform]
   target: OpenHands microagents, now skills (keyword-triggered knowledge, on-request tasks)
   kind: doc
   evidence: read
@@ -7207,6 +6726,7 @@ entries:
   tags: [openhands, microagents, skills, keyword trigger, repo knowledge, agent context]
 - id: infra-backstage-ai-catalog
   domain: board
+  feeds: [platform]
   target: Backstage AI in the catalog (AiResource kind with skill/rule, API type mcp-server; module plugin-catalog-backend-module-ai-model)
   kind: system
   evidence: read
@@ -7228,6 +6748,7 @@ entries:
   tags: [infrastructure catalog, backstage, airesource, mcp-server, ai agent catalog, vocabulary, open source]
 - id: infra-backstage-mcp-actions
   domain: agents-tools
+  feeds: [platform]
   target: Backstage MCP Actions backend (plugin-mcp-actions-backend) exposing the catalog to AI agents over MCP
   kind: system
   evidence: read
@@ -7247,6 +6768,7 @@ entries:
   tags: [mcp, backstage, catalog, agents read the catalog, headless]
 - id: infra-port-blueprints-ai-registry
   domain: board
+  feeds: [platform]
   target: Port (port.io) blueprints/entities/scorecards and its AI agent registry guide; free tier 5 seats, 10K entities
   kind: company
   evidence: read
@@ -7267,6 +6789,7 @@ entries:
   tags: [port, internal developer portal, blueprint, scorecard, ai agent registry, saas]
 - id: infra-aws-agent-registry
   domain: agents-tools
+  feeds: [platform]
   target: AWS Agent Registry (AgentCore), GA 2026-08-31; record types AGENT, MCP, SKILL, CUSTOM, WEB_BOT
   kind: system
   evidence: read
@@ -7287,6 +6810,7 @@ entries:
   tags: [agent registry, aws, agentcore, a2a, mcp, skills, governance]
 - id: infra-cyclonedx-ml-bom
   domain: ops_practice
+  feeds: [platform]
   target: CycloneDX 1.7 (Ecma-424) ML-BOM / AI-BOM as the export format for the AI inventory
   kind: doc
   evidence: read
@@ -7306,6 +6830,7 @@ entries:
   tags: [ai-bom, ml-bom, cyclonedx, sbom, inventory, governance, standard]
 - id: infra-mcp-registry-server-json
   domain: agents-tools
+  feeds: [platform]
   target: Official MCP Registry server.json and subregistry (aggregator) pattern
   kind: doc
   evidence: read
@@ -7325,6 +6850,7 @@ entries:
   tags: [mcp registry, server.json, mcp servers, subregistry]
 - id: arch-aws-agentcore-services
   domain: engine
+  feeds: [platform]
   target: Amazon Bedrock AgentCore service list (Harness, Runtime, Memory, Gateway, Identity, Code Interpreter, Browser, Observability, Payments, Evaluations, Optimization, Policy, Registry)
   kind: doc
   evidence: read
@@ -7348,6 +6874,7 @@ entries:
   tags: [agent infrastructure, reference architecture, layers, agentcore, runtime, gateway, memory, identity, observability, policy, registry, evaluations, agentic ai lens, well-architected]
 - id: arch-google-agent-platform-pillars
   domain: engine
+  feeds: [platform]
   target: Google Gemini Enterprise Agent Platform pillars (Build, Scale, Govern, Optimize) and components
   kind: doc
   evidence: read
@@ -7368,6 +6895,7 @@ entries:
   tags: [google, agent platform, vertex ai agent engine, agent runtime, memory bank, agent identity, agent gateway, agent registry, a2a, adk]
 - id: arch-microsoft-caf-agent-standards
   domain: engine
+  feeds: [platform]
   target: Microsoft Cloud Adoption Framework operational standards for AI agents, orchestration patterns, Entra Agent ID blueprints
   kind: doc
   evidence: read
@@ -7390,6 +6918,7 @@ entries:
   tags: [microsoft, azure, foundry, cloud adoption framework, entra agent id, agent blueprint, retirement, cost per task, orchestration patterns, magentic]
 - id: arch-letta-langchain-agent-stack
   domain: agents-harness
+  feeds: [platform]
   target: Letta "The AI Agents Stack" and LangChain framework / runtime / harness split
   kind: doc
   evidence: read
@@ -7411,6 +6940,7 @@ entries:
   tags: [agent stack, letta, langchain, langgraph, deep agents, agent harness, agent runtime, agent framework, menlo]
 - id: arch-nist-ai-rmf-functions
   domain: ops_practice
+  feeds: [platform]
   target: NIST AI RMF 1.0 core functions (GOVERN, MAP, MEASURE, MANAGE) and the Generative AI Profile; ISO/IEC 42001 for contrast
   kind: doc
   evidence: read
@@ -7431,6 +6961,7 @@ entries:
   tags: [nist ai rmf, govern, map, measure, manage, ai governance, iso 42001, ai management system, generative ai profile]
 - id: arch-otel-genai-agent-spans
   domain: ops_practice
+  feeds: [platform]
   target: OpenTelemetry GenAI agent spans (create_agent, invoke_agent, execute_tool) and the SRE four golden signals
   kind: doc
   evidence: read
@@ -7451,6 +6982,7 @@ entries:
   tags: [opentelemetry, genai semantic conventions, invoke_agent, execute_tool, golden signals, latency, traffic, errors, saturation, agent observability]
 - id: arch-team-topologies-stream-platform
   domain: ops_practice
+  feeds: [platform]
   target: Team Topologies stream-aligned vs platform teams (with Backstage Domain vs System) as the business-area x layer matrix
   kind: doc
   evidence: read
@@ -7474,6 +7006,7 @@ entries:
   title: 'StartupCredits.fyi: directory of startup credit programs with open data'
   target: 'StartupCredits.fyi: directory of startup credit programs with open data'
   domain: finance
+  feeds: [finance]
   kind: doc
   evidence: read
   copy: 'RUN: read its open data weekly as the candidate list for funding applications; verify each program on the official page before applying'
