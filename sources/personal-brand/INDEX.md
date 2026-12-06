@@ -10,6 +10,7 @@ Owned material for the kit (`owned:` id `personal-brand-sources` in `../../map.y
 | playbook_pharaoh.md | the Pharaoh channel copied exactly from Fireship (100 Seconds + Code Report beats, titles, description, cadence), Theo for launch videos, course modules from Fireship Pro and Hamel | brand-fireship-100-seconds, brand-fireship-code-report, brand-theo-founder-video, brand-hamel-course |
 | playbook_modules.md | module publishers (Unsloth, TheBloke/bartowski, Simon Willison, shadcn, Instructor, Anthropic skills, Nous) with proof; the README/model-card template and the launch checklist | modules-unsloth, modules-willison-release-flow, modules-readme-template, modules-instructor-consulting, modules-anthropic-skills-format |
 | teardowns.md | teardown census (YouTube long, Shorts, LinkedIn) with views, hooks verbatim, structure and CTA for 15 real examples; templates T1 long, T2 short, T3 LinkedIn text, each slot naming its example (12-02, copy of ~chief-of-staff/teardowns/templates.md) | teardown-yc-design-review, teardown-saraev-reverse-engineer, teardown-bitwise-leaked-prompts, teardown-berman-cold-email, teardown-instantly-fix-campaign, teardown-berman-short, teardown-growth-design-case-studies, teardown-harry-dry-roast |
+| naming_pharaoh.md | Omar's 12-05 advice against the Pharaoh name, the Quranic passages behind it, and where the name is used; Tyler decides | (none) |
 
 Built copies (scripts, module plans) live outside the kit in `~chief-of-staff/clients/tyler-profile/brand/` on Ra.
 
