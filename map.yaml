@@ -94,6 +94,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: copied_design
 - id: agents-anthropic-c-compiler
@@ -110,6 +111,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-fleets, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -127,6 +129,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: runs
   refs:
@@ -143,6 +146,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: runs
 - id: agents-claude-headless-and-memory
@@ -160,6 +164,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: runs
 - id: agents-claude-code-hooks
@@ -176,6 +181,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   pointers.docs: add https://code.claude.com/docs/en/agent-teams
   ring: adopt
   role: runs
@@ -196,6 +202,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, repo, platform]
   ring: adopt
   role: runs
 - id: agents-claude-code-skills
@@ -212,6 +219,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   pointers.repo: keep, and link agents-anthropic-skills-repo
   ring: adopt
   role: runs
@@ -233,6 +241,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-tools, company, platform]
   ring: adopt
   role: copied_design
 - id: agents-cursor-cloud
@@ -251,6 +260,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [agents-fleets, company, platform]
   ring: adopt
   role: copied_design
 - id: agents-cursor-scaling-agents
@@ -270,6 +280,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-fleets, company, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -286,6 +297,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -304,6 +316,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -323,6 +336,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: copied_design
 - id: agents-factory-missions-deepen
@@ -342,6 +356,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-fleets, company, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -358,6 +373,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-tools, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -374,6 +390,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-fleets, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -392,6 +409,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-harness, system, platform]
   ring: adopt
   role: runs
 - id: agents-anthropic-project-vend
@@ -410,6 +428,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -430,6 +449,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-fleets, person, platform]
   pointers.post: move to refs; keep repo pointers only
   ring: adopt
   role: copied_design
@@ -449,6 +469,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: adopt
   role: copied_design
 - id: agents-anthropic-skills-repo
@@ -466,6 +487,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [agents-tools, repo, platform]
   ring: adopt
   role: runs
 - id: agents-anthropic-official-plugins-catalog
@@ -485,6 +507,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [agents-tools, repo, platform]
   ring: adopt
   role: runs
 - id: agents-humanlayer-12-factor
@@ -501,6 +524,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-harness, repo, platform]
   ring: assess
   role: prior_art
 - id: agents-addy-osmani-code-agent-orchestra
@@ -519,6 +543,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-tools, person, platform]
   ring: assess
   role: copied_design
 - id: agents-amp-sourcegraph
@@ -537,6 +562,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-tools, company, platform]
   pointers.sourcegraph: https://ampcode.com/
   ring: assess
   role: prior_art
@@ -556,6 +582,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [agents-harness, company, platform]
   pointers.blog: drop building-effective-agents (own entry)
   ring: assess
   role: prior_art
@@ -575,6 +602,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-harness, person, platform]
   ring: assess
   role: prior_art
 - id: agents-anthropic-sandboxing
@@ -593,6 +621,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: assess
   role: runs
 - id: agents-anthropic-building-effective-agents
@@ -608,6 +637,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: assess
   role: copied_design
 - id: agents-claude-agent-sdk
@@ -625,6 +655,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, repo, platform]
   pointers.repo: add https://github.com/anthropics/claude-agent-sdk-typescript (1.9k stars, pushed 2026-11-25), https://code.claude.com/docs/en/agent-sdk/subagents, https://code.claude.com/docs/en/agent-sdk/hosting
   ring: assess
   role: runs
@@ -645,6 +676,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: assess
   role: runs
 - id: agents-claude-code-subagents
@@ -662,6 +694,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: assess
   role: runs
 - id: agents-claude-managed-agents
@@ -679,6 +712,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-tools, product, platform]
   pointers.blog: https://www.anthropic.com/research/managed-agents
   ring: assess
   role: copied_design
@@ -695,6 +729,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-fleets, company, platform]
   ring: assess
   role: prior_art
   refs:
@@ -711,6 +746,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-tools, person, platform]
   ring: assess
   role: prior_art
   refs:
@@ -729,6 +765,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-tools, doc, platform]
   ring: assess
   role: copied_design
 - id: agents-mcp-registry-and-servers
@@ -749,6 +786,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [agents-tools, repo, platform]
   ring: assess
   role: runs
 - id: agents-manus-url-fix
@@ -764,6 +802,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-tools, company, platform]
   ring: assess
   role: prior_art
 - id: agents-openhands
@@ -780,6 +819,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-tools, repo, platform]
   ring: assess
   role: prior_art
   refs:
@@ -797,6 +837,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-harness, repo, platform]
   ring: assess
   role: prior_art
   refs:
@@ -815,6 +856,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-tools, repo, platform]
   ring: assess
   role: prior_art
 - id: agents-anthropic-infrastructure-noise
@@ -831,6 +873,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: assess
   role: prior_art
 - id: agents-mini-swe-agent
@@ -846,6 +889,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-fleets, repo, platform]
   ring: assess
   role: prior_art
 - id: agents-simon-willison
@@ -864,6 +908,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-tools, person, platform]
   ring: assess
   role: copied_design
 - id: agents-anthropic-writing-tools
@@ -880,6 +925,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: assess
   role: copied_design
 - id: agents-ruflo
@@ -896,6 +942,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-tools, repo, platform]
   ring: assess
   role: prior_art
 - id: agents-anthropic-evals-and-mcp-code
@@ -913,6 +960,7 @@ entries:
   last_checked: 2026-11-28
   owner: architect
   how: run
+  tags: [agents-tools, doc, platform]
   ring: assess
   role: runs
 - id: agents-frameworks-not-adopted
@@ -934,6 +982,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-tools, repo, platform]
   ring: hold
   role: copied_design
 - id: agents-superpowers-off
@@ -949,6 +998,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [agents-tools, repo, platform]
   ring: hold
   role: copied_design
 - id: board-task-contract
@@ -964,6 +1014,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: run
+  tags: [board, doc, platform]
   refs:
   - RN/AI fleet task and feature contract/agent_platform_task_contracts.md
   - RN/AI fleet task and feature contract/spec_driven_workflows.md
@@ -983,6 +1034,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: run
+  tags: [board, product, platform]
   refs:
   - RN/AI fleet task and feature contract/github_as_queue.md
   - RN/AI fleet task and feature contract/github_projects_mechanics.md
@@ -1003,6 +1055,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [board, doc, platform]
   ring: adopt
   role: copied_design
 - id: board-backstage-adr
@@ -1022,6 +1075,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [board, doc, platform]
   pointers.docs: drop (use https://github.com/hesreallyhim/awesome-claude-code, 59k stars, pushed 2026-11-29, as the Claude-specific curated list)
   ring: adopt
   role: copied_design
@@ -1039,6 +1093,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [board, doc, platform]
   ring: assess
   role: prior_art
 - id: board-backlog-md
@@ -1055,6 +1110,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [board, repo, platform]
   ring: assess
   role: copied_design
 - id: board-beads
@@ -1072,6 +1128,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [board, repo, platform]
   ring: assess
   role: copied_design
 - id: board-linear-agents
@@ -1089,6 +1146,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [board, system, platform]
   ring: assess
   role: prior_art
 - id: board-openspec
@@ -1104,6 +1162,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [board, repo, platform]
   ring: assess
   role: prior_art
 - id: board-plane-taskmaster-rejected
@@ -1121,6 +1180,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [board, repo, platform]
   ring: hold
   role: copied_design
 - id: cicd-cursor-bugbot
@@ -1141,6 +1201,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [ci_cd, company, platform]
   ring: adopt
   role: copied_design
 - id: cicd-selfhosted-runners
@@ -1157,6 +1218,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [ci_cd, product, platform]
   pointers.docs: https://docs.github.com/en/actions/concepts/runners/self-hosted-runners
   ring: adopt
   role: runs
@@ -1174,6 +1236,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: prior_art
 - id: cicd-claude-code-action
@@ -1191,6 +1254,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: prior_art
 - id: cicd-anthropic-review-stack
@@ -1210,6 +1274,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: runs
 - id: cicd-buildkite-dagger-woodpecker
@@ -1228,6 +1293,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [ci_cd, system, platform]
   pointers.docs: https://docs.dagger.io/getting-started/introduction/
   ring: assess
   role: prior_art
@@ -1248,6 +1314,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [ci_cd, company, platform]
   pointers.docs: https://factory.com/news/missions-architecture
   ring: assess
   role: prior_art
@@ -1269,6 +1336,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [ci_cd, system, platform]
   ring: assess
   role: prior_art
 - id: cicd-gh-aw
@@ -1286,6 +1354,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: runs
 - id: cicd-copilot-agent
@@ -1301,6 +1370,7 @@ entries:
   last_checked: '2026-11-30'
   owner: ops
   how: copy
+  tags: [ci_cd, product, platform]
   pointers.docs: https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github
   ring: assess
   role: prior_art
@@ -1322,6 +1392,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: prior_art
 - id: cicd-mergify
@@ -1339,6 +1410,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [ci_cd, company, platform]
   ring: assess
   role: runs
 - id: cicd-anthropic-scion-no-queue
@@ -1355,6 +1427,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [ci_cd, doc, platform]
   ring: assess
   role: prior_art
 - id: cicd-zuul-gating
@@ -1372,6 +1445,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [ci_cd, system, platform]
   ring: assess
   role: prior_art
 - id: cicd-nektos-act
@@ -1387,6 +1461,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: runs
 - id: cicd-rust-lang-bors
@@ -1405,6 +1480,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: copy
+  tags: [ci_cd, repo, platform]
   ring: assess
   role: copied_design
 - id: cicd-gh-merge-queue
@@ -1420,6 +1496,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [ci_cd, product, platform]
   ring: hold
   role: copied_design
 - id: cicd-graphite
@@ -1435,6 +1512,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [ci_cd, company, platform]
   ring: hold
   role: copied_design
 - id: compute-seat-capacity
@@ -1452,6 +1530,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [compute, doc, platform]
   ring: adopt
   license: subscription
   role: runs
@@ -1463,6 +1542,7 @@ entries:
   ring: trial
   evidence: read
   how: run
+  tags: [compute, company, platform]
   pointers:
     docs: https://modal.com/docs/guide/sandbox
     repo: https://github.com/modal-labs/modal-client
@@ -1497,6 +1577,7 @@ entries:
   last_checked: 2026-11-30
   owner: ops
   how: run
+  tags: [compute, doc, platform]
   ring: adopt
   role: runs
 - id: compute-credits
@@ -1517,6 +1598,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [compute, doc, platform]
   refs:
   - RN/Remote build servers and credits/aws_credits.md
   - RN/Remote build servers and credits/cloudflare_credits.md
@@ -1531,6 +1613,7 @@ entries:
   ring: assess
   evidence: read
   how: run
+  tags: [compute, company, platform]
   pointers:
     docs:
     - https://docs.daytona.io/
@@ -1559,6 +1642,7 @@ entries:
   ring: assess
   evidence: read
   how: run
+  tags: [compute, company, platform]
   pointers:
     repo: https://github.com/e2b-dev/E2B
     docs: https://e2b.dev/docs
@@ -1592,6 +1676,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [compute, company, platform]
   refs:
   - RN/Remote build servers and credits/offload_map.md
   ring: assess
@@ -1604,6 +1689,7 @@ entries:
   ring: assess
   evidence: read
   how: run
+  tags: [compute, company, platform]
   pointers:
     docs:
     - https://docs.fly.io/about/pricing
@@ -1628,6 +1714,7 @@ entries:
   ring: assess
   evidence: read
   how: run
+  tags: [compute, system, platform]
   pointers:
     docs: https://docs.github.com/en/billing/concepts/product-billing/github-codespaces
   copy: 'Personal accounts get 120 core-hours/month on Free, 180 on Pro (a 2-core machine burns 2 core-hours per hour, so 60 or 90 real hours), 15/20 GB-month storage; without a payment method usage stops
@@ -1648,6 +1735,7 @@ entries:
   ring: assess
   evidence: read
   how: copy
+  tags: [compute, doc, platform]
   pointers:
     docs: https://learn.microsoft.com/en-us/startups/standard-benefits/unlock-more-benefits
   copy: 'Self-service route: $200 after LinkedIn verify, $5,000 after business verification (cancelled if not done within 90 days of signup), $25,000 after 5 Azure workloads running 60 days, up to $150K.
@@ -1667,6 +1755,7 @@ entries:
   ring: assess
   evidence: read
   how: run
+  tags: [compute, doc, platform]
   pointers:
     docs: https://docs.oracle.com/en-us/iaas/Content/FreeTier/resourceref.htm
     pricing: https://www.oracle.com/cloud/free/
@@ -1687,6 +1776,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [compute, repo, platform]
   pointers:
     repo: https://github.com/skypilot-org/skypilot
     docs: https://docs.skypilot.co/en/latest/
@@ -1712,6 +1802,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [compute, repo, platform]
   ring: assess
   beaten_by:
   - compute-oracle-always-free
@@ -1724,6 +1815,7 @@ entries:
   ring: hold
   evidence: read
   how: run
+  tags: [compute, company, platform]
   pointers:
     docs: https://docs.runpod.io/serverless/overview
     pricing:
@@ -1754,6 +1846,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, doc, platform]
   ring: adopt
   role: copied_design
 - id: desks-stagehand-skyvern-browseruse
@@ -1772,6 +1865,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [desks, repo, platform]
   ring: adopt
   role: runs
 - id: desks-agent-s
@@ -1787,6 +1881,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [desks, repo, platform]
   ring: assess
   role: prior_art
 - id: desks-kernel-neko-selkies
@@ -1804,6 +1899,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [desks, repo, platform]
   ring: assess
   role: prior_art
 - id: desks-omniparser-ui-tars
@@ -1820,6 +1916,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: assess
   role: prior_art
 - id: desks-openai-cua
@@ -1836,6 +1933,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, doc, platform]
   ring: assess
   role: prior_art
 - id: desks-playwright-mcp-agent-browser
@@ -1853,6 +1951,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: run
+  tags: [desks, repo, platform]
   ring: assess
   role: runs
 - id: desks-steel-browser
@@ -1868,6 +1967,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [desks, repo, platform]
   ring: assess
   role: prior_art
 - id: desks-cua
@@ -1883,6 +1983,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [desks, repo, platform]
   ring: assess
   role: copied_design
 - id: eagle-rebuild
@@ -1898,6 +1999,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [eagle, doc, hunts]
   ring: assess
   role: copied_design
 - id: eagle-granola-fireflies
@@ -1915,6 +2017,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [eagle, company, hunts]
   ring: assess
   role: prior_art
 - id: eagle-meetily-screenpipe
@@ -1933,6 +2036,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [eagle, repo, hunts]
   ring: assess
   role: prior_art
 - id: eagle-recall-ai
@@ -1949,6 +2053,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [eagle, company, hunts]
   ring: assess
   role: prior_art
 - id: eagle-meeting-capture-vexa
@@ -1965,6 +2070,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: run
+  tags: [eagle, repo, hunts]
   ring: assess
   role: runs
 - id: eagle-vizier
@@ -1981,6 +2087,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [eagle, doc, hunts]
   ring: assess
   role: copied_design
 - id: engine-buildkite-retry
@@ -1996,6 +2103,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [engine, company, platform]
   ring: adopt
   role: copied_design
 - id: engine-gastown
@@ -2014,6 +2122,7 @@ entries:
   last_checked: '2026-11-30'
   owner: ops
   how: copy
+  tags: [engine, repo, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -2030,6 +2139,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [engine, doc, platform]
   ring: adopt
   role: copied_design
 - id: engine-k8s-job
@@ -2045,6 +2155,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [engine, system, platform]
   ring: adopt
   role: copied_design
 - id: engine-symphony-spec-deepen
@@ -2064,6 +2175,7 @@ entries:
   last_checked: '2026-11-30'
   owner: ops
   how: copy
+  tags: [engine, repo, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -2084,6 +2196,7 @@ entries:
   last_checked: '2026-11-30'
   owner: ops
   how: run
+  tags: [engine, repo, platform]
   ring: adopt
   role: runs
   status_11_30: 'Tyler 11-30 decision: fork Paperclip as the engine; never copy into a custom engine; T-004714 cancelled; PR #7650 verdict overturned. Fleet = upstream master (0 ahead, 3 behind at 11-30). The earlier ''kept as a reference, not the executor'' wording is withdrawn.'
@@ -2109,6 +2222,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [engine, doc, platform]
   ring: adopt
   role: copied_design
   refs:
@@ -2125,6 +2239,7 @@ entries:
   last_checked: 2026-11-28
   owner: ops
   how: copy
+  tags: [engine, pattern, platform]
   ring: assess
   role: copied_design
 - id: engine-paperclip-deepen
@@ -2140,6 +2255,7 @@ entries:
   last_checked: '2026-11-30'
   owner: ops
   how: run
+  tags: [engine, repo, platform]
   ring: adopt
   role: prior_art
   refs:
@@ -2160,6 +2276,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [engine, system, platform]
   ring: assess
   role: prior_art
 - id: engine-dagger-container-use
@@ -2177,6 +2294,7 @@ entries:
   last_checked: '2026-11-29'
   owner: architect
   how: run
+  tags: [engine, repo, platform]
   ring: assess
   role: runs
 - id: erpnext-budget-plus-paperclip-caps
@@ -2190,6 +2308,7 @@ entries:
   feeds: [finance]
   owner: architect
   how: run
+  tags: [finance, other]
   pointers:
     repo:
     - https://github.com/frappe/erpnext
@@ -2209,6 +2328,7 @@ entries:
   ring: assess
   evidence: verify
   how: run
+  tags: [finance, doc]
   pointers:
     docs: https://platform.claude.com/docs/en/build-with-claude/usage-cost-api
   copy: Programmatic usage and cost reports by model and workspace for the first-party API. Fleet runs Claude on subscription seats (no pay-per-use key), so this is relevant only if an API key is ever added;
@@ -2227,6 +2347,7 @@ entries:
   feeds: [finance]
   owner: architect
   how: run
+  tags: [finance, other]
   pointers:
     repo:
     - https://github.com/frappe/erpnext
@@ -2242,6 +2363,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [finance, doc]
   pointers:
     docs: https://www.finops.org/framework/
   copy: 'Loop vocabulary only: allocate cost to an owner (Inform), cut waste (Optimize), set budgets and anomaly alerts (Operate). Use it to name the weekly spend job''s three outputs: cost per job class,
@@ -2259,6 +2381,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [finance, repo]
   pointers:
     repo: https://github.com/langfuse/langfuse
   copy: Cost and token attribution per trace/session/user, so spend rolls up per job and per agent. Copy the attribution keys (job id, agent, model) into the spend ledger rows; do not run another service
@@ -2276,6 +2399,7 @@ entries:
   ring: assess
   evidence: read
   how: run
+  tags: [finance, repo]
   pointers:
     repo: https://github.com/BerriAI/litellm
     docs:
@@ -2302,6 +2426,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [finance, company]
   pointers:
     docs: https://portkey.ai/docs/product/ai-gateway/virtual-keys/budget-limits
   copy: Budget limits attached to a virtual key (cost or token cap, alert threshold, periodic reset). Same control vocabulary as LiteLLM; keep as the commercial comparison only.
@@ -2321,6 +2446,7 @@ entries:
   feeds: [finance]
   owner: architect
   how: copy
+  tags: [finance, other]
   pointers:
     docs:
     - https://ramp.com/spend-management
@@ -2336,6 +2462,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [finance, doc]
   pointers:
     docs: https://docs.stripe.com/issuing/controls/spending-controls
   copy: 'Per-card and per-cardholder spending limits (amount per interval, allowed or blocked merchant categories) enforced at authorization time, so the decline happens before money moves. This is the
@@ -2355,6 +2482,7 @@ entries:
   feeds: [finance]
   owner: architect
   how: copy
+  tags: [finance, other]
   pointers:
     repo: https://github.com/akaunting/akaunting
   evidence: read
@@ -2369,6 +2497,7 @@ entries:
   feeds: [finance]
   owner: architect
   how: copy
+  tags: [finance, other]
   pointers:
     repo: https://github.com/bigcapitalhq/bigcapital
   evidence: read
@@ -2383,6 +2512,7 @@ entries:
   feeds: [finance]
   owner: architect
   how: copy
+  tags: [finance, other]
   pointers:
     docs: https://brex.com/product/spend-management
   evidence: read
@@ -2398,6 +2528,7 @@ entries:
   ring: hold
   evidence: verify
   how: copy
+  tags: [finance, repo]
   pointers:
     repo: https://github.com/opencost/opencost
   copy: 'Kubernetes cost allocation by namespace/label (Apache-2.0, CNCF). Hold: we run two owned boxes and no metered cluster; copy only the ''allocate by label'' idea if jobs ever run on a metered Kubernetes
@@ -2427,6 +2558,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: clone
+  tags: [inbound, repo, roosts]
   ring: adopt
   role: copied_design
 - id: inbound-intercom-fin-handoff
@@ -2442,6 +2574,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, company, roosts]
   ring: adopt
   role: copied_design
 - id: inbound-eagle-event-filter
@@ -2459,6 +2592,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [inbound, system, roosts]
   ring: adopt
   role: copied_design
 - id: inbound-beeper-desktop-api
@@ -2475,6 +2609,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, system, roosts]
   ring: assess
   role: prior_art
 - id: inbound-beeper-bridge-manager
@@ -2491,6 +2626,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, repo, roosts]
   ring: assess
   role: prior_art
 - id: inbound-chatwoot-front
@@ -2506,6 +2642,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, company, roosts]
   ring: assess
   role: prior_art
 - id: inbound-matrix-bridges-list
@@ -2521,6 +2658,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, doc, roosts]
   ring: assess
   role: prior_art
 - id: inbound-mindroom
@@ -2536,6 +2674,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, repo, roosts]
   ring: assess
   role: prior_art
 - id: inbound-texts-com
@@ -2552,6 +2691,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [inbound, company, roosts]
   ring: assess
   role: prior_art
 - id: inbound-matrix-nio-sdk
@@ -2569,6 +2709,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [inbound, repo, roosts]
   ring: assess
   role: prior_art
 - id: inbound-mautrix-bridge-set
@@ -2590,6 +2731,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [inbound, repo, roosts]
   ring: assess
   role: runs
 - id: oneshot-eagle-eye-kit
@@ -2610,6 +2752,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: run
+  tags: [one_shot, repo, hunts]
   ring: adopt
   role: runs
 - id: oneshot-fabric-overlay
@@ -2625,6 +2768,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [one_shot, repo, hunts]
   ring: adopt
   role: copied_design
 - id: oneshot-lovable-prompting
@@ -2634,6 +2778,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [one_shot, doc, hunts]
   pointers:
     docs: https://docs.lovable.dev/prompting/prompting-one
   what_we_copy: Four questions before building (what, who, why, the one key action) plus 'design with real content, not placeholders' plus 'ask clarifying questions first'. The last two map to our never-mock-data
@@ -2650,6 +2795,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [one_shot, doc, hunts]
   pointers:
     docs:
     - https://vercel.com/blog/how-to-prompt-v0
@@ -2676,6 +2822,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [one_shot, company, hunts]
   ring: assess
   role: prior_art
 - id: oneshot-open-lovable
@@ -2685,6 +2832,7 @@ entries:
   kind: repo
   evidence: read
   how: fork
+  tags: [one_shot, repo, hunts]
   pointers:
     repo: https://github.com/firecrawl/open-lovable
   what_we_copy: 'Scrape the client''s own site to seed the demo: URL in, React app out, sandboxed (E2B or a self-hosted sandbox). Fork the scrape-then-generate step into the one-shot so the demo shows THEIR brand.
@@ -2701,6 +2849,7 @@ entries:
   kind: doc
   evidence: verify
   how: copy
+  tags: [one_shot, doc, hunts]
   pointers:
     docs:
     - https://v0.app/templates
@@ -2720,6 +2869,7 @@ entries:
   kind: repo
   evidence: verify
   how: fork
+  tags: [one_shot, repo, hunts]
   pointers:
     repo: https://github.com/abi/screenshot-to-code
   what_we_copy: Screenshot or recording of a client page to HTML/React; fallback for sites open-lovable cannot scrape. Read license before forking.
@@ -2735,6 +2885,7 @@ entries:
   kind: repo
   evidence: verify
   how: copy
+  tags: [one_shot, repo, hunts]
   pointers:
     docs: https://n8n.io/workflows/11965-create-personalized-loom-video-scripts-from-upwork-jobs-with-claude-ai/
   what_we_copy: Prompt and node order for turning a job post into a Loom script; compare with our script writer. Also n8n 15789 ('Nick Saraev formula', 55-75 word letter) https://n8n.io/workflows/15789-write-upwork-proposals-from-vollna-alerts-using-claude-gmail-and-sheets/
@@ -2751,6 +2902,7 @@ entries:
   kind: repo
   evidence: verify
   how: copy
+  tags: [one_shot, repo, hunts]
   pointers:
     repo:
     - https://github.com/stackblitz-labs/bolt.diy
@@ -2768,6 +2920,7 @@ entries:
   kind: repo
   evidence: verify
   how: copy
+  tags: [one_shot, repo, hunts]
   pointers:
     repo: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
   what_we_copy: Read how v0/Lovable/Bolt structure their build prompts; third-party extraction, unofficial. Never ship or quote verbatim; adopt the structure only.
@@ -2784,6 +2937,7 @@ entries:
   ring: trial
   evidence: verify
   how: copy
+  tags: [ops_practice, doc, platform]
   pointers:
     docs:
     - https://sre.google/workbook/incident-response/
@@ -2804,6 +2958,7 @@ entries:
   ring: trial
   evidence: read
   how: copy
+  tags: [ops_practice, doc, platform]
   pointers:
     docs: https://sre.google/workbook/postmortem-culture/
   copy: 'Blameless, factual wording; one owner; written within about a week of closing the incident; sections: summary (impact, root cause, duration), timeline, what went well / poorly / got lucky, action
@@ -2829,6 +2984,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [ops_practice, company, platform]
   ring: assess
   role: copied_design
 - id: ops-atlassian-incident-handbook
@@ -2839,6 +2995,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [ops_practice, doc, platform]
   pointers:
     docs:
     - https://www.atlassian.com/incident-management/handbook
@@ -2864,6 +3021,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [ops_practice, doc, platform]
   ring: assess
   role: prior_art
 - id: ops-pagerduty-incident-response
@@ -2874,6 +3032,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [ops_practice, doc, platform]
   pointers:
     docs: https://docs.pagerduty.com/ops-guides/incident-response-guide
     repo: https://github.com/PagerDuty/incident-response-docs
@@ -2893,6 +3052,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [ops_practice, repo, platform]
   pointers:
     docs: https://runbooks.prometheus-operator.dev/
     repo: https://github.com/kubernetes-monitoring/kubernetes-mixin
@@ -2911,6 +3071,7 @@ entries:
   ring: assess
   evidence: verify
   how: copy
+  tags: [ops_practice, repo, platform]
   pointers:
     repo:
     - https://github.com/danluu/post-mortems
@@ -2939,6 +3100,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
 - id: copy-agencies
@@ -2957,6 +3119,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [outbound, company, hunts]
   pointers.docs: add https://www.designjoy.co, https://superside.com, https://conversionfactory.co (all 200); named in target but had no pointer
   ring: adopt
   role: copied_design
@@ -3048,6 +3211,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   pointers:
     docs: https://gigradar.io/blog/upwork-proposal-template-reply-rate
   what_we_copy: Closing line 'answer any questions' +5.89pp (n=630) vs 'would you be open to' -2.74pp (n=1,268); 'send a Loom' offer +3.70pp (n=1,892); first-name greeting 8.50% vs 'Hi there' 6.88%. External
@@ -3065,6 +3229,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   pointers:
     docs: https://instantly.ai/cold-email-benchmark-report-2026
   what_we_copy: Follow-up written to read like a reply beats a formal follow-up by ~30%; first touch under 80 words; one CTA; 58% of replies come from step one. Use for the day-3 follow-up slot where Fazio
@@ -3082,6 +3247,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   pointers:
     docs: https://gigradar.io/blog/5-real-upwork-jobs-winning-proposals
   what_we_copy: Opener names two specifics from the post in the buyer's words ('Two details stood out:'), then a first milestone written 'Done = <client metric>', ONE proof artifact, choice CTA. Slots straight
@@ -3099,6 +3265,7 @@ entries:
   kind: doc
   evidence: verify
   how: copy
+  tags: [outbound, doc, hunts]
   pointers:
     docs: https://gigradar.io/blog/ai-proposals-upwork
   what_we_copy: 'Reply rate falls as AI-cliche count rises (8.13% hand-written vs 7.13% GPT-4o per search summary): the data basis for the unslop pass on the cover letter. Read the page before citing numbers.'
@@ -3114,6 +3281,7 @@ entries:
   kind: doc
   evidence: verify
   how: run
+  tags: [outbound, doc, hunts]
   pointers:
     docs: https://gigradar.io/upwork/reports/2026/03/all-industries
   what_we_copy: Use as the baseline for our own reply-rate target (agency average ~7.45%, top quartile ~12.86% per search summary); check monthly, no code.
@@ -3136,6 +3304,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [outbound, person, hunts]
   ring: assess
   role: prior_art
 - id: ottley-first-client
@@ -3145,6 +3314,7 @@ entries:
   kind: person
   evidence: verify
   how: copy
+  tags: [outbound, person, hunts]
   pointers:
     docs:
     - https://www.youtube.com/@LiamOttley
@@ -3162,6 +3332,7 @@ entries:
   kind: person
   evidence: verify
   how: copy
+  tags: [outbound, person, hunts]
   pointers:
     docs:
     - https://www.youtube.com/@nateherk
@@ -3179,6 +3350,7 @@ entries:
   kind: person
   evidence: read
   how: copy
+  tags: [outbound, person, hunts]
   pointers:
     docs:
     - https://www.youtube.com/@nicksaraev
@@ -3199,6 +3371,7 @@ entries:
   kind: doc
   evidence: verify
   how: copy
+  tags: [outbound, doc, hunts]
   pointers:
     docs:
     - https://lemlist.com/blog/cold-email-templates
@@ -3217,6 +3390,7 @@ entries:
   kind: doc
   evidence: verify
   how: copy
+  tags: [outbound, doc, hunts]
   pointers:
     docs: https://lemlist.com/blog/cold-email-benchmarks/
   what_we_copy: Cross-check Instantly numbers; copy nothing until a figure agrees across both.
@@ -3238,6 +3412,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, company]
   ring: adopt
   role: copied_design
 - id: roosts-levitate
@@ -3255,6 +3430,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, company]
   ring: adopt
   role: copied_design
 - id: roosts-openclaw
@@ -3274,6 +3450,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: fork
+  tags: [roosts, repo]
   ring: adopt
   role: copied_design
 - id: roosts-claude-cowork
@@ -3289,6 +3466,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, system]
   ring: assess
   role: prior_art
 - id: roosts-clawhub
@@ -3305,6 +3483,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, repo]
   ring: assess
   role: prior_art
 - id: roosts-memory-layers
@@ -3322,6 +3501,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, repo]
   ring: assess
   role: prior_art
 - id: roosts-personal-crm-monica
@@ -3340,6 +3520,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, repo]
   ring: assess
   role: prior_art
 - id: roosts-openclaw-alternatives
@@ -3362,6 +3543,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, repo]
   ring: assess
   role: prior_art
 - id: roosts-terms-copilot-autopilot
@@ -3381,6 +3563,7 @@ entries:
   last_checked: 2026-12-02
   owner: travis
   how: copy
+  tags: [roosts, doc]
   ring: adopt
   role: copied_design
 - id: roosts-terms-delegated-send
@@ -3398,6 +3581,7 @@ entries:
   last_checked: 2026-12-02
   owner: travis
   how: copy
+  tags: [roosts, doc]
   ring: adopt
   role: prior_art
 - id: roosts-terms-sales-cadence-touchpoint
@@ -3415,6 +3599,7 @@ entries:
   last_checked: 2026-12-02
   owner: travis
   how: copy
+  tags: [roosts, doc]
   ring: adopt
   role: copied_design
 - id: roosts-weclone-letta
@@ -3431,6 +3616,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, repo]
   ring: assess
   role: copied_design
 - id: roosts-poke-lindy-sierra
@@ -3449,6 +3635,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [roosts, company]
   ring: hold
   role: copied_design
 - id: gigradar-proposal-library
@@ -3458,6 +3645,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [sales_crm, doc, roosts]
   pointers:
     docs: https://gigradar.io/blog/upwork-proposal-library-guide
   what_we_copy: Tag every template lane__outcome__icp__vX.Y; keep a variant only if it lifts reply >=~20% without hurting wins, tested on 30-50 sends; track reply, shortlist, win, revenue-per-proposal per
@@ -3478,6 +3666,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs:
     - https://gigradar.io/blog/a-funnel-for-upwork-agencies
@@ -3496,6 +3685,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs: https://attio.com/pricing
   evidence: read
@@ -3510,6 +3700,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs: https://clay.com/pricing
   evidence: read
@@ -3524,6 +3715,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs: https://www.close.com/pricing
   evidence: read
@@ -3539,6 +3731,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs:
     - https://www.nicksaraev.com
@@ -3561,6 +3754,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     repo: https://github.com/twentyhq/twenty
     docs:
@@ -3578,6 +3772,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs: https://www.folk.app/pricing
   evidence: read
@@ -3592,6 +3787,7 @@ entries:
   feeds: [roosts]
   owner: eagle
   how: copy
+  tags: [sales_crm, other, roosts]
   pointers:
     docs:
     - https://www.hubspot.com/products/crm
@@ -3614,6 +3810,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [voice, repo, platform]
   ring: adopt
   role: runs
 - id: voice-delegation
@@ -3629,6 +3826,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [voice, doc, platform]
   ring: adopt
   role: copied_design
 - id: voice-livekit-sip-telephony
@@ -3647,6 +3845,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: run
+  tags: [voice, repo, platform]
   ring: assess
   role: runs
 - id: voice-pipecat-flows-smart-turn
@@ -3663,6 +3862,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: run
+  tags: [voice, repo, platform]
   ring: assess
   role: runs
 - id: voice-hosted-platforms
@@ -3681,6 +3881,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [voice, company, platform]
   ring: assess
   role: prior_art
 - id: voice-local-speech-parts
@@ -3699,6 +3900,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: run
+  tags: [voice, repo, platform]
   ring: assess
   role: prior_art
 - id: voice-moshi-qwen-omni
@@ -3714,6 +3916,7 @@ entries:
   last_checked: 2026-11-29
   owner: ops
   how: copy
+  tags: [voice, repo, platform]
   ring: hold
   role: copied_design
 - id: loom-video-prospecting-demo
@@ -3723,6 +3926,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [vsl, doc, hunts]
   pointers:
     docs:
     - https://www.atlassian.com/blog/loom/video-prospecting
@@ -3749,6 +3953,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [vsl, doc, hunts]
   ring: adopt
   role: copied_design
 - id: vsl-external-scripts
@@ -3765,6 +3970,7 @@ entries:
   last_checked: 2026-11-29
   owner: architect
   how: copy
+  tags: [vsl, person, hunts]
   ring: assess
   role: copied_design
 - id: vsl-remotion
@@ -3780,6 +3986,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: run
+  tags: [vsl, repo, hunts]
   ring: assess
   role: prior_art
 - id: uphunt-video-proposal-script
@@ -3789,6 +3996,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [vsl, doc, hunts]
   pointers:
     docs: https://uphunt.io/blog/upwork-video-proposals-loom-reply-rates-2026
   what_we_copy: 'Four-block script: hook 0:00-0:15 (client first name + exact project title), react 0:15-0:45 (screen-share their material, name one thing), plan 0:45-1:00 (week 1/2/3-4), close 1:00-1:15
@@ -3806,6 +4014,7 @@ entries:
   kind: doc
   evidence: verify
   how: copy
+  tags: [vsl, doc, hunts]
   pointers:
     docs:
     - https://vidpros.com/video-sales-letter-examples/
@@ -3825,6 +4034,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [vsl, doc, hunts]
   pointers:
     docs: https://www.lemlist.com/blog/video-for-sales
   what_we_copy: Thumbnail = screenshot of the prospect's own site with their name; 30-60 s; tier 1 leads get a unique video, tier 2 a reusable one per bucket (our intro-per-job-type plan); unlisted YouTube
@@ -3842,6 +4052,7 @@ entries:
   kind: doc
   evidence: verify
   how: copy
+  tags: [vsl, doc, hunts]
   pointers:
     docs: https://lemlist.com/use-cases/the-atomic-agency
   what_we_copy: Agency selling to clients with per-lead video thumbnail plus landing page with calendar; read before citing numbers.
@@ -3857,6 +4068,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [vsl, doc, hunts]
   pointers:
     docs: https://lemlist.com/blog/how-zendesk-booked-30-meetings-using-personalized-videos-at-scale-with-lemlist
   what_we_copy: Clickable video thumbnail (play button over their site screenshot + name) drove most clicks (80% CTR, 60% open per page); video and booking link on one page. Exact copy not published.
@@ -3872,6 +4084,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
   pointers:
@@ -3889,6 +4102,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
   pointers:
@@ -3906,6 +4120,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
   pointers:
@@ -3922,6 +4137,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
   pointers:
@@ -3939,6 +4155,7 @@ entries:
   kind: doc
   evidence: read
   how: run
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
   pointers:
@@ -3959,6 +4176,7 @@ entries:
   kind: repo
   evidence: read
   how: run
+  tags: [sales_crm, repo, roosts]
   ring: trial
   role: tool
   license: MIT
@@ -3978,6 +4196,7 @@ entries:
   kind: product
   evidence: read
   how: run
+  tags: [sales_crm, product, roosts]
   ring: trial
   role: tool
   pointers:
@@ -3997,6 +4216,7 @@ entries:
   kind: product
   evidence: read
   how: run
+  tags: [outbound, product, hunts]
   ring: assess
   role: prior_art
   pointers:
@@ -4013,6 +4233,7 @@ entries:
   kind: product
   evidence: read
   how: run
+  tags: [outbound, product, hunts]
   ring: assess
   role: prior_art
   pointers:
@@ -4029,6 +4250,7 @@ entries:
   kind: product
   evidence: read
   how: run
+  tags: [outbound, product, hunts]
   ring: assess
   role: prior_art
   pointers:
@@ -4045,6 +4267,7 @@ entries:
   kind: doc
   evidence: read
   how: copy
+  tags: [roosts, doc]
   ring: trial
   pointers:
     sharing: https://tailscale.com/kb/1084/sharing
@@ -4070,6 +4293,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: adopt
   role: copied_design
 - id: desks-set-of-mark
@@ -4085,6 +4309,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: trial
   role: copied_design
 - id: desks-omniparser
@@ -4100,6 +4325,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: trial
   role: copied_design
 - id: desks-uitars-showui
@@ -4116,6 +4342,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: assess
   role: copied_design
 - id: desks-rustdesk-sunshine
@@ -4133,6 +4360,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: hold
   role: copied_design
   reason: agents need local input; no human fallback
@@ -4151,6 +4379,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, repo, platform]
   ring: adopt
   role: copied_design
 - id: desks-computer-use-latency
@@ -4166,6 +4395,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, doc, platform]
   ring: adopt
   role: copied_design
 - id: desks-batching-action-chains
@@ -4184,6 +4414,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [desks, doc, platform]
   ring: trial
   role: copied_design
 - id: cr-grammarly-follow-up
@@ -4201,6 +4432,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-lemlist-cadence
   domain: client_relations
   feeds: [roosts]
@@ -4216,6 +4448,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, company, roosts]
 - id: cr-calendly-scheduling
   domain: client_relations
   feeds: [roosts]
@@ -4231,6 +4464,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-proposify-proposal
   domain: client_relations
   feeds: [roosts]
@@ -4246,6 +4480,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-asana-project-proposal
   domain: client_relations
   feeds: [roosts]
@@ -4261,6 +4496,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-freshbooks-payment-reminder
   domain: client_relations
   feeds: [roosts]
@@ -4276,6 +4512,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-bonsai-onboarding
   domain: client_relations
   feeds: [roosts]
@@ -4291,6 +4528,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-honeybook-onboarding
   domain: client_relations
   feeds: [roosts]
@@ -4306,6 +4544,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-helpscout-phrases
   domain: client_relations
   feeds: [roosts]
@@ -4321,6 +4560,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-hubspot-service-templates
   domain: client_relations
   feeds: [roosts]
@@ -4336,6 +4576,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-podium-text-messaging
   domain: client_relations
   feeds: [roosts]
@@ -4351,6 +4592,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, doc, roosts]
 - id: cr-close-call-voicemail
   domain: client_relations
   feeds: [roosts]
@@ -4366,6 +4608,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, company, roosts]
 - id: cr-gong-call-openers
   domain: client_relations
   feeds: [roosts]
@@ -4381,6 +4624,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [client_relations, company, roosts]
 - id: ag-agencyanalytics-communication
   domain: agencies
   feeds: [funnel]
@@ -4396,6 +4640,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [agencies, doc, funnel]
 - id: ag-agencyanalytics-onboarding
   domain: agencies
   feeds: [funnel]
@@ -4411,6 +4656,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [agencies, doc, funnel]
 - id: ag-thoughtbot-playbook
   domain: agencies
   feeds: [funnel]
@@ -4426,6 +4672,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [agencies, doc, funnel]
 - id: ag-bonsai-templates
   domain: agencies
   feeds: [funnel]
@@ -4441,6 +4688,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [agencies, doc, funnel]
 - id: ag-proposify-templates
   domain: agencies
   feeds: [funnel]
@@ -4456,6 +4704,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [agencies, doc, funnel]
 - id: ag-dubsado-workflows
   domain: agencies
   feeds: [funnel]
@@ -4471,6 +4720,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [agencies, company, funnel]
 - id: co-basecamp-handbook
   domain: companies
   feeds: [platform]
@@ -4486,6 +4736,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [companies, doc, platform]
 - id: co-gitlab-handbook
   domain: companies
   feeds: [platform]
@@ -4501,6 +4752,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [companies, doc, platform]
 - id: co-basecamp-rework
   domain: companies
   feeds: [platform]
@@ -4516,6 +4768,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [companies, doc, platform]
 - id: co-stripe-resources
   domain: companies
   feeds: [platform]
@@ -4531,6 +4784,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [companies, company, platform]
 - id: co-lago
   domain: companies
   feeds: [platform]
@@ -4546,6 +4800,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [companies, company, platform]
 - id: co-reallygoodemails
   domain: companies
   feeds: [platform]
@@ -4561,6 +4816,7 @@ entries:
   last_checked: 2026-11-29
   owner: eagle
   how: copy
+  tags: [companies, company, platform]
 - id: cold-listmonk-campaigns
   domain: outbound
   feeds: [hunts]
@@ -4568,6 +4824,7 @@ entries:
   kind: repo
   evidence: verify
   how: run
+  tags: [outbound, repo, hunts]
   ring: assess
   role: runs
   pointers:
@@ -4584,6 +4841,7 @@ entries:
   kind: repo
   evidence: verify
   how: run
+  tags: [outbound, repo, hunts]
   ring: assess
   role: runs
   pointers:
@@ -4600,6 +4858,7 @@ entries:
   kind: repo
   evidence: verify
   how: copy
+  tags: [outbound, repo, hunts]
   ring: assess
   role: prior_art
   pointers:
@@ -4616,6 +4875,7 @@ entries:
   kind: product
   evidence: verify
   how: copy
+  tags: [outbound, product, hunts]
   ring: assess
   role: prior_art
   pointers:
@@ -4639,6 +4899,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: clone
+  tags: [agents-fleets, repo, platform]
   ring: assess
   role: copied_design
 - id: agents-gastown-idea-to-plan
@@ -4656,6 +4917,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: clone
+  tags: [agents-fleets, repo, platform]
   ring: assess
   role: copied_design
 - id: outbound-artisan-cost-per-outcome
@@ -4673,6 +4935,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [outbound, company, hunts]
   ring: assess
   role: prior_art
 - id: sales-hubspot-lifecycle-model
@@ -4691,6 +4954,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [sales_crm, system, roosts]
   ring: assess
   role: copied_design
 - id: engine-paperclip-execution-policy
@@ -4708,6 +4972,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: run
+  tags: [engine, repo, platform]
   ring: adopt
   role: runs
 - id: engine-paperclip-required-quality-review
@@ -4725,6 +4990,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: run
+  tags: [engine, repo, platform]
   ring: adopt
   role: runs
 - id: engine-paperclip-task-watchdog
@@ -4742,6 +5008,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: run
+  tags: [engine, repo, platform]
   ring: adopt
   role: runs
 - id: engine-paperclip-assigned-work-invariant
@@ -4759,6 +5026,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: run
+  tags: [engine, repo, platform]
   ring: adopt
   role: runs
 - id: agents-carson-compound-product
@@ -4777,6 +5045,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [agents-fleets, person, platform]
   ring: assess
   role: prior_art
 - id: agents-chief-of-staff-agent-to-copy
@@ -5271,6 +5540,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-fireship-code-report
@@ -5289,6 +5559,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-theo-founder-video
@@ -5310,6 +5581,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: trial
   role: copied_design
 - id: brand-primeagen-stream-pipeline
@@ -5330,6 +5602,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: prior_art
 - id: brand-bytebytego-explainer
@@ -5350,6 +5623,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, company, universe]
   ring: assess
   role: prior_art
 - id: brand-hamel-course
@@ -5370,6 +5644,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: copied_design
 - id: brand-justin-welsh-linkedin
@@ -5390,6 +5665,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-leerob-bio
@@ -5408,6 +5684,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-levels-open-projects
@@ -5428,6 +5705,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: prior_art
 - id: modules-unsloth
@@ -5449,6 +5727,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, company, universe]
   ring: adopt
   role: copied_design
 - id: modules-willison-release-flow
@@ -5470,6 +5749,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: modules-readme-template
@@ -5490,6 +5770,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, doc, universe]
   ring: adopt
   role: copied_design
 - id: modules-instructor-consulting
@@ -5509,6 +5790,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: prior_art
 - id: modules-anthropic-skills-format
@@ -5527,6 +5809,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, repo, universe]
   ring: trial
   role: copied_design
 - id: brand-hussein-first-principles
@@ -5547,6 +5830,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-garyvee-content-model
@@ -5566,6 +5850,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-hormozi-core-four
@@ -5586,6 +5871,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-welsh-content-os
@@ -5606,6 +5892,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: brand-poteto-handle
@@ -5626,6 +5913,7 @@ entries:
   last_checked: '2026-12-01'
   owner: architect
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: copied_design
 - id: cleanup-strangler-fig
@@ -5642,6 +5930,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [cleanup, pattern, platform]
   ring: adopt
   role: copied_design
 - id: zero-touch-gas-town-witness
@@ -5659,6 +5948,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [zero_touch, repo, life]
   ring: adopt
   role: copied_design
 - id: zero-touch-claude-setup-token
@@ -5676,6 +5966,7 @@ entries:
   last_checked: '2026-11-30'
   owner: architect
   how: copy
+  tags: [zero_touch, doc, life]
   ring: adopt
   role: runs
 - id: psy-cialdini-influence
@@ -5695,6 +5986,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: adopt
   role: copied_design
 - id: psy-foot-in-the-door
@@ -5712,6 +6004,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: adopt
   role: copied_design
 - id: psy-deposit-sunk-cost
@@ -5732,6 +6025,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [client_relations, doc, roosts]
   ring: trial
   role: copied_design
 - id: psy-noshow-reminder-sequence
@@ -5752,6 +6046,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [client_relations, doc, roosts]
   ring: trial
   role: copied_design
 - id: psy-choice-overload
@@ -5769,6 +6064,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: trial
   role: copied_design
 - id: psy-prospect-anchoring
@@ -5786,6 +6082,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: adopt
   role: prior_art
 - id: psy-ikea-labor-illusion
@@ -5805,6 +6102,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
 - id: psy-peak-end-calls
@@ -5824,6 +6122,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [client_relations, doc, roosts]
   ring: adopt
   role: copied_design
 - id: psy-halo-team-page
@@ -5843,6 +6142,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [personal_brand, doc, universe]
   ring: trial
   role: copied_design
 - id: mkt-speed-to-lead
@@ -5862,6 +6162,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
 - id: mkt-qualification-bant-champ-meddic
@@ -5881,6 +6182,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [outbound, doc, hunts]
   ring: trial
   role: copied_design
 - id: mkt-dream-100
@@ -5899,6 +6201,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [outbound, doc, hunts]
   ring: trial
   role: copied_design
 - id: mkt-value-ladder-grand-slam
@@ -5918,6 +6221,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [outbound, doc, hunts]
   ring: adopt
   role: copied_design
 - id: mkt-aida-pas-funnel-stages
@@ -5938,6 +6242,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: adopt
   role: copied_design
 - id: mkt-utm-multitouch
@@ -5957,6 +6262,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: trial
   role: copied_design
 - id: mkt-conversion-benchmarks
@@ -5974,6 +6280,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: assess
   role: prior_art
 - id: ethics-ftc-dark-patterns
@@ -5995,6 +6302,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [psychology_marketing, doc, funnel]
   ring: adopt
   role: copied_design
 - id: ops-fleet-autonomy-human-loop
@@ -6014,6 +6322,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [ops_practice, doc, platform]
   ring: trial
   role: copied_design
 - id: ops-dora-streamline-change-approval
@@ -6030,6 +6339,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [ops_practice, doc, platform]
   ring: adopt
   role: prior_art
 - id: agents-anthropic-claude-code-auto-mode
@@ -6048,6 +6358,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [agents-harness, doc, platform]
   ring: adopt
   role: copied_design
 - id: engine-paperclip-budgets-and-spend-approval
@@ -6067,6 +6378,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: run
+  tags: [engine, doc, platform]
   ring: adopt
   role: runs
 - id: agents-google-alphaevolve-evaluator
@@ -6085,6 +6397,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [agents-fleets, doc, platform]
   ring: assess
   role: prior_art
 - id: ops-spotify-fleetshift-automerge
@@ -6103,6 +6416,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
+  tags: [ops_practice, doc, platform]
   ring: adopt
   role: copied_design
 - id: teardown-yc-design-review
@@ -6124,6 +6438,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, company, universe]
   ring: adopt
   role: copied_design
 - id: teardown-saraev-reverse-engineer
@@ -6143,6 +6458,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: teardown-bitwise-leaked-prompts
@@ -6163,6 +6479,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, company, universe]
   ring: trial
   role: copied_design
 - id: teardown-berman-cold-email
@@ -6183,6 +6500,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: copied_design
 - id: teardown-instantly-fix-campaign
@@ -6202,6 +6520,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, company, universe]
   ring: assess
   role: copied_design
 - id: teardown-berman-short
@@ -6221,6 +6540,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, person, universe]
   ring: adopt
   role: copied_design
 - id: teardown-growth-design-case-studies
@@ -6241,6 +6561,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, company, universe]
   ring: adopt
   role: copied_design
 - id: teardown-harry-dry-roast
@@ -6261,6 +6582,7 @@ entries:
   last_checked: '2026-12-02'
   owner: travis
   how: copy
+  tags: [personal_brand, person, universe]
   ring: assess
   role: copied_design
 - id: systems-paperclip-agent-companies-package
@@ -6433,6 +6755,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: run
+  tags: [inbound, system, roosts]
   ring: trial
   role: runs
 - id: pbc-react-email-templates
@@ -6453,6 +6776,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: fork
+  tags: [inbound, repo, roosts]
   ring: trial
   role: copied_design
 - id: pbc-calcom-attendee-emails
@@ -6477,6 +6801,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: copy
+  tags: [inbound, doc, roosts]
   ring: trial
   role: copied_design
 - id: pbc-gmail-workspace-sending
@@ -6498,6 +6823,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: run
+  tags: [inbound, doc, roosts]
   ring: hold
   role: runs
 - id: pbc-census-calendly-workflows
@@ -6519,6 +6845,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: copy
+  tags: [inbound, doc, roosts]
   ring: trial
   role: copied_design
 - id: pbc-census-chilipiper-reminders
@@ -6537,6 +6864,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: copy
+  tags: [inbound, doc, roosts]
   ring: assess
   role: prior_art
 - id: pbc-census-calcom-templates
@@ -6556,6 +6884,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: copy
+  tags: [inbound, repo, roosts]
   ring: trial
   role: copied_design
 - id: pbc-census-savvycal-default-hubspot
@@ -6577,6 +6906,7 @@ entries:
   last_checked: '2026-12-03'
   owner: architect
   how: copy
+  tags: [inbound, doc, roosts]
   ring: assess
   role: prior_art
 - id: infra-backstage-relations-locations

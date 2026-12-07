@@ -31,6 +31,11 @@ for e in entries:
     for a in e.get("aliases") or []:
         if a in ids:
             bad.append(f"{e.get('id')}: alias {a} is also a live entry id")
+    for f in ("target", "how", "tags"):
+        if not e.get(f):
+            bad.append(f"{e.get('id')}: missing {f}")
+    if not any(isinstance(x, str) and x.startswith("http") for v in (e.get("pointers") or {}).values() for x in (v if isinstance(v, list) else [v])):
+        bad.append(f"{e.get('id')}: pointers hold no https link")
 for d in domains:
     if not any(e.get("domain") == d for e in entries):
         bad.append(f"domain {d} holds no entry")
