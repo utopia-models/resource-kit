@@ -7788,6 +7788,24 @@ entries:
   ring: assess
   role: copied_design
   tags: [vsl, video, benchmark, engagement, length, sales-psychology]
+- id: sales-blount-fanatical-prospecting
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: "Jeb Blount, Fanatical Prospecting: multi-touch follow-up where each touch builds on the last"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://www.salesgravy.com/
+    people: [Jeb Blount]
+  what_we_copy: "A prospect is worked as a connected sequence, not isolated messages: each touch refers to what the last one gave them, and the next touch is scheduled when the current one goes out. Use for the client message system's playbook (next touch, one thing per note)."
+  caveat: "practitioner book; pointer is the author's company site, the book itself was not opened for this entry (evidence: verify)."
+  decided_where: "client message system, fleet#11412 (Architect amendment: every playbook rule cites a kit id)"
+  owner: eagle
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [sales, follow-up, cadence, client-messages]
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
