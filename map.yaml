@@ -7352,6 +7352,109 @@ entries:
   ring: assess
   role: runs
   tags: [startup credits, funding applications, credit programs, open data, directory, cloud credits, perks]
+- id: vsl-benson-formula
+  domain: vsl
+  feeds: [hunts]
+  target: "Jon Benson, Video Sales Letter formula (inventor of the VSL)"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://www.digistore24.com/blog/video-sales-letter/
+    people: [Jon Benson]
+  what_we_copy: "Order hook, problem, mechanism, proof, offer, objections, risk reversal, then ONE call to action; two options is a decision and a decision is friction. The close comes after the risk is removed, never before."
+  caveat: "secondary summaries only; no primary Benson text on the close was reachable. Written for 10 to 30 minute sales pages, so only the order and the single-ask rule carry to a 60 to 120 s demo."
+  decided_where: "vsl-proof-close-thesis-v3 (research_notes/vsl-proof-close-thesis-v3-1207.md)"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+- id: vsl-brunson-stack-close
+  domain: vsl
+  feeds: [hunts]
+  target: "Russell Brunson, Perfect Webinar close, The Stack, Trial Closes, The One Thing (Expert Secrets; DotCom Secrets VSL scripts)"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://systeme.io/blog/webinar-secrets
+    site: https://www.expertsecrets.com/
+    people: [Russell Brunson]
+  what_we_copy: "Trial closes (check belief before the ask) and The One Thing (one belief, one ask) as the shape of the last 10 seconds; the stack itself is a price device and is NOT copied (no price in our videos)."
+  caveat: "third-party summaries; closing-rate claims (5 to 10% to 40%) are unverified. Built for 90-minute webinars."
+  decided_where: "vsl-proof-close-thesis-v3"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+- id: vsl-hormozi-guarantees
+  domain: vsl
+  feeds: [hunts]
+  target: "Alex Hormozi, $100M Offers (value equation, guarantees) and $100M Leads (CTA)"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://www.acquisition.com/training/offers
+    people: [Alex Hormozi]
+  what_we_copy: "Risk reversal moves risk from buyer to seller; four guarantee types (unconditional, conditional, anti-guarantee, implied). For a demo with no price the usable form is the implied guarantee: show the control that makes saying yes safe (it stops until you approve)."
+  caveat: "the official page lists the Guarantees lesson but no text; wording comes from book summaries. No numbers published. $100M Leads CTA material was not reachable and is not used."
+  decided_where: "vsl-proof-close-thesis-v3"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+- id: vsl-gong-cta-data
+  domain: vsl
+  feeds: [hunts]
+  target: "Gong Labs, cold email CTA study (304,174 emails; success = meeting booked within 10 days)"
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    blog: https://www.gong.io/blog/this-surprising-cold-email-cta-will-help-you-book-a-lot-more-meetings
+    docs: https://www.gong.io/blog/social-proof
+  what_we_copy: "In FIRST-touch emails an interest ask (\"Are you interested in learning more about X?\") beat a specific day-and-time ask (15% success cold); once a deal is live the order flips (specific 37%, open-ended 32%, interest 25%). Rule for us - ask for interest while they are choosing, ask for a time only after they reply."
+  caveat: "vendor data; per-CTA cold values only in a chart image; sample size is for all emails not per CTA. Jason Bay's 85M-email analysis (cited via growleads.io) says offer CTAs beat interest CTAs 4x on reply rate, so context matters. Gong social-proof figures (22% lower close, 47% lower in early calls) give no n."
+  decided_where: "vsl-proof-close-thesis-v3"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+- id: vsl-wistia-cta-placement
+  domain: vsl
+  feeds: [hunts]
+  target: "Wistia, video CTAs (over 36,000 CTAs analyzed in 2024; about 16% average conversion)"
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://wistia.com/learn/marketing/using-video-ctas
+  what_we_copy: "Placement by length - under 1 min first quarter, 1 to 3 min last quarter, 3 to 5 min halfway; sales videos convert better than other types; action verb in the CTA text."
+  caveat: "Wistia states no n of videos and no per-placement rates in the text (chart image); a secondary post cites mid-roll 16.95%, end 10.98%, pre-roll 3.15% on 481,514 CTAs, unverified. Wistia has no data on spoken vs on-screen or single vs several CTAs."
+  decided_where: "vsl-proof-close-thesis-v3"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+- id: vsl-cialdini-commitment-proof
+  domain: vsl
+  feeds: [hunts]
+  target: "Cialdini, Influence (commitment and consistency; social proof) with the original studies"
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf
+    blog: https://www.sciencedaily.com/releases/2008/08/080822160338.htm
+    people: [Robert Cialdini]
+  what_we_copy: "A small first request raises compliance with a larger one (Freedman and Fraser 1966, 156 housewives in experiment 1; the sign study 76% vs 17%), so the close asks for a small reply, not a hire. Social proof works when the group is like the viewer (Goldstein et al 2008, 44.1% vs 35.1% towel reuse), so it needs real, similar clients; we have none to borrow."
+  caveat: "the foot-in-the-door literature is mixed; effect sizes come from field studies, not video."
+  decided_where: "vsl-proof-close-thesis-v3"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
