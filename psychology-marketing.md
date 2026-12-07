@@ -331,3 +331,34 @@ Sources: FTC Act Section 5, unfair or deceptive acts, https://www.law.cornell.ed
 8. **Hormozi value equation**: a working demo raises likelihood and cuts delay and effort.
 9. **Halo + honest scarcity**: the team page and real labels; never fake availability.
 10. **Peak-end**: the demo is the peak, a written next step is the end.
+
+---
+
+## Part 6. Sales conversation psychology (added 12-07)
+
+Evidence grades: **RCT/meta** = randomized trial or meta-analysis; **study** = peer-reviewed, not randomized; **dataset** = a vendor's own message corpus (n given, correlational); **practitioner** = a named book or framework with no controlled data. Entries are in `map.yaml` and carry the tag `sales-psychology`.
+
+| Idea | Entry | Grade |
+|---|---|---|
+| "But you are free": one plain line that restores their choice | `psy-but-you-are-free` | RCT/meta (52 experiments, g = 0.44) |
+| Labels, calibrated What/How questions, accusation audit (Voss) | `psy-voss-labels-calibrated`, `psy-voss-accusation-audit` | practitioner |
+| SPIN questions; Gong talk ratio and question count | `sales-spin-implication`, `sales-gong-talk-ratio-questions` | study; dataset |
+| Poke the bear (Braun); Gap Selling (Keenan); Challenger (Dixon, Adamson) | `sales-braun-poke-the-bear`, `sales-gap-selling`, `sales-challenger-teach-tailor` | practitioner; practitioner; study |
+| JOLT: judge, offer, limit, take risk off | `sales-jolt-indecision` | dataset (2.5M calls) |
+| Interest CTA cold, specific CTA in a deal | `cold-gong-interest-cta` | dataset |
+| 40-125 words, grade 5 or below, 1-3 questions, no ROI promise | `cold-length-readability` | dataset |
+| Follow-ups: 3-5 steps, new value each time, close the file | `cr-belkins-follow-up-cap`, `cr-gong-follow-up-data`, `cr-dean-jackson-nine-word-email`, `cr-hubspot-close-file` | dataset; practitioner |
+| Referral ask at the peak; Pre-Suasion opener | `roosts-referral-ask`, `psy-pre-suasion-opener` | study |
+| Upwork-safe feedback ask; Upwork platform rules | `roosts-upwork-safe-review-ask`, `hunt-upwork-platform-rules` | doc |
+
+### Upwork rules every entry respects
+
+- **Contact rule.** No phone, email, booking link or off-platform channel is shared or asked for before a contract starts. A demo page linked from a proposal shows none of them either. Propose calls "here on Upwork". Sources: Upwork Help, "Communicating on and outside of Upwork", https://support.upwork.com/hc/en-us/articles/360052511133 ; community announcement, https://community.upwork.com/t5/Announcements/Communicating-On-and-Outside-of-Upwork-Terms-of-Service-Changes/m-p/753920
+- **Feedback rule.** Asking for honest feedback, respectfully and without pressure, is allowed. Asking for a rating, or tying feedback to payment, a refund or free work, is "feedback building". Never write "5 stars". Sources: https://support.upwork.com/hc/en-us/articles/7180643124243-What-is-feedback-building ; https://support.upwork.com/hc/en-us/articles/4402143896851
+- **Boosted proposals.** https://www.upwork.com/resources/how-to-boost-proposal
+
+Like the FTC pages in Part 3, these Upwork help pages and the Challenger Inc. summary of JOLT (https://challengerinc.com/losing-to-customer-indecision/) return 403 to automated checks, so they are listed here and the map entries point at pages that answer 200.
+
+### Honesty
+
+Honest scarcity and urgency only (Part 3). JOLT's "limit the options" and any risk reversal use real constraints: a real slot, a real start date, a milestone we can deliver. A guarantee never creates a refund we cannot cover.

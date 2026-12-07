@@ -5987,7 +5987,7 @@ entries:
     - https://doi.org/10.1016/0022-1031(71)90025-4
   refs:
   - psychology-marketing.md
-  copy: 'Use the seven principles as our shared terms. Reciprocity: the one-shot gives real work first (Regan 1971, a free gift raised purchases). Unity runs the roosts. Scarcity and social proof only where they are true (see ethics-ftc-dark-patterns). Low-ball (Cialdini 1978) is named so that we never use it.'
+  copy: 'Use the seven principles as our shared terms. Reciprocity: the one-shot gives real work first (Regan 1971, a free gift raised purchases). Unity runs the roosts. Scarcity and social proof only where they are true (see ethics-ftc-dark-patterns). Low-ball (Cialdini 1978) is named so that we never use it. Three numbers from Influence at Work: reciprocity works best personalized and unexpected (mints study: tips +3% with one mint, +14% with two, +23% with a personalized extra mint, so name the one-shot that way); authority through a third party beats self-claim (agents introduced by reception staff got +20% appointments and +15% contracts, so replace a self-claim like years of experience with proof: the demo, a quoted client, the Job Success Score); liking through similarity (negotiators who found something in common first reached agreement about 90% of the time against 55%, so name one real commonality, never a made-up one).'
   decided_where: Tyler 12-02 ("research and add to the resource kit, on psychology and marketing specifically for our use cases")
   last_checked: '2026-12-02'
   owner: architect
@@ -7788,6 +7788,347 @@ entries:
   ring: assess
   role: copied_design
   tags: [vsl, video, benchmark, engagement, length, sales-psychology]
+- id: psy-voss-labels-calibrated
+  domain: roosts
+  feeds: [roosts]
+  target: 'Chris Voss, Never Split the Difference (2016): tactical empathy, labels and calibrated questions'
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.blackswanltd.com/newsletter/the-alternative-to-tell-me-more', 'https://www.blackswanltd.com/the-edge/how-to-disarm-the-attack']
+  what_we_copy: Before answering an objection or a vague reply, name what they feel ('It sounds like the timeline is the real worry') and then ask one What or How question ('What would have to be true for a first version by Friday to work for you?'). No yes/no questions and no opening 'why'. Use in roost reply drafts (client and partner groups), replies after a prospect answers, and call prep.
+  caveat: practitioner evidence (a named book and a negotiation firm's own articles), no controlled data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [roosts, reply, objection, persuasion, sales-psychology]
+- id: psy-voss-accusation-audit
+  domain: roosts
+  feeds: [roosts]
+  target: 'Chris Voss: the accusation audit (say the worst thing they may think first)'
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.blackswanltd.com/the-edge/how-to-disarm-the-attack']
+  what_we_copy: Before a price, an upsell or a hard ask, say the worst thing they might think in one or two lines ('This may feel like I am turning a small hourly job into a bigger bill'), then ask one How question and stop. Use at most once per thread. It states a price or a new ask, so it always goes on a card; never on a cold first touch.
+  caveat: practitioner evidence only; overuse reads as scripted.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [roosts, price, upsell, persuasion, sales-psychology]
+- id: psy-but-you-are-free
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: 'The ''But you are free'' technique: Carpenter (2013) meta-analysis; pre-registered re-analysis of 52 experiments, 74 effect sizes, g = 0.44'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://open.lnu.se/index.php/metapsychology/article/view/2640']
+  what_we_copy: 'Every ask carries one plain line that restores the person''s choice: ''No pressure either way.'' / ''If it is not a fit, no reply needed.'' On Upwork: ''If it is not what you need, no worries at all.'' Add to cold first touches, follow-ups, and referral and feedback asks. Strongest evidence and lowest cost of the sales-psychology set. Matches the honest-choice line in ethics-ftc-dark-patterns.'
+  caveat: 'most studies are face-to-face small requests and the re-analysis flags low replication power: treat the effect size as uncertain and the direction as solid.'
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [psychology_marketing, ask, cta, persuasion, sales-psychology]
+- id: sales-braun-poke-the-bear
+  domain: outbound
+  feeds: [hunts]
+  target: Josh Braun, '10 principles of selling' and Poke the Bear
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.joshbraun.com/principles/']
+  what_we_copy: Open a cold message with one neutral question about a problem they may not see in how they do it today ('How are you handling <the step their post implies> today?'), not with a claim; do not argue with 'we are fine'. For founder one-shots, cold applications and campaign first lines. Not on Upwork, where the client already named the problem.
+  caveat: practitioner evidence, no controlled data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [outbound, opening line, cold email, persuasion, sales-psychology]
+- id: sales-spin-implication
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Neil Rackham, SPIN Selling (1988): Situation, Problem, Implication, Need-payoff questions (Huthwaite, 35,000 observed sales calls)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.huthwaiteinternational.com/spin-selling', 'https://www.mheducation.com/highered/product/spin-selling-rackham/9780070511132.html']
+  what_we_copy: On a scope or discovery call keep Situation questions few (research them before the call) and spend the call on Implication ('When the report is late, what happens downstream?') and Need-payoff ('If that ran on its own every morning, what would you do with the time?') questions, so the buyer states the value. Put three SPIN questions on each call-prep card.
+  caveat: observational field research from 1988 for large B2B sales; strongest in bigger sales.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [client_relations, discovery, call prep, persuasion, sales-psychology]
+- id: sales-gong-talk-ratio-questions
+  domain: client_relations
+  feeds: [roosts]
+  target: Gong Labs, talk-to-listen ratio (2025 analysis of 326K calls of 10 minutes or more)
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.gong.io/blog/talk-to-listen-conversion-ratio']
+  what_we_copy: Won deals averaged 57% talk against 62% for lost deals, and 15-16 questions against about 20. On calls aim to talk under 55% and ask about 10-15 real questions (not a questionnaire). The post-call recap reports the talk ratio from the transcript.
+  caveat: correlational vendor data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [client_relations, calls, benchmark, sales-psychology]
+- id: sales-gap-selling
+  domain: outbound
+  feeds: [hunts]
+  target: 'Mike Keenan, Gap Selling (2018): current state, future state, the gap; problem, impact, root cause'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.gong.io/blog/gap-selling', 'https://www.goodreads.com/book/show/49047636']
+  what_we_copy: 'State three things in the buyer''s own words: where they are now, where they want to be, and the gap the demo closes (''Today <their current step>; you want <their outcome>. The working version I built closes that gap: <link>''). Not features. Use in proposal line 2, founder one-shots and next-contract proposals. The author''s site returns 403/404 to automated checks, so it is not linked.'
+  caveat: practitioner evidence, no controlled data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [outbound, proposal, persuasion, sales-psychology]
+- id: sales-challenger-teach-tailor
+  domain: outbound
+  feeds: [hunts]
+  target: 'Dixon and Adamson, The Challenger Sale (2011): teach, tailor, take control (CEB survey of 6,000+ reps)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.penguinrandomhouse.com/books/309666/the-challenger-sale-by-matthew-dixon/']
+  what_we_copy: 'Add one specific insight the buyer probably lacks (a number or pattern found while building the demo), tailored to their role, and close with a clear next step: ''While building this I found <fact about their flow>, which is why I did <choice> instead of <obvious approach>.'' One line, not a lecture.'
+  caveat: a vendor survey and a performance correlation; its claims are contested in later literature.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [outbound, insight, cold email, persuasion, sales-psychology]
+- id: cold-gong-interest-cta
+  domain: outbound
+  feeds: [hunts]
+  target: 'Gong Labs CTA study: 304,174 emails, success = a meeting booked within 10 days'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.gong.io/blog/this-surprising-cold-email-cta-will-help-you-book-a-lot-more-meetings', 'https://www.gong.io/blog/cold-email-stats']
+  what_we_copy: 'The Interest CTA wins on cold emails (''Worth a look?''); the Specific CTA wins inside a deal (37% against open-ended 32% and interest 25%): ''Does Thursday 10am work, or is a link easier?''. Cold: ask about interest, not time. After a positive reply: ask for a specific time. On Upwork keep the measured close in gigradar-reply-rate-data and offer a call only on the platform until a contract exists.'
+  caveat: vendor data with univariate lifts.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [outbound, cta, cold email, benchmark, sales-psychology]
+- id: cold-length-readability
+  domain: outbound
+  feeds: [hunts]
+  target: 'Message length and reading-level data: Boomerang (40M+ emails), Hunter (34M cold emails), Gong, Lavender (231,818 cold emails)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://blog.boomerangapp.com/2016/02/7-tips-for-getting-more-responses-to-your-emails-with-data/', 'https://hunter.io/blog/cold-email-word-count', 'https://www.gong.io/blog/cold-email-stats', 'https://lavender.ai/blog/the-cold-email-benchmark-report']
+  what_we_copy: 'A cold message runs 40-125 words at a grade-5 reading level or below, with 1-3 questions (never zero), a 3-4 word subject and no ROI promise. Boomerang: grade-3 reading +36% relative over college level, 1-3 questions +50% over none. Gong: ROI claims -15%. Enforce it with a deterministic lint in the send path (words, Flesch-Kincaid grade, question marks, ROI words).'
+  caveat: Boomerang is mostly not cold email; Hunter doubts Lavender's isolation of first touches; sources disagree on the optimum, so use the overlap.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [outbound, cold email, length, readability, benchmark, sales-psychology]
+- id: cr-belkins-follow-up-cap
+  domain: client_relations
+  feeds: [roosts, hunts]
+  target: Belkins, sales follow-up statistics (7.53M emails, 2025)
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://belkins.io/blog/sales-follow-up-statistics']
+  what_we_copy: Steps 2-6 bring 58.6% of replies and step 3 drives 35.6% of email-sourced meetings; returns fall after step 5. Every hunt sequence gets 3-5 steps and each step adds a new angle. Restored from the lost 12-03 follow-up set.
+  caveat: vendor data on its own corpus, correlational.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, follow-up, cadence, benchmark, sales-psychology]
+- id: cr-gong-follow-up-data
+  domain: client_relations
+  feeds: [roosts, hunts]
+  target: Gong Labs, seven tips for the perfect follow-up email (304,174 emails)
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.gong.io/blog/7-tips-for-writing-the-perfect-follow-up-sales-email-according-to-science']
+  what_we_copy: Reply rates fall from about 31% at follow-up 2 to about 14% by follow-up 8; 'bubble-up' follow-ups are 15x less likely to help book a meeting; 'Thoughts?' -20% meetings, 'Never heard back' -14%, 'Following up' -5%. Each follow-up carries one new piece of value (a clip, a fix, a finding); never 'just checking in'. Restored from the lost 12-03 set.
+  caveat: vendor data, correlational.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, follow-up, benchmark, sales-psychology]
+- id: cr-dean-jackson-nine-word-email
+  domain: client_relations
+  feeds: [roosts]
+  target: Dean Jackson, the 9-word email
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://deanjackson.com/blog/the-9-word-email/']
+  what_we_copy: 'To revive a lead who engaged and then went quiet, send one plain question: ''Are you still looking to <outcome>?''. Only to people who once asked for work; a quiet roost waits. Restored from the lost 12-03 set.'
+  caveat: practitioner evidence, no controlled data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [client_relations, follow-up, revive, sales-psychology]
+- id: cr-hubspot-close-file
+  domain: client_relations
+  feeds: [roosts, hunts]
+  target: HubSpot, close-the-file email template
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://blog.hubspot.com/sales/close-file-email-template']
+  what_we_copy: 'The last step of a sequence says plainly that we are closing the file and leaves the door open. Cadence: day 0, 3, 7, 14, then close-file at 21 (matches cold-instantly-sequence-cadence). Pairs with psy-but-you-are-free. Restored from the lost 12-03 set.'
+  caveat: vendor template, no controlled data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, follow-up, close file, sales-psychology]
+- id: sales-jolt-indecision
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Dixon and McKenna, The JOLT Effect (2022): 2.5M recorded sales calls'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.penguinrandomhouse.com/books/690653/the-jolt-effect-by-matthew-dixon-and-ted-mckenna/', 'https://challengerinc.com/losing-to-customer-indecision/']
+  what_we_copy: '40-60% of deals are lost to ''no decision''; high indecision wins 6% against 30% for medium. When a warm lead stalls, do not re-sell why they should change: Judge their indecision, Offer one recommendation, Limit options to one or two, Take risk off the table (a small first milestone, an escrowed milestone). ''If I were in your seat I would start with just <smallest piece>, one milestone. If it does not do <outcome>, we stop there.'' A price means a card. The Challenger Inc. page returns 403 to bots; see psychology-marketing.md Part 6.'
+  caveat: 'vendor data; the risk reversal must be real and affordable: milestone structure, never a money-back promise we cannot cover.'
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [client_relations, indecision, close, persuasion, sales-psychology]
+- id: roosts-referral-ask
+  domain: roosts
+  feeds: [roosts]
+  target: Schmitt, Skiera and Van den Bulte, 'Referral Programs and Customer Value', Journal of Marketing 75 (2011)
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Schmitt-Skiera-vandenBulte-2011-Referral-Programs-Customer-Value.pdf', 'https://knowledge.wharton.upenn.edu/article/turning-social-capital-into-economic-capital-straight-talk-about-word-of-mouth-marketing/']
+  what_we_copy: Referred customers carry higher margins, churn less and show 16-25% higher long-term value, so be selective whom you ask. Ask right after a visible win (the peak, psy-peak-end-calls), name a narrow profile ('one other <type> shop still doing <task> by hand?'), give a forwardable two-line note, add the psy-but-you-are-free line. Never offer money on Upwork. Clients and partners after a delivered milestone; never family. A new ask, so it goes on a card and is never auto-sent.
+  caveat: one study of a financial-services referral program; effect size will differ for us.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [roosts, referral, ask, persuasion, sales-psychology]
+- id: roosts-upwork-safe-review-ask
+  domain: client_relations
+  feeds: [roosts]
+  target: Upwork feedback rules plus Cialdini consistency
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.influenceatwork.com/7-principles-of-persuasion/', 'https://community.upwork.com/t5/Announcements/Communicating-On-and-Outside-of-Upwork-Terms-of-Service-Changes/m-p/753920']
+  what_we_copy: 'At contract close on Upwork ask once, politely, for honest feedback: ''If you have a moment, I would value your honest feedback on the contract.'' Never mention stars or a score, never pair it with a refund, discount or free work, never ask twice. Off Upwork ask permission to quote what they already said. The Upwork help pages return 403 to bots; they are listed in psychology-marketing.md Part 6.'
+  caveat: documentation of platform rules; asking for a rating or tying feedback to payment is 'feedback building' and can suspend the account.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, review, ask, upwork, guardrail, sales-psychology]
+- id: psy-pre-suasion-opener
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: Cialdini, Pre-Suasion (2016)
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.influenceatwork.com/pre-suasion/']
+  what_we_copy: 'Put the frame before the ask: open a referral or partner ask by recalling the result they are proud of, not with the ask. Agreement rose from 33% to about 76% in one study when the request followed ''Do you consider yourself adventurous?''. Referral and partner asks only, never cold, where it reads as a trick. The primed identity must be true.'
+  caveat: small field studies cited in the book.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [psychology_marketing, opener, persuasion, sales-psychology]
+- id: sales-berman-cold-email
+  domain: outbound
+  feeds: [hunts]
+  target: Alex Berman, cold email frameworks (Experiment 27)
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.youtube.com/@AlexBerman']
+  what_we_copy: A specific compliment, one relevant case, a CTA. Say 'I built <their thing>', not 'I made you something free'; show one case, not a portfolio; never 'found your website' as the compliment.
+  caveat: practitioner video content, no controlled data.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [outbound, cold email, persuasion, sales-psychology]
+- id: hunt-upwork-platform-rules
+  domain: outbound
+  feeds: [hunts]
+  target: 'Upwork Terms of Service: contact sharing, feedback building, Boosted Proposals'
+  kind: doc
+  evidence: read
+  how: run
+  pointers:
+    docs: ['https://community.upwork.com/t5/Announcements/Communicating-On-and-Outside-of-Upwork-Terms-of-Service-Changes/m-p/753920']
+  what_we_copy: No phone, email, booking link or off-platform handle is shared or asked for before a contract starts, in a letter or on a demo page linked from it; offer calls 'here on Upwork'. Never ask for a rating. The send path refuses a letter or linked demo page that breaks this. Penalties are restrictions, lost badges or a lost account. Help-center pages (403 to bots) are listed in psychology-marketing.md Part 6.
+  caveat: platform rules change; re-read before relying on a detail.
+  decided_where: Tyler 12-07 cards 'Open the PR' (sales-psychology kit); research in the 12-07 sales-psychology audit
+  last_checked: '2026-12-07'
+  owner: architect
+  ring: adopt
+  role: runs
+  tags: [outbound, upwork, guardrail, compliance, sales-psychology]
+
 - id: sales-blount-fanatical-prospecting
   domain: psychology_marketing
   feeds: [funnel]
