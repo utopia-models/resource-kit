@@ -54,6 +54,12 @@ owned:                                  # material we OWN that the entries only 
   - sources/fazio-notes/ (our principles, digest, cards and scorecard on the course)
   note: sources/fazio/README.md is the entry point (14 modules, 470 lessons; each lesson folder holds a README.md synthesis and a transcript.md). Modules 02 offers, 03 website and VSL, 04 client acquisition
     (Dream 100, cold email, Upwork, cold call), 05 sales, 08 cold email agency.
+- id: sales-psychology-sources
+  title: Sales psychology, persuasion and VSL craft (glossary with graded sources)
+  keywords: [psychology, sales psychology, persuasion, persuade, cialdini, kahneman, copywriting, vsl, script, close, cta, call to action, objection, hook, awareness, risk reversal, social proof, reciprocity, loss aversion, anchoring]
+  local:
+  - "psychology-marketing.md (the shared glossary: reciprocity, commitment, social proof, scarcity, anchoring, labor illusion, peak-end; each term has a graded source, how we use it and where the honest line is)"
+  note: "Start here for any script, close, opener or objection line; the kit entries psy-*, mkt-* and vsl-* (Benson, Brunson, Hormozi, Cialdini, Schwartz, Sugarman, Voss, Kahneman and others) hold the source for each move. Peer-reviewed persuasion research and documented sales frameworks are primary evidence; Upwork or ledger data may choose between arms and never sets the structure of a script. A take Tyler liked is a reaction, not a source."
 - id: device-registry
   title: Device registry (phones, laptop, desks)
   render: devices
@@ -5986,7 +5992,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, vsl, script, close, cta, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: psy-foot-in-the-door
@@ -6004,7 +6010,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, vsl, script, close, cta, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: psy-deposit-sunk-cost
@@ -6025,7 +6031,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [client_relations, doc, roosts]
+  tags: [client_relations, doc, roosts, close, persuasion, sales-psychology]
   ring: trial
   role: copied_design
 - id: psy-noshow-reminder-sequence
@@ -6046,7 +6052,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [client_relations, doc, roosts]
+  tags: [client_relations, doc, roosts, persuasion, sales-psychology]
   ring: trial
   role: copied_design
 - id: psy-choice-overload
@@ -6064,7 +6070,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, vsl, script, close, cta, persuasion, sales-psychology]
   ring: trial
   role: copied_design
 - id: psy-prospect-anchoring
@@ -6082,7 +6088,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, vsl, script, close, persuasion, sales-psychology]
   ring: adopt
   role: prior_art
 - id: psy-ikea-labor-illusion
@@ -6102,7 +6108,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [outbound, doc, hunts]
+  tags: [outbound, doc, hunts, vsl, script, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: psy-peak-end-calls
@@ -6122,7 +6128,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [client_relations, doc, roosts]
+  tags: [client_relations, doc, roosts, close, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: psy-halo-team-page
@@ -6142,7 +6148,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [personal_brand, doc, universe]
+  tags: [personal_brand, doc, universe, script, persuasion, sales-psychology]
   ring: trial
   role: copied_design
 - id: mkt-speed-to-lead
@@ -6162,7 +6168,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [outbound, doc, hunts]
+  tags: [outbound, doc, hunts, close, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: mkt-qualification-bant-champ-meddic
@@ -6182,7 +6188,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [outbound, doc, hunts]
+  tags: [outbound, doc, hunts, close, objection, persuasion, sales-psychology]
   ring: trial
   role: copied_design
 - id: mkt-dream-100
@@ -6201,7 +6207,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [outbound, doc, hunts]
+  tags: [outbound, doc, hunts, persuasion, sales-psychology]
   ring: trial
   role: copied_design
 - id: mkt-value-ladder-grand-slam
@@ -6221,7 +6227,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [outbound, doc, hunts]
+  tags: [outbound, doc, hunts, vsl, script, close, cta, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: mkt-aida-pas-funnel-stages
@@ -6242,7 +6248,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, vsl, script, hook, close, cta, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: mkt-utm-multitouch
@@ -6280,7 +6286,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, cta, persuasion, sales-psychology]
   ring: assess
   role: prior_art
 - id: ethics-ftc-dark-patterns
@@ -6302,7 +6308,7 @@ entries:
   last_checked: '2026-12-02'
   owner: architect
   how: copy
-  tags: [psychology_marketing, doc, funnel]
+  tags: [psychology_marketing, doc, funnel, close, cta, persuasion, sales-psychology]
   ring: adopt
   role: copied_design
 - id: ops-fleet-autonomy-human-loop
@@ -7369,6 +7375,7 @@ entries:
   last_checked: '2026-12-07'
   ring: assess
   role: copied_design
+  tags: [vsl, script, close, cta, risk reversal, copywriting, persuasion, sales-psychology]
 - id: vsl-brunson-stack-close
   domain: vsl
   feeds: [hunts]
@@ -7387,6 +7394,7 @@ entries:
   last_checked: '2026-12-07'
   ring: assess
   role: copied_design
+  tags: [vsl, script, close, cta, copywriting, persuasion, sales-psychology]
 - id: vsl-hormozi-guarantees
   domain: vsl
   feeds: [hunts]
@@ -7404,6 +7412,7 @@ entries:
   last_checked: '2026-12-07'
   ring: assess
   role: copied_design
+  tags: [vsl, script, close, cta, risk reversal, persuasion, sales-psychology]
 - id: vsl-gong-cta-data
   domain: vsl
   feeds: [hunts]
@@ -7421,6 +7430,7 @@ entries:
   last_checked: '2026-12-07'
   ring: assess
   role: copied_design
+  tags: [vsl, script, close, cta, persuasion, sales-psychology]
 - id: vsl-wistia-cta-placement
   domain: vsl
   feeds: [hunts]
@@ -7437,6 +7447,7 @@ entries:
   last_checked: '2026-12-07'
   ring: assess
   role: copied_design
+  tags: [vsl, script, cta, video, persuasion, sales-psychology]
 - id: vsl-cialdini-commitment-proof
   domain: vsl
   feeds: [hunts]
@@ -7455,6 +7466,328 @@ entries:
   last_checked: '2026-12-07'
   ring: assess
   role: copied_design
+  tags: [vsl, script, close, cta, proof, persuasion, sales-psychology]
+- id: vsl-schwartz-awareness-levels
+  domain: vsl
+  feeds: [hunts]
+  target: "Eugene Schwartz, Breakthrough Advertising (1966): five levels of awareness and market sophistication"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://www.shortform.com/blog/customer-awareness/
+    - https://swipefile.com/the-5-levels-of-awareness
+    people: [Eugene Schwartz]
+  what_we_copy: "The first line is set by what the buyer already knows: unaware, problem aware, solution aware, product aware, most aware. A client who posted a job is problem or solution aware, so the opener names their problem and the demo proves the solution; it does not explain the category."
+  caveat: "secondary summaries only (the book is out of print and costly); level labels vary slightly by source. Written for print ads, so only the awareness-to-opening-line rule carries to a short video."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, opening line, awareness, copywriting, persuasion, sales-psychology]
+- id: vsl-sugarman-slippery-slide
+  domain: vsl
+  feeds: [hunts]
+  target: "Joseph Sugarman, Advertising Secrets of the Written Word (Adweek Copywriting Handbook): slippery slide and psychological triggers"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://en.wikipedia.org/wiki/Joseph_Sugarman
+    people: [Joseph Sugarman]
+  what_we_copy: "Every sentence has one job: get the next sentence read or heard. The first line is short and easy; curiosity and seeds of curiosity carry the viewer through the script; no line is allowed to give a reason to stop."
+  caveat: "Wikipedia pointer plus book knowledge; no line-level quotes verified. Written for print copy."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, copywriting, persuasion, sales-psychology]
+- id: vsl-halbert-starving-crowd
+  domain: vsl
+  feeds: [hunts]
+  target: "Gary Halbert, The Gary Halbert Letter and The Boron Letters: starving crowd and first-line hooks"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://thegaryhalbertletter.com/home/
+    people: [Gary Halbert]
+  what_we_copy: "Pick the buyer who is already hungry before writing a word (a client with an open job post is that crowd); open with the one line that speaks to their specific want; a personal, direct letter beats a polished ad."
+  caveat: "newsletter archive and book summaries only; direct-mail era; no experiment data."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, opening line, targeting, copywriting, persuasion, sales-psychology]
+- id: vsl-ogilvy-specifics
+  domain: vsl
+  feeds: [hunts]
+  target: "David Ogilvy, Ogilvy on Advertising and Confessions of an Advertising Man: specific facts beat adjectives"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://en.wikipedia.org/wiki/David_Ogilvy_(businessman)
+    people: [David Ogilvy]
+  what_we_copy: "Specific, checkable facts persuade; superlatives do not. The headline does most of the work, so the first sentence of the video carries the main promise. Treat the viewer as an intelligent person who needs the facts."
+  caveat: "Wikipedia pointer plus book knowledge; the 80 percent headline figure is Ogilvy's rule of thumb, not measured."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, copywriting, proof, persuasion, sales-psychology]
+- id: vsl-hopkins-scientific-advertising
+  domain: vsl
+  feeds: [hunts]
+  target: "Claude Hopkins, Scientific Advertising (1923, public domain)"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://en.wikipedia.org/wiki/Scientific_Advertising
+    people: [Claude Hopkins]
+  what_we_copy: "Test every claim and keep what the numbers prove; use specifics, not generalities; offer a sample or a demonstration to start the relationship (our working demo is the sample). The book is free to read in full."
+  caveat: "the Wikipedia page was verified to resolve; the full text is on Project Gutenberg and the Internet Archive, search by title (a direct archive link was not verified). 1923 mail-order evidence."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, proof, testing, copywriting, persuasion, sales-psychology]
+- id: psy-kahneman-loss-aversion
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: "Daniel Kahneman, Thinking, Fast and Slow (2011): loss aversion, anchoring, System 1 and System 2"
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs:
+    - https://us.macmillan.com/books/9780374533557/thinkingfastandslow/
+    - https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow
+    people: [Daniel Kahneman]
+  what_we_copy: "Losses weigh about twice as much as equal gains, so the close names what staying with the problem costs; the first number a buyer sees anchors the rest; a fast, easy line is judged by System 1, so keep it concrete. Extends psy-prospect-anchoring (the 1979 paper) to the book."
+  caveat: "some priming results in the book failed replication; use loss aversion and anchoring, which hold, not the priming chapters."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [psychology, persuasion, sales-psychology, close, cta, anchoring, loss aversion, vsl, script]
+- id: sales-spin-selling
+  domain: sales_crm
+  feeds: [hunts]
+  target: "Neil Rackham, SPIN Selling (Huthwaite; 35,000 sales calls studied)"
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs:
+    - https://www.huthwaiteinternational.com/
+    - https://en.wikipedia.org/wiki/Neil_Rackham
+    people: [Neil Rackham]
+  what_we_copy: "Situation, Problem, Implication, Need-payoff: the buyer sells themselves when asked what the problem costs and what solving it is worth. For a one-way video this becomes a line that states the cost of the problem in their words, then shows the fix."
+  caveat: "research was on large B2B sales calls, not on short video; the method needs two-way questions, so only the implication line transfers to a script."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [sales, sales-psychology, close, persuasion, vsl, script, objection, discovery]
+- id: sales-challenger-reframe
+  domain: sales_crm
+  feeds: [hunts]
+  target: "Matthew Dixon and Brent Adamson, The Challenger Sale (CEB/Gartner; 6,000 reps studied)"
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://en.wikipedia.org/wiki/The_Challenger_Sale
+    people: [Matthew Dixon, Brent Adamson]
+  what_we_copy: "Teach the buyer something they had not seen, then tailor and take control of the next step. In a demo: one reframe line about the buyer's own process, then one clear ask."
+  caveat: "the vendor's own study; the Gartner page blocks automated reads, so the Wikipedia summary is the verified pointer. Built for enterprise reps."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [sales, sales-psychology, close, cta, persuasion, vsl, script, objection, reframe]
+- id: sales-voss-labels-calibrated-questions
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: "Chris Voss, Never Split the Difference: labels, mirrors and calibrated how/what questions"
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs:
+    - https://www.blackswanltd.com/
+    - https://en.wikipedia.org/wiki/Never_Split_the_Difference
+    people: [Chris Voss]
+  what_we_copy: "Label the buyer's situation (\"it sounds like ...\") so they feel understood before any ask; ask calibrated how or what questions instead of yes/no. Use for reply handling and for the empathy line near the top of a script."
+  caveat: "from hostage negotiation; practitioner evidence, no controlled sales data."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [sales, sales-psychology, persuasion, objection, reply handling, close, vsl, script]
+- id: sales-klaff-pitch-anything
+  domain: vsl
+  feeds: [hunts]
+  target: "Oren Klaff, Pitch Anything: frame control and the hook point"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://pitchanything.com/
+    people: [Oren Klaff]
+  what_we_copy: "Hold the frame: lead with the intriguing point and a deadline of attention, not with credentials; deliver the hook point within the first minute. Used for the first 10 seconds of a video."
+  caveat: "practitioner claims; the neuroscience framing (croc brain) is popular, not established."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, sales-psychology, persuasion, close, pitch]
+- id: sales-nepq-neutral-questions
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: "Jeremy Miner, NEPQ (Neuro-Emotional Persuasion Questioning, 7th Level)"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://7thlevelhq.com/
+    people: [Jeremy Miner]
+  what_we_copy: "No pitch until the buyer states their own problem; neutral, curious tone; questions that make the buyer state why they want change. In a script this means the video proves a fix for the problem the client already wrote in the post."
+  caveat: "vendor and practitioner claims on the site; no controlled data."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [sales, sales-psychology, persuasion, close, objection, vsl, script, discovery]
+- id: vsl-suby-sell-like-crazy
+  domain: vsl
+  feeds: [hunts]
+  target: "Sabri Suby, Sell Like Crazy (2019): lead-gen VSL, offer stack and risk reversal"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://www.blinkist.com/books/sell-like-crazy-en
+    - https://books.apple.com/us/book/sell-like-crazy/id1602131857
+    people: [Sabri Suby]
+  what_we_copy: "A lead-gen VSL runs hook, problem, agitation, solution, proof, risk reversal, one ask. Reverse the risk (the demo is already built, nothing to buy). Copy the order, not the price devices."
+  caveat: "the author's site did not resolve (certificate error), so pointers are a summary and a book listing; agency-owner claims, no controlled data."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, close, cta, risk reversal, persuasion, sales-psychology]
+- id: vsl-kennedy-offer-deadline-risk
+  domain: vsl
+  feeds: [hunts]
+  target: "Dan Kennedy, No B.S. Direct Marketing and Magnetic Marketing: offer, deadline, risk reversal"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://magneticmarketing.com/
+    - https://en.wikipedia.org/wiki/Dan_Kennedy_(author)
+    people: [Dan Kennedy]
+  what_we_copy: "Check every close for three parts: a clear offer, a reason to act now, a removed risk. We have no price, so the offer is the next small step (a reply or a call), the reason is that the demo was built for this post, and the risk is removed because nothing is asked of them."
+  caveat: "practitioner doctrine; some of his deadline tactics are pressure devices and are NOT copied (see ethics-ftc-dark-patterns)."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, close, cta, risk reversal, persuasion, sales-psychology]
+- id: vsl-storybrand-clarity
+  domain: vsl
+  feeds: [hunts]
+  target: "Donald Miller, Building a StoryBrand: the client is the hero, we are the guide"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs:
+    - https://storybrand.com/
+    - https://en.wikipedia.org/wiki/Donald_Miller_(author)
+    people: [Donald Miller]
+  what_we_copy: "The buyer is the hero with a problem; we are the guide with empathy and authority and a plan. The opener is about their problem, the middle shows our plan (the demo), the close is one clear call to action."
+  caveat: "practitioner framework with no controlled data."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, close, cta, persuasion, sales-psychology, story]
+- id: psy-heath-made-to-stick
+  domain: psychology_marketing
+  feeds: [funnel]
+  target: "Chip and Dan Heath, Made to Stick: Simple, Unexpected, Concrete, Credible, Emotional, Stories (SUCCESs)"
+  kind: person
+  evidence: read
+  how: copy
+  pointers:
+    docs:
+    - https://heathbrothers.com
+    - https://en.wikipedia.org/wiki/Made_to_Stick
+    people: [Chip Heath, Dan Heath]
+  what_we_copy: "A per-line checklist for a script: is it simple, is there one unexpected element, is it concrete, is it credible (a real detail), does it carry emotion, does it tell a story. Cut any line that fails all six."
+  caveat: "opens with the Stanford tapper-and-listener study (Elizabeth Newton, 1990); the rest of the book is practitioner synthesis."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, persuasion, sales-psychology, memory, story]
+- id: vsl-wiebe-voice-of-customer
+  domain: vsl
+  feeds: [hunts]
+  target: "Joanna Wiebe, Copyhackers: voice-of-customer message mining"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://copyhackers.com/
+    people: [Joanna Wiebe]
+  what_we_copy: "Take the words from the buyer's own writing (their post, reviews, replies), not from us; the headline and the first line are built from their phrases. This is what a client's own phrase in the first line (their_words) already does."
+  caveat: "the site is a training business; the method is practitioner evidence, with her conversion case studies self-reported."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, script, hook, opening line, copywriting, voice of customer, persuasion, sales-psychology]
+- id: vsl-vidyard-video-benchmark
+  domain: vsl
+  feeds: [hunts]
+  target: "Vidyard, Video in Business Benchmark Report (platform data, yearly)"
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: https://www.vidyard.com/video-benchmark/
+  what_we_copy: "Platform data on how business video is made and watched (length, engagement, personal video in sales). Use it to choose a length and to check a claim about drop-off before it goes into a script; it never sets the wording."
+  caveat: "vendor data; full reports are gated and the free page gives headline figures only; no per-length rates were read."
+  decided_where: "bias audit 12-07 (research_notes/bias-audit-tyler-likes-upwork-1207.md, section 6); Tyler: Fix all"
+  owner: architect
+  last_checked: '2026-12-07'
+  ring: assess
+  role: copied_design
+  tags: [vsl, video, benchmark, engagement, length, sales-psychology]
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
