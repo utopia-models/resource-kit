@@ -5987,7 +5987,7 @@ entries:
     - https://doi.org/10.1016/0022-1031(71)90025-4
   refs:
   - psychology-marketing.md
-  copy: 'Use the seven principles as our shared terms. Reciprocity: the one-shot gives real work first (Regan 1971, a free gift raised purchases). Unity runs the roosts. Scarcity and social proof only where they are true (see ethics-ftc-dark-patterns). Low-ball (Cialdini 1978) is named so that we never use it.'
+  copy: 'Use the seven principles as our shared terms. Reciprocity: the one-shot gives real work first (Regan 1971, a free gift raised purchases). Unity runs the roosts. Scarcity and social proof only where they are true (see ethics-ftc-dark-patterns). Low-ball (Cialdini 1978) is named so that we never use it. Three numbers from Influence at Work: reciprocity works best personalized and unexpected (mints study: tips +3% with one mint, +14% with two, +23% with a personalized extra mint, so name the one-shot that way); authority through a third party beats self-claim (agents introduced by reception staff got +20% appointments and +15% contracts, so replace a self-claim like years of experience with proof: the demo, a quoted client, the Job Success Score); liking through similarity (negotiators who found something in common first reached agreement about 90% of the time against 55%, so name one real commonality, never a made-up one).'
   decided_where: Tyler 12-02 ("research and add to the resource kit, on psychology and marketing specifically for our use cases")
   last_checked: '2026-12-02'
   owner: architect
