@@ -27,6 +27,7 @@ domains:
 - psychology_marketing
 - roosts
 - sales_crm
+- ui
 - voice
 - vsl
 - zero_touch
@@ -37,7 +38,7 @@ fleet_domains:                          # ADR-0049 (fleet lib/wi/decisions): the
   roosts: [roosts, client_relations, sales_crm, inbound]
   finance: [finance]
   life: [zero_touch]
-  platform: [agents-fleets, agents-harness, agents-tools, board, ci_cd, cleanup, companies, compute, desks, engine, ops_practice, voice]
+  platform: [agents-fleets, agents-harness, agents-tools, board, ci_cd, cleanup, companies, compute, desks, engine, ops_practice, ui, voice]
 copy_kinds:
   follow_up: cr-grammarly-follow-up
   scheduling: cr-calendly-scheduling
@@ -8147,6 +8148,256 @@ entries:
   ring: assess
   role: copied_design
   tags: [sales, follow-up, cadence, client-messages]
+- id: ui-vizier-teleprompter-bigvu
+  domain: ui
+  feeds: [platform]
+  target: "BIGVU Teleprompter (mobile screen to copy for Vizier)"
+  kind: product
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://bigvu.tv/tutorials/teleprompter
+    - https://apps.apple.com/app/id1124958568
+    - https://screensdesign.com/articles/mobile-teleprompter-scroll-recording-controls-ux/
+  copy: "Full-bleed script, one record button with a 5 s countdown then scroll and camera together, tap again stops, speed/size/mirror tray. Keep four states separate: script movement, countdown, active capture, accepted take (ScreensDesign article). Open the App Store and ScreensDesign screenshots in a real browser and attach them to the build issue before any restyle."
+  caveat: "Layout is from the listing text and the ScreensDesign article; screenshots were not pulled (App Store and Mobbin pages need a browser). The old pointer bigvu.tv/teleprompter-app.html returns 404 and is replaced by /tutorials/teleprompter."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: copy
+  tags: [ui, mobile, vizier, teleprompter]
+  ring: adopt
+  role: copied_design
+
+- id: ui-raycast-desktop
+  domain: ui
+  feeds: [platform]
+  target: "Raycast window (desktop look to copy); raycast/extensions (MIT, 7.9k stars) for real list/detail/action-bar patterns"
+  kind: product
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.raycast.com
+    - https://github.com/raycast/extensions
+  copy: "Compact dark window, keyboard-first, bottom action bar listing each shortcut as a key-cap chip, one accent. Copy the look and density, not code: the app is a closed product, only the extensions repo is open (LICENSE read: MIT, Raycast, 2021)."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: copy
+  tags: [ui, desktop, tauri, vizier]
+  ring: adopt
+  role: copied_design
+
+- id: ui-react-native-reusables
+  domain: ui
+  feeds: [platform]
+  target: "React Native Reusables (shadcn/ui for React Native, on NativeWind)"
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://reactnativereusables.com/docs
+    - https://github.com/founded-labs/react-native-reusables
+    - https://www.nativewind.dev
+  copy: "MIT (LICENSE file read, Founded Labs 2025; GitHub API MIT, 8.7k stars, last push 2026-11-17). NativeWind is MIT too (LICENSE read, 8.1k stars, push 2026-12-04). shadcn tokens on RN so mobile and desktop share one design language. Use Button, ToggleGroup, Slider, Dialog. Needs NativeWind (Tailwind) added to the Expo app."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: fork
+  tags: [ui, mobile, expo, vizier]
+  ring: adopt
+  role: component_kit
+
+- id: ui-react-native-unistyles
+  domain: ui
+  feeds: [platform]
+  target: "Unistyles 3 (themed StyleSheet for React Native)"
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://unistyl.es
+    - https://github.com/jpudysz/react-native-unistyles
+  copy: "Licence is MIT by declaration only: packages/unistyles/package.json says MIT (v3.9.0) and the README says MIT with an MIT badge, but the repository has no LICENSE file at the root or in packages/unistyles (only packages/nitro-ui/LICENSE, MIT, Jacek Pudysz) and the GitHub API reports no licence. 3.0k stars. Runner-up to Reusables if no kit is wanted. Needs react-native-nitro-modules, react-native >=0.85 (peer deps read) and a dev build."
+  caveat: "No licence file to quote; a licence-sensitive use should ask the author for one."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: run
+  tags: [ui, mobile, expo, vizier]
+  ring: assess
+  role: alternative
+
+- id: ui-tamagui-gluestack-paper
+  domain: ui
+  feeds: [platform]
+  target: "Tamagui (MIT, 14.3k stars), gluestack-ui v2 (MIT, 5.4k), react-native-paper M3 (MIT, 14.5k)"
+  kind: repo
+  status: rejected
+  evidence: read
+  pointers:
+    docs:
+    - https://tamagui.dev
+    - https://gluestack.io
+    - https://callstack.github.io/react-native-paper
+  copy: "Considered for Vizier mobile and passed: Tamagui too heavy for one screen, gluestack thinner than Reusables, Paper looks like Material, not a recorder. Licences read from LICENSE files (Tamagui, Paper) and packages/gluestack-ui/LICENSE (gluestack; the GitHub API shows no licence for that repo because the file sits in a subfolder; npm @gluestack-ui/core also says MIT)."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: copy
+  tags: [ui, mobile, vizier]
+  ring: hold
+  role: alternative
+
+- id: ui-shadcn
+  domain: ui
+  feeds: [platform]
+  target: "shadcn/ui + Tailwind + Radix primitives"
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://ui.shadcn.com
+    - https://github.com/shadcn-ui/ui
+    - https://www.radix-ui.com/primitives
+  copy: "MIT (LICENSE.md read; Radix primitives MIT per GitHub API), 130k stars. Desktop: copy its token set as CSS variables into the vanilla app.html now; adopt components only with a Vite build. The fleet already runs a shadcn MCP server in the fleet-doctrine plugin."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: fork
+  tags: [ui, desktop, tauri, web, vizier]
+  ring: adopt
+  role: component_kit
+
+- id: ui-radix-colors
+  domain: ui
+  feeds: [platform]
+  target: "Radix Colors (12-step dark and light scales; sand, amber, red, green)"
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.radix-ui.com/colors
+    - https://github.com/radix-ui/colors
+  copy: "MIT (npm @radix-ui/colors 3.0.0 LICENSE and package.json read). Steps 1-2 backgrounds, 3-5 components, 6-8 borders, 9-10 solid, 11-12 text. Dark hex read from the package files: sand 1 #111110, 2 #191918, 3 #222221, 4 #2a2a28, 5 #31312e, 6 #3b3a37, 7 #494844, 8 #62605b, 9 #6f6d66, 10 #7c7b74, 11 #b5b3ad, 12 #eeeeec. amber 1 #16120c, 2 #1d180f, 3 #302008, 4 #3f2700, 5 #4d3000, 6 #5c3d05, 7 #714f19, 8 #8f6424, 9 #ffc53d, 10 #ffd60a, 11 #ffca16, 12 #ffe7b3. red 1 #191111, 2 #201314, 3 #3b1219, 4 #500f1c, 5 #611623, 6 #72232d, 7 #8c333a, 8 #b54548, 9 #e5484d, 10 #ec5d5e, 11 #ff9592, 12 #ffd1d9. green 1 #0e1512, 2 #121b17, 3 #132d21, 4 #113b29, 5 #174933, 6 #20573e, 7 #28684a, 8 #2f7c57, 9 #30a46c, 10 #33b074, 11 #3dd68c, 12 #b1f1cb. amber-9 is the single accent; record red-9, done green-9 as ring or tint only."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: fork
+  tags: [ui, tokens, vizier]
+  ring: adopt
+  role: tokens
+
+- id: ui-type-inter-geist
+  domain: ui
+  feeds: [platform]
+  target: "Inter and Geist / Geist Mono type"
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://rsms.me/inter
+    - https://github.com/rsms/inter
+    - https://github.com/vercel/geist-font
+  copy: "Both SIL OFL 1.1 (Inter LICENSE.txt read; Geist LICENSE.txt, GitHub API OFL-1.1). Inter for UI and script, Geist Mono for timers. Scale: script 28-64 (40 default), title 17, meta 13, status 12."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: run
+  tags: [ui, type, vizier]
+  ring: adopt
+  role: type
+
+- id: ui-icons-lucide-phosphor
+  domain: ui
+  feeds: [platform]
+  target: "Lucide (ISC, with MIT for Feather-derived icons) and Phosphor (MIT) icons"
+  kind: repo
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://lucide.dev
+    - https://github.com/lucide-icons/lucide
+    - https://phosphoricons.com
+    - https://github.com/phosphor-icons/react
+  copy: "Free. Lucide LICENSE read: ISC, plus the MIT licence (Cole Bemis) for the icons it derives from Feather, which is why the GitHub API shows no single licence. Phosphor LICENSE read: MIT. Lucide primary (matches shadcn; lucide-react-native for mobile, inline SVG on desktop). Phosphor when a weight variant is needed. Replace glyph arrows and text buttons."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: run
+  tags: [ui, icons, vizier]
+  ring: adopt
+  role: icons
+
+- id: ui-guidelines-hig-m3
+  domain: ui
+  feeds: [platform]
+  target: "Apple Human Interface Guidelines and Material Design 3"
+  kind: doc
+  status: chosen
+  evidence: verify
+  pointers:
+    docs:
+    - https://developer.apple.com/design/human-interface-guidelines
+    - https://m3.material.io
+  copy: "Free. Use for numbers only: 44 pt / 48 dp touch targets, FAB 56 dp, round record button with stop morphing to square, 8 pt grid."
+  caveat: "Both sites return 200 but are JavaScript apps; the numbers are from the research notes and were not re-read on the pages for this entry (evidence: verify)."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: copy
+  tags: [ui, guidance, vizier]
+  ring: adopt
+  role: prior_art
+
+- id: ui-refactoring-ui
+  domain: ui
+  feeds: [platform]
+  target: "Refactoring UI (Wathan and Schoger)"
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.refactoringui.com
+  copy: "Paid one-time: refactoringui.com lists The Essentials $99 and The Complete Package $149 (USD plus taxes). Use: hierarchy by size, weight and colour, not borders; limit the palette; de-emphasize secondary actions. Not a flat subscription, so a purchase goes through the fleet card process."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: copy
+  tags: [ui, guidance, vizier]
+  ring: assess
+  role: prior_art
+
+- id: ui-screenshot-libraries
+  domain: ui
+  feeds: [platform]
+  target: "Mobbin, ScreensDesign, Page Flows, Screenlane (screenshot libraries)"
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://mobbin.com
+    - https://screensdesign.com
+    - https://pageflows.com
+    - https://screenlane.com
+  copy: "Mobbin pricing page read: Pro $10 per month billed yearly, Team $16 per member per month billed yearly; login is fleet-held. ScreensDesign articles are free to read. Use to pull the exact screens of BIGVU, Riverside, Descript, Loom and Voice Memos into the build issue before any restyle."
+  decided_where: architect Vizier UI research 12-08
+  last_checked: '2026-12-08'
+  owner: architect
+  how: copy
+  tags: [ui, screenshots, vizier]
+  ring: adopt
+  role: prior_art
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
