@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""interview: the interview-answer kit, machine-readable for Vizier.
+
+  interview build                 write interview/index.json (curated types) and corpus/all.jsonl from interview/*.yaml + corpus/*.jsonl
+  interview list                  type ids
+  interview get <type> [-n N] [--role R] [--seniority S] [--no-copyleft]
+                                  JSON for one type: structure, examples, slot_map, template, copy_rules, plus up to N corpus rows (few-shot)
+  interview check                 validate every file (exit 1 lists problems)
+
+Stable interface for readers (no code needed): /srv/resource-kit/interview/index.json  -> {"version":1,"types":{<type>:{...}}}
+and /srv/resource-kit/corpus/<type>.jsonl (one row per line; fields in corpus/README.md). <type> is the id without the `interview-` prefix
+(e.g. tell-me-about-yourself); `interview-<type>` is also accepted. Salary is the map.yaml entry interview-salary-deflect, linked from types."""
+import json, sys, glob, os, argparse
+from pathlib import Path
+import yaml
+
+ROOT = Path(os.environ.get("FLEET_RESOURCE_KIT") or Path(__file__).resolve().parents[1])
+IDX = ROOT / "interview" / "index.json"
+ROW_KEYS = ["question_type", "question", "answer", "source_url", "license", "quote", "role", "seniority"]
+STEP_KEYS = ["what_interviewer_scores", "structure", "examples", "copy_rules", "slot_map", "template"]
+
+
+def tid(x):
+    return x[len("interview-"):] if x.startswith("interview-") else x
+
+
+def load_types():
+    out = {}
+    for f in sorted((ROOT / "interview").glob("interview-*.yaml")):
+        d = yaml.safe_load(f.read_text())
+        d["type"] = tid(d["id"])
+        d["corpus_file"] = f"corpus/{d['type']}.jsonl"
+        out[d["type"]] = d
+    return out
+
+
+def load_rows():
+    rows = {}
+    for f in sorted(p for p in (ROOT / "corpus").glob("*.jsonl") if p.name != "all.jsonl"):
+        for n, line in enumerate(f.read_text().splitlines(), 1):
+            if line.strip():
+                r = json.loads(line)
+                r["_where"] = f"{f.name}:{n}"
+                rows.setdefault(r.get("question_type", f.stem), []).append(r)
+    return rows
+
+
+def check():
+    bad, types, rows = [], load_types(), load_rows()
+    for t, d in types.items():
+        for k in STEP_KEYS:
+            if not d.get(k):
+                bad.append(f"{t}: missing {k}")
+        if len(d.get("examples") or []) < 2:
+            bad.append(f"{t}: fewer than 2 examples")
+        for e in d.get("examples") or []:
+            if not str(e.get("url", "")).startswith("http") or e.get("quote") not in ("verbatim", "close_paraphrase"):
+                bad.append(f"{t}: example without url/quote flag: {e.get('source')}")
+    for t, rs in rows.items():
+        for r in rs:
+            miss = [k for k in ROW_KEYS if not r.get(k)]
+            if miss:
+                bad.append(f"{r['_where']}: missing {miss}")
+    return bad, types, rows
+
+
+def build():
+    bad, types, rows = check()
+    if bad:
+        print("\n".join(bad)); sys.exit(1)
+    idx = {"version": 1, "salary_entry": "interview-salary-deflect",
+           "types": {t: {**{k: v for k, v in d.items()}, "corpus_rows": len(rows.get(t, []))} for t, d in types.items()}}
+    IDX.write_text(json.dumps(idx, indent=1, ensure_ascii=False) + "\n")
+    with open(ROOT / "corpus" / "all.jsonl", "w") as f:
+        for t in sorted(rows):
+            for r in rows[t]:
+                f.write(json.dumps({k: v for k, v in r.items() if k != "_where"}, ensure_ascii=False) + "\n")
+    print(f"built {len(types)} types, {sum(len(v) for v in rows.values())} corpus rows -> {IDX}")
+
+
+def get(a):
+    t = tid(a.type)
+    idx = json.loads(IDX.read_text())["types"]
+    if t not in idx:
+        print(json.dumps({"error": "unknown type", "types": sorted(idx)})); sys.exit(2)
+    d = dict(idx[t])
+    rs = [r for r in load_rows().get(t, []) if (not a.role or r.get("role") == a.role) and (not a.seniority or r.get("seniority") == a.seniority) and not (a.no_copyleft and "GPL" in r.get("license", ""))]
+    d["corpus"] = [{k: v for k, v in r.items() if k != "_where"} for r in rs[: a.n]]
+    print(json.dumps(d, indent=1, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    s = p.add_subparsers(dest="cmd", required=True)
+    s.add_parser("build"); s.add_parser("list"); s.add_parser("check")
+    g = s.add_parser("get"); g.add_argument("type"); g.add_argument("-n", type=int, default=5); g.add_argument("--role"); g.add_argument("--seniority"); g.add_argument("--no-copyleft", action="store_true", help="drop GPL rows")
+    a = p.parse_args()
+    if a.cmd == "build": build()
+    elif a.cmd == "check":
+        b, *_ = check(); print("\n".join(b) or "ok"); sys.exit(1 if b else 0)
+    elif a.cmd == "list": print("\n".join(json.loads(IDX.read_text())["types"]))
+    else: get(a)

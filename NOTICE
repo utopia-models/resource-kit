@@ -5,3 +5,8 @@ Licensed under the Apache License, Version 2.0 (see LICENSE).
 
 sources/fazio/ is the agency playbook (LLM-augmented, by Max): LLM-augmented agency playbook built by Max from course notes; ours to publish (Tyler, 12-02).
 Its README.md states the provenance. It is carried here as it was received.
+
+corpus/ and interview/ include material from, under their own licenses (per-row `license` field; see interview/sources.yaml):
+- Tech Interview Handbook, (c) 2017-Present Yangshun Tay, MIT, https://github.com/yangshun/tech-interview-handbook
+- chitamoor/interview-prep, MIT; donnemartin/system-design-primer, CC BY 4.0; KalyanKS-NLP RAG/LLM interview hubs and iam-veeramalla/aws-devops-zero-to-hero, Apache-2.0; AprilBoy/interview-assesment-questions (Hugging Face), Apache-2.0
+- ashishps1/awesome-behavioral-interviews, GPL-3.0 (copyleft rows are flagged; filter before redistribution)

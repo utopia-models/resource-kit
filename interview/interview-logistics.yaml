@@ -1,0 +1,84 @@
+id: interview-logistics
+title: Logistics on a recruiter screen (location, authorization, start date, travel, availability)
+question_variants:
+  - "Where are you located / are you open to relocating?"
+  - "Are you authorized to work in the US, and will you need sponsorship?"
+  - "When can you start?"
+  - "Are you able to travel / what hours can you work?"
+  - "Are you currently employed / what's your notice period?"
+what_interviewer_scores: "The recruiter has to record a fact. PracHub (page read): 'This is a check the recruiter has to record. Decide which facts they need, and stop there.' https://prachub.com/interview-questions/recruiter-screen-current-work-what-you-want-next-level-and-work-authorization Formation: be ready with a clear response to availability. https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions"
+structure:
+  - step: answer
+    say: "The fact asked, in one plain sentence. Nothing else."
+    seconds: 5
+  - step: one_clarifier
+    say: "Only if the answer depends on it: one short qualifier (a time window, a notice period)."
+    seconds: 5
+  - step: hand_back
+    say: "Return the turn: a question about the role or a line on the work. Never repeat the fact."
+    seconds: 5
+examples:
+  - source: "CodeSignal, Recruiter Screens in Practice: basic qualifications"
+    url: https://codesignal.com/learn/courses/recruiter-screens-in-practice/lessons/understanding-recruiter-screens-and-basic-qualifications
+    quote: verbatim
+    text: "Yes, I am authorized and do not require sponsorship."
+    why_strong: "One sentence answers both halves of the question. Page guidance: be direct and honest."
+    fit: "general. For location the same page gives 'Yes, for the right opportunity.' to a relocation question; that adds a hedge, so do not copy it when the fact is simply yes or no."
+  - source: "Himalayas, When can you start?"
+    url: https://himalayas.app/advice/when-can-you-start
+    quote: verbatim
+    text: "I would need to give my current employer two weeks' notice after accepting a written offer. Does that fit the timeline you have in mind?"
+    why_strong: "A fact plus a hand-back question. For uncertain dates the page's line is: 'My likely start window is two to three weeks after accepting an offer.'; for someone between roles: 'I can start as soon as the next work week if that fits your timeline.'"
+    fit: "general; not engineer-specific."
+  - source: "Formation, Software engineer's guide to common recruiter questions"
+    url: https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions
+    quote: verbatim
+    text: "Be ready with a clear response, especially if you're currently employed or have any commitments."
+    why_strong: "Advice, not an answer: prepare the start-date line in advance. The page has no location or authorization answer."
+    fit: "engineer; guidance only."
+copy_rules:
+  - "Answer the question asked, plainly, once, then stop (kit interview-recruiter-screen rule 1; PracHub 'and stop there')."
+  - "No unprompted concession: don't volunteer flexibility, deadlines or gaps (kit interview-recruiter-screen, Qureshi)."
+  - "State the fact as a person would say it: 'I'm in {city}, so I work {zone} hours.' Not a clipped fragment (kit rule 3)."
+  - "End by returning to the role: one question about the work (kit rule 4; Himalayas hand-back)."
+  - "Be direct and honest on authorization; never guess (CodeSignal; Himalayas)."
+  - "Have the start-date line ready before the call (Formation)."
+slot_map:
+  - slot: city_and_hours
+    fills_step: answer
+    from: free_text
+    fallback: "Ask for the current location and working hours; don't guess."
+  - slot: authorization_status
+    fills_step: answer
+    from: free_text
+    fallback: "Ask; do not state a status that is not in notes."
+  - slot: start_window
+    fills_step: answer
+    from: free_text
+    fallback: "Say 'about two weeks after an offer' only if notes allow; else ask."
+template: "{fact_sentence} {optional_one_qualifier} What does the day-to-day on this team look like? Fact lines: location, I'm in {city_and_hours}. Authorization, {authorization_status}. Start, about {start_window} after an offer."
+anti_patterns:
+  - "Volunteering extra flexibility or a floor nobody asked for (kit interview-recruiter-screen)."
+  - "Offering the fact twice or restating it after the recruiter has noted it (synthesis)."
+  - "Guessing at authorization or dates (Himalayas)."
+  - "Telling a recruiter you can start immediately when it isn't true (Cake, from search listing)."
+sources:
+  - url: https://codesignal.com/learn/courses/recruiter-screens-in-practice/lessons/understanding-recruiter-screens-and-basic-qualifications
+    title: CodeSignal recruiter screens
+    read: partial
+  - url: https://himalayas.app/advice/when-can-you-start
+    title: Himalayas
+    read: partial
+  - url: https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions
+    title: Formation
+    read: partial
+  - url: https://prachub.com/interview-questions/recruiter-screen-current-work-what-you-want-next-level-and-work-authorization
+    title: PracHub recruiter screen
+    read: partial
+  - url: https://www.themuse.com/advice/when-can-you-start-interview-question
+    title: The Muse
+    read: search_listing_only
+  - url: https://www.glassdoor.com/blog/guide/date-available-for-work/
+    title: Glassdoor
+    read: search_listing_only
+fetch_notes: "The Muse, Glassdoor, Indeed (screening and availability pages) returned 403/404; not quoted. Formation does not cover location or authorization (confirmed). No source found with real engineer answers for travel or hours, so those rely on the kit rules. Template is deliberately short; it extends, and does not contradict, kit interview-recruiter-screen (answer asked question only, plainly, once)."

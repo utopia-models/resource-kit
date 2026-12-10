@@ -1,0 +1,90 @@
+id: interview-system-design-screen
+title: System design walk-through at screen level (45 to 90 seconds spoken)
+question_variants:
+  - "How would you design a rate limiter?"
+  - "Walk me through how you would design this system at a high level."
+  - "Design a URL shortener."
+  - "How would you architect this feature end to end?"
+  - "What are the main components and one trade-off?"
+what_interviewer_scores: "Interviewers want a workable design, clear requirements and explicit trade-offs, not a perfect solution (Exponent system design intro, https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture: 'Interviewers don't expect you to create a 100% perfect solution'; 'Explicitly communicate your tradeoff considerations'). Hello Interview's delivery framework scores clear requirements first, then a high-level design that satisfies the API (https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery)."
+structure:
+  - step: restate_and_requirements
+    say: "Restate the system in one line and give two or three requirements, functional and one or two non-functional with a number if you can."
+    seconds: 15
+  - step: core_components
+    say: "Name the main components in data-flow order: entry point, service, storage, cache or queue."
+    seconds: 25
+  - step: one_trade_off
+    say: "Pick one decision and say both sides and why you chose one (for example fail open versus fail closed, consistency versus availability)."
+    seconds: 20
+  - step: scale_and_check_in
+    say: "One sentence on how it scales or what breaks first, then ask whether to go deeper."
+    seconds: 15
+examples:
+  - source: "Hello Interview, Design a Rate Limiter"
+    url: https://hellointerview.substack.com/p/design-a-rate-limiter
+    quote: close_paraphrase
+    text: "I would clarify first: the system should identify clients by user ID, IP or API key, limit requests by configurable rules, and add less than about five milliseconds per check. For the design, the limiter sits at the edge, in the API gateway or load balancer, and holds per-client state against the rules. I would use a token bucket, and the main decision is bucket size and refill rate. The failure trade-off is what happens if the limiter goes down: failing open risks overloading the backend, failing closed can take the API offline, so I would fail open for most traffic and alert. Want me to go deeper on the shared counter store?"
+    why_strong: "Quantified non-functional requirement, components in flow order, one stated trade-off with both sides, and a check-in."
+    fit: "engineer. Condensed from the article's requirements, component placement, token bucket choice and fail open/closed discussion; 'I would fail open and alert' is the condenser's illustrative pick, not in the source."
+  - source: "interviewing.io, System Design Interview guide (part three)"
+    url: https://interviewing.io/guides/system-design-interview/part-three
+    quote: close_paraphrase
+    text: "Before I draw anything, I'd like to pin down the requirements as a black box: what the service has to do, not how. Then, do you want me to do the math on scale or skip it? I will keep numbers round. For the design I'll start with storage and then the services that connect it to the API. I am thinking out loud, so tell me where to go deeper. One trade-off: with a relational database I get a stricter schema but I scale up before out, and I would accept that at this size."
+    why_strong: "Separates requirements from design, asks about the math, and states the cost of a choice."
+    fit: "engineer. The guide's phrasings ('Do you want me to do the math or do you want me to skip it?', 'I'm going to start drawing some boxes. I'm just thinking out loud for now') are adapted; the answer text itself is condensed, not a verbatim transcript. Screen-level length requires trimming the dialogue."
+  - source: "Exponent, system design interview framework (intro to architecture)"
+    url: https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture
+    quote: close_paraphrase
+    text: "I'll clarify the problem before designing. At a high level: clients call an API, a service handles the request, and a data store and cache sit behind it. The decision I want to flag is cache versus consistency: serving from cache is faster, but data can be stale, and I would accept that for reads and keep writes consistent. If we scale, the first bottleneck is the database, so I'd add read replicas. Should I expand on any of that?"
+    why_strong: "Names the tradeoff aloud, identifies the first bottleneck, and checks in with the interviewer."
+    fit: "general. The source gives the framework and advice, not a sample answer; this text is a synthesized illustration of the advice and is not a quote from a real candidate."
+copy_rules:
+  - "Clarify requirements before designing; keep the list short. (Hello Interview: a long list 'will hurt you more than it will help you')"
+  - "Make non-functional requirements specific with a number. (Hello Interview delivery page; rate limiter article)"
+  - "Name components in data-flow order and keep complexity out until asked. (Hello Interview: 'Stay focused! It's incredibly common for candidates to start layering on complexity too early')"
+  - "Say your trade-off out loud, with both sides. (Exponent: 'Explicitly communicate your tradeoff considerations'; interviewing.io: 'no such thing as a free lunch')"
+  - "Check in with the interviewer instead of talking over them. (Hello Interview deep dives; Exponent check-in advice)"
+  - "At screen level, stay at 110 to 220 words and only claim systems and scale numbers in the candidate's notes. (synthesis)"
+slot_map:
+  - slot: system_being_designed
+    fills_step: restate_and_requirements
+    from: posting
+    fallback: "Use the interviewer's own prompt; do not guess the system."
+  - slot: requirements
+    fills_step: restate_and_requirements
+    from: free_text
+    fallback: "Derive from the interviewer's prompt only; ask a clarifying question instead."
+  - slot: components_and_stack
+    fills_step: core_components
+    from: skills
+    fallback: "Use generic components (API, service, database, cache); name a specific product only if the notes list it."
+  - slot: trade_off
+    fills_step: one_trade_off
+    from: top_projects
+    fallback: "Use a generic trade-off tied to the prompt; do not claim you made it in a past job."
+  - slot: past_scale_reference
+    fills_step: scale_and_check_in
+    from: top_projects
+    fallback: "Leave the sentence out; never invent traffic numbers."
+template: "Let me restate it: we are designing {system_being_designed}. The key requirements are {requirements}, and the one that shapes the design is the non-functional one. The main components, in order of the data flow, are {components_and_stack}. The decision I would flag is {trade_off}: one side is faster or simpler, the other is safer or more consistent, and I would choose based on what matters most here. As it scales, the first thing I would watch is the data store. Would you like me to go deeper on any part?"
+anti_patterns:
+  - "Jumping straight into the design before clarifying requirements (Exponent: clarify first)."
+  - "A long requirements list (Hello Interview)."
+  - "Layering on complexity too early (Hello Interview)."
+  - "Talking over the interviewer during deep dives (Hello Interview)."
+  - "Presenting a choice without its cost (interviewing.io: 'no such thing as a free lunch')."
+sources:
+  - url: https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery
+    title: Hello Interview, System Design in a Hurry, delivery framework
+    read: full
+  - url: https://hellointerview.substack.com/p/design-a-rate-limiter
+    title: Hello Interview, Design a Rate Limiter
+    read: partial
+  - url: https://interviewing.io/guides/system-design-interview/part-three
+    title: interviewing.io, System Design Interview guide, part three
+    read: partial
+  - url: https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture
+    title: Exponent (aced.io), system design intro architecture
+    read: partial
+fetch_notes: "Opened through a summarizing fetch tool. techinterviewhandbook.org/system-design returned 403 and was not read. tryexponent.com URLs redirect to aced.io (the pages cited are the redirected ones). No transcript of a spoken 45-90 second system design answer was found in any source; all three example texts are spoken condensations of written material, and the third is explicitly a synthesis of advice rather than a real answer. Framework timings (Hello Interview: requirements about 5 min, high-level design 10-15 min) are full-interview timings, so screen level is a compressed form."

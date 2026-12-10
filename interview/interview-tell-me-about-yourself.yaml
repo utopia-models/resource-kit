@@ -1,0 +1,92 @@
+id: interview-tell-me-about-yourself
+title: Tell me about yourself (present, past, future)
+question_variants:
+  - "Tell me about yourself."
+  - "Walk me through your background."
+  - "Give me a quick intro."
+  - "Tell me about your experience."
+  - "What brings you to this conversation?"
+what_interviewer_scores: "An opener where fit may already be judged (LHH, from search listing: https://www.lhh.com/en-us/insights/how-to-answer-tell-me-about-yourself-interview-question-tech). Codecademy frames it as a test of how you handle an open-ended question and how well you communicate, not a request for your life story (https://www.codecademy.com/resources/blog/tell-me-about-yourself-interview-question). Tech Interview Handbook self-introduction page was 403, so no claim is drawn from it."
+structure:
+  - step: headline
+    say: "Current title, scope and main tools in one sentence (present)."
+    seconds: 15
+  - step: proof
+    say: "One or two past projects with the challenge, your decision and a quantified result."
+    seconds: 30
+  - step: previous_context
+    say: "One line on the earlier background that explains how you got here, only if relevant."
+    seconds: 10
+  - step: future
+    say: "Next one to two years and why this role and company fit."
+    seconds: 20
+examples:
+  - source: "ClimbTheLadder, How to Answer Tell Me About Yourself as a Software Engineer"
+    url: https://climbtheladder.com/how-to-answer-tell-me-about-yourself
+    quote: verbatim
+    text: "I am a Senior Backend Engineer currently maintaining high-traffic microservices using Go and PostgreSQL. ... reduced latency by 45%"
+    why_strong: "Title, scope and stack in the first sentence, then a quantified result. Page advises about half the time on the present role, about 30% on one or two past wins, rest on goals."
+    fit: "engineer. Only fragments were returned by the fetch; the rest of the page's sample is not quoted."
+  - source: "AlgoMaster, Tell Me About Yourself"
+    url: https://algomaster.io/learn/behavioral/tell-me-about-yourself
+    quote: verbatim
+    text: "I'm currently a Senior Software Engineer at ShopGrid, a retail tech company. A project I'm particularly proud of is one I recently led to re-architect our payment processing API ... Before that, I worked at XYZ Tech, where I optimized our order management system to reduce processing time by 30% ... I'm excited about this role at [Company] because it combines my experience in building reliable backend systems"
+    why_strong: "Clean present, past, future with current role first and a number on the past item; about 30 seconds per part, 60 to 90 total."
+    fit: "engineer. Joined fragments from the page, ellipses mark omitted text; ShopGrid and XYZ Tech are the page's placeholders."
+  - source: "AlgoMaster, Tell Me About Yourself (full sample excerpts)"
+    url: https://algomaster.io/learn/behavioral/tell-me-about-yourself
+    quote: verbatim
+    text: "I'm a full-stack software engineer with 6 years of experience building web applications ... I work at Acme Inc., where I lead a small team developing our customer dashboard ... built a real-time analytics platform that processed 5 million events daily and improved data query performance by 40% ... I believe my experience with both frontend and backend systems will help drive your upcoming product launch."
+    why_strong: "Years, role and current work up front, a measured result, and a closing line tied to the employer's need."
+    fit: "engineer. Excerpts only."
+  - source: "Wellfound, Here's how to answer Tell me about yourself"
+    url: https://wellfound.com/blog/tell-me-about-yourself-interview-question
+    quote: verbatim
+    text: "Since graduating from college, I've had seven years of experience as a data scientist. ... I hope to progress my career in the next few years by obtaining a PhD in data science"
+    why_strong: "Years then future goal, short."
+    fit: "technical but data scientist, not software engineer; the page's junior example is a full-stack developer but its excerpt is thin. Use for structure only."
+copy_rules:
+  - "Open with the current role, then past, then future (Indeed-style present-past-future; Wellfound, AlgoMaster, ClimbTheLadder all use it)."
+  - "Keep it 60 to 90 seconds (ClimbTheLadder, AlgoMaster)."
+  - "Pick one or two relevant projects; do not recite the resume (Codecademy, Wellfound)."
+  - "Quantify one result, said as about N (AlgoMaster, ClimbTheLadder)."
+  - "Do not list every technology used (ClimbTheLadder)."
+  - "End on why this role, tied to the company's work (AlgoMaster, Wellfound)."
+  - "Do not complain about the current job (Wellfound)."
+  - "Synthesis: tune depth to audience; recruiter short and keyword-focused, technical peer more architecture (ClimbTheLadder)."
+slot_map:
+  - slot: current_role
+    fills_step: headline
+    from: current_role
+    fallback: "Ask for title and scope; never invent a title."
+  - slot: tech_stack
+    fills_step: headline
+    from: skills
+    fallback: "Leave out the stack clause."
+  - slot: biggest_result
+    fills_step: proof
+    from: top_projects
+    fallback: "Describe the project without a number; never invent a figure."
+  - slot: years
+    fills_step: headline
+    from: years
+    fallback: "Omit the years clause."
+  - slot: why_this_role
+    fills_step: future
+    from: posting
+    fallback: "Say the role matches the work done, no invented company facts."
+template: "I'm {current_role}, {years} working with {tech_stack}. Right now I {current_scope}. One thing I'm proud of: {biggest_result}. Before that I {previous_context}, which is how I got into {domain}. Next, I want to {next_goal}, and that's why {why_this_role} caught my attention. I'd be glad to go deeper on any of that."
+anti_patterns:
+  - "Walking through the resume in order (Codecademy, Wellfound, Built In)."
+  - "Going past 90 seconds (ClimbTheLadder)."
+  - "Listing every technology (ClimbTheLadder)."
+  - "A generic answer not tailored to the job (ClimbTheLadder, AlgoMaster)."
+  - "Complaining about the current job or raising compensation (Wellfound)."
+sources:
+  - {url: "https://climbtheladder.com/how-to-answer-tell-me-about-yourself", title: "ClimbTheLadder software engineer intro", read: full}
+  - {url: "https://algomaster.io/learn/behavioral/tell-me-about-yourself", title: "AlgoMaster tell me about yourself", read: full}
+  - {url: "https://wellfound.com/blog/tell-me-about-yourself-interview-question", title: "Wellfound tell me about yourself", read: full}
+  - {url: "https://www.codecademy.com/resources/blog/tell-me-about-yourself-interview-question", title: "Codecademy tell me about yourself", read: full}
+  - {url: "https://builtin.com/job-interview/tell-me-about-yourself", title: "Built In tell me about yourself", read: full}
+  - {url: "https://www.lhh.com/en-us/insights/how-to-answer-tell-me-about-yourself-interview-question-tech", title: "LHH tech tell me about yourself", read: search_listing_only}
+fetch_notes: "403: techinterviewhandbook.org/self-introduction, themuse.com. 404: indeed.com URL, hellointerview.com/blog/tell-me-about-yourself, rework.withgoogle.com guide URLs. interviewing.io page had no examples. WebFetch returns model-summarized text, so quotes are short fragments the tool reported as verbatim; none were checked against the raw page. Big Interview, Exponent, Pragmatic Engineer not opened."

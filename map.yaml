@@ -8546,6 +8546,975 @@ entries:
   tags: [interview, behavioral, story, star, answers, hard problem, tell me about yourself, why this role, prep, prep sheet, vizier, spoken]
   ring: adopt
   role: copied_design
+- id: interview-ai-llm-agents
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Describe your experience building with LLMs, AI agents and RAG: structure, example answers and slot map from 5 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.anthropic.com/engineering/building-effective-agents
+    - https://oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/
+    - https://eugeneyan.com/writing/llm-patterns/
+    - https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269
+    - https://www.aced.io/questions/7263
+  qtypes:
+  - ai-llm-agents
+  structure:
+  - 'headline: One sentence: what you built with LLMs, for whom, and what it did. Current or most relevant project first.'
+  - 'simplest_thing_first: Name the starting point and the choice you made (plain prompt, workflow, RAG, agent) and why that was the simplest thing that worked.'
+  - 'how_you_built_it: Two or three concrete pieces: retrieval or tools, prompts, the stack. Name real tools only.'
+  - 'how_you_checked_it: How you measured quality: an eval set, test cases, human review, guardrails. Say what you did not trust the model to do.'
+  - 'result_and_lesson: One result said as ''about'', plus one thing you would do differently or a trade-off you accepted.'
+  slots:
+  - name: project_one_liner
+    from: top_projects
+    hint: Ask for the one LLM or agent project; if none, answer with the learning-and-side-project version, never invent one.
+  - name: approach_choice
+    from: top_projects
+    hint: Leave out the sentence; keep the 'simplest first' framing generic.
+  - name: tech_stack
+    from: skills
+    hint: Name only skills listed in the notes; otherwise say 'the standard model API and a vector store' only if the notes say so, else skip.
+  - name: verification
+    from: free_text
+    hint: Ask how it was checked; if unknown, leave out rather than claim an eval set.
+  - name: result
+    from: top_projects
+    hint: Drop the number; state the outcome qualitatively or skip.
+  examples:
+  - text: 'I build with LLMs by starting with the simplest thing that works. For most tasks that is a well-tested prompt, then a fixed workflow where the steps are known, and only then an agent, when the number of steps cannot be predicted. The part that decides whether it works is the tools: I write their descriptions and test them the way I would test an API for another developer. I keep a set of evaluation cases and run them on every prompt change, so I know when quality moves instead of eyeballing outputs. The trade-off is that an agent buys flexibility at the cost of latency and cost, so I only use one when the task is open-ended.'
+    source: Anthropic, Building effective agents https://www.anthropic.com/engineering/building-effective-agents (close_paraphrase)
+  - text: On the support-search tool I built, I used retrieval rather than fine-tuning. Retrieval is cheaper to keep current, because I just refresh the index, and quality depends on how relevant and detailed the retrieved documents are, so most of my time went into the documents. I kept each prompt small and doing one job. And I put evals first, since without them every change is a guess; I also did not treat an LLM judge as a silver bullet, so I spot-checked it by hand.
+    source: Eugene Yan et al., What We Learned from a Year of Building with LLMs (O'Reilly Radar) https://oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/ (close_paraphrase)
+  - text: I used an LLM to generate a list of likely boundary conditions and a rough test structure, then I reviewed every case, removed the ones that did not apply, and ran them against the code. It saved me time on the boring part, and I stayed responsible for whether the tests were right.
+    source: Hello Interview, community question 'Tell me about a time you used LLMs to improve your efficiency at work' https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269 (close_paraphrase)
+  rules:
+  - 'Lead with what you built and what it did, then how; one project, not a tool list. (synthesis; Hello Interview page: use the LLM ''with sound judgment and verification'')'
+  - Say how you verified output; never imply you trusted the model blindly. (Hello Interview community page)
+  - 'Start from the simplest approach and say why you stepped up. (Anthropic, Building effective agents: ''finding the simplest solution possible, and only increasing complexity when needed'')'
+  - Mention one trade-off in cost, latency or quality. (interview-prep guidance from search listings; synthesis)
+  - Use numbers as 'about'; speak 110 to 220 words; no blaming past employers. (synthesis)
+  - Name only tools and results that are in the candidate's notes; leave a sentence out rather than invent one. (synthesis)
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-ai-llm-agents.yaml (`tools/interview get ai-llm-agents`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - ai llm agents
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - describe your experience building with llms.
+  - where do you use llms and how have they helped you
+  - tell me about an ai agent or rag system you built.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-ai-llm-agents.yaml
+- id: interview-clients-stakeholders
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Working with clients and non-technical stakeholders, and ambiguity: structure, example answers and slot map from 2 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm
+    - https://chitamoor.github.io/interview-prep/category/communication-and-influence/q01_communicate_technical_to_non_technical
+  qtypes:
+  - clients
+  structure:
+  - 'headline: One sentence: who the stakeholder was and what they needed to decide or understand.'
+  - 'stakes: What was at stake for them in their terms (money, customers, deadline), not the technology.'
+  - 'translation: How I explained or clarified it: lead with the impact, one plain analogy or example, no jargon.'
+  - 'check: How I checked it landed (asked if it made sense, wrote a short summary they could reuse); for ambiguity, what I confirmed in writing.'
+  - 'result: The outcome they got, with an about-number if there is one.'
+  slots:
+  - name: situation
+    from: top_projects
+    hint: Ask for one real client or stakeholder story; never invent one.
+  - name: stakeholder_need
+    from: free_text
+    hint: Leave the stakes sentence out.
+  - name: result
+    from: top_projects
+    hint: End with what the client could do afterwards, no number.
+  examples:
+  - text: A customer was getting two emails for one action. The support team kept asking me whether it was a bug. I told them, in plain words, that in some cases our system was treating one customer action like it happened twice. I wrote that up as a short summary, and support used it to answer customers while I fixed it.
+    source: 'Hello Interview community question: Explain a technical concept to non-technical stakeholders (junior-level ''great answer'' summary) https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm (close_paraphrase)'
+  - text: Today, a single bug can take down our entire platform. Think of it like a restaurant. ... Does that make sense, or should I go deeper on any part? ... The CFO later said it was the first time he'd understood why we needed a technical investment.
+    source: 'Chitamoor, interview-prep: communicate technical to non-technical (STAR response) https://chitamoor.github.io/interview-prep/category/communication-and-influence/q01_communicate_technical_to_non_technical (verbatim)'
+  - text: (not opened) Practice by explaining a foundational web concept first to a non-developer such as a designer or product manager, then to a peer.
+    source: 'Jacob Kaplan-Moss, Interview questions: explain a topic (search listing only) https://jacobian.org/2021/feb/8/interview-questions-explain-a-topic/ (close_paraphrase)'
+  rules:
+  - 'Open with the stakeholder and what they needed, not the technology (Hello Interview: you are not tested on how technical it was).'
+  - Lead with impact, then one plain analogy; no acronyms (Chitamoor; search-listing advice 'explain the value first').
+  - 'Say how you checked it landed, in one sentence (Chitamoor: ''Does that make sense, or should I go deeper...'').'
+  - For unclear requirements, say what you wrote down and who confirmed it (synthesis).
+  - Never blame the client for vague requirements; say what you did to get clarity (synthesis).
+  - End on the outcome for them, with about-numbers (synthesis).
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-clients-stakeholders.yaml (`tools/interview get clients-stakeholders`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - clients stakeholders
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about a time you explained a technical concept to a non-technical stakeholder.
+  - how do you work with clients or business stakeholders who aren't technical
+  - tell me about a time the requirements were unclear or kept changing.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-clients-stakeholders.yaml
+- id: interview-cloud-aws
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Describe your AWS and cloud experience (services, trade-offs, cost, incident): structure, example answers and slot map from 3 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://ca.indeed.com/career-advice/interviewing/aws-interview-questions
+    - https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md
+    - https://hackernoon.com/from-%24823-to-%24200-a-practical-aws-cost-optimization-case-study
+  qtypes:
+  - cloud-aws
+  structure:
+  - 'headline: One sentence: your cloud role and the kind of workload you ran on AWS, current role first.'
+  - 'services_and_why: Three or four services you actually used, each tied to what it was for.'
+  - 'one_trade_off: One decision where you balanced cost against reliability, performance or effort, and what you chose.'
+  - 'cost_or_incident: One concrete cost reduction or incident: what you saw, what you changed, how you verified.'
+  - 'result_and_lesson: Result as ''about'' and one lesson or thing you would revisit.'
+  slots:
+  - name: cloud_role
+    from: current_role
+    hint: Leave out the title; say 'I run and maintain services on AWS' only if the notes show AWS work.
+  - name: services
+    from: skills
+    hint: Name only services in the notes; if none listed, ask, never invent.
+  - name: trade_off
+    from: top_projects
+    hint: Skip the beat and say it generically in one clause.
+  - name: cost_or_incident
+    from: free_text
+    hint: Ask for one real cost or incident story; if none, drop the step.
+  - name: result
+    from: top_projects
+    hint: State the outcome without a number.
+  examples:
+  - text: 'I started with the bill, not the servers. About two NAT gateways were a big slice of the fixed charges, so I targeted the hourly fees first, with three constraints: no long production downtime, keep a path to scaling, and no removals based on guesswork. I consolidated load balancers behind one per environment, right-sized the Fargate tasks after checking low CPU and memory, removed an idle Aurora reader, and made staging on-demand. I accepted trade-offs: single tasks mean brief interruptions on failure, and failover without a reader is slower. I projected roughly 73 to 77 percent lower spend and said plainly that it was an estimate until a full billing cycle confirmed it.'
+    source: 'Hackernoon, From $823 to $200: A Practical AWS Cost Optimization Case Study https://hackernoon.com/from-%24823-to-%24200-a-practical-aws-cost-optimization-case-study (close_paraphrase)'
+  - text: 'On a past system we had a single-Region deployment to keep costs down, and a regional event caused a four-hour outage. I would frame the fix by business impact: moving to a multi-Region active-passive setup raised monthly cost, but it matched what customers and regulators expected. I would document the decision with the cost, the success metric and a date to revisit it, instead of just saying ''it''s more reliable now''.'
+    source: AWS Well-Architected Framework, Understanding trade-offs https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md (close_paraphrase)
+  - text: For a non-essential background service I used spot instances because the work could be interrupted and the discount was worth it, while the customer-facing parts stayed on on-demand instances. That kept the cost down without risking the part users see.
+    source: Indeed, 7 AWS Interview Questions (With Sample Answers and Tips) https://ca.indeed.com/career-advice/interviewing/aws-interview-questions (close_paraphrase)
+  rules:
+  - 'Lead with your role and workload, then services, each with its purpose. (synthesis; Indeed: prepare specific details)'
+  - Frame trade-offs by business impact, not by the cheapest option. (AWS Well-Architected, Understanding trade-offs)
+  - Use one real number, said as 'about', and say if it is an estimate. (Hackernoon case study; synthesis)
+  - Say what you verified before and after a change. (Hackernoon case study)
+  - 'If you are unsure about a service, say so; do not bluff. (Indeed: ''Be truthful'')'
+  - Keep to 110 to 220 words; no blaming past employers. (synthesis)
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-cloud-aws.yaml (`tools/interview get cloud-aws`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - cloud aws
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about your experience with aws.
+  - which aws services have you used and why
+  - tell me about a time you reduced cloud cost.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-cloud-aws.yaml
+- id: interview-conflict
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Conflict or disagreement with a teammate: structure, example answers and slot map from 8 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.hellointerview.com/community/questions/coworker-conflict-resolution/cm5ehcf6e0599838oop9wivfq
+    - https://www.hellointerview.com/community/questions/teammates-conflict-resolution/cm6jwyl1100p7ui4bkmhhy3rt
+    - https://algomaster.io/learn/behavioral/conflict-with-teammate
+    - https://jacobian.org/2021/feb/11/interview-questions-disagreement/
+    - https://hellointerview.com/blog/ace-faang-behavioral-interview
+    - https://hellointerview.substack.com/p/how-behavioral-interviews-really
+    - https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    - https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices
+  qtypes:
+  - conflict
+  structure:
+  - 'headline: One sentence: the disagreement, with whom (role only), and what was at stake.'
+  - 'other_view: State the other person''s reasoning fairly.'
+  - 'your_actions: Talk to them directly first; shared goal; your evidence; listen; propose the joint path.'
+  - 'outcome: What shipped and how the working relationship changed; concede a point if true.'
+  - 'lesson: One thing you do differently now.'
+  slots:
+  - name: the_disagreement
+    from: free_text
+    hint: Ask for one real example; never invent.
+  - name: tech_stack
+    from: skills
+    hint: Describe generically as 'the approach'.
+  - name: current_role
+    from: current_role
+    hint: Say 'on a recent project'.
+  examples:
+  - text: 'On a small bug fix, a teammate and I disagreed about whether to patch the symptom quickly. I asked to talk one-on-one and learned they were blocked on something else. We agreed on a focused plan: a small patch now, and a documented follow-up for the deeper fix.'
+    source: Hello Interview community, conflict with a coworker (labeled strong 1, bug-fix disagreement) https://www.hellointerview.com/community/questions/coworker-conflict-resolution/cm5ehcf6e0599838oop9wivfq (close_paraphrase)
+  - text: In my first months I disagreed with a teammate about how much validation a checkout-form fix needed before shipping. I talked it through with them and learned they were worried about a past production issue. We shipped a small fix covering the one high-risk case and logged the broader cleanup as a follow-up.
+    source: Hello Interview community, teammate conflict (labeled great, checkout form validation) https://www.hellointerview.com/community/questions/teammates-conflict-resolution/cm6jwyl1100p7ui4bkmhhy3rt (close_paraphrase)
+  - text: A teammate and I disagreed on Go versus Python for a new microservice. I started with a coffee conversation, showed benchmark data, and listened to their concern about maintaining an unfamiliar language. We settled on Python with a narrow async section, and I documented the performance tradeoff.
+    source: AlgoMaster, conflict with teammate (clean version, Go vs Python) https://algomaster.io/learn/behavioral/conflict-with-teammate (close_paraphrase)
+  rules:
+  - Pick a work disagreement where both sides are defensible; no villain (AlgoMaster).
+  - Explain the other view fairly before yours (Kaplan-Moss).
+  - Talk to them directly first; escalate only after trying (AlgoMaster, Hello Interview).
+  - Bring evidence such as benchmarks or incident data, not opinion (AlgoMaster).
+  - Concede one point and name any leftover cost; a too-clean ending sounds rehearsed (AlgoMaster).
+  - Say we for the team and I for your actions; never blame an employer or person by name. (Amazon, Hello Interview substack)
+  - Match scope to level; a peer tooling debate sounds underleveled at senior. (AlgoMaster)
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-conflict.yaml (`tools/interview get conflict`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - conflict
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about a time you disagreed with a teammate.
+  - tell me about a conflict with a coworker and how you resolved it.
+  - describe a technical disagreement and how you handled it.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-conflict.yaml
+- id: interview-failure-mistake
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'A failure or mistake: structure, example answers and slot map from 7 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd
+    - https://algomaster.io/learn/behavioral/time-when-you-failed
+    - https://dev.to/feng_zhang_cedb4581bee881/how-to-answer-tell-me-about-a-time-you-failed-in-a-tech-interview-1n05
+    - https://www.educative.io/courses/grokking-the-devops-engineer-interview/failure-and-conflict-answers-without-blame
+    - https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview
+    - https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    - https://hellointerview.substack.com/p/how-behavioral-interviews-really
+  qtypes:
+  - failure-mistake
+  structure:
+  - 'headline: State the mistake plainly, in first person, early. No long setup.'
+  - 'impact: What broke and who it affected, in one sentence.'
+  - 'responsibility_and_cause: Your specific decision or assumption, and why it happened. No blame.'
+  - 'containment_and_repair: How you limited damage, told the right people, fixed it.'
+  - 'permanent_change: The check, test, review step or habit you added, and that it held since.'
+  slots:
+  - name: the_mistake
+    from: free_text
+    hint: Ask for one real mistake; never invent.
+  - name: tech_stack
+    from: skills
+    hint: Leave out the sentence.
+  - name: current_role
+    from: current_role
+    hint: Say 'in a recent project'.
+  examples:
+  - text: I shipped a small API change and assumed existing validation covered every input. It passed my local tests, but a teammate found an edge case that saved bad data and blocked their work. I owned it right away, fixed the bug, added tests for the inputs I had missed, and asked that teammate to review the fix. I realized I had only tested the happy path and filled in requirement gaps myself instead of asking. Now I use a short input-handling checklist and ask clarifying questions earlier.
+    source: Hello Interview community, Tell me about a time you made a mistake (labeled strong 1, untested edge case in an API change) https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd (close_paraphrase)
+  - text: I approved a Friday deployment that included a database schema change. About 40 minutes after release, checkout requests started failing for some customers. I had approved it without confirming the rollback script was tested, so that gap was mine. Staging used a much smaller dataset than production, which hid the problem. I rolled back and watched error rates until they returned to baseline. Afterward I made a tested rollback a required pipeline check and set up a regular production-sized staging refresh.
+    source: Educative, Failure and Conflict Answers Without Blame (illustrative answer, DevOps) https://www.educative.io/courses/grokking-the-devops-engineer-interview/failure-and-conflict-answers-without-blame (close_paraphrase)
+  - text: A database schema change I made broke an older service that depended on column order, and checkout was partly down for a short time. I rolled it back quickly and told the incident channel the change was mine. Afterward I built a pipeline step that tests schema changes against a production-like database.
+    source: DEV Community, How to Answer 'Tell Me About a Time You Failed' in a Tech Interview (production outage) https://dev.to/feng_zhang_cedb4581bee881/how-to-answer-tell-me-about-a-time-you-failed-in-a-tech-interview-1n05 (close_paraphrase)
+  rules:
+  - Name the mistake in the first sentence, using I (DEV Community, 'transparent confession').
+  - Spend more time on repair and the permanent change than on the failure; about 20-30% failure, 20-30% response, 40-60% fix and lesson (DEV Community).
+  - Own your specific part; name contributing conditions only without pointing fingers (Educative).
+  - Pick a real mistake with some consequence, not a disguised strength (Hello Interview).
+  - Make the lesson a concrete change, a checklist or test, not a slogan (AlgoMaster).
+  - No blaming past employers or teammates (Hello Interview substack).
+  - Say numbers as about. (synthesis)
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-failure-mistake.yaml (`tools/interview get failure-mistake`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - failure mistake
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about a time you failed.
+  - tell me about a mistake you made and how you handled it.
+  - describe a time you shipped a bug to production.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-failure-mistake.yaml
+- id: interview-hard-technical-problem
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Hardest technical problem / project you are proud of: structure, example answers and slot map from 7 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u
+    - https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6
+    - https://algomaster.io/learn/behavioral/delivering-under-challenge
+    - https://hellointerview.substack.com/p/how-behavioral-interviews-really
+    - https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview
+    - https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    - https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices
+  qtypes:
+  - technical
+  structure:
+  - 'headline: Name the project and why it was hard in one sentence: the stakes, the constraint, what would break if nothing changed.'
+  - 'your_role_and_ambiguity: State your own role and the unclear or broken part; how you turned it into concrete next steps.'
+  - 'actions_and_tradeoffs: Two or three actions in order, the option you rejected and why, what you protected and what you let go. Use I.'
+  - 'result_with_numbers: Before and after, with about-numbers; who used it.'
+  - 'lesson: One concrete habit or technique you now use.'
+  slots:
+  - name: project_name_and_stakes
+    from: top_projects
+    hint: Ask for the project; never invent one.
+  - name: tech_stack
+    from: skills
+    hint: Leave out the stack mention.
+  - name: biggest_result
+    from: top_projects
+    hint: Say the outcome in words without a number.
+  - name: domain
+    from: domain
+    hint: Omit the domain.
+  examples:
+  - text: I had never owned a feature across backend and UI, and the request was vague. I met with a support teammate and wrote down the exact questions the dashboard needed to answer, then built a small first version to confirm I was solving the right problem. When I found that one service's data lagged and made the page misleading, I traced the cause and added a freshness indicator instead of implying real-time data.
+    source: Hello Interview community, Tell me about your most challenging project (labeled strong answer, internal support dashboard) https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u (close_paraphrase)
+  - text: An endpoint I owned failed only for certain customer names, even though normal test data passed. I compared a failing request with a passing one, built a minimal reproduction, and traced it to a formatting step that dropped characters. I fixed the logic, added a regression test with the exact failing case, and had a teammate check my reasoning before merging.
+    source: Hello Interview community, Tell me about a technical challenge you faced (labeled strong, debugging) https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6 (close_paraphrase)
+  - text: We had six weeks to migrate a payments service while two senior engineers disagreed on the architecture. I set a decision deadline, ran a short design review with explicit tradeoffs, and asked each engineer to own one milestone. We finished on time with no payment failures in the first month.
+    source: Exponent (now Aced), The Complete Google Behavioral Interview Guide (example outline, hardest-project) https://www.aced.io/blog/the-complete-google-behavioral-interview-guide (close_paraphrase)
+  rules:
+  - Open with the stakes and the constraint, not the backstory (Hello Interview, https://hellointerview.substack.com/p/how-behavioral-interviews-really).
+  - Say I for your own actions, we only for team results (Amazon, aboutamazon.com interview guide).
+  - Spend most of the time on your actions and the tradeoff you made, not on how hard it was (AlgoMaster, https://algomaster.io/learn/behavioral/delivering-under-challenge).
+  - Give a before-and-after with about-numbers; if no exact numbers, use relative terms (Hello Interview substack).
+  - Pick a challenge that fits your level; not a trivial task (Hello Interview community page).
+  - End with one concrete habit you kept.
+  - Professional register, 45-90 seconds spoken. (synthesis)
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-hard-technical-problem.yaml (`tools/interview get hard-technical-problem`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - hard technical problem
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about the hardest technical problem you have solved.
+  - tell me about your most challenging project.
+  - what project are you most proud of
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-hard-technical-problem.yaml
+- id: interview-leadership-no-authority
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Leading without authority, influencing: structure, example answers and slot map from 3 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.aceround.app/blog/influence-without-authority-interview-answer/
+    - https://chitamoor.github.io/interview-prep/category/communication-and-influence/q02_influence_without_authority
+    - https://www.techinterview.org/post/3233476405/senior-engineers-behavioral-interview-answers/?format=md
+  qtypes:
+  - leadership-no-authority
+  structure:
+  - 'headline: One sentence: who I needed to persuade and what for.'
+  - 'resistance: Who disagreed and why their view made sense from where they sat.'
+  - 'lever: What I did: data, prototype, pilot, or a trade, not just talking.'
+  - 'outcome: What changed, measurable.'
+  - 'retrospective: One thing I''d do earlier or differently.'
+  slots:
+  - name: disagreement
+    from: top_projects
+    hint: Ask for a real disagreement; don't invent a person.
+  - name: lever
+    from: skills
+    hint: Say 'I tested it and showed the result' only if notes support a test.
+  - name: outcome
+    from: top_projects
+    hint: State the decision that changed, no number.
+  examples:
+  - text: A senior engineer on another team proposed a shared caching layer for a feature I owned. I was fairly sure it would introduce a race condition under our traffic pattern. Instead of arguing it in the design review, I built a small load-test prototype over two days that reproduced it under realistic concurrency. I shared the repro and a proposed lock strategy, and he agreed to add the fix before we merged. In hindsight, I should have raised the traffic-pattern concern earlier in the design doc phase.
+    source: AceRound, influence without authority interview answer (software engineer example) https://www.aceround.app/blog/influence-without-authority-interview-answer/ (close_paraphrase)
+  - text: I couldn't mandate anything—I had to persuade. I started by understanding each team's motivations. When we had a recommendation, I socialized it informally before the formal review so no one was surprised.
+    source: Chitamoor, interview-prep q02 influence without authority https://chitamoor.github.io/interview-prep/category/communication-and-influence/q02_influence_without_authority (verbatim)
+  - text: You found the one engineer who thought the project was a bad idea.
+    source: Tech Interview (techinterview.org), What senior engineers say differently in behavioral rounds https://www.techinterview.org/post/3233476405/senior-engineers-behavioral-interview-answers/?format=md (verbatim)
+  rules:
+  - Name the person who disagreed and say why they had a fair point (AceRound).
+  - Use evidence or a small pilot, not persuasion alone (AceRound, Chitamoor).
+  - Listen to motivations first; frame the proposal around their goals (Chitamoor).
+  - Align people before the formal meeting (Chitamoor).
+  - End with a lesson stated as something you now do (techinterview.org).
+  - Keep to one story, 45-90 seconds (synthesis).
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-leadership-no-authority.yaml (`tools/interview get leadership-no-authority`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - leadership no authority
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about a time you led without authority.
+  - tell me about a time you influenced someone who disagreed with you.
+  - how do you get buy-in for a technical decision
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-leadership-no-authority.yaml
+- id: interview-logistics
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Logistics on a recruiter screen (location, authorization, start date, travel, availability): structure, example answers and slot map from 4 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://codesignal.com/learn/courses/recruiter-screens-in-practice/lessons/understanding-recruiter-screens-and-basic-qualifications
+    - https://himalayas.app/advice/when-can-you-start
+    - https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions
+    - https://prachub.com/interview-questions/recruiter-screen-current-work-what-you-want-next-level-and-work-authorization
+  qtypes:
+  - logistics
+  structure:
+  - 'answer: The fact asked, in one plain sentence. Nothing else.'
+  - 'one_clarifier: Only if the answer depends on it: one short qualifier (a time window, a notice period).'
+  - 'hand_back: Return the turn: a question about the role or a line on the work. Never repeat the fact.'
+  slots:
+  - name: city_and_hours
+    from: free_text
+    hint: Ask for the current location and working hours; don't guess.
+  - name: authorization_status
+    from: free_text
+    hint: Ask; do not state a status that is not in notes.
+  - name: start_window
+    from: free_text
+    hint: Say 'about two weeks after an offer' only if notes allow; else ask.
+  examples:
+  - text: Yes, I am authorized and do not require sponsorship.
+    source: 'CodeSignal, Recruiter Screens in Practice: basic qualifications https://codesignal.com/learn/courses/recruiter-screens-in-practice/lessons/understanding-recruiter-screens-and-basic-qualifications (verbatim)'
+  - text: I would need to give my current employer two weeks' notice after accepting a written offer. Does that fit the timeline you have in mind?
+    source: Himalayas, When can you start? https://himalayas.app/advice/when-can-you-start (verbatim)
+  - text: Be ready with a clear response, especially if you're currently employed or have any commitments.
+    source: Formation, Software engineer's guide to common recruiter questions https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions (verbatim)
+  rules:
+  - Answer the question asked, plainly, once, then stop (kit interview-recruiter-screen rule 1; PracHub 'and stop there').
+  - 'No unprompted concession: don''t volunteer flexibility, deadlines or gaps (kit interview-recruiter-screen, Qureshi).'
+  - 'State the fact as a person would say it: ''I''m in {city}, so I work {zone} hours.'' Not a clipped fragment (kit rule 3).'
+  - 'End by returning to the role: one question about the work (kit rule 4; Himalayas hand-back).'
+  - Be direct and honest on authorization; never guess (CodeSignal; Himalayas).
+  - Have the start-date line ready before the call (Formation).
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-logistics.yaml (`tools/interview get logistics`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - logistics
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - where are you located / are you open to relocating
+  - are you authorized to work in the us, and will you need sponsorship
+  - when can you start
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-logistics.yaml
+- id: interview-questions-to-ask
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Questions to ask the interviewer or recruiter: structure, example answers and slot map from 3 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/
+    - https://arc.dev/talent-blog/questions-to-ask-at-an-interview/
+    - https://dev.to/educative/the-best-questions-to-ask-during-software-engineering-interviews-59e2
+  qtypes:
+  - questions-to-ask
+  structure:
+  - 'headline: Ask 2 or 3 questions matched to who is in the room.'
+  - 'role_question: One on the work: what the first months or biggest challenge look like.'
+  - 'team_question: One on team process: code review, deploys, onboarding.'
+  - 'process_question: Confirm next steps and timeline before ending.'
+  slots:
+  - name: interviewer_role
+    from: free_text
+    hint: Ask a general role question.
+  - name: stack_detail
+    from: posting
+    hint: Ask about code review and deploys without naming a stack.
+  - name: stage
+    from: free_text
+    hint: Ask about next steps.
+  examples:
+  - text: What is the hiring process? / Tell me a little about the tech team. / What are the biggest challenges for this role? / Describe the code review process. / What are the plans for onboarding new hires?
+    source: freeCodeCamp (Amber Wilkie), Twelve questions to ask at tech interviews https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/ (verbatim)
+  - text: Why is this job open? / How big is the team and what does it look like? / How are projects planned and prioritized? / Where is your tech debt and are you doing anything to address it? / What excites you the most about the company's future?
+    source: Arc.dev, 31 Questions to Ask at an Interview for Software Development Jobs https://arc.dev/talent-blog/questions-to-ask-at-an-interview/ (verbatim)
+  - text: What do day-to-day tasks look like for a software engineer on the team? / How are decisions made within the team? Is it a top-down approach or more collaborative? / Can you describe the deployment process and release cycles?
+    source: DEV Community (Educative), best questions to ask in software engineering interviews https://dev.to/educative/the-best-questions-to-ask-during-software-engineering-interviews-59e2 (verbatim)
+  rules:
+  - 'Ask 2 or 3, not all (freeCodeCamp: only questions whose answers matter).'
+  - Match to the audience; no technical questions to a non-technical screener, no pay questions to peers (freeCodeCamp, Arc).
+  - Skip compensation and vacation early (Arc).
+  - Confirm next steps before closing (freeCodeCamp).
+  - Follow up on the why behind answers (Arc).
+  - 'Synthesis: say each question in one spoken sentence, no preamble.'
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-questions-to-ask.yaml (`tools/interview get questions-to-ask`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - questions to ask
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - do you have any questions for me
+  - what would you like to know about the team
+  - anything you want to ask about the role
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-questions-to-ask.yaml
+- id: interview-system-design-screen
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'System design walk-through at screen level (45 to 90 seconds spoken): structure, example answers and slot map from 4 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery
+    - https://hellointerview.substack.com/p/design-a-rate-limiter
+    - https://interviewing.io/guides/system-design-interview/part-three
+    - https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture
+  qtypes:
+  - system-design-screen
+  structure:
+  - 'restate_and_requirements: Restate the system in one line and give two or three requirements, functional and one or two non-functional with a number if you can.'
+  - 'core_components: Name the main components in data-flow order: entry point, service, storage, cache or queue.'
+  - 'one_trade_off: Pick one decision and say both sides and why you chose one (for example fail open versus fail closed, consistency versus availability).'
+  - 'scale_and_check_in: One sentence on how it scales or what breaks first, then ask whether to go deeper.'
+  slots:
+  - name: system_being_designed
+    from: posting
+    hint: Use the interviewer's own prompt; do not guess the system.
+  - name: requirements
+    from: free_text
+    hint: Derive from the interviewer's prompt only; ask a clarifying question instead.
+  - name: components_and_stack
+    from: skills
+    hint: Use generic components (API, service, database, cache); name a specific product only if the notes list it.
+  - name: trade_off
+    from: top_projects
+    hint: Use a generic trade-off tied to the prompt; do not claim you made it in a past job.
+  - name: past_scale_reference
+    from: top_projects
+    hint: Leave the sentence out; never invent traffic numbers.
+  examples:
+  - text: 'I would clarify first: the system should identify clients by user ID, IP or API key, limit requests by configurable rules, and add less than about five milliseconds per check. For the design, the limiter sits at the edge, in the API gateway or load balancer, and holds per-client state against the rules. I would use a token bucket, and the main decision is bucket size and refill rate. The failure trade-off is what happens if the limiter goes down: failing open risks overloading the backend, failing closed can take the API offline, so I would fail open for most traffic and alert. Want me to go deeper on the shared counter store?'
+    source: Hello Interview, Design a Rate Limiter https://hellointerview.substack.com/p/design-a-rate-limiter (close_paraphrase)
+  - text: 'Before I draw anything, I''d like to pin down the requirements as a black box: what the service has to do, not how. Then, do you want me to do the math on scale or skip it? I will keep numbers round. For the design I''ll start with storage and then the services that connect it to the API. I am thinking out loud, so tell me where to go deeper. One trade-off: with a relational database I get a stricter schema but I scale up before out, and I would accept that at this size.'
+    source: interviewing.io, System Design Interview guide (part three) https://interviewing.io/guides/system-design-interview/part-three (close_paraphrase)
+  - text: 'I''ll clarify the problem before designing. At a high level: clients call an API, a service handles the request, and a data store and cache sit behind it. The decision I want to flag is cache versus consistency: serving from cache is faster, but data can be stale, and I would accept that for reads and keep writes consistent. If we scale, the first bottleneck is the database, so I''d add read replicas. Should I expand on any of that?'
+    source: Exponent, system design interview framework (intro to architecture) https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture (close_paraphrase)
+  rules:
+  - 'Clarify requirements before designing; keep the list short. (Hello Interview: a long list ''will hurt you more than it will help you'')'
+  - Make non-functional requirements specific with a number. (Hello Interview delivery page; rate limiter article)
+  - 'Name components in data-flow order and keep complexity out until asked. (Hello Interview: ''Stay focused! It''s incredibly common for candidates to start layering on complexity too early'')'
+  - 'Say your trade-off out loud, with both sides. (Exponent: ''Explicitly communicate your tradeoff considerations''; interviewing.io: ''no such thing as a free lunch'')'
+  - Check in with the interviewer instead of talking over them. (Hello Interview deep dives; Exponent check-in advice)
+  - At screen level, stay at 110 to 220 words and only claim systems and scale numbers in the candidate's notes. (synthesis)
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-system-design-screen.yaml (`tools/interview get system-design-screen`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - system design screen
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - how would you design a rate limiter
+  - walk me through how you would design this system at a high level.
+  - design a url shortener.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-system-design-screen.yaml
+- id: interview-tell-me-about-yourself
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Tell me about yourself (present, past, future): structure, example answers and slot map from 5 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://climbtheladder.com/how-to-answer-tell-me-about-yourself
+    - https://algomaster.io/learn/behavioral/tell-me-about-yourself
+    - https://wellfound.com/blog/tell-me-about-yourself-interview-question
+    - https://www.codecademy.com/resources/blog/tell-me-about-yourself-interview-question
+    - https://builtin.com/job-interview/tell-me-about-yourself
+  qtypes:
+  - intro
+  structure:
+  - 'headline: Current title, scope and main tools in one sentence (present).'
+  - 'proof: One or two past projects with the challenge, your decision and a quantified result.'
+  - 'previous_context: One line on the earlier background that explains how you got here, only if relevant.'
+  - 'future: Next one to two years and why this role and company fit.'
+  slots:
+  - name: current_role
+    from: current_role
+    hint: Ask for title and scope; never invent a title.
+  - name: tech_stack
+    from: skills
+    hint: Leave out the stack clause.
+  - name: biggest_result
+    from: top_projects
+    hint: Describe the project without a number; never invent a figure.
+  - name: years
+    from: years
+    hint: Omit the years clause.
+  - name: why_this_role
+    from: posting
+    hint: Say the role matches the work done, no invented company facts.
+  examples:
+  - text: I am a Senior Backend Engineer currently maintaining high-traffic microservices using Go and PostgreSQL. ... reduced latency by 45%
+    source: ClimbTheLadder, How to Answer Tell Me About Yourself as a Software Engineer https://climbtheladder.com/how-to-answer-tell-me-about-yourself (verbatim)
+  - text: I'm currently a Senior Software Engineer at ShopGrid, a retail tech company. A project I'm particularly proud of is one I recently led to re-architect our payment processing API ... Before that, I worked at XYZ Tech, where I optimized our order management system to reduce processing time by 30% ... I'm excited about this role at [Company] because it combines my experience in building reliable backend systems
+    source: AlgoMaster, Tell Me About Yourself https://algomaster.io/learn/behavioral/tell-me-about-yourself (verbatim)
+  - text: I'm a full-stack software engineer with 6 years of experience building web applications ... I work at Acme Inc., where I lead a small team developing our customer dashboard ... built a real-time analytics platform that processed 5 million events daily and improved data query performance by 40% ... I believe my experience with both frontend and backend systems will help drive your upcoming product launch.
+    source: AlgoMaster, Tell Me About Yourself (full sample excerpts) https://algomaster.io/learn/behavioral/tell-me-about-yourself (verbatim)
+  - text: Since graduating from college, I've had seven years of experience as a data scientist. ... I hope to progress my career in the next few years by obtaining a PhD in data science
+    source: Wellfound, Here's how to answer Tell me about yourself https://wellfound.com/blog/tell-me-about-yourself-interview-question (verbatim)
+  rules:
+  - Open with the current role, then past, then future (Indeed-style present-past-future; Wellfound, AlgoMaster, ClimbTheLadder all use it).
+  - Keep it 60 to 90 seconds (ClimbTheLadder, AlgoMaster).
+  - Pick one or two relevant projects; do not recite the resume (Codecademy, Wellfound).
+  - Quantify one result, said as about N (AlgoMaster, ClimbTheLadder).
+  - Do not list every technology used (ClimbTheLadder).
+  - End on why this role, tied to the company's work (AlgoMaster, Wellfound).
+  - Do not complain about the current job (Wellfound).
+  - 'Synthesis: tune depth to audience; recruiter short and keyword-focused, technical peer more architecture (ClimbTheLadder).'
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-tell-me-about-yourself.yaml (`tools/interview get tell-me-about-yourself`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - tell me about yourself
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about yourself.
+  - walk me through your background.
+  - give me a quick intro.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-tell-me-about-yourself.yaml
+- id: interview-why-leaving
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Why are you leaving / what are you looking for: structure, example answers and slot map from 3 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.codecademy.com/resources/blog/?p=15294
+    - https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj
+    - https://www.coursera.org/articles/reasons-for-leaving-a-job
+  qtypes:
+  - leave
+  structure:
+  - 'headline: Current role first, one neutral sentence on what it has given you.'
+  - 'pull: What you want to build or learn next, naming specific technologies or scope.'
+  - 'link: How this role offers that, from the posting.'
+  - 'close: Brief positive note and what you''d bring.'
+  slots:
+  - name: current_role
+    from: current_role
+    hint: Say 'my current work' and skip the title.
+  - name: next_growth
+    from: skills
+    hint: Ask what he wants to learn; do not invent.
+  - name: role_detail
+    from: posting
+    hint: Leave out the link sentence.
+  examples:
+  - text: I've been working as a Back-End Engineer in a small startup, which has pushed me to be self-sufficient and learn a lot on my own. I'm excited about working in a more established engineering organization, where I'll have more resources, opportunities to learn from Senior Engineers, and exposure to other architecture models.
+    source: Codecademy, Why are you leaving your current job (back-end engineer sample) https://www.codecademy.com/resources/blog/?p=15294 (verbatim)
+  - text: I'm excited about cloud-native technologies and want to work with teams building microservices at scale.
+    source: DEV Community (shrinithi), Why are you leaving the job https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj (verbatim)
+  rules:
+  - Say what you are moving toward, not what is wrong (Codecademy, Dev.to, Hays from listing).
+  - Do not call the manager difficult, the pay poor or the work dull (Dev.to).
+  - Name specific technologies or scope you want (Dev.to).
+  - Stay truthful; reasons can be checked (Coursera).
+  - Keep it brief (Coursera).
+  - Tie it to the role's posting (Codecademy).
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-why-leaving.yaml (`tools/interview get why-leaving`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - why leaving
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - why are you leaving your current job
+  - why are you looking
+  - why did you leave your last role
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-why-leaving.yaml
+- id: interview-why-this-role-company
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Why this role and why this company: structure, example answers and slot map from 3 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://builtin.com/job-interview/why-do-you-want-work-here
+    - https://www.roberthalf.com/ca/en/insights/landing-job/how-to-answer-why-do-you-want-to-work-here
+    - https://www.codecademy.com/resources/blog/company-mission-interview-question
+  qtypes:
+  - why_role
+  structure:
+  - 'headline: One specific thing about the product, mission or problem that draws you.'
+  - 'proof: One accomplishment of yours that connects to that problem.'
+  - 'role_fit: What about this role (from the posting) fits your next step.'
+  - 'close: What you would contribute, phrased as teamwork.'
+  slots:
+  - name: company_fact
+    from: company_research
+    hint: Use a fact from the posting; if none, skip the company sentence and speak to the role only.
+  - name: related_win
+    from: top_projects
+    hint: Leave out the proof sentence.
+  - name: role_detail
+    from: posting
+    hint: Ask for the posting; do not invent duties.
+  - name: tech_stack
+    from: skills
+    hint: Omit.
+  examples:
+  - text: I am excited about the opportunity to join XYZ Company as a Software Developer ... In my previous role as a Software Engineer at ABC Tech in Toronto, I led a team in developing a new feature ... I am confident that my ability to write clean, efficient code, solve complex problems
+    source: Robert Half, How to answer Why do you want to work here https://www.roberthalf.com/ca/en/insights/landing-job/how-to-answer-why-do-you-want-to-work-here (verbatim)
+  - text: I'm a user of [the product] and I really believe in the fact that it's going to change the game ... I understand the issues you're trying to solve, and I believe I can help because I have intimate knowledge of the product.
+    source: Built In, How to Answer Why Do You Want to Work Here https://builtin.com/job-interview/why-do-you-want-work-here (verbatim)
+  rules:
+  - Name a specific product, mission or problem; no generic praise like 'I appreciate your values' (Robert Half, Built In).
+  - Back it with one accomplishment of yours (Built In).
+  - Frame it as what you'd add to the team, not what you'd fix alone (Built In).
+  - Do not lead with pay, perks or needing a job (Built In, Zippia from listing).
+  - Do not imply the role is a stepping stone (Built In).
+  - 'Synthesis: one company fact must come from the posting or a page actually read; if none, say less.'
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-why-this-role-company.yaml (`tools/interview get why-this-role-company`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - why this role company
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - why do you want to work here
+  - why this role
+  - why are you interested in this company
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-why-this-role-company.yaml
+- id: interview-working-independently
+  domain: interview_prep
+  feeds:
+  - hunts
+  target: 'Working independently, remote and async, ownership: structure, example answers and slot map from 4 published sources'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://huntr.co/interview-questions/autonomy
+    - https://huntr.co/interview-questions/working-independently
+    - https://www.hellointerview.com/community/questions/cross-team-initiative/cm5ya8daj004irfqr4mygiseu
+    - https://www.aced.io/questions/6383/describe-working-independently-experience
+  qtypes:
+  - working-independently
+  structure:
+  - 'headline: One sentence: what I owned end to end, by myself.'
+  - 'situation: Brief context: why nobody was directing it.'
+  - 'steps_alone: The decisions and steps I took without waiting for direction, and how I prioritized.'
+  - 'staying_visible: How I kept the other side informed (written updates, demos, a plan up front).'
+  - 'result: Concrete outcome, and what I''d do the same next time.'
+  slots:
+  - name: owned_work
+    from: top_projects
+    hint: Ask for one project owned end to end; leave out otherwise.
+  - name: tools_and_cadence
+    from: skills
+    hint: Say 'written updates' generically; do not name tools not in notes.
+  - name: result
+    from: top_projects
+    hint: State what shipped, no number.
+  examples:
+  - text: Given complete autonomy, I conducted research, designed the process, and created all necessary materials
+    source: Huntr, 50 Interview Questions About Autonomy https://huntr.co/interview-questions/autonomy (verbatim)
+  - text: New hires were losing time to outdated setup docs. I asked my tech lead if I could spend part of a sprint on it, watched new hires to find where the guide failed, updated and tested it, and added a verification checklist. The next new hire finished setup on day one, and the team kept maintaining the guide.
+    source: 'Hello Interview community question: Take ownership beyond assigned responsibilities (page guidance and a paraphrased example) https://www.hellointerview.com/community/questions/cross-team-initiative/cm5ya8daj004irfqr4mygiseu (close_paraphrase)'
+  - text: Pick a project you owned in full and say so; describe the steps you took alone, then the measurable result; mention how you kept stakeholders informed.
+    source: Huntr advice on the same page https://huntr.co/interview-questions/autonomy (close_paraphrase)
+  rules:
+  - Name what you owned in the first sentence (Huntr).
+  - Describe your own steps and decisions, not the team's (Huntr).
+  - Say how you kept stakeholders informed; independence includes accountability (Huntr).
+  - 'Show judgment about boundaries: coordinate, do not bypass owners (Hello Interview).'
+  - One story only, short (Huntr).
+  - Don't claim you work well alone if you don't; use a real story (FlexJobs via search listing; synthesis).
+  what_we_copy: Full structure, examples, slot map and template in interview/interview-working-independently.yaml (`tools/interview get working-independently`). Candidate notes fill slots only, never structure or wording.
+  caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
+  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  last_checked: '2026-12-10'
+  owner: eagle
+  how: copy
+  tags:
+  - interview
+  - working independently
+  - prep
+  - prep sheet
+  - vizier
+  - answer
+  - spoken
+  - tell me about a time you worked independently.
+  - how do you stay productive and self-directed working remotely
+  - tell me about a time you took ownership of something without being asked.
+  ring: adopt
+  role: copied_design
+  local:
+  - interview/interview-working-independently.yaml
 
 rings:
   adopt: in production use, the default

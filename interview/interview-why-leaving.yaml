@@ -1,0 +1,68 @@
+id: interview-why-leaving
+title: Why are you leaving / what are you looking for
+question_variants:
+  - "Why are you leaving your current job?"
+  - "Why are you looking?"
+  - "Why did you leave your last role?"
+  - "What are you looking for in your next role?"
+  - "What would make you leave?"
+what_interviewer_scores: "Whether your reasons are pull factors toward this role, not complaints. Codecademy: \"It's wise to focus on pull factors, especially where there are elements of the new job description\" (https://www.codecademy.com/resources/blog/?p=15294). Dev.to notes interviewers may read negativity as a sign you'll speak poorly of them later (https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj)."
+structure:
+  - step: headline
+    say: "Current role first, one neutral sentence on what it has given you."
+    seconds: 15
+  - step: pull
+    say: "What you want to build or learn next, naming specific technologies or scope."
+    seconds: 25
+  - step: link
+    say: "How this role offers that, from the posting."
+    seconds: 15
+  - step: close
+    say: "Brief positive note and what you'd bring."
+    seconds: 5
+examples:
+  - source: "Codecademy, Why are you leaving your current job (back-end engineer sample)"
+    url: https://www.codecademy.com/resources/blog/?p=15294
+    quote: verbatim
+    text: "I've been working as a Back-End Engineer in a small startup, which has pushed me to be self-sufficient and learn a lot on my own. I'm excited about working in a more established engineering organization, where I'll have more resources, opportunities to learn from Senior Engineers, and exposure to other architecture models."
+    why_strong: "Positive on the past, pull factors only, ties to what the new employer offers."
+    fit: "engineer. Page text split in segments by tool, joined here."
+  - source: "DEV Community (shrinithi), Why are you leaving the job"
+    url: https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj
+    quote: verbatim
+    text: "I'm excited about cloud-native technologies and want to work with teams building microservices at scale."
+    why_strong: "Names specific technology and a direction instead of a complaint."
+    fit: "engineer. Other lines there are one-sentence fragments; this is one of four short examples."
+copy_rules:
+  - "Say what you are moving toward, not what is wrong (Codecademy, Dev.to, Hays from listing)."
+  - "Do not call the manager difficult, the pay poor or the work dull (Dev.to)."
+  - "Name specific technologies or scope you want (Dev.to)."
+  - "Stay truthful; reasons can be checked (Coursera)."
+  - "Keep it brief (Coursera)."
+  - "Tie it to the role's posting (Codecademy)."
+slot_map:
+  - slot: current_role
+    fills_step: headline
+    from: current_role
+    fallback: "Say 'my current work' and skip the title."
+  - slot: next_growth
+    fills_step: pull
+    from: skills
+    fallback: "Ask what he wants to learn; do not invent."
+  - slot: role_detail
+    fills_step: link
+    from: posting
+    fallback: "Leave out the link sentence."
+template: "I've enjoyed my time as {current_role}; it taught me {what_learned}. What I'm looking for now is {next_growth}. This role looks like that, especially {role_detail}. So it's less about leaving and more about moving toward that work."
+anti_patterns:
+  - "Blaming the manager, pay or boredom (Dev.to, Career Karma from listing)."
+  - "Saying you want an easier job (Career Karma, search listing only)."
+  - "A long account of problems at the last job (Career Karma listing, Coursera)."
+  - "Exaggerating or bending the truth (Coursera)."
+sources:
+  - {url: "https://www.codecademy.com/resources/blog/?p=15294", title: "Codecademy leaving current job", read: full}
+  - {url: "https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj", title: "DEV why are you leaving", read: full}
+  - {url: "https://www.coursera.org/articles/reasons-for-leaving-a-job", title: "Coursera reasons for leaving", read: full}
+  - {url: "https://www.hays.com.au/career-advice/interview-tips/leaving-current-job-explanation", title: "Hays sample answers", read: search_listing_only}
+  - {url: "https://careerkarma.com/blog/?p=17818", title: "Career Karma", read: search_listing_only}
+fetch_notes: "Nodeflair 403. Only two engineer examples, both short; the second is a one-liner fragment, so spoken-length examples are thin. Tell the reader the 45-90s template is synthesis. WebFetch returns model-summarized text; quotes unchecked against raw page."

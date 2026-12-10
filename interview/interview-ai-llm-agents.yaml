@@ -1,0 +1,95 @@
+id: interview-ai-llm-agents
+title: Describe your experience building with LLMs, AI agents and RAG
+question_variants:
+  - "Describe your experience building with LLMs."
+  - "Where do you use LLMs and how have they helped you?"
+  - "Tell me about an AI agent or RAG system you built."
+  - "What is the hardest LLM integration you have done?"
+  - "How do you decide between RAG, fine-tuning and a plain prompt?"
+what_interviewer_scores: "Interviewers listen for hands-on judgment, not tool names: whether you verified the model's output, weighed cost, latency and quality, and kept responsibility for correctness (Hello Interview community question page, https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269: 'Weak answers outsource thinking; strong answers use the LLM to accelerate work while keeping responsibility for correctness.'). Behavioral rounds for AI roles are heavy on distinct stories with metrics (Exponent question page, https://www.aced.io/questions/7263, candidate reports)."
+structure:
+  - step: headline
+    say: "One sentence: what you built with LLMs, for whom, and what it did. Current or most relevant project first."
+    seconds: 10
+  - step: simplest_thing_first
+    say: "Name the starting point and the choice you made (plain prompt, workflow, RAG, agent) and why that was the simplest thing that worked."
+    seconds: 15
+  - step: how_you_built_it
+    say: "Two or three concrete pieces: retrieval or tools, prompts, the stack. Name real tools only."
+    seconds: 20
+  - step: how_you_checked_it
+    say: "How you measured quality: an eval set, test cases, human review, guardrails. Say what you did not trust the model to do."
+    seconds: 15
+  - step: result_and_lesson
+    say: "One result said as 'about', plus one thing you would do differently or a trade-off you accepted."
+    seconds: 15
+examples:
+  - source: "Anthropic, Building effective agents"
+    url: https://www.anthropic.com/engineering/building-effective-agents
+    quote: close_paraphrase
+    text: "I build with LLMs by starting with the simplest thing that works. For most tasks that is a well-tested prompt, then a fixed workflow where the steps are known, and only then an agent, when the number of steps cannot be predicted. The part that decides whether it works is the tools: I write their descriptions and test them the way I would test an API for another developer. I keep a set of evaluation cases and run them on every prompt change, so I know when quality moves instead of eyeballing outputs. The trade-off is that an agent buys flexibility at the cost of latency and cost, so I only use one when the task is open-ended."
+    why_strong: "Leads with a decision rule (simplest first), names the workflow-versus-agent distinction, and ties tools and evals to verification."
+    fit: "engineer. Source is an engineering article, not a transcript; the text is a first-person spoken condensation of its guidance. Fill with the candidate's real project; do not claim the article's advice as the candidate's history."
+  - source: "Eugene Yan et al., What We Learned from a Year of Building with LLMs (O'Reilly Radar)"
+    url: https://oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/
+    quote: close_paraphrase
+    text: "On the support-search tool I built, I used retrieval rather than fine-tuning. Retrieval is cheaper to keep current, because I just refresh the index, and quality depends on how relevant and detailed the retrieved documents are, so most of my time went into the documents. I kept each prompt small and doing one job. And I put evals first, since without them every change is a guess; I also did not treat an LLM judge as a silver bullet, so I spot-checked it by hand."
+    why_strong: "Gives a reasoned RAG-versus-fine-tuning choice with cost, names eval discipline and its limit."
+    fit: "engineer. Condensed from the article's claims (RAG relevance, cheaper index updates, small single-purpose prompts, 'LLM-as-Judge is not a silver bullet'). The 'support-search tool' is an illustrative slot, not a real claim: the candidate must substitute a real project."
+  - source: "Hello Interview, community question 'Tell me about a time you used LLMs to improve your efficiency at work'"
+    url: https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269
+    quote: close_paraphrase
+    text: "I used an LLM to generate a list of likely boundary conditions and a rough test structure, then I reviewed every case, removed the ones that did not apply, and ran them against the code. It saved me time on the boring part, and I stayed responsible for whether the tests were right."
+    why_strong: "Shows verification and ownership, which the page names as the top priority."
+    fit: "engineer (junior level on the page; the page's opening clause, 'I used an LLM to generate a list of likely boundary conditions and a rough test structure', is verbatim, the rest is condensed). Small scope; use as the 'used it at work' variant, not as the build-an-agent answer."
+copy_rules:
+  - "Lead with what you built and what it did, then how; one project, not a tool list. (synthesis; Hello Interview page: use the LLM 'with sound judgment and verification')"
+  - "Say how you verified output; never imply you trusted the model blindly. (Hello Interview community page)"
+  - "Start from the simplest approach and say why you stepped up. (Anthropic, Building effective agents: 'finding the simplest solution possible, and only increasing complexity when needed')"
+  - "Mention one trade-off in cost, latency or quality. (interview-prep guidance from search listings; synthesis)"
+  - "Use numbers as 'about'; speak 110 to 220 words; no blaming past employers. (synthesis)"
+  - "Name only tools and results that are in the candidate's notes; leave a sentence out rather than invent one. (synthesis)"
+slot_map:
+  - slot: project_one_liner
+    fills_step: headline
+    from: top_projects
+    fallback: "Ask for the one LLM or agent project; if none, answer with the learning-and-side-project version, never invent one."
+  - slot: approach_choice
+    fills_step: simplest_thing_first
+    from: top_projects
+    fallback: "Leave out the sentence; keep the 'simplest first' framing generic."
+  - slot: tech_stack
+    fills_step: how_you_built_it
+    from: skills
+    fallback: "Name only skills listed in the notes; otherwise say 'the standard model API and a vector store' only if the notes say so, else skip."
+  - slot: verification
+    fills_step: how_you_checked_it
+    from: free_text
+    fallback: "Ask how it was checked; if unknown, leave out rather than claim an eval set."
+  - slot: result
+    fills_step: result_and_lesson
+    from: top_projects
+    fallback: "Drop the number; state the outcome qualitatively or skip."
+template: "I {project_one_liner}. I started with the simplest approach, {approach_choice}, and only added complexity where it was needed. On the build side I worked with {tech_stack}, and I kept prompts small and each tool clearly described. To check quality I {verification}, because I do not rely on the model to judge itself. The result was {result}. The trade-off I accepted was extra latency and cost in exchange for better answers, and next time I would set up the evaluation cases earlier."
+anti_patterns:
+  - "Listing models and libraries without a project (Hello Interview: weak answers outsource thinking)."
+  - "Pasting model output with no verification step (Hello Interview community page, poor answer)."
+  - "Reaching for an agent when a prompt or fixed workflow would do (Anthropic, Building effective agents)."
+  - "Reusing one story for every question (Exponent question page, candidate report: have distinct experiences with metrics)."
+sources:
+  - url: https://www.anthropic.com/engineering/building-effective-agents
+    title: Anthropic, Building effective agents
+    read: full
+  - url: https://oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/
+    title: What We Learned from a Year of Building with LLMs (Part I)
+    read: partial
+  - url: https://eugeneyan.com/writing/llm-patterns/
+    title: Eugene Yan, Patterns for Building LLM-based Systems and Products
+    read: partial
+  - url: https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269
+    title: Hello Interview community question, LLMs and work efficiency
+    read: partial
+  - url: https://www.aced.io/questions/7263
+    title: Exponent (now aced.io) question, Describe your experience with LLMs
+    read: partial
+fetch_notes: "Opened through a summarizing fetch tool, so verbatim quotes come from that tool's excerpts; all 'text' fields are close_paraphrase except the one clause noted. mentorcruise.com/questions/llm returned 403, dataford.io returned 429; both cited as not read. Exponent's question page showed no community answers; its advice is candidate reports only. No published first-person spoken answer for this question was found, so the examples are spoken condensations of engineering sources; Chip Huyen and Pragmatic Engineer were not opened."

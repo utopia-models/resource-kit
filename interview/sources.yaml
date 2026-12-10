@@ -1,0 +1,18 @@
+# License and use per source domain (checked 2026-12-10). use: store = text may sit in corpus/ ; link_only = cite and link, never store text.
+# A fetched page is the uploader's/site's claim; paraphrased rows from all-rights-reserved sites stay short and are marked in each row's `license`.
+sources:
+  - {domain: github.com/yangshun/tech-interview-handbook, license: MIT, evidence: "https://github.com/yangshun/tech-interview-handbook/blob/e1d28e8886c0b6ff3e50da991ce0e895134ddc59/LICENSE", note: "repo LICENSE is MIT; README says the license covers 'the code' and no separate prose license is stated, so the prose scope is not separately confirmed", use: store, primary: true}
+  - {domain: github.com/donnemartin/system-design-primer, license: CC-BY-4.0, use: store}
+  - {domain: github.com/KalyanKS-NLP, license: Apache-2.0, use: store}
+  - {domain: github.com/iam-veeramalla/aws-devops-zero-to-hero, license: Apache-2.0, use: store}
+  - {domain: github.com/chitamoor/interview-prep, license: MIT, use: store}
+  - {domain: github.com/ashishps1/awesome-behavioral-interviews, license: GPL-3.0, use: store_flagged, note: "copyleft; filter on license == GPL-3.0 before any training or redistribution"}
+  - {domain: www.hellointerview.com, license: all rights reserved, evidence: "Terms of Service: no copying/downloading (2.2d), no scraping (3.3b vi), no derivatives (2.2a,b)", use: link_only}
+  - {domain: tryexponent.com / aced.io, license: not checked, use: link_only}
+  - {domain: glassdoor.com, license: not checked, use: link_only}
+  - {domain: interviewing.io, license: all rights reserved, use: link_only}
+  - {domain: formation.dev, license: all rights reserved, use: link_only}
+  - {domain: indeed.com, license: all rights reserved, use: link_only}
+  - {domain: dev.to, license: all rights reserved (author), use: link_only}
+  - {domain: fearlesssalarynegotiation.com, license: all rights reserved, use: link_only}
+  - {domain: anthropic.com / oreilly.com / eugeneyan.com, license: all rights reserved, use: link_only}

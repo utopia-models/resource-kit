@@ -1,0 +1,1976 @@
+{
+ "version": 1,
+ "salary_entry": "interview-salary-deflect",
+ "types": {
+  "ai-llm-agents": {
+   "id": "interview-ai-llm-agents",
+   "title": "Describe your experience building with LLMs, AI agents and RAG",
+   "question_variants": [
+    "Describe your experience building with LLMs.",
+    "Where do you use LLMs and how have they helped you?",
+    "Tell me about an AI agent or RAG system you built.",
+    "What is the hardest LLM integration you have done?",
+    "How do you decide between RAG, fine-tuning and a plain prompt?"
+   ],
+   "what_interviewer_scores": "Interviewers listen for hands-on judgment, not tool names: whether you verified the model's output, weighed cost, latency and quality, and kept responsibility for correctness (Hello Interview community question page, https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269: 'Weak answers outsource thinking; strong answers use the LLM to accelerate work while keeping responsibility for correctness.'). Behavioral rounds for AI roles are heavy on distinct stories with metrics (Exponent question page, https://www.aced.io/questions/7263, candidate reports).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One sentence: what you built with LLMs, for whom, and what it did. Current or most relevant project first.",
+     "seconds": 10
+    },
+    {
+     "step": "simplest_thing_first",
+     "say": "Name the starting point and the choice you made (plain prompt, workflow, RAG, agent) and why that was the simplest thing that worked.",
+     "seconds": 15
+    },
+    {
+     "step": "how_you_built_it",
+     "say": "Two or three concrete pieces: retrieval or tools, prompts, the stack. Name real tools only.",
+     "seconds": 20
+    },
+    {
+     "step": "how_you_checked_it",
+     "say": "How you measured quality: an eval set, test cases, human review, guardrails. Say what you did not trust the model to do.",
+     "seconds": 15
+    },
+    {
+     "step": "result_and_lesson",
+     "say": "One result said as 'about', plus one thing you would do differently or a trade-off you accepted.",
+     "seconds": 15
+    }
+   ],
+   "examples": [
+    {
+     "source": "Anthropic, Building effective agents",
+     "url": "https://www.anthropic.com/engineering/building-effective-agents",
+     "quote": "close_paraphrase",
+     "text": "I build with LLMs by starting with the simplest thing that works. For most tasks that is a well-tested prompt, then a fixed workflow where the steps are known, and only then an agent, when the number of steps cannot be predicted. The part that decides whether it works is the tools: I write their descriptions and test them the way I would test an API for another developer. I keep a set of evaluation cases and run them on every prompt change, so I know when quality moves instead of eyeballing outputs. The trade-off is that an agent buys flexibility at the cost of latency and cost, so I only use one when the task is open-ended.",
+     "why_strong": "Leads with a decision rule (simplest first), names the workflow-versus-agent distinction, and ties tools and evals to verification.",
+     "fit": "engineer. Source is an engineering article, not a transcript; the text is a first-person spoken condensation of its guidance. Fill with the candidate's real project; do not claim the article's advice as the candidate's history."
+    },
+    {
+     "source": "Eugene Yan et al., What We Learned from a Year of Building with LLMs (O'Reilly Radar)",
+     "url": "https://oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/",
+     "quote": "close_paraphrase",
+     "text": "On the support-search tool I built, I used retrieval rather than fine-tuning. Retrieval is cheaper to keep current, because I just refresh the index, and quality depends on how relevant and detailed the retrieved documents are, so most of my time went into the documents. I kept each prompt small and doing one job. And I put evals first, since without them every change is a guess; I also did not treat an LLM judge as a silver bullet, so I spot-checked it by hand.",
+     "why_strong": "Gives a reasoned RAG-versus-fine-tuning choice with cost, names eval discipline and its limit.",
+     "fit": "engineer. Condensed from the article's claims (RAG relevance, cheaper index updates, small single-purpose prompts, 'LLM-as-Judge is not a silver bullet'). The 'support-search tool' is an illustrative slot, not a real claim: the candidate must substitute a real project."
+    },
+    {
+     "source": "Hello Interview, community question 'Tell me about a time you used LLMs to improve your efficiency at work'",
+     "url": "https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269",
+     "quote": "close_paraphrase",
+     "text": "I used an LLM to generate a list of likely boundary conditions and a rough test structure, then I reviewed every case, removed the ones that did not apply, and ran them against the code. It saved me time on the boring part, and I stayed responsible for whether the tests were right.",
+     "why_strong": "Shows verification and ownership, which the page names as the top priority.",
+     "fit": "engineer (junior level on the page; the page's opening clause, 'I used an LLM to generate a list of likely boundary conditions and a rough test structure', is verbatim, the rest is condensed). Small scope; use as the 'used it at work' variant, not as the build-an-agent answer."
+    }
+   ],
+   "copy_rules": [
+    "Lead with what you built and what it did, then how; one project, not a tool list. (synthesis; Hello Interview page: use the LLM 'with sound judgment and verification')",
+    "Say how you verified output; never imply you trusted the model blindly. (Hello Interview community page)",
+    "Start from the simplest approach and say why you stepped up. (Anthropic, Building effective agents: 'finding the simplest solution possible, and only increasing complexity when needed')",
+    "Mention one trade-off in cost, latency or quality. (interview-prep guidance from search listings; synthesis)",
+    "Use numbers as 'about'; speak 110 to 220 words; no blaming past employers. (synthesis)",
+    "Name only tools and results that are in the candidate's notes; leave a sentence out rather than invent one. (synthesis)"
+   ],
+   "slot_map": [
+    {
+     "slot": "project_one_liner",
+     "fills_step": "headline",
+     "from": "top_projects",
+     "fallback": "Ask for the one LLM or agent project; if none, answer with the learning-and-side-project version, never invent one."
+    },
+    {
+     "slot": "approach_choice",
+     "fills_step": "simplest_thing_first",
+     "from": "top_projects",
+     "fallback": "Leave out the sentence; keep the 'simplest first' framing generic."
+    },
+    {
+     "slot": "tech_stack",
+     "fills_step": "how_you_built_it",
+     "from": "skills",
+     "fallback": "Name only skills listed in the notes; otherwise say 'the standard model API and a vector store' only if the notes say so, else skip."
+    },
+    {
+     "slot": "verification",
+     "fills_step": "how_you_checked_it",
+     "from": "free_text",
+     "fallback": "Ask how it was checked; if unknown, leave out rather than claim an eval set."
+    },
+    {
+     "slot": "result",
+     "fills_step": "result_and_lesson",
+     "from": "top_projects",
+     "fallback": "Drop the number; state the outcome qualitatively or skip."
+    }
+   ],
+   "template": "I {project_one_liner}. I started with the simplest approach, {approach_choice}, and only added complexity where it was needed. On the build side I worked with {tech_stack}, and I kept prompts small and each tool clearly described. To check quality I {verification}, because I do not rely on the model to judge itself. The result was {result}. The trade-off I accepted was extra latency and cost in exchange for better answers, and next time I would set up the evaluation cases earlier.",
+   "anti_patterns": [
+    "Listing models and libraries without a project (Hello Interview: weak answers outsource thinking).",
+    "Pasting model output with no verification step (Hello Interview community page, poor answer).",
+    "Reaching for an agent when a prompt or fixed workflow would do (Anthropic, Building effective agents).",
+    "Reusing one story for every question (Exponent question page, candidate report: have distinct experiences with metrics)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.anthropic.com/engineering/building-effective-agents",
+     "title": "Anthropic, Building effective agents",
+     "read": "full"
+    },
+    {
+     "url": "https://oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/",
+     "title": "What We Learned from a Year of Building with LLMs (Part I)",
+     "read": "partial"
+    },
+    {
+     "url": "https://eugeneyan.com/writing/llm-patterns/",
+     "title": "Eugene Yan, Patterns for Building LLM-based Systems and Products",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.hellointerview.com/community/questions/llms-work-efficiency/cmpvaosa53rjr08ad7p5iw269",
+     "title": "Hello Interview community question, LLMs and work efficiency",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.aced.io/questions/7263",
+     "title": "Exponent (now aced.io) question, Describe your experience with LLMs",
+     "read": "partial"
+    }
+   ],
+   "fetch_notes": "Opened through a summarizing fetch tool, so verbatim quotes come from that tool's excerpts; all 'text' fields are close_paraphrase except the one clause noted. mentorcruise.com/questions/llm returned 403, dataford.io returned 429; both cited as not read. Exponent's question page showed no community answers; its advice is candidate reports only. No published first-person spoken answer for this question was found, so the examples are spoken condensations of engineering sources; Chip Huyen and Pragmatic Engineer were not opened.",
+   "type": "ai-llm-agents",
+   "corpus_file": "corpus/ai-llm-agents.jsonl",
+   "corpus_rows": 14
+  },
+  "clients-stakeholders": {
+   "id": "interview-clients-stakeholders",
+   "title": "Working with clients and non-technical stakeholders, and ambiguity",
+   "question_variants": [
+    "Tell me about a time you explained a technical concept to a non-technical stakeholder.",
+    "How do you work with clients or business stakeholders who aren't technical?",
+    "Tell me about a time the requirements were unclear or kept changing.",
+    "How do you handle a client who asks for something that isn't the right solution?",
+    "How do you make sure you build what the client actually needs?"
+   ],
+   "what_interviewer_scores": "Hello Interview (page read): the question is not testing how technical the concept was; strong answers optimize for what the listener needs to understand, weak ones for technical completeness. Chitamoor's prep guide (page read): engineering and business concerns connected, plain language without condescension, outcomes, risks and trade-offs over implementation detail. https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One sentence: who the stakeholder was and what they needed to decide or understand.",
+     "seconds": 10
+    },
+    {
+     "step": "stakes",
+     "say": "What was at stake for them in their terms (money, customers, deadline), not the technology.",
+     "seconds": 10
+    },
+    {
+     "step": "translation",
+     "say": "How I explained or clarified it: lead with the impact, one plain analogy or example, no jargon.",
+     "seconds": 25
+    },
+    {
+     "step": "check",
+     "say": "How I checked it landed (asked if it made sense, wrote a short summary they could reuse); for ambiguity, what I confirmed in writing.",
+     "seconds": 15
+    },
+    {
+     "step": "result",
+     "say": "The outcome they got, with an about-number if there is one.",
+     "seconds": 15
+    }
+   ],
+   "examples": [
+    {
+     "source": "Hello Interview community question: Explain a technical concept to non-technical stakeholders (junior-level 'great answer' summary)",
+     "url": "https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm",
+     "quote": "close_paraphrase",
+     "text": "A customer was getting two emails for one action. The support team kept asking me whether it was a bug. I told them, in plain words, that in some cases our system was treating one customer action like it happened twice. I wrote that up as a short summary, and support used it to answer customers while I fixed it.",
+     "why_strong": "The only fully verbatim phrase on the page is: 'I restarted and said that, in some cases, our system was treating one customer action like it happened twice.' The rest condenses the page's description (the answer ends with support using a written summary). Names the listener's need, not the code.",
+     "fit": "engineer (junior-level example on the page); the first-person text above is our condensation, not the page's full wording."
+    },
+    {
+     "source": "Chitamoor, interview-prep: communicate technical to non-technical (STAR response)",
+     "url": "https://chitamoor.github.io/interview-prep/category/communication-and-influence/q01_communicate_technical_to_non_technical",
+     "quote": "verbatim",
+     "text": "Today, a single bug can take down our entire platform. Think of it like a restaurant. ... Does that make sense, or should I go deeper on any part? ... The CFO later said it was the first time he'd understood why we needed a technical investment.",
+     "why_strong": "Leads with business impact, one analogy, an explicit comprehension check, and a result in the stakeholder's own words. Elisions (...) mark text we skipped; the sentences are the page's.",
+     "fit": "engineer; the page's sample is an engineering-to-CFO story. Verbatim fragments only, gaps between them not reproduced."
+    },
+    {
+     "source": "Jacob Kaplan-Moss, Interview questions: explain a topic (search listing only)",
+     "url": "https://jacobian.org/2021/feb/8/interview-questions-explain-a-topic/",
+     "quote": "close_paraphrase",
+     "text": "(not opened) Practice by explaining a foundational web concept first to a non-developer such as a designer or product manager, then to a peer.",
+     "why_strong": "Practice drill only. NOT an example answer; cited from search listing.",
+     "fit": "engineer; not read, do not quote."
+    }
+   ],
+   "copy_rules": [
+    "Open with the stakeholder and what they needed, not the technology (Hello Interview: you are not tested on how technical it was).",
+    "Lead with impact, then one plain analogy; no acronyms (Chitamoor; search-listing advice 'explain the value first').",
+    "Say how you checked it landed, in one sentence (Chitamoor: 'Does that make sense, or should I go deeper...').",
+    "For unclear requirements, say what you wrote down and who confirmed it (synthesis).",
+    "Never blame the client for vague requirements; say what you did to get clarity (synthesis).",
+    "End on the outcome for them, with about-numbers (synthesis)."
+   ],
+   "slot_map": [
+    {
+     "slot": "situation",
+     "fills_step": "headline",
+     "from": "top_projects",
+     "fallback": "Ask for one real client or stakeholder story; never invent one."
+    },
+    {
+     "slot": "stakeholder_need",
+     "fills_step": "stakes",
+     "from": "free_text",
+     "fallback": "Leave the stakes sentence out."
+    },
+    {
+     "slot": "result",
+     "fills_step": "result",
+     "from": "top_projects",
+     "fallback": "End with what the client could do afterwards, no number."
+    }
+   ],
+   "template": "On {situation}, the person I was working with wasn't technical and needed to {stakeholder_need}. The thing at stake for them was {stakes_in_their_terms}, so I started with that rather than how it worked. I explained it like {plain_analogy}, and then asked whether that made sense or if I should go further on any part. I also sent a short written summary so they could use it with their own people. {result}. That's how I usually work with clients: start from what they need, say it plainly, and confirm in writing.",
+   "anti_patterns": [
+    "Explaining everything in technical detail and calling it thorough (Hello Interview poor answer).",
+    "Stopping at 'I explained it simply' with no listener outcome (Hello Interview).",
+    "Condescending tone or jargon (Chitamoor).",
+    "Blaming the client for vague requirements (synthesis)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm",
+     "title": "Hello Interview community question",
+     "read": "partial"
+    },
+    {
+     "url": "https://chitamoor.github.io/interview-prep/category/communication-and-influence/q01_communicate_technical_to_non_technical",
+     "title": "Chitamoor interview-prep q01",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.greatfrontend.com/behavioral-interview-guidebook/collaboration",
+     "title": "GreatFrontEnd collaboration guide",
+     "read": "search_listing_only"
+    },
+    {
+     "url": "https://jacobian.org/2021/feb/8/interview-questions-explain-a-topic/",
+     "title": "Jacob Kaplan-Moss",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "GreatFrontEnd returned HTTP 429; not quoted. Fetch returns are model-summarized extracts, so quotes were taken from those extracts. Only 2 real examples; no example addresses ambiguous requirements; that part is synthesis. Both examples are engineer-oriented but short.",
+   "type": "clients-stakeholders",
+   "corpus_file": "corpus/clients-stakeholders.jsonl",
+   "corpus_rows": 26
+  },
+  "cloud-aws": {
+   "id": "interview-cloud-aws",
+   "title": "Describe your AWS and cloud experience (services, trade-offs, cost, incident)",
+   "question_variants": [
+    "Tell me about your experience with AWS.",
+    "Which AWS services have you used and why?",
+    "Tell me about a time you reduced cloud cost.",
+    "Describe a cloud incident you handled.",
+    "How do you decide between cost and reliability?"
+   ],
+   "what_interviewer_scores": "Interviewers look for specific details of your own accomplishments and honesty about what you do not know (Indeed, 7 AWS Interview Questions, https://ca.indeed.com/career-advice/interviewing/aws-interview-questions: 'Prepare to talk about specific details'; 'Be truthful'). The AWS Well-Architected Framework frames the substance: cost is balanced against security, reliability, performance and operational effort, and judged by business impact (https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One sentence: your cloud role and the kind of workload you ran on AWS, current role first.",
+     "seconds": 10
+    },
+    {
+     "step": "services_and_why",
+     "say": "Three or four services you actually used, each tied to what it was for.",
+     "seconds": 20
+    },
+    {
+     "step": "one_trade_off",
+     "say": "One decision where you balanced cost against reliability, performance or effort, and what you chose.",
+     "seconds": 20
+    },
+    {
+     "step": "cost_or_incident",
+     "say": "One concrete cost reduction or incident: what you saw, what you changed, how you verified.",
+     "seconds": 20
+    },
+    {
+     "step": "result_and_lesson",
+     "say": "Result as 'about' and one lesson or thing you would revisit.",
+     "seconds": 10
+    }
+   ],
+   "examples": [
+    {
+     "source": "Hackernoon, From $823 to $200: A Practical AWS Cost Optimization Case Study",
+     "url": "https://hackernoon.com/from-%24823-to-%24200-a-practical-aws-cost-optimization-case-study",
+     "quote": "close_paraphrase",
+     "text": "I started with the bill, not the servers. About two NAT gateways were a big slice of the fixed charges, so I targeted the hourly fees first, with three constraints: no long production downtime, keep a path to scaling, and no removals based on guesswork. I consolidated load balancers behind one per environment, right-sized the Fargate tasks after checking low CPU and memory, removed an idle Aurora reader, and made staging on-demand. I accepted trade-offs: single tasks mean brief interruptions on failure, and failover without a reader is slower. I projected roughly 73 to 77 percent lower spend and said plainly that it was an estimate until a full billing cycle confirmed it.",
+     "why_strong": "Starts from data, states constraints, names the trade-offs honestly, and labels the result as an estimate.",
+     "fit": "engineer (a first-person write-up by an infrastructure engineer; the text is a spoken condensation of it, not a transcript). Candidate must use their own project, not this one."
+    },
+    {
+     "source": "AWS Well-Architected Framework, Understanding trade-offs",
+     "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md",
+     "quote": "close_paraphrase",
+     "text": "On a past system we had a single-Region deployment to keep costs down, and a regional event caused a four-hour outage. I would frame the fix by business impact: moving to a multi-Region active-passive setup raised monthly cost, but it matched what customers and regulators expected. I would document the decision with the cost, the success metric and a date to revisit it, instead of just saying 'it's more reliable now'.",
+     "why_strong": "Ties a cost increase to business outcome and documents the decision with a review date.",
+     "fit": "general. The scenario (financial services app, four-hour disruption, multi-Region active-passive) is AWS's own illustrative case, not an engineer's real account; use only as a pattern for how to state a cost-versus-reliability trade-off, never as the candidate's history."
+    },
+    {
+     "source": "Indeed, 7 AWS Interview Questions (With Sample Answers and Tips)",
+     "url": "https://ca.indeed.com/career-advice/interviewing/aws-interview-questions",
+     "quote": "close_paraphrase",
+     "text": "For a non-essential background service I used spot instances because the work could be interrupted and the discount was worth it, while the customer-facing parts stayed on on-demand instances. That kept the cost down without risking the part users see.",
+     "why_strong": "Matches the instance pricing model to how critical the workload is.",
+     "fit": "engineer, but the page's sample answer is short and partly a definition; this text is a condensed version. Use only for the cost-trade-off beat."
+    }
+   ],
+   "copy_rules": [
+    "Lead with your role and workload, then services, each with its purpose. (synthesis; Indeed: prepare specific details)",
+    "Frame trade-offs by business impact, not by the cheapest option. (AWS Well-Architected, Understanding trade-offs)",
+    "Use one real number, said as 'about', and say if it is an estimate. (Hackernoon case study; synthesis)",
+    "Say what you verified before and after a change. (Hackernoon case study)",
+    "If you are unsure about a service, say so; do not bluff. (Indeed: 'Be truthful')",
+    "Keep to 110 to 220 words; no blaming past employers. (synthesis)"
+   ],
+   "slot_map": [
+    {
+     "slot": "cloud_role",
+     "fills_step": "headline",
+     "from": "current_role",
+     "fallback": "Leave out the title; say 'I run and maintain services on AWS' only if the notes show AWS work."
+    },
+    {
+     "slot": "services",
+     "fills_step": "services_and_why",
+     "from": "skills",
+     "fallback": "Name only services in the notes; if none listed, ask, never invent."
+    },
+    {
+     "slot": "trade_off",
+     "fills_step": "one_trade_off",
+     "from": "top_projects",
+     "fallback": "Skip the beat and say it generically in one clause."
+    },
+    {
+     "slot": "cost_or_incident",
+     "fills_step": "cost_or_incident",
+     "from": "free_text",
+     "fallback": "Ask for one real cost or incident story; if none, drop the step."
+    },
+    {
+     "slot": "result",
+     "fills_step": "result_and_lesson",
+     "from": "top_projects",
+     "fallback": "State the outcome without a number."
+    }
+   ],
+   "template": "I {cloud_role}, running workloads on AWS. The main services I used were {services}, each chosen for a specific job. One decision I weighed was {trade_off}: I balanced cost against reliability and chose based on what an outage would cost the business. On the cost and operations side, {cost_or_incident}. I checked the change in monitoring before and after rather than assuming it worked. The result was {result}, and one thing I would revisit is how often we review that decision as the system grows.",
+   "anti_patterns": [
+    "A feature list of services with no link to a business requirement (search-listing summary of Himalayas guidance; not opened).",
+    "Optimizing cost alone without naming the reliability or performance trade-off (AWS Well-Architected).",
+    "Bluffing on services you have not used (Indeed: 'Be truthful').",
+    "Quoting a savings figure as final before it is confirmed (Hackernoon case study treats its numbers as estimates)."
+   ],
+   "sources": [
+    {
+     "url": "https://ca.indeed.com/career-advice/interviewing/aws-interview-questions",
+     "title": "Indeed, 7 AWS Interview Questions (With Sample Answers and Tips)",
+     "read": "partial"
+    },
+    {
+     "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md",
+     "title": "AWS Well-Architected Framework, Understanding trade-offs",
+     "read": "full"
+    },
+    {
+     "url": "https://hackernoon.com/from-%24823-to-%24200-a-practical-aws-cost-optimization-case-study",
+     "title": "From $823 to $200, a practical AWS cost optimization case study",
+     "read": "partial"
+    }
+   ],
+   "fetch_notes": "Opened through a summarizing fetch tool; Indeed refused to reproduce more than a short excerpt, so its sample answer is paraphrased only. tealhq.com (cloud engineer and AWS pages) returned 403; levelup.gitconnected.com Lambda cold-start article returned 403; both not read. Exponent and interviewing.io have no AWS-specific page that I opened. No published spoken first-person AWS interview answer with a real incident was found; the incident beat has no verified example, so the incident slot relies on candidate notes only.",
+   "type": "cloud-aws",
+   "corpus_file": "corpus/cloud-aws.jsonl",
+   "corpus_rows": 23
+  },
+  "conflict": {
+   "id": "interview-conflict",
+   "title": "Conflict or disagreement with a teammate",
+   "question_variants": [
+    "Tell me about a time you disagreed with a teammate.",
+    "Tell me about a conflict with a coworker and how you resolved it.",
+    "Describe a technical disagreement and how you handled it.",
+    "Tell me about a time you had to work with a difficult person."
+   ],
+   "what_interviewer_scores": "Jacob Kaplan-Moss's interviewer guide looks for both points of view explained, a resolution both sides accept, \"we\" language and admitting your own position had drawbacks (https://jacobian.org/2021/feb/11/interview-questions-disagreement/). Hello Interview lists resolving conflicts as a scored competency and checks the story fits your level (https://hellointerview.com/blog/ace-faang-behavioral-interview). Google re:Work: every answer is graded on one scale against a rubric (https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One sentence: the disagreement, with whom (role only), and what was at stake.",
+     "seconds": 10
+    },
+    {
+     "step": "other_view",
+     "say": "State the other person's reasoning fairly.",
+     "seconds": 12
+    },
+    {
+     "step": "your_actions",
+     "say": "Talk to them directly first; shared goal; your evidence; listen; propose the joint path.",
+     "seconds": 30
+    },
+    {
+     "step": "outcome",
+     "say": "What shipped and how the working relationship changed; concede a point if true.",
+     "seconds": 15
+    },
+    {
+     "step": "lesson",
+     "say": "One thing you do differently now.",
+     "seconds": 8
+    }
+   ],
+   "examples": [
+    {
+     "source": "Hello Interview community, conflict with a coworker (labeled strong 1, bug-fix disagreement)",
+     "url": "https://www.hellointerview.com/community/questions/coworker-conflict-resolution/cm5ehcf6e0599838oop9wivfq",
+     "quote": "close_paraphrase",
+     "text": "On a small bug fix, a teammate and I disagreed about whether to patch the symptom quickly. I asked to talk one-on-one and learned they were blocked on something else. We agreed on a focused plan: a small patch now, and a documented follow-up for the deeper fix.",
+     "why_strong": "Direct conversation first, finds the real reason, ends in a documented plan. Page notes strong answers 'show initiative, self-awareness, and proportionate use of support' (reported as a quote by the fetch tool).",
+     "fit": "engineer, junior scope; paraphrase of the page's summary, only the first clause is reported as the page's wording."
+    },
+    {
+     "source": "Hello Interview community, teammate conflict (labeled great, checkout form validation)",
+     "url": "https://www.hellointerview.com/community/questions/teammates-conflict-resolution/cm6jwyl1100p7ui4bkmhhy3rt",
+     "quote": "close_paraphrase",
+     "text": "In my first months I disagreed with a teammate about how much validation a checkout-form fix needed before shipping. I talked it through with them and learned they were worried about a past production issue. We shipped a small fix covering the one high-risk case and logged the broader cleanup as a follow-up.",
+     "why_strong": "Learns the other person's reason, then splits the work so both concerns are met.",
+     "fit": "engineer; the fetch tool would not reproduce the page verbatim, so this is a close paraphrase."
+    },
+    {
+     "source": "AlgoMaster, conflict with teammate (clean version, Go vs Python)",
+     "url": "https://algomaster.io/learn/behavioral/conflict-with-teammate",
+     "quote": "close_paraphrase",
+     "text": "A teammate and I disagreed on Go versus Python for a new microservice. I started with a coffee conversation, showed benchmark data, and listened to their concern about maintaining an unfamiliar language. We settled on Python with a narrow async section, and I documented the performance tradeoff.",
+     "why_strong": "Evidence plus listening, a real concession, and a written tradeoff.",
+     "fit": "engineer; summary of a longer page answer."
+    }
+   ],
+   "copy_rules": [
+    "Pick a work disagreement where both sides are defensible; no villain (AlgoMaster).",
+    "Explain the other view fairly before yours (Kaplan-Moss).",
+    "Talk to them directly first; escalate only after trying (AlgoMaster, Hello Interview).",
+    "Bring evidence such as benchmarks or incident data, not opinion (AlgoMaster).",
+    "Concede one point and name any leftover cost; a too-clean ending sounds rehearsed (AlgoMaster).",
+    "Say we for the team and I for your actions; never blame an employer or person by name. (Amazon, Hello Interview substack)",
+    "Match scope to level; a peer tooling debate sounds underleveled at senior. (AlgoMaster)"
+   ],
+   "slot_map": [
+    {
+     "slot": "the_disagreement",
+     "fills_step": "headline",
+     "from": "free_text",
+     "fallback": "Ask for one real example; never invent."
+    },
+    {
+     "slot": "tech_stack",
+     "fills_step": "your_actions",
+     "from": "skills",
+     "fallback": "Describe generically as 'the approach'."
+    },
+    {
+     "slot": "current_role",
+     "fills_step": "headline",
+     "from": "current_role",
+     "fallback": "Say 'on a recent project'."
+    }
+   ],
+   "template": "On a recent project, a teammate and I disagreed about {the_disagreement}. Their concern was real: they were worried about risk and maintainability, and I wanted to move faster. I asked to talk one-on-one before it went into the review thread. We agreed on the shared goal, then I brought data from {tech_stack} while they explained what had gone wrong for them before. I gave up the part of my plan that carried the most risk, and they agreed to ship the smaller version first. It shipped on time, and we kept the larger cleanup as a follow-up. We work together well since, and I now ask for the other person's reason before I argue mine.",
+   "anti_patterns": [
+    "Claiming you have never had a conflict (AlgoMaster).",
+    "Using the story to prove you were right (AlgoMaster).",
+    "Escalating to a manager as the first move, or 'they would not listen' (Hello Interview, AlgoMaster).",
+    "Giving up to keep the peace, or resolving by avoidance or pulling rank (Kaplan-Moss).",
+    "Dismissive 'their side' language (Kaplan-Moss)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.hellointerview.com/community/questions/coworker-conflict-resolution/cm5ehcf6e0599838oop9wivfq",
+     "title": "Hello Interview, conflict with coworker",
+     "read": "full"
+    },
+    {
+     "url": "https://www.hellointerview.com/community/questions/teammates-conflict-resolution/cm6jwyl1100p7ui4bkmhhy3rt",
+     "title": "Hello Interview, teammate conflict",
+     "read": "full"
+    },
+    {
+     "url": "https://algomaster.io/learn/behavioral/conflict-with-teammate",
+     "title": "AlgoMaster, conflict with teammate",
+     "read": "partial"
+    },
+    {
+     "url": "https://jacobian.org/2021/feb/11/interview-questions-disagreement/",
+     "title": "Jacob Kaplan-Moss, interview questions on disagreement",
+     "read": "full"
+    },
+    {
+     "url": "https://hellointerview.com/blog/ace-faang-behavioral-interview",
+     "title": "Hello Interview, Ace FAANG behavioral",
+     "read": "full"
+    },
+    {
+     "url": "https://hellointerview.substack.com/p/how-behavioral-interviews-really",
+     "title": "Hello Interview, how behavioral interviews really work",
+     "read": "full"
+    },
+    {
+     "url": "https://www.aced.io/blog/the-complete-google-behavioral-interview-guide",
+     "title": "Exponent/Aced Google behavioral guide",
+     "read": "full"
+    },
+    {
+     "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices",
+     "title": "Google re:Work",
+     "read": "full"
+    },
+    {
+     "url": "https://www.techinterviewhandbook.org/behavioral-interview-questions/",
+     "title": "Tech Interview Handbook behavioral questions",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "Tech Interview Handbook 403 (not read). Amazon page gives no conflict guidance. Fetch tool summarizes pages, so no verbatim answers; all examples close_paraphrase, 45-70 words, below the 110-220 target. The Hello Interview checkout-form and bug-fix answers were summarized by the tool, not reproduced.",
+   "type": "conflict",
+   "corpus_file": "corpus/conflict.jsonl",
+   "corpus_rows": 18
+  },
+  "failure-mistake": {
+   "id": "interview-failure-mistake",
+   "title": "A failure or mistake",
+   "question_variants": [
+    "Tell me about a time you failed.",
+    "Tell me about a mistake you made and how you handled it.",
+    "Describe a time you shipped a bug to production.",
+    "What is the biggest mistake of your career?",
+    "Tell me about a decision you got wrong."
+   ],
+   "what_interviewer_scores": "Hello Interview scores an honest real mistake, clear ownership, diagnosis, corrective action and lasting change (https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd). Amazon says to bring up \"mistakes you've learned from\" and values genuine learning over perfect answers (https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "State the mistake plainly, in first person, early. No long setup.",
+     "seconds": 10
+    },
+    {
+     "step": "impact",
+     "say": "What broke and who it affected, in one sentence.",
+     "seconds": 8
+    },
+    {
+     "step": "responsibility_and_cause",
+     "say": "Your specific decision or assumption, and why it happened. No blame.",
+     "seconds": 15
+    },
+    {
+     "step": "containment_and_repair",
+     "say": "How you limited damage, told the right people, fixed it.",
+     "seconds": 20
+    },
+    {
+     "step": "permanent_change",
+     "say": "The check, test, review step or habit you added, and that it held since.",
+     "seconds": 20
+    }
+   ],
+   "examples": [
+    {
+     "source": "Hello Interview community, Tell me about a time you made a mistake (labeled strong 1, untested edge case in an API change)",
+     "url": "https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd",
+     "quote": "close_paraphrase",
+     "text": "I shipped a small API change and assumed existing validation covered every input. It passed my local tests, but a teammate found an edge case that saved bad data and blocked their work. I owned it right away, fixed the bug, added tests for the inputs I had missed, and asked that teammate to review the fix. I realized I had only tested the happy path and filled in requirement gaps myself instead of asking. Now I use a short input-handling checklist and ask clarifying questions earlier.",
+     "why_strong": "Specific error, consequence, fix, and a changed habit.",
+     "fit": "engineer, junior scope; the page text came through a summarizing fetch, so marked paraphrase."
+    },
+    {
+     "source": "Educative, Failure and Conflict Answers Without Blame (illustrative answer, DevOps)",
+     "url": "https://www.educative.io/courses/grokking-the-devops-engineer-interview/failure-and-conflict-answers-without-blame",
+     "quote": "close_paraphrase",
+     "text": "I approved a Friday deployment that included a database schema change. About 40 minutes after release, checkout requests started failing for some customers. I had approved it without confirming the rollback script was tested, so that gap was mine. Staging used a much smaller dataset than production, which hid the problem. I rolled back and watched error rates until they returned to baseline. Afterward I made a tested rollback a required pipeline check and set up a regular production-sized staging refresh.",
+     "why_strong": "Owns the gap, names contributing conditions without deflecting, ends with prevention.",
+     "fit": "engineer (DevOps); page labels it illustrative, and the fetch notes say the example may be the tool's own illustration, so treat as a shape not a quote."
+    },
+    {
+     "source": "DEV Community, How to Answer 'Tell Me About a Time You Failed' in a Tech Interview (production outage)",
+     "url": "https://dev.to/feng_zhang_cedb4581bee881/how-to-answer-tell-me-about-a-time-you-failed-in-a-tech-interview-1n05",
+     "quote": "close_paraphrase",
+     "text": "A database schema change I made broke an older service that depended on column order, and checkout was partly down for a short time. I rolled it back quickly and told the incident channel the change was mine. Afterward I built a pipeline step that tests schema changes against a production-like database.",
+     "why_strong": "Confesses early, protects users first, then fixes the system.",
+     "fit": "engineer; condensed from the page's summary, not verbatim."
+    }
+   ],
+   "copy_rules": [
+    "Name the mistake in the first sentence, using I (DEV Community, 'transparent confession').",
+    "Spend more time on repair and the permanent change than on the failure; about 20-30% failure, 20-30% response, 40-60% fix and lesson (DEV Community).",
+    "Own your specific part; name contributing conditions only without pointing fingers (Educative).",
+    "Pick a real mistake with some consequence, not a disguised strength (Hello Interview).",
+    "Make the lesson a concrete change, a checklist or test, not a slogan (AlgoMaster).",
+    "No blaming past employers or teammates (Hello Interview substack).",
+    "Say numbers as about. (synthesis)"
+   ],
+   "slot_map": [
+    {
+     "slot": "the_mistake",
+     "fills_step": "headline",
+     "from": "free_text",
+     "fallback": "Ask for one real mistake; never invent."
+    },
+    {
+     "slot": "tech_stack",
+     "fills_step": "responsibility_and_cause",
+     "from": "skills",
+     "fallback": "Leave out the sentence."
+    },
+    {
+     "slot": "current_role",
+     "fills_step": "headline",
+     "from": "current_role",
+     "fallback": "Say 'in a recent project'."
+    }
+   ],
+   "template": "In my work as {current_role}, I made a mistake: {the_mistake}. It affected users for a short time, about a few hours. The cause was my own assumption. I had tested the main path and not the edge cases. As soon as I saw it, I told my lead, fixed it, and checked for similar cases. Then I added a test and a review step so the same kind of issue gets caught before release. Since then that check has caught problems twice, and I now ask clarifying questions earlier instead of filling gaps myself.",
+   "anti_patterns": [
+    "Fake failure or humblebrag, like caring too much (AlgoMaster, Hello Interview).",
+    "Blame shifting to team, process or externals (AlgoMaster).",
+    "Vague learning like 'plan better' (AlgoMaster).",
+    "A tidy redemption arc with no cost sounds rehearsed (AlgoMaster).",
+    "A disaster so large it raises judgment concerns, or claiming you never failed (AlgoMaster)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd",
+     "title": "Hello Interview, made a mistake",
+     "read": "full"
+    },
+    {
+     "url": "https://algomaster.io/learn/behavioral/time-when-you-failed",
+     "title": "AlgoMaster, time you failed",
+     "read": "partial"
+    },
+    {
+     "url": "https://dev.to/feng_zhang_cedb4581bee881/how-to-answer-tell-me-about-a-time-you-failed-in-a-tech-interview-1n05",
+     "title": "DEV Community failure guide",
+     "read": "full"
+    },
+    {
+     "url": "https://www.educative.io/courses/grokking-the-devops-engineer-interview/failure-and-conflict-answers-without-blame",
+     "title": "Educative, failure and conflict without blame",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview",
+     "title": "Amazon leadership principles interview",
+     "read": "full"
+    },
+    {
+     "url": "https://www.aced.io/blog/the-complete-google-behavioral-interview-guide",
+     "title": "Exponent/Aced Google behavioral guide",
+     "read": "full"
+    },
+    {
+     "url": "https://hellointerview.substack.com/p/how-behavioral-interviews-really",
+     "title": "Hello Interview, how behavioral interviews really work",
+     "read": "full"
+    },
+    {
+     "url": "https://levelup.gitconnected.com/the-production-incident-question-in-senior-interviews-how-to-answer-it-78c4e82fdf96",
+     "title": "LevelUp, production incident question",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "LevelUp/gitconnected returned 403 (not quoted). Tech Interview Handbook 403. AlgoMaster full sample answers are premium. No verbatim answers captured; all examples are close_paraphrase because the fetch tool summarizes. Source examples are 50-100 words, shorter than the 110-220 target.",
+   "type": "failure-mistake",
+   "corpus_file": "corpus/failure-mistake.jsonl",
+   "corpus_rows": 14
+  },
+  "hard-technical-problem": {
+   "id": "interview-hard-technical-problem",
+   "title": "Hardest technical problem / project you are proud of",
+   "question_variants": [
+    "Tell me about the hardest technical problem you have solved.",
+    "Tell me about your most challenging project.",
+    "What project are you most proud of?",
+    "Tell me about a technical challenge you faced and how you overcame it.",
+    "Describe a time the plan broke and you had to adapt."
+   ],
+   "what_interviewer_scores": "Hello Interview (https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u) lists clarity under ambiguity, ownership and perseverance, a challenge that is credible for your level, tradeoffs and judgment, and concrete reflection. For debugging-style stories it adds disciplined root-cause work and evidence the fix worked (https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6). Amazon asks for \"I\" over \"we\" and quantified results (https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "Name the project and why it was hard in one sentence: the stakes, the constraint, what would break if nothing changed.",
+     "seconds": 12
+    },
+    {
+     "step": "your_role_and_ambiguity",
+     "say": "State your own role and the unclear or broken part; how you turned it into concrete next steps.",
+     "seconds": 12
+    },
+    {
+     "step": "actions_and_tradeoffs",
+     "say": "Two or three actions in order, the option you rejected and why, what you protected and what you let go. Use I.",
+     "seconds": 30
+    },
+    {
+     "step": "result_with_numbers",
+     "say": "Before and after, with about-numbers; who used it.",
+     "seconds": 12
+    },
+    {
+     "step": "lesson",
+     "say": "One concrete habit or technique you now use.",
+     "seconds": 8
+    }
+   ],
+   "examples": [
+    {
+     "source": "Hello Interview community, Tell me about your most challenging project (labeled strong answer, internal support dashboard)",
+     "url": "https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u",
+     "quote": "close_paraphrase",
+     "text": "I had never owned a feature across backend and UI, and the request was vague. I met with a support teammate and wrote down the exact questions the dashboard needed to answer, then built a small first version to confirm I was solving the right problem. When I found that one service's data lagged and made the page misleading, I traced the cause and added a freshness indicator instead of implying real-time data.",
+     "why_strong": "Turns ambiguity into concrete questions, validates early, and states a tradeoff openly.",
+     "fit": "engineer, junior-level scope; the page's wording was returned condensed by the fetch tool, so treat as paraphrase. Only the excerpt 'I started by meeting with one support teammate, writing down the exact questions they needed' was reported as verbatim."
+    },
+    {
+     "source": "Hello Interview community, Tell me about a technical challenge you faced (labeled strong, debugging)",
+     "url": "https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6",
+     "quote": "close_paraphrase",
+     "text": "An endpoint I owned failed only for certain customer names, even though normal test data passed. I compared a failing request with a passing one, built a minimal reproduction, and traced it to a formatting step that dropped characters. I fixed the logic, added a regression test with the exact failing case, and had a teammate check my reasoning before merging.",
+     "why_strong": "Shows a repeatable debugging process: reproduce, isolate, confirm cause, lock in with a test.",
+     "fit": "engineer, junior-level; paraphrase of the page's summary, not a full spoken answer."
+    },
+    {
+     "source": "Exponent (now Aced), The Complete Google Behavioral Interview Guide (example outline, hardest-project)",
+     "url": "https://www.aced.io/blog/the-complete-google-behavioral-interview-guide",
+     "quote": "close_paraphrase",
+     "text": "We had six weeks to migrate a payments service while two senior engineers disagreed on the architecture. I set a decision deadline, ran a short design review with explicit tradeoffs, and asked each engineer to own one milestone. We finished on time with no payment failures in the first month.",
+     "why_strong": "Names the constraint, the decision mechanism, and a measurable outcome.",
+     "fit": "engineer, mid/senior scope; this is an outline on the page, not a full answer; fetched via the old tryexponent URL which redirected."
+    }
+   ],
+   "copy_rules": [
+    "Open with the stakes and the constraint, not the backstory (Hello Interview, https://hellointerview.substack.com/p/how-behavioral-interviews-really).",
+    "Say I for your own actions, we only for team results (Amazon, aboutamazon.com interview guide).",
+    "Spend most of the time on your actions and the tradeoff you made, not on how hard it was (AlgoMaster, https://algomaster.io/learn/behavioral/delivering-under-challenge).",
+    "Give a before-and-after with about-numbers; if no exact numbers, use relative terms (Hello Interview substack).",
+    "Pick a challenge that fits your level; not a trivial task (Hello Interview community page).",
+    "End with one concrete habit you kept.",
+    "Professional register, 45-90 seconds spoken. (synthesis)"
+   ],
+   "slot_map": [
+    {
+     "slot": "project_name_and_stakes",
+     "fills_step": "headline",
+     "from": "top_projects",
+     "fallback": "Ask for the project; never invent one."
+    },
+    {
+     "slot": "tech_stack",
+     "fills_step": "actions_and_tradeoffs",
+     "from": "skills",
+     "fallback": "Leave out the stack mention."
+    },
+    {
+     "slot": "biggest_result",
+     "fills_step": "result_with_numbers",
+     "from": "top_projects",
+     "fallback": "Say the outcome in words without a number."
+    },
+    {
+     "slot": "domain",
+     "fills_step": "headline",
+     "from": "domain",
+     "fallback": "Omit the domain."
+    }
+   ],
+   "template": "The hardest problem I have worked on was {project_name_and_stakes}. The difficulty was that the requirements were unclear and the constraint was tight. I owned the work, and first I pinned down exactly what had to be true for it to count as done. Then I did two things: I built a small first version to test the riskiest part using {tech_stack}, and I chose one approach over another because it was easier to roll back, accepting a slower first release. {biggest_result}. What I took from it is to validate the riskiest assumption early, and I still start projects that way.",
+   "anti_patterns": [
+    "Describing suffering instead of strategy, such as 'I did not sleep for a week' (AlgoMaster).",
+    "Hiding tradeoffs by claiming nothing was sacrificed (AlgoMaster).",
+    "Mostly following existing patterns and asking a teammate each time; shows no independent problem-solving (Hello Interview, labeled weak).",
+    "Guessing until tests pass with no root cause (Hello Interview, labeled weak)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u",
+     "title": "Hello Interview, Tell me about your most challenging project",
+     "read": "full"
+    },
+    {
+     "url": "https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6",
+     "title": "Hello Interview, technical challenge you faced",
+     "read": "full"
+    },
+    {
+     "url": "https://algomaster.io/learn/behavioral/delivering-under-challenge",
+     "title": "AlgoMaster, delivering under challenge",
+     "read": "partial"
+    },
+    {
+     "url": "https://hellointerview.substack.com/p/how-behavioral-interviews-really",
+     "title": "Hello Interview, How behavioral interviews really work",
+     "read": "full"
+    },
+    {
+     "url": "https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview",
+     "title": "Amazon, leadership principles interview",
+     "read": "full"
+    },
+    {
+     "url": "https://www.aced.io/blog/the-complete-google-behavioral-interview-guide",
+     "title": "Exponent/Aced, Complete Google behavioral guide",
+     "read": "full"
+    },
+    {
+     "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices",
+     "title": "Google re:Work structured interviewing",
+     "read": "full"
+    },
+    {
+     "url": "https://www.techinterviewhandbook.org/behavioral-interview/",
+     "title": "Tech Interview Handbook behavioral",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "Tech Interview Handbook returned 403 (not read). The first re:Work URL returned 404; the intl guide URL worked. The fetch tool summarizes pages, so almost all example text is close_paraphrase, not verbatim. Source examples are shorter than 110 words; the spoken-length target is met by the template. Only three examples found; no senior-level full spoken answer found.",
+   "type": "hard-technical-problem",
+   "corpus_file": "corpus/hard-technical-problem.jsonl",
+   "corpus_rows": 18
+  },
+  "leadership-no-authority": {
+   "id": "interview-leadership-no-authority",
+   "title": "Leading without authority, influencing",
+   "question_variants": [
+    "Tell me about a time you led without authority.",
+    "Tell me about a time you influenced someone who disagreed with you.",
+    "How do you get buy-in for a technical decision?",
+    "Tell me about a time you pushed back on a design."
+   ],
+   "what_interviewer_scores": "AceRound (page read) lists five scored parts: real stakes and a deadline, named resistance, a concrete lever (data, pilot, trade), a measurable outcome, and a retrospective note. https://www.aceround.app/blog/influence-without-authority-interview-answer/ Chitamoor: persuasion, data and relationships over title; listen first, advocate second.",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One sentence: who I needed to persuade and what for.",
+     "seconds": 10
+    },
+    {
+     "step": "resistance",
+     "say": "Who disagreed and why their view made sense from where they sat.",
+     "seconds": 15
+    },
+    {
+     "step": "lever",
+     "say": "What I did: data, prototype, pilot, or a trade, not just talking.",
+     "seconds": 25
+    },
+    {
+     "step": "outcome",
+     "say": "What changed, measurable.",
+     "seconds": 15
+    },
+    {
+     "step": "retrospective",
+     "say": "One thing I'd do earlier or differently.",
+     "seconds": 10
+    }
+   ],
+   "examples": [
+    {
+     "source": "AceRound, influence without authority interview answer (software engineer example)",
+     "url": "https://www.aceround.app/blog/influence-without-authority-interview-answer/",
+     "quote": "close_paraphrase",
+     "text": "A senior engineer on another team proposed a shared caching layer for a feature I owned. I was fairly sure it would introduce a race condition under our traffic pattern. Instead of arguing it in the design review, I built a small load-test prototype over two days that reproduced it under realistic concurrency. I shared the repro and a proposed lock strategy, and he agreed to add the fix before we merged. In hindsight, I should have raised the traffic-pattern concern earlier in the design doc phase.",
+     "why_strong": "Evidence instead of argument, a concrete lever, a clear outcome and an honest retrospective. Fragments are verbatim from the page, joined with minimal connectors.",
+     "fit": "engineer"
+    },
+    {
+     "source": "Chitamoor, interview-prep q02 influence without authority",
+     "url": "https://chitamoor.github.io/interview-prep/category/communication-and-influence/q02_influence_without_authority",
+     "quote": "verbatim",
+     "text": "I couldn't mandate anything—I had to persuade. I started by understanding each team's motivations. When we had a recommendation, I socialized it informally before the formal review so no one was surprised.",
+     "why_strong": "Names the no-authority constraint, listens first, and aligns people before the formal meeting.",
+     "fit": "engineer (cross-team platform story); fragments only."
+    },
+    {
+     "source": "Tech Interview (techinterview.org), What senior engineers say differently in behavioral rounds",
+     "url": "https://www.techinterview.org/post/3233476405/senior-engineers-behavioral-interview-answers/?format=md",
+     "quote": "verbatim",
+     "text": "You found the one engineer who thought the project was a bad idea.",
+     "why_strong": "A strong answer finds and understands the main objector, and the page says to state the lesson as a behavior you now do differently.",
+     "fit": "engineer; a description of a good answer, not a full answer."
+    }
+   ],
+   "copy_rules": [
+    "Name the person who disagreed and say why they had a fair point (AceRound).",
+    "Use evidence or a small pilot, not persuasion alone (AceRound, Chitamoor).",
+    "Listen to motivations first; frame the proposal around their goals (Chitamoor).",
+    "Align people before the formal meeting (Chitamoor).",
+    "End with a lesson stated as something you now do (techinterview.org).",
+    "Keep to one story, 45-90 seconds (synthesis)."
+   ],
+   "slot_map": [
+    {
+     "slot": "disagreement",
+     "fills_step": "resistance",
+     "from": "top_projects",
+     "fallback": "Ask for a real disagreement; don't invent a person."
+    },
+    {
+     "slot": "lever",
+     "fills_step": "lever",
+     "from": "skills",
+     "fallback": "Say 'I tested it and showed the result' only if notes support a test."
+    },
+    {
+     "slot": "outcome",
+     "fills_step": "outcome",
+     "from": "top_projects",
+     "fallback": "State the decision that changed, no number."
+    }
+   ],
+   "template": "On {disagreement}, I didn't have the authority to decide, and the other person had a reasonable view from where they sat. Rather than argue it, I {lever} and showed them the result. They agreed, and {outcome}. Looking back, I'd raise it earlier in the design stage. In general I try to understand what each person cares about first, then bring evidence they can look at themselves.",
+   "anti_patterns": [
+    "A vague 'I explained my view' with no lever (AceRound).",
+    "Taking all the credit (search-listing guidance).",
+    "Treating the other person as the problem (synthesis)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.aceround.app/blog/influence-without-authority-interview-answer/",
+     "title": "AceRound",
+     "read": "partial"
+    },
+    {
+     "url": "https://chitamoor.github.io/interview-prep/category/communication-and-influence/q02_influence_without_authority",
+     "title": "Chitamoor q02",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.techinterview.org/post/3233476405/senior-engineers-behavioral-interview-answers/?format=md",
+     "title": "techinterview.org",
+     "read": "partial"
+    },
+    {
+     "url": "https://sheldonwangrjt.github.io/interviews/behavioral-leading-without-authority",
+     "title": "Sheldon Wang",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "sheldonwangrjt.github.io returned 404. Fetched pages are model-extracted fragments, not full text. AceRound text is stitched from verbatim fragments, so marked close_paraphrase. Two full examples plus one partial.",
+   "type": "leadership-no-authority",
+   "corpus_file": "corpus/leadership-no-authority.jsonl",
+   "corpus_rows": 15
+  },
+  "logistics": {
+   "id": "interview-logistics",
+   "title": "Logistics on a recruiter screen (location, authorization, start date, travel, availability)",
+   "question_variants": [
+    "Where are you located / are you open to relocating?",
+    "Are you authorized to work in the US, and will you need sponsorship?",
+    "When can you start?",
+    "Are you able to travel / what hours can you work?",
+    "Are you currently employed / what's your notice period?"
+   ],
+   "what_interviewer_scores": "The recruiter has to record a fact. PracHub (page read): 'This is a check the recruiter has to record. Decide which facts they need, and stop there.' https://prachub.com/interview-questions/recruiter-screen-current-work-what-you-want-next-level-and-work-authorization Formation: be ready with a clear response to availability. https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions",
+   "structure": [
+    {
+     "step": "answer",
+     "say": "The fact asked, in one plain sentence. Nothing else.",
+     "seconds": 5
+    },
+    {
+     "step": "one_clarifier",
+     "say": "Only if the answer depends on it: one short qualifier (a time window, a notice period).",
+     "seconds": 5
+    },
+    {
+     "step": "hand_back",
+     "say": "Return the turn: a question about the role or a line on the work. Never repeat the fact.",
+     "seconds": 5
+    }
+   ],
+   "examples": [
+    {
+     "source": "CodeSignal, Recruiter Screens in Practice: basic qualifications",
+     "url": "https://codesignal.com/learn/courses/recruiter-screens-in-practice/lessons/understanding-recruiter-screens-and-basic-qualifications",
+     "quote": "verbatim",
+     "text": "Yes, I am authorized and do not require sponsorship.",
+     "why_strong": "One sentence answers both halves of the question. Page guidance: be direct and honest.",
+     "fit": "general. For location the same page gives 'Yes, for the right opportunity.' to a relocation question; that adds a hedge, so do not copy it when the fact is simply yes or no."
+    },
+    {
+     "source": "Himalayas, When can you start?",
+     "url": "https://himalayas.app/advice/when-can-you-start",
+     "quote": "verbatim",
+     "text": "I would need to give my current employer two weeks' notice after accepting a written offer. Does that fit the timeline you have in mind?",
+     "why_strong": "A fact plus a hand-back question. For uncertain dates the page's line is: 'My likely start window is two to three weeks after accepting an offer.'; for someone between roles: 'I can start as soon as the next work week if that fits your timeline.'",
+     "fit": "general; not engineer-specific."
+    },
+    {
+     "source": "Formation, Software engineer's guide to common recruiter questions",
+     "url": "https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions",
+     "quote": "verbatim",
+     "text": "Be ready with a clear response, especially if you're currently employed or have any commitments.",
+     "why_strong": "Advice, not an answer: prepare the start-date line in advance. The page has no location or authorization answer.",
+     "fit": "engineer; guidance only."
+    }
+   ],
+   "copy_rules": [
+    "Answer the question asked, plainly, once, then stop (kit interview-recruiter-screen rule 1; PracHub 'and stop there').",
+    "No unprompted concession: don't volunteer flexibility, deadlines or gaps (kit interview-recruiter-screen, Qureshi).",
+    "State the fact as a person would say it: 'I'm in {city}, so I work {zone} hours.' Not a clipped fragment (kit rule 3).",
+    "End by returning to the role: one question about the work (kit rule 4; Himalayas hand-back).",
+    "Be direct and honest on authorization; never guess (CodeSignal; Himalayas).",
+    "Have the start-date line ready before the call (Formation)."
+   ],
+   "slot_map": [
+    {
+     "slot": "city_and_hours",
+     "fills_step": "answer",
+     "from": "free_text",
+     "fallback": "Ask for the current location and working hours; don't guess."
+    },
+    {
+     "slot": "authorization_status",
+     "fills_step": "answer",
+     "from": "free_text",
+     "fallback": "Ask; do not state a status that is not in notes."
+    },
+    {
+     "slot": "start_window",
+     "fills_step": "answer",
+     "from": "free_text",
+     "fallback": "Say 'about two weeks after an offer' only if notes allow; else ask."
+    }
+   ],
+   "template": "{fact_sentence} {optional_one_qualifier} What does the day-to-day on this team look like? Fact lines: location, I'm in {city_and_hours}. Authorization, {authorization_status}. Start, about {start_window} after an offer.",
+   "anti_patterns": [
+    "Volunteering extra flexibility or a floor nobody asked for (kit interview-recruiter-screen).",
+    "Offering the fact twice or restating it after the recruiter has noted it (synthesis).",
+    "Guessing at authorization or dates (Himalayas).",
+    "Telling a recruiter you can start immediately when it isn't true (Cake, from search listing)."
+   ],
+   "sources": [
+    {
+     "url": "https://codesignal.com/learn/courses/recruiter-screens-in-practice/lessons/understanding-recruiter-screens-and-basic-qualifications",
+     "title": "CodeSignal recruiter screens",
+     "read": "partial"
+    },
+    {
+     "url": "https://himalayas.app/advice/when-can-you-start",
+     "title": "Himalayas",
+     "read": "partial"
+    },
+    {
+     "url": "https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions",
+     "title": "Formation",
+     "read": "partial"
+    },
+    {
+     "url": "https://prachub.com/interview-questions/recruiter-screen-current-work-what-you-want-next-level-and-work-authorization",
+     "title": "PracHub recruiter screen",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.themuse.com/advice/when-can-you-start-interview-question",
+     "title": "The Muse",
+     "read": "search_listing_only"
+    },
+    {
+     "url": "https://www.glassdoor.com/blog/guide/date-available-for-work/",
+     "title": "Glassdoor",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "The Muse, Glassdoor, Indeed (screening and availability pages) returned 403/404; not quoted. Formation does not cover location or authorization (confirmed). No source found with real engineer answers for travel or hours, so those rely on the kit rules. Template is deliberately short; it extends, and does not contradict, kit interview-recruiter-screen (answer asked question only, plainly, once).",
+   "type": "logistics",
+   "corpus_file": "corpus/logistics.jsonl",
+   "corpus_rows": 7
+  },
+  "questions-to-ask": {
+   "id": "interview-questions-to-ask",
+   "title": "Questions to ask the interviewer or recruiter",
+   "question_variants": [
+    "Do you have any questions for me?",
+    "What would you like to know about the team?",
+    "Anything you want to ask about the role?",
+    "Any questions about the company?"
+   ],
+   "what_interviewer_scores": "Interest in the role and judgment. Tech Interview Handbook's author notes that candidates with no questions may come across as less interested in the role (https://techinterviewhandbook.org/questions-to-ask, search listing only, page 403). freeCodeCamp advises asking only questions whose answers affect your decision (https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "Ask 2 or 3 questions matched to who is in the room.",
+     "seconds": 5
+    },
+    {
+     "step": "role_question",
+     "say": "One on the work: what the first months or biggest challenge look like.",
+     "seconds": 15
+    },
+    {
+     "step": "team_question",
+     "say": "One on team process: code review, deploys, onboarding.",
+     "seconds": 15
+    },
+    {
+     "step": "process_question",
+     "say": "Confirm next steps and timeline before ending.",
+     "seconds": 10
+    }
+   ],
+   "examples": [
+    {
+     "source": "freeCodeCamp (Amber Wilkie), Twelve questions to ask at tech interviews",
+     "url": "https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/",
+     "quote": "verbatim",
+     "text": "What is the hiring process? / Tell me a little about the tech team. / What are the biggest challenges for this role? / Describe the code review process. / What are the plans for onboarding new hires?",
+     "why_strong": "Questions sorted by stage: screener, technical, final. Joined fragments from the page's list.",
+     "fit": "engineer. These are questions, not a spoken paragraph."
+    },
+    {
+     "source": "Arc.dev, 31 Questions to Ask at an Interview for Software Development Jobs",
+     "url": "https://arc.dev/talent-blog/questions-to-ask-at-an-interview/",
+     "quote": "verbatim",
+     "text": "Why is this job open? / How big is the team and what does it look like? / How are projects planned and prioritized? / Where is your tech debt and are you doing anything to address it? / What excites you the most about the company's future?",
+     "why_strong": "Mix of role, team, process, and company; includes the early why is the job open.",
+     "fit": "engineer."
+    },
+    {
+     "source": "DEV Community (Educative), best questions to ask in software engineering interviews",
+     "url": "https://dev.to/educative/the-best-questions-to-ask-during-software-engineering-interviews-59e2",
+     "quote": "verbatim",
+     "text": "What do day-to-day tasks look like for a software engineer on the team? / How are decisions made within the team? Is it a top-down approach or more collaborative? / Can you describe the deployment process and release cycles?",
+     "why_strong": "Grouped by culture, team, stack, growth, performance, vision.",
+     "fit": "engineer."
+    }
+   ],
+   "copy_rules": [
+    "Ask 2 or 3, not all (freeCodeCamp: only questions whose answers matter).",
+    "Match to the audience; no technical questions to a non-technical screener, no pay questions to peers (freeCodeCamp, Arc).",
+    "Skip compensation and vacation early (Arc).",
+    "Confirm next steps before closing (freeCodeCamp).",
+    "Follow up on the why behind answers (Arc).",
+    "Synthesis: say each question in one spoken sentence, no preamble."
+   ],
+   "slot_map": [
+    {
+     "slot": "interviewer_role",
+     "fills_step": "headline",
+     "from": "free_text",
+     "fallback": "Ask a general role question."
+    },
+    {
+     "slot": "stack_detail",
+     "fills_step": "team_question",
+     "from": "posting",
+     "fallback": "Ask about code review and deploys without naming a stack."
+    },
+    {
+     "slot": "stage",
+     "fills_step": "process_question",
+     "from": "free_text",
+     "fallback": "Ask about next steps."
+    }
+   ],
+   "template": "Thanks, I have a couple. First, what does success look like in the first few months for someone in this role? Second, how does the team handle {stack_detail}, for example code review and releases? And last, what are the next steps and timeline from here?",
+   "anti_patterns": [
+    "No questions at all (Tech Interview Handbook, from listing).",
+    "Asking questions just for the sake of it (Arc).",
+    "Compensation or vacation too early (Arc).",
+    "Wrong audience for the question (Arc, freeCodeCamp)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/",
+     "title": "freeCodeCamp twelve questions",
+     "read": "full"
+    },
+    {
+     "url": "https://arc.dev/talent-blog/questions-to-ask-at-an-interview/",
+     "title": "Arc.dev 31 questions",
+     "read": "full"
+    },
+    {
+     "url": "https://dev.to/educative/the-best-questions-to-ask-during-software-engineering-interviews-59e2",
+     "title": "Educative on DEV",
+     "read": "full"
+    },
+    {
+     "url": "https://techinterviewhandbook.org/questions-to-ask",
+     "title": "Tech Interview Handbook questions to ask",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "techinterviewhandbook.org 403, so only its search snippet is cited. Examples are question lists, not 45-90s paragraphs. WebFetch returns model-summarized text; quotes unchecked against raw page.",
+   "type": "questions-to-ask",
+   "corpus_file": "corpus/questions-to-ask.jsonl",
+   "corpus_rows": 9
+  },
+  "salary": {
+   "id": "interview-salary",
+   "title": "Salary question on a recruiter call",
+   "see_map_entry": "interview-salary-deflect",
+   "question_variants": [
+    "What are your salary expectations?",
+    "What are you making now?",
+    "What range are you looking for?"
+   ],
+   "what_interviewer_scores": "The recruiter is qualifying you against a budget, not testing you. Whoever names a number first loses information (interviewing.io, https://interviewing.io/blog/negotiate-salary-recruiter).",
+   "structure": [
+    {
+     "step": "deflect_current_pay",
+     "say": "Decline to share current pay, warmly, in one sentence.",
+     "seconds": 8
+    },
+    {
+     "step": "no_number_yet",
+     "say": "Say you do not have a specific number and want to learn the role first.",
+     "seconds": 8
+    },
+    {
+     "step": "ask_range",
+     "say": "If pushed, ask for their range and say whether it is in the ballpark.",
+     "seconds": 10
+    },
+    {
+     "step": "back_to_scope",
+     "say": "Return to the work: one question about the role.",
+     "seconds": 8
+    }
+   ],
+   "examples": [
+    {
+     "source": "Josh Doody, The Dreaded Salary Question (level 1)",
+     "url": "https://fearlesssalarynegotiation.com/the-dreaded-salary-question/",
+     "quote": "close_paraphrase",
+     "text": "I'd rather not share my current salary, and I don't have a specific number in mind yet. I'd like to learn more about the role first.",
+     "why_strong": "Does not name a number, stays positive, redirects to fit.",
+     "fit": "general"
+    },
+    {
+     "source": "Josh Doody, The Dreaded Salary Question (level 2)",
+     "url": "https://fearlesssalarynegotiation.com/the-dreaded-salary-question/",
+     "quote": "close_paraphrase",
+     "text": "It sounds like you're trying to qualify me for a salary range. If you want to tell me what that range is, I'm happy to tell you if it's in the ballpark.",
+     "why_strong": "Hands the number back to the party who holds the budget.",
+     "fit": "general"
+    },
+    {
+     "source": "interviewing.io, How to negotiate salary with a recruiter",
+     "url": "https://interviewing.io/blog/negotiate-salary-recruiter",
+     "quote": "close_paraphrase",
+     "text": "I don't have the data yet to give you a number I'd stand behind. I'd rather understand the role and then talk before anything is decided.",
+     "why_strong": "Frames the delay as diligence and promises a later conversation.",
+     "fit": "general"
+    }
+   ],
+   "copy_rules": [
+    "Never name a number first and never give current pay (Doody; interviewing.io).",
+    "If the posting shows a range, confirming it is in the ballpark is not a concession: say it once, warmly, then move to scope.",
+    "Never say a figure below the posted range; never 'upper end' unprompted (see kit entry interview-salary-deflect)."
+   ],
+   "slot_map": [
+    {
+     "slot": "posted_range",
+     "fills_step": "ask_range",
+     "from": "posting",
+     "fallback": "omit; ask for their range"
+    }
+   ],
+   "template": "I'd rather not share my current pay, and I don't have a specific number in mind yet. I'd like to understand the scope first. If you can share the range for the role, I'm happy to tell you whether it's in the ballpark. What does the day to day look like?",
+   "anti_patterns": [
+    "Naming a number first",
+    "Giving current salary",
+    "Volunteering a floor or flexibility"
+   ],
+   "sources": [
+    {
+     "url": "https://fearlesssalarynegotiation.com/the-dreaded-salary-question/",
+     "title": "The Dreaded Salary Question",
+     "read": "partial"
+    },
+    {
+     "url": "https://interviewing.io/blog/negotiate-salary-recruiter",
+     "title": "Negotiate salary with a recruiter",
+     "read": "partial"
+    }
+   ],
+   "fetch_notes": "Condensed from the already-merged map entry interview-salary-deflect (PR 13).",
+   "type": "salary",
+   "corpus_file": "corpus/salary.jsonl",
+   "corpus_rows": 17
+  },
+  "system-design-screen": {
+   "id": "interview-system-design-screen",
+   "title": "System design walk-through at screen level (45 to 90 seconds spoken)",
+   "question_variants": [
+    "How would you design a rate limiter?",
+    "Walk me through how you would design this system at a high level.",
+    "Design a URL shortener.",
+    "How would you architect this feature end to end?",
+    "What are the main components and one trade-off?"
+   ],
+   "what_interviewer_scores": "Interviewers want a workable design, clear requirements and explicit trade-offs, not a perfect solution (Exponent system design intro, https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture: 'Interviewers don't expect you to create a 100% perfect solution'; 'Explicitly communicate your tradeoff considerations'). Hello Interview's delivery framework scores clear requirements first, then a high-level design that satisfies the API (https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery).",
+   "structure": [
+    {
+     "step": "restate_and_requirements",
+     "say": "Restate the system in one line and give two or three requirements, functional and one or two non-functional with a number if you can.",
+     "seconds": 15
+    },
+    {
+     "step": "core_components",
+     "say": "Name the main components in data-flow order: entry point, service, storage, cache or queue.",
+     "seconds": 25
+    },
+    {
+     "step": "one_trade_off",
+     "say": "Pick one decision and say both sides and why you chose one (for example fail open versus fail closed, consistency versus availability).",
+     "seconds": 20
+    },
+    {
+     "step": "scale_and_check_in",
+     "say": "One sentence on how it scales or what breaks first, then ask whether to go deeper.",
+     "seconds": 15
+    }
+   ],
+   "examples": [
+    {
+     "source": "Hello Interview, Design a Rate Limiter",
+     "url": "https://hellointerview.substack.com/p/design-a-rate-limiter",
+     "quote": "close_paraphrase",
+     "text": "I would clarify first: the system should identify clients by user ID, IP or API key, limit requests by configurable rules, and add less than about five milliseconds per check. For the design, the limiter sits at the edge, in the API gateway or load balancer, and holds per-client state against the rules. I would use a token bucket, and the main decision is bucket size and refill rate. The failure trade-off is what happens if the limiter goes down: failing open risks overloading the backend, failing closed can take the API offline, so I would fail open for most traffic and alert. Want me to go deeper on the shared counter store?",
+     "why_strong": "Quantified non-functional requirement, components in flow order, one stated trade-off with both sides, and a check-in.",
+     "fit": "engineer. Condensed from the article's requirements, component placement, token bucket choice and fail open/closed discussion; 'I would fail open and alert' is the condenser's illustrative pick, not in the source."
+    },
+    {
+     "source": "interviewing.io, System Design Interview guide (part three)",
+     "url": "https://interviewing.io/guides/system-design-interview/part-three",
+     "quote": "close_paraphrase",
+     "text": "Before I draw anything, I'd like to pin down the requirements as a black box: what the service has to do, not how. Then, do you want me to do the math on scale or skip it? I will keep numbers round. For the design I'll start with storage and then the services that connect it to the API. I am thinking out loud, so tell me where to go deeper. One trade-off: with a relational database I get a stricter schema but I scale up before out, and I would accept that at this size.",
+     "why_strong": "Separates requirements from design, asks about the math, and states the cost of a choice.",
+     "fit": "engineer. The guide's phrasings ('Do you want me to do the math or do you want me to skip it?', 'I'm going to start drawing some boxes. I'm just thinking out loud for now') are adapted; the answer text itself is condensed, not a verbatim transcript. Screen-level length requires trimming the dialogue."
+    },
+    {
+     "source": "Exponent, system design interview framework (intro to architecture)",
+     "url": "https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture",
+     "quote": "close_paraphrase",
+     "text": "I'll clarify the problem before designing. At a high level: clients call an API, a service handles the request, and a data store and cache sit behind it. The decision I want to flag is cache versus consistency: serving from cache is faster, but data can be stale, and I would accept that for reads and keep writes consistent. If we scale, the first bottleneck is the database, so I'd add read replicas. Should I expand on any of that?",
+     "why_strong": "Names the tradeoff aloud, identifies the first bottleneck, and checks in with the interviewer.",
+     "fit": "general. The source gives the framework and advice, not a sample answer; this text is a synthesized illustration of the advice and is not a quote from a real candidate."
+    }
+   ],
+   "copy_rules": [
+    "Clarify requirements before designing; keep the list short. (Hello Interview: a long list 'will hurt you more than it will help you')",
+    "Make non-functional requirements specific with a number. (Hello Interview delivery page; rate limiter article)",
+    "Name components in data-flow order and keep complexity out until asked. (Hello Interview: 'Stay focused! It's incredibly common for candidates to start layering on complexity too early')",
+    "Say your trade-off out loud, with both sides. (Exponent: 'Explicitly communicate your tradeoff considerations'; interviewing.io: 'no such thing as a free lunch')",
+    "Check in with the interviewer instead of talking over them. (Hello Interview deep dives; Exponent check-in advice)",
+    "At screen level, stay at 110 to 220 words and only claim systems and scale numbers in the candidate's notes. (synthesis)"
+   ],
+   "slot_map": [
+    {
+     "slot": "system_being_designed",
+     "fills_step": "restate_and_requirements",
+     "from": "posting",
+     "fallback": "Use the interviewer's own prompt; do not guess the system."
+    },
+    {
+     "slot": "requirements",
+     "fills_step": "restate_and_requirements",
+     "from": "free_text",
+     "fallback": "Derive from the interviewer's prompt only; ask a clarifying question instead."
+    },
+    {
+     "slot": "components_and_stack",
+     "fills_step": "core_components",
+     "from": "skills",
+     "fallback": "Use generic components (API, service, database, cache); name a specific product only if the notes list it."
+    },
+    {
+     "slot": "trade_off",
+     "fills_step": "one_trade_off",
+     "from": "top_projects",
+     "fallback": "Use a generic trade-off tied to the prompt; do not claim you made it in a past job."
+    },
+    {
+     "slot": "past_scale_reference",
+     "fills_step": "scale_and_check_in",
+     "from": "top_projects",
+     "fallback": "Leave the sentence out; never invent traffic numbers."
+    }
+   ],
+   "template": "Let me restate it: we are designing {system_being_designed}. The key requirements are {requirements}, and the one that shapes the design is the non-functional one. The main components, in order of the data flow, are {components_and_stack}. The decision I would flag is {trade_off}: one side is faster or simpler, the other is safer or more consistent, and I would choose based on what matters most here. As it scales, the first thing I would watch is the data store. Would you like me to go deeper on any part?",
+   "anti_patterns": [
+    "Jumping straight into the design before clarifying requirements (Exponent: clarify first).",
+    "A long requirements list (Hello Interview).",
+    "Layering on complexity too early (Hello Interview).",
+    "Talking over the interviewer during deep dives (Hello Interview).",
+    "Presenting a choice without its cost (interviewing.io: 'no such thing as a free lunch')."
+   ],
+   "sources": [
+    {
+     "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery",
+     "title": "Hello Interview, System Design in a Hurry, delivery framework",
+     "read": "full"
+    },
+    {
+     "url": "https://hellointerview.substack.com/p/design-a-rate-limiter",
+     "title": "Hello Interview, Design a Rate Limiter",
+     "read": "partial"
+    },
+    {
+     "url": "https://interviewing.io/guides/system-design-interview/part-three",
+     "title": "interviewing.io, System Design Interview guide, part three",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.aced.io/courses/software-engineering/system-design-interviews/intro-architecture",
+     "title": "Exponent (aced.io), system design intro architecture",
+     "read": "partial"
+    }
+   ],
+   "fetch_notes": "Opened through a summarizing fetch tool. techinterviewhandbook.org/system-design returned 403 and was not read. tryexponent.com URLs redirect to aced.io (the pages cited are the redirected ones). No transcript of a spoken 45-90 second system design answer was found in any source; all three example texts are spoken condensations of written material, and the third is explicitly a synthesis of advice rather than a real answer. Framework timings (Hello Interview: requirements about 5 min, high-level design 10-15 min) are full-interview timings, so screen level is a compressed form.",
+   "type": "system-design-screen",
+   "corpus_file": "corpus/system-design-screen.jsonl",
+   "corpus_rows": 17
+  },
+  "tell-me-about-yourself": {
+   "id": "interview-tell-me-about-yourself",
+   "title": "Tell me about yourself (present, past, future)",
+   "question_variants": [
+    "Tell me about yourself.",
+    "Walk me through your background.",
+    "Give me a quick intro.",
+    "Tell me about your experience.",
+    "What brings you to this conversation?"
+   ],
+   "what_interviewer_scores": "An opener where fit may already be judged (LHH, from search listing: https://www.lhh.com/en-us/insights/how-to-answer-tell-me-about-yourself-interview-question-tech). Codecademy frames it as a test of how you handle an open-ended question and how well you communicate, not a request for your life story (https://www.codecademy.com/resources/blog/tell-me-about-yourself-interview-question). Tech Interview Handbook self-introduction page was 403, so no claim is drawn from it.",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "Current title, scope and main tools in one sentence (present).",
+     "seconds": 15
+    },
+    {
+     "step": "proof",
+     "say": "One or two past projects with the challenge, your decision and a quantified result.",
+     "seconds": 30
+    },
+    {
+     "step": "previous_context",
+     "say": "One line on the earlier background that explains how you got here, only if relevant.",
+     "seconds": 10
+    },
+    {
+     "step": "future",
+     "say": "Next one to two years and why this role and company fit.",
+     "seconds": 20
+    }
+   ],
+   "examples": [
+    {
+     "source": "ClimbTheLadder, How to Answer Tell Me About Yourself as a Software Engineer",
+     "url": "https://climbtheladder.com/how-to-answer-tell-me-about-yourself",
+     "quote": "verbatim",
+     "text": "I am a Senior Backend Engineer currently maintaining high-traffic microservices using Go and PostgreSQL. ... reduced latency by 45%",
+     "why_strong": "Title, scope and stack in the first sentence, then a quantified result. Page advises about half the time on the present role, about 30% on one or two past wins, rest on goals.",
+     "fit": "engineer. Only fragments were returned by the fetch; the rest of the page's sample is not quoted."
+    },
+    {
+     "source": "AlgoMaster, Tell Me About Yourself",
+     "url": "https://algomaster.io/learn/behavioral/tell-me-about-yourself",
+     "quote": "verbatim",
+     "text": "I'm currently a Senior Software Engineer at ShopGrid, a retail tech company. A project I'm particularly proud of is one I recently led to re-architect our payment processing API ... Before that, I worked at XYZ Tech, where I optimized our order management system to reduce processing time by 30% ... I'm excited about this role at [Company] because it combines my experience in building reliable backend systems",
+     "why_strong": "Clean present, past, future with current role first and a number on the past item; about 30 seconds per part, 60 to 90 total.",
+     "fit": "engineer. Joined fragments from the page, ellipses mark omitted text; ShopGrid and XYZ Tech are the page's placeholders."
+    },
+    {
+     "source": "AlgoMaster, Tell Me About Yourself (full sample excerpts)",
+     "url": "https://algomaster.io/learn/behavioral/tell-me-about-yourself",
+     "quote": "verbatim",
+     "text": "I'm a full-stack software engineer with 6 years of experience building web applications ... I work at Acme Inc., where I lead a small team developing our customer dashboard ... built a real-time analytics platform that processed 5 million events daily and improved data query performance by 40% ... I believe my experience with both frontend and backend systems will help drive your upcoming product launch.",
+     "why_strong": "Years, role and current work up front, a measured result, and a closing line tied to the employer's need.",
+     "fit": "engineer. Excerpts only."
+    },
+    {
+     "source": "Wellfound, Here's how to answer Tell me about yourself",
+     "url": "https://wellfound.com/blog/tell-me-about-yourself-interview-question",
+     "quote": "verbatim",
+     "text": "Since graduating from college, I've had seven years of experience as a data scientist. ... I hope to progress my career in the next few years by obtaining a PhD in data science",
+     "why_strong": "Years then future goal, short.",
+     "fit": "technical but data scientist, not software engineer; the page's junior example is a full-stack developer but its excerpt is thin. Use for structure only."
+    }
+   ],
+   "copy_rules": [
+    "Open with the current role, then past, then future (Indeed-style present-past-future; Wellfound, AlgoMaster, ClimbTheLadder all use it).",
+    "Keep it 60 to 90 seconds (ClimbTheLadder, AlgoMaster).",
+    "Pick one or two relevant projects; do not recite the resume (Codecademy, Wellfound).",
+    "Quantify one result, said as about N (AlgoMaster, ClimbTheLadder).",
+    "Do not list every technology used (ClimbTheLadder).",
+    "End on why this role, tied to the company's work (AlgoMaster, Wellfound).",
+    "Do not complain about the current job (Wellfound).",
+    "Synthesis: tune depth to audience; recruiter short and keyword-focused, technical peer more architecture (ClimbTheLadder)."
+   ],
+   "slot_map": [
+    {
+     "slot": "current_role",
+     "fills_step": "headline",
+     "from": "current_role",
+     "fallback": "Ask for title and scope; never invent a title."
+    },
+    {
+     "slot": "tech_stack",
+     "fills_step": "headline",
+     "from": "skills",
+     "fallback": "Leave out the stack clause."
+    },
+    {
+     "slot": "biggest_result",
+     "fills_step": "proof",
+     "from": "top_projects",
+     "fallback": "Describe the project without a number; never invent a figure."
+    },
+    {
+     "slot": "years",
+     "fills_step": "headline",
+     "from": "years",
+     "fallback": "Omit the years clause."
+    },
+    {
+     "slot": "why_this_role",
+     "fills_step": "future",
+     "from": "posting",
+     "fallback": "Say the role matches the work done, no invented company facts."
+    }
+   ],
+   "template": "I'm {current_role}, {years} working with {tech_stack}. Right now I {current_scope}. One thing I'm proud of: {biggest_result}. Before that I {previous_context}, which is how I got into {domain}. Next, I want to {next_goal}, and that's why {why_this_role} caught my attention. I'd be glad to go deeper on any of that.",
+   "anti_patterns": [
+    "Walking through the resume in order (Codecademy, Wellfound, Built In).",
+    "Going past 90 seconds (ClimbTheLadder).",
+    "Listing every technology (ClimbTheLadder).",
+    "A generic answer not tailored to the job (ClimbTheLadder, AlgoMaster).",
+    "Complaining about the current job or raising compensation (Wellfound)."
+   ],
+   "sources": [
+    {
+     "url": "https://climbtheladder.com/how-to-answer-tell-me-about-yourself",
+     "title": "ClimbTheLadder software engineer intro",
+     "read": "full"
+    },
+    {
+     "url": "https://algomaster.io/learn/behavioral/tell-me-about-yourself",
+     "title": "AlgoMaster tell me about yourself",
+     "read": "full"
+    },
+    {
+     "url": "https://wellfound.com/blog/tell-me-about-yourself-interview-question",
+     "title": "Wellfound tell me about yourself",
+     "read": "full"
+    },
+    {
+     "url": "https://www.codecademy.com/resources/blog/tell-me-about-yourself-interview-question",
+     "title": "Codecademy tell me about yourself",
+     "read": "full"
+    },
+    {
+     "url": "https://builtin.com/job-interview/tell-me-about-yourself",
+     "title": "Built In tell me about yourself",
+     "read": "full"
+    },
+    {
+     "url": "https://www.lhh.com/en-us/insights/how-to-answer-tell-me-about-yourself-interview-question-tech",
+     "title": "LHH tech tell me about yourself",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "403: techinterviewhandbook.org/self-introduction, themuse.com. 404: indeed.com URL, hellointerview.com/blog/tell-me-about-yourself, rework.withgoogle.com guide URLs. interviewing.io page had no examples. WebFetch returns model-summarized text, so quotes are short fragments the tool reported as verbatim; none were checked against the raw page. Big Interview, Exponent, Pragmatic Engineer not opened.",
+   "type": "tell-me-about-yourself",
+   "corpus_file": "corpus/tell-me-about-yourself.jsonl",
+   "corpus_rows": 17
+  },
+  "why-leaving": {
+   "id": "interview-why-leaving",
+   "title": "Why are you leaving / what are you looking for",
+   "question_variants": [
+    "Why are you leaving your current job?",
+    "Why are you looking?",
+    "Why did you leave your last role?",
+    "What are you looking for in your next role?",
+    "What would make you leave?"
+   ],
+   "what_interviewer_scores": "Whether your reasons are pull factors toward this role, not complaints. Codecademy: \"It's wise to focus on pull factors, especially where there are elements of the new job description\" (https://www.codecademy.com/resources/blog/?p=15294). Dev.to notes interviewers may read negativity as a sign you'll speak poorly of them later (https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "Current role first, one neutral sentence on what it has given you.",
+     "seconds": 15
+    },
+    {
+     "step": "pull",
+     "say": "What you want to build or learn next, naming specific technologies or scope.",
+     "seconds": 25
+    },
+    {
+     "step": "link",
+     "say": "How this role offers that, from the posting.",
+     "seconds": 15
+    },
+    {
+     "step": "close",
+     "say": "Brief positive note and what you'd bring.",
+     "seconds": 5
+    }
+   ],
+   "examples": [
+    {
+     "source": "Codecademy, Why are you leaving your current job (back-end engineer sample)",
+     "url": "https://www.codecademy.com/resources/blog/?p=15294",
+     "quote": "verbatim",
+     "text": "I've been working as a Back-End Engineer in a small startup, which has pushed me to be self-sufficient and learn a lot on my own. I'm excited about working in a more established engineering organization, where I'll have more resources, opportunities to learn from Senior Engineers, and exposure to other architecture models.",
+     "why_strong": "Positive on the past, pull factors only, ties to what the new employer offers.",
+     "fit": "engineer. Page text split in segments by tool, joined here."
+    },
+    {
+     "source": "DEV Community (shrinithi), Why are you leaving the job",
+     "url": "https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj",
+     "quote": "verbatim",
+     "text": "I'm excited about cloud-native technologies and want to work with teams building microservices at scale.",
+     "why_strong": "Names specific technology and a direction instead of a complaint.",
+     "fit": "engineer. Other lines there are one-sentence fragments; this is one of four short examples."
+    }
+   ],
+   "copy_rules": [
+    "Say what you are moving toward, not what is wrong (Codecademy, Dev.to, Hays from listing).",
+    "Do not call the manager difficult, the pay poor or the work dull (Dev.to).",
+    "Name specific technologies or scope you want (Dev.to).",
+    "Stay truthful; reasons can be checked (Coursera).",
+    "Keep it brief (Coursera).",
+    "Tie it to the role's posting (Codecademy)."
+   ],
+   "slot_map": [
+    {
+     "slot": "current_role",
+     "fills_step": "headline",
+     "from": "current_role",
+     "fallback": "Say 'my current work' and skip the title."
+    },
+    {
+     "slot": "next_growth",
+     "fills_step": "pull",
+     "from": "skills",
+     "fallback": "Ask what he wants to learn; do not invent."
+    },
+    {
+     "slot": "role_detail",
+     "fills_step": "link",
+     "from": "posting",
+     "fallback": "Leave out the link sentence."
+    }
+   ],
+   "template": "I've enjoyed my time as {current_role}; it taught me {what_learned}. What I'm looking for now is {next_growth}. This role looks like that, especially {role_detail}. So it's less about leaving and more about moving toward that work.",
+   "anti_patterns": [
+    "Blaming the manager, pay or boredom (Dev.to, Career Karma from listing).",
+    "Saying you want an easier job (Career Karma, search listing only).",
+    "A long account of problems at the last job (Career Karma listing, Coursera).",
+    "Exaggerating or bending the truth (Coursera)."
+   ],
+   "sources": [
+    {
+     "url": "https://www.codecademy.com/resources/blog/?p=15294",
+     "title": "Codecademy leaving current job",
+     "read": "full"
+    },
+    {
+     "url": "https://dev.to/shrinithi/why-are-you-leaving-the-job-interview-question-that-breaks-developers-9mj",
+     "title": "DEV why are you leaving",
+     "read": "full"
+    },
+    {
+     "url": "https://www.coursera.org/articles/reasons-for-leaving-a-job",
+     "title": "Coursera reasons for leaving",
+     "read": "full"
+    },
+    {
+     "url": "https://www.hays.com.au/career-advice/interview-tips/leaving-current-job-explanation",
+     "title": "Hays sample answers",
+     "read": "search_listing_only"
+    },
+    {
+     "url": "https://careerkarma.com/blog/?p=17818",
+     "title": "Career Karma",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "Nodeflair 403. Only two engineer examples, both short; the second is a one-liner fragment, so spoken-length examples are thin. Tell the reader the 45-90s template is synthesis. WebFetch returns model-summarized text; quotes unchecked against raw page.",
+   "type": "why-leaving",
+   "corpus_file": "corpus/why-leaving.jsonl",
+   "corpus_rows": 10
+  },
+  "why-this-role-company": {
+   "id": "interview-why-this-role-company",
+   "title": "Why this role and why this company",
+   "question_variants": [
+    "Why do you want to work here?",
+    "Why this role?",
+    "Why are you interested in this company?",
+    "What do you know about us?",
+    "Why us?"
+   ],
+   "what_interviewer_scores": "Whether you want this job specifically, not any job. Codecademy's talent director: \"We don't want to hire people that want any job — we want people that want this job\" (https://www.codecademy.com/resources/blog/company-mission-interview-question). Built In adds that they look for real knowledge of the product and its problems (https://builtin.com/job-interview/why-do-you-want-work-here).",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One specific thing about the product, mission or problem that draws you.",
+     "seconds": 15
+    },
+    {
+     "step": "proof",
+     "say": "One accomplishment of yours that connects to that problem.",
+     "seconds": 25
+    },
+    {
+     "step": "role_fit",
+     "say": "What about this role (from the posting) fits your next step.",
+     "seconds": 15
+    },
+    {
+     "step": "close",
+     "say": "What you would contribute, phrased as teamwork.",
+     "seconds": 10
+    }
+   ],
+   "examples": [
+    {
+     "source": "Robert Half, How to answer Why do you want to work here",
+     "url": "https://www.roberthalf.com/ca/en/insights/landing-job/how-to-answer-why-do-you-want-to-work-here",
+     "quote": "verbatim",
+     "text": "I am excited about the opportunity to join XYZ Company as a Software Developer ... In my previous role as a Software Engineer at ABC Tech in Toronto, I led a team in developing a new feature ... I am confident that my ability to write clean, efficient code, solve complex problems",
+     "why_strong": "Role named, one past accomplishment, skills matched to the job. Weakness: opens on excitement, not a company specific.",
+     "fit": "engineer. Fragments only; it is the one engineer-written sample found."
+    },
+    {
+     "source": "Built In, How to Answer Why Do You Want to Work Here",
+     "url": "https://builtin.com/job-interview/why-do-you-want-work-here",
+     "quote": "verbatim",
+     "text": "I'm a user of [the product] and I really believe in the fact that it's going to change the game ... I understand the issues you're trying to solve, and I believe I can help because I have intimate knowledge of the product.",
+     "why_strong": "Product-user specifics. The page also describes two FeatureBase engineers citing the open source product and the same problems (described, not quoted).",
+     "fit": "general; page has no engineer sample. Note the page warns against sounding like a savior, so pair with team framing."
+    }
+   ],
+   "copy_rules": [
+    "Name a specific product, mission or problem; no generic praise like 'I appreciate your values' (Robert Half, Built In).",
+    "Back it with one accomplishment of yours (Built In).",
+    "Frame it as what you'd add to the team, not what you'd fix alone (Built In).",
+    "Do not lead with pay, perks or needing a job (Built In, Zippia from listing).",
+    "Do not imply the role is a stepping stone (Built In).",
+    "Synthesis: one company fact must come from the posting or a page actually read; if none, say less."
+   ],
+   "slot_map": [
+    {
+     "slot": "company_fact",
+     "fills_step": "headline",
+     "from": "company_research",
+     "fallback": "Use a fact from the posting; if none, skip the company sentence and speak to the role only."
+    },
+    {
+     "slot": "related_win",
+     "fills_step": "proof",
+     "from": "top_projects",
+     "fallback": "Leave out the proof sentence."
+    },
+    {
+     "slot": "role_detail",
+     "fills_step": "role_fit",
+     "from": "posting",
+     "fallback": "Ask for the posting; do not invent duties."
+    },
+    {
+     "slot": "tech_stack",
+     "fills_step": "role_fit",
+     "from": "skills",
+     "fallback": "Omit."
+    }
+   ],
+   "template": "What draws me is {company_fact}. I've worked on something close to that: {related_win}. And the role itself, {role_detail}, is the kind of work I want more of, especially with {tech_stack}. I'd see myself helping the team with that, and I'd learn a lot from the people already doing it.",
+   "anti_patterns": [
+    "Generic praise that fits any company (Robert Half, Built In).",
+    "Mentioning only salary or commute (Robert Half, Built In).",
+    "Negativity about past employers (Robert Half).",
+    "Sounding like a savior with heavy I statements (Built In).",
+    "Stepping stone framing (Built In)."
+   ],
+   "sources": [
+    {
+     "url": "https://builtin.com/job-interview/why-do-you-want-work-here",
+     "title": "Built In why do you want to work here",
+     "read": "full"
+    },
+    {
+     "url": "https://www.roberthalf.com/ca/en/insights/landing-job/how-to-answer-why-do-you-want-to-work-here",
+     "title": "Robert Half why work here",
+     "read": "full"
+    },
+    {
+     "url": "https://www.codecademy.com/resources/blog/company-mission-interview-question",
+     "title": "Codecademy company mission question",
+     "read": "full"
+    }
+   ],
+   "fetch_notes": "Only one engineer sample (Robert Half) and one general. Could not find a second real engineer-written example; none padded. Tech Interview Handbook, Exponent, Big Interview not opened. WebFetch returns model-summarized text; quotes unchecked against raw page.",
+   "type": "why-this-role-company",
+   "corpus_file": "corpus/why-this-role-company.jsonl",
+   "corpus_rows": 12
+  },
+  "working-independently": {
+   "id": "interview-working-independently",
+   "title": "Working independently, remote and async, ownership",
+   "question_variants": [
+    "Tell me about a time you worked independently.",
+    "How do you stay productive and self-directed working remotely?",
+    "Tell me about a time you took ownership of something without being asked.",
+    "How do you manage your time and priorities without close supervision?",
+    "How do you keep people informed when you work async?"
+   ],
+   "what_interviewer_scores": "Upwork and We Work Remotely guidance (search listing only) says interviewers check you can work autonomously, prioritize and meet goals without office structure. Huntr (page read): independence should still show accountability, i.e. how you kept stakeholders informed. https://huntr.co/interview-questions/autonomy",
+   "structure": [
+    {
+     "step": "headline",
+     "say": "One sentence: what I owned end to end, by myself.",
+     "seconds": 10
+    },
+    {
+     "step": "situation",
+     "say": "Brief context: why nobody was directing it.",
+     "seconds": 10
+    },
+    {
+     "step": "steps_alone",
+     "say": "The decisions and steps I took without waiting for direction, and how I prioritized.",
+     "seconds": 25
+    },
+    {
+     "step": "staying_visible",
+     "say": "How I kept the other side informed (written updates, demos, a plan up front).",
+     "seconds": 15
+    },
+    {
+     "step": "result",
+     "say": "Concrete outcome, and what I'd do the same next time.",
+     "seconds": 15
+    }
+   ],
+   "examples": [
+    {
+     "source": "Huntr, 50 Interview Questions About Autonomy",
+     "url": "https://huntr.co/interview-questions/autonomy",
+     "quote": "verbatim",
+     "text": "Given complete autonomy, I conducted research, designed the process, and created all necessary materials",
+     "why_strong": "States full ownership in the first clause and lists steps taken alone. Only this fragment is verbatim; the page's example is a non-engineering onboarding project.",
+     "fit": "general; not an engineer's story. Technique only."
+    },
+    {
+     "source": "Hello Interview community question: Take ownership beyond assigned responsibilities (page guidance and a paraphrased example)",
+     "url": "https://www.hellointerview.com/community/questions/cross-team-initiative/cm5ya8daj004irfqr4mygiseu",
+     "quote": "close_paraphrase",
+     "text": "New hires were losing time to outdated setup docs. I asked my tech lead if I could spend part of a sprint on it, watched new hires to find where the guide failed, updated and tested it, and added a verification checklist. The next new hire finished setup on day one, and the team kept maintaining the guide.",
+     "why_strong": "Takes initiative but asks first, defines what done looks like, and ends with a result. The page itself marks its example as paraphrased; this is that paraphrase in first person.",
+     "fit": "engineer (junior)."
+    },
+    {
+     "source": "Huntr advice on the same page",
+     "url": "https://huntr.co/interview-questions/autonomy",
+     "quote": "close_paraphrase",
+     "text": "Pick a project you owned in full and say so; describe the steps you took alone, then the measurable result; mention how you kept stakeholders informed.",
+     "why_strong": "Structure advice, not an answer.",
+     "fit": "general"
+    }
+   ],
+   "copy_rules": [
+    "Name what you owned in the first sentence (Huntr).",
+    "Describe your own steps and decisions, not the team's (Huntr).",
+    "Say how you kept stakeholders informed; independence includes accountability (Huntr).",
+    "Show judgment about boundaries: coordinate, do not bypass owners (Hello Interview).",
+    "One story only, short (Huntr).",
+    "Don't claim you work well alone if you don't; use a real story (FlexJobs via search listing; synthesis)."
+   ],
+   "slot_map": [
+    {
+     "slot": "owned_work",
+     "fills_step": "headline",
+     "from": "top_projects",
+     "fallback": "Ask for one project owned end to end; leave out otherwise."
+    },
+    {
+     "slot": "tools_and_cadence",
+     "fills_step": "staying_visible",
+     "from": "skills",
+     "fallback": "Say 'written updates' generically; do not name tools not in notes."
+    },
+    {
+     "slot": "result",
+     "fills_step": "result",
+     "from": "top_projects",
+     "fallback": "State what shipped, no number."
+    }
+   ],
+   "template": "A good example is {owned_work}, which I owned end to end. Nobody was directing the day-to-day, so I broke it into steps, decided the order, and made the calls as I went. To keep the client in the loop I sent {tools_and_cadence} so they always knew where it stood and could redirect me early. {result}. I'm comfortable running my own work remotely, and I make sure people never have to ask me for status.",
+   "anti_patterns": [
+    "Implying you had no team or never needed input (search-listing guidance).",
+    "No concrete result (Huntr).",
+    "Rescuing incompetent people or bypassing ownership boundaries (Hello Interview)."
+   ],
+   "sources": [
+    {
+     "url": "https://huntr.co/interview-questions/autonomy",
+     "title": "Huntr autonomy",
+     "read": "partial"
+    },
+    {
+     "url": "https://huntr.co/interview-questions/working-independently",
+     "title": "Huntr working independently",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.hellointerview.com/community/questions/cross-team-initiative/cm5ya8daj004irfqr4mygiseu",
+     "title": "Hello Interview ownership",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.aced.io/questions/6383/describe-working-independently-experience",
+     "title": "Exponent/aced question 6383",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.themuse.com/advice/interview-questions-remote-work",
+     "title": "The Muse remote questions",
+     "read": "search_listing_only"
+    }
+   ],
+   "fetch_notes": "The Muse 403. Exponent redirected to aced.io and showed no answers. Huntr extracts are fragmentary and non-engineering. Only one real engineer example (Hello Interview, paraphrase); I could not find a second verbatim engineer answer.",
+   "type": "working-independently",
+   "corpus_file": "corpus/working-independently.jsonl",
+   "corpus_rows": 17
+  }
+ }
+}
