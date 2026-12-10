@@ -8398,6 +8398,90 @@ entries:
   tags: [ui, screenshots, vizier]
   ring: adopt
   role: prior_art
+- id: ui-playwright-visual-comparisons
+  domain: ui
+  feeds: [platform]
+  target: "Playwright visual comparisons (toHaveScreenshot)"
+  kind: repo
+  status: candidate
+  evidence: unread
+  pointers:
+    docs:
+    - https://playwright.dev/docs/test-snapshots
+    - https://github.com/microsoft/playwright
+  copy: "Apache-2.0. Screenshot-diff every upgraded screen against a committed baseline in CI, so a restyle that moves pixels fails loudly. Use with the desk screenshot flow."
+  caveat: "Licence and API from the maintainers' public docs as known 2026-12-10; LICENSE file not opened by this run. Confirm before adopting."
+  decided_where: Tyler 12-10 'We can add more to the resource kit as well' (UTO-11837)
+  last_checked: '2026-12-10'
+  owner: architect
+  how: run
+  tags: [ui, testing, screenshots, upgrade]
+  ring: adopt
+  role: test_harness
+
+- id: ui-storybook
+  domain: ui
+  feeds: [platform]
+  target: "Storybook (component workshop and visual review)"
+  kind: repo
+  status: candidate
+  evidence: unread
+  pointers:
+    docs:
+    - https://storybook.js.org
+    - https://github.com/storybookjs/storybook
+  copy: "MIT. One story per component state so the upgraded UI is reviewed state by state (empty, loading, error) before it ships; pairs with Playwright visual comparisons."
+  caveat: "Licence and API from the maintainers' public docs as known 2026-12-10; LICENSE file not opened by this run. Confirm before adopting."
+  decided_where: Tyler 12-10 'We can add more to the resource kit as well' (UTO-11837)
+  last_checked: '2026-12-10'
+  owner: architect
+  how: run
+  tags: [ui, components, review, upgrade]
+  ring: assess
+  role: component_kit
+
+- id: ui-expo-router
+  domain: ui
+  feeds: [platform]
+  target: "Expo Router (file-based navigation for the mobile app)"
+  kind: repo
+  status: candidate
+  evidence: unread
+  pointers:
+    docs:
+    - https://docs.expo.dev/router/introduction/
+    - https://github.com/expo/expo
+  copy: "MIT. Copy its file-based route layout and typed routes so deep links (eagleeye:// style) map to screens one to one."
+  caveat: "Licence and API from the maintainers' public docs as known 2026-12-10; LICENSE file not opened by this run. Confirm before adopting."
+  decided_where: Tyler 12-10 'We can add more to the resource kit as well' (UTO-11837)
+  last_checked: '2026-12-10'
+  owner: architect
+  how: copy
+  tags: [ui, mobile, navigation, upgrade]
+  ring: assess
+  role: component_kit
+
+- id: ui-react-native-reanimated
+  domain: ui
+  feeds: [platform]
+  target: "React Native Reanimated (UI-thread animation)"
+  kind: repo
+  status: candidate
+  evidence: unread
+  pointers:
+    docs:
+    - https://docs.swmansion.com/react-native-reanimated/
+    - https://github.com/software-mansion/react-native-reanimated
+  copy: "MIT. Use for gesture-driven motion (sheets, scroll-synced teleprompter) instead of JS-thread Animated."
+  caveat: "Licence and API from the maintainers' public docs as known 2026-12-10; LICENSE file not opened by this run. Confirm before adopting."
+  decided_where: Tyler 12-10 'We can add more to the resource kit as well' (UTO-11837)
+  last_checked: '2026-12-10'
+  owner: architect
+  how: run
+  tags: [ui, mobile, animation, upgrade]
+  ring: assess
+  role: component_kit
+
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
