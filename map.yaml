@@ -45,6 +45,11 @@ copy_kinds:
   scheduling: cr-calendly-scheduling
   proposal: cr-proposify-proposal
   payment_ask: cr-freshbooks-payment-reminder
+  account_reschedule: acct-reschedule-missed-call
+  account_follow_up: acct-follow-up-after-silence
+  account_thank_you: acct-thank-you-after-interview
+  account_scheduling: acct-scheduling-slots-and-time-zones
+  account_check_in: acct-client-check-in
   onboarding: cr-bonsai-onboarding
 owned:                                  # material we OWN that the entries only point at; `kit lookup` and the planners attach it
 - id: copy-fazio
@@ -8028,6 +8033,106 @@ entries:
   ring: adopt
   role: copied_design
   tags: [client_relations, follow-up, close file, sales-psychology]
+- id: acct-reschedule-missed-call
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Rescheduling a missed or moved call with a recruiter or hiring manager (The Muse, Workable, Indeed Employer Guide, Breezy HR)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.themuse.com/advice/email-template-reschedule-job-interview', 'https://resources.workable.com/reschedule-interview-with-candidates-email-template', 'https://www.indeed.com/hire/c/info/how-to-handle-candidate-no-shows-with-templates', 'https://breezy.hr/resources/recruiting-email-templates/no-show-interview', 'https://ca.indeed.com/career-advice/interviewing/interview-reschedule-e-mail']
+  what_we_copy: |
+    Pattern: the person who moved or missed the call proposes the replacement, and says so in the first sentences. The Muse (Kat Boogaard, 5/10/2023): state plainly that you need to reschedule, do not bury it, give a short reason only if professional, suggest two or three alternate times as close to the original as you can. Workable (employer side, 2023): the employer who moves a call proposes a new date and time and invites another one; calling beats email when the change is close to the call. Indeed Employer Guide (9/2026) and Breezy HR (recruiter side after a no-show): the recruiter asks the missed party to reply with availability, so the answer is a short reply with two or three windows, never a link.
+    Example lines (verbatim, adapt only the slots): "Could we reschedule for <new date and time>?" (Workable). "Let me know if that works for you or if you would prefer another date or time this week." (Workable). "If not, please let me know what will best fit your schedule." (The Muse). "Please feel free to reply to this message with your availability" (Indeed Employer Guide, recruiter to a no-show). "Sorry we missed you for your interview" (Breezy HR, recruiter side).
+    Do: reply the same day; name the call that was missed; give two or three concrete windows with the time zone; end with an easy out. Do not: send your own booking page to a recruiter who has not asked for one; write a paragraph of explanation; apologize more than once (the sources apologize; house voice states it and moves on).
+  caveat: Candidate-side and employer-side guides are vendor and publisher advice, no controlled data. The Muse and Workable assume the reason is professional and one-off.
+  decided_where: 'Tyler 12-10 ~20:40 Cairo (relayed by Eagle), two drafts to a recruiter rejected for no cited source; fleet#12880'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, recruiter, reschedule, missed call, scheduling]
+- id: acct-follow-up-after-silence
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Following up after silence from a recruiter or hiring manager (Ask a Manager, The Muse with a former recruiter)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://askamanager.org/2013/10/what-to-say-when-following-up-on-a-job-interview.html', 'https://www.themuse.com/advice/a-smart-way-to-follow-up-to-an-interview-if-youre-still-waiting-for-answers', 'https://www.themuse.com/advice/how-to-get-response-from-people-ignoring-you-templates']
+  what_we_copy: |
+    Pattern: ask for something quick to answer, name the thread, offer an out. Timing. Ask a Manager (Alison Green, 2013): if they gave a timeline and it passes, that is the reason to write; with none, wait about two weeks from the interview; ask for the timeline, not for an update and not for a yes or no. The Muse (Richard Moy, 3/11/2025, with Tessa Ganassi, former recruiter): about a week at a small company that said it moves fast, up to a month at a large one; second follow-up a few days after a promised date, or a week or two after the first; two follow-ups per response is the rule of thumb; an agency recruiter can be followed up with as needed; never rude, not accusatory.
+    Example lines (verbatim, adapt only the slots): "Do you have a timeline you can share for the next steps in the hiring process?" (Ask a Manager). "I wanted to touch base with you about the <role> position." (Ask a Manager, role slotted). "I wanted to follow up on the status of my candidacy to the open <job title> position." (The Muse). "Please let me know if I can provide any additional information." (The Muse). Subject line from The Muse: Following up on our interview for <role>.
+    Do: one short paragraph; include the role, the date of the last talk and who it was with; write the way you write to a colleague; give the person an out. Do not: ask Did I get the job; use the filler phrases Just wondering or Just checking in alone (see cr-gong-follow-up-data for the measured cost); send a third nudge without a reply to the first two.
+  caveat: Advice sources, not controlled data. Ask a Manager is a hiring-manager view; The Muse figures come from one former recruiter. The Gong data in cr-gong-follow-up-data is the measured side.
+  decided_where: 'Tyler 12-10 ~20:40 Cairo (relayed by Eagle); fleet#12880'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, recruiter, follow-up, silence, cadence]
+- id: acct-thank-you-after-interview
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Thank-you note after a call or interview with a recruiter or hiring manager (The Muse, Robert Half)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.themuse.com/advice/heres-a-great-interview-thank-you-note-template-thatll-work-for-just-about-anyone', 'https://www.roberthalf.com/us/en/insights/landing-job/how-to-write-thank-you-emails-after-interviews']
+  what_we_copy: |
+    Pattern: same day, three short paragraphs at most, thank the person for the conversation (not for the interview), name one specific thing from it, offer more information. The Muse (Alyse Maguire, 11/1/2024, with career coach Olivia Johnson): send as soon as possible, tailor to the recipient, say thank you for the discussion, optionally add a short piece of value. Robert Half: in its survey 27% of US hiring managers said that for candidates of equal skill a thank-you message tips the scales; one clear subject line; a separate note to each interviewer.
+    Example lines (verbatim, adapt only the slots): "Thank you so much for taking the time to get to know me today." (The Muse, sample 4). "I look forward to hearing from you about next steps." (The Muse). "Please let me know if you need any additional information." (The Muse). "I know recruiters have busy schedules, so thank you for taking the time to get to know me." (The Muse, sample 6, to a recruiter). "If there are any additional questions I can answer, please let me know." (Robert Half). Subject line from Robert Half: Following up on our interview.
+    Do: send it on the platform where they reached you if that is how they wrote; mention one real detail. Do not: thank them for interviewing me; write a page of praise; add a second ask.
+  caveat: Publisher and staffing-firm advice; the 27% is one Robert Half survey of hiring managers.
+  decided_where: 'Tyler 12-10 ~20:40 Cairo (relayed by Eagle); fleet#12880'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, recruiter, thank-you, interview]
+- id: acct-scheduling-slots-and-time-zones
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Scheduling etiquette with a recruiter: two or three slots with time zones, versus a booking link (Workable, Adobe Acrobat guide, Calendly, LinkedIn Talent Solutions)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://resources.workable.com/?p=16386', 'https://www.adobe.com/acrobat/resources/how-to-reply-to-recruiter-scheduling-email.html', 'https://calendly.com/blog/interview-scheduling-tips', 'https://business.linkedin.com/hire/resources/talent-acquisition/the-interview-experience']
+  what_we_copy: |
+    Pattern: whoever owns the process proposes the times. Workable (interview availability template): the recruiter offers two or three scheduling options and the candidate picks one; once picked, send a confirmation that summarizes the details. Adobe Acrobat guide (replying to a recruiter scheduling email): reply within 24 hours; when asked for availability give three specific windows, not an open calendar; write the time zone abbreviation next to every time; invite alternatives if none work. Calendly (Stack Overflow recruiter Pieter Dupree): a booking link is the recruiter own tool to end email back-and-forth, offered by the recruiter to the candidate. LinkedIn Talent Solutions: keep to the agreed timelines and do not leave the candidate in the dark. So a candidate or a guest sends windows, never his own booking page, unless the recruiter asked for a link.
+    Example lines (verbatim, adapt only the slots): "Please let me know which of the following options you prefer." (Workable, recruiter side). "Looking forward to hearing from you" (Workable). Format for our own offer, from the Adobe guide: Tuesday 12/15 at 10:00 AM ET, Wednesday 12/16 at 2:00 PM ET, Thursday 12/17 at 11:00 AM ET, each with its zone, then a line asking for another time if none fits.
+    Do: two or three windows, each with a zone, as plain text in the reply; confirm back in one line. Do not: send tyleryouk.com/call to a recruiter who has not asked; write send over a time (it hands the recruiter the work and reads as an order); leave a time without its zone.
+  caveat: The Adobe guide could only be read as a summary (the page blocks direct fetches), so its wording is paraphrased here and not quoted. Candidate preference for links versus proposals is not measured by these sources; recruiters own their link tools.
+  decided_where: 'Tyler 12-10 ~20:40 Cairo (relayed by Eagle): a draft asked a recruiter to book on tyleryouk.com/call, another said send over a time; both rejected; fleet#12880'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, recruiter, scheduling, time zones, booking link]
+- id: acct-client-check-in
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Client check-in emails: one specific question tied to their work (Hunter customer check-in templates, Yesware)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://hunter.io/templates/sales/check-in', 'https://www.yesware.com/blog/just-checking-in/']
+  what_we_copy: |
+    Pattern: reference one specific thing about their situation, ask one focused question, leave room for them to raise anything else. Hunter (customer check-in set, 30, 60 and 90 days): a good check-in asks one question about progress on a named workflow; open questions like How is everything going get no useful answer; avoid the subject lines Checking in and Touching base; use a milestone or use case instead. Yesware (Casey O Connor, 1/31/2023): just checking in is cliche, so tie it to a commitment, a date they gave, or a recent event; it is appropriate when someone missed a call or promised to come back.
+    Example lines (verbatim, adapt only the slots): "I wanted to check in on results: has <specific outcome> started to show up?" (Hunter, 90 day). "Quick check: has <key workflow> been working the way you expected?" (Hunter, 30 day). "Any questions or feedback so far?" (Hunter). "I would love an update on your search, when you have a minute!" (Yesware, tied to what they said last time).
+    Do: name the thing delivered and the date; one question; a reason to answer now. Do not: write Just checking in with nothing attached; ask two questions; promise a call time the record does not hold.
+  caveat: Vendor guidance written for software and sales teams, adapted here to a freelancer or contractor relationship; no controlled data on reply rates. cr-gong-follow-up-data holds the measured follow-up data.
+  decided_where: 'Tyler 12-10 ~20:40 Cairo (relayed by Eagle); fleet#12880'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, client, check-in]
 - id: sales-jolt-indecision
   domain: client_relations
   feeds: [roosts]
