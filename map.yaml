@@ -8398,6 +8398,140 @@ entries:
   tags: [ui, screenshots, vizier]
   ring: adopt
   role: prior_art
+- id: voice-call-copilot-landscape
+  domain: voice
+  feeds: [platform, roosts]
+  target: "AI call copilots, during vs after the call (Gong, Chorus, Otter, Fireflies, Fathom, tl;dv, Read.ai, Teams Copilot, Zoom AI Companion, Cluely, Granola, SalesEQ)"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - https://saleseq.ai
+    - https://guide.fireflies.ai/articles/6032274417-what-is-fireflies-live-assist-get-real-time-suggestions-answers-and-notes-live-during-the-meeting
+    - https://www.engadget.com/ai/otterais-meeting-agent-can-schedule-calls-and-write-emails-for-you-130048189.html
+    - https://support.microsoft.com/en-us/topic/a59cb88c-0f6b-4a20-a47a-3a1c9a818bd9
+    - https://www.zoom.com/de/compare/zoom-vs-other-ai-tools
+    - https://cluely.com
+    - https://www.granola.ai/pricing
+    - https://fathom.ai/pricing
+  copy: "During the call every product gives words (live transcript, suggested replies, Q&A on the meeting so far); after the call they give notes, CRM sync and follow-up emails. None ships a work product (code, deployed demo, document) while the call runs. Copy the card shape (Fireflies Live Assist: asked / answer / source) and the bot-free device capture (Granola); the wedge is the build lane, not the transcript. List prices read 12-10: Otter $8.33-30, Fireflies $10-39, Fathom $15-34, tl;dv $18-29, Read.ai $15-22.50, Granola $14-35, Teams Premium $10 + Copilot $30, Zoom custom AI $12, Cluely $12-150 per seat per month; Gong about $1.2k-2.4k per seat per year plus a platform fee; SalesEQ demo-only."
+  caveat: "Most prices are from third-party aggregators dated 2026; vendor pages loaded only for Fathom, Granola, Microsoft, Zoom and the Fireflies guide. SalesEQ pricing is not public."
+  decided_where: chief-of-staff overnight build plan 12-10
+  last_checked: '2026-12-10'
+  owner: travis
+  how: copy
+  tags: [vizier, calls, copilot, pricing]
+  aliases: [call copilot, meeting copilot, AI notetaker, conversation intelligence, saleseq, gong, fireflies, otter, granola, cluely]
+  ring: adopt
+  role: prior_art
+- id: voice-recording-consent-notice
+  domain: voice
+  feeds: [platform, roosts]
+  target: "Recording and AI-notes consent practice (Gong, Fathom, tl;dv, Read.ai, Granola, Zoom)"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - https://help.gong.io/docs/about-recording-consent
+    - https://help.fathom.video/en/articles/294272
+    - https://intercom.help/tldv/en/articles/12109041-how-do-i-collect-consent-for-my-recordings
+    - https://support.read.ai/hc/en-us/articles/52118782802579
+    - https://uit.stanford.edu/service/zoom/ai
+    - https://www.recall.ai/blog/5-ways-to-request-recording-consent-with-meeting-bots
+  copy: "Default notice in three places: the calendar invite / booking page ('AI notes on'), an automatic chat message or spoken line when capture starts, and an opt-out that drops the call to notes-off (Read.ai 'Read Stop', tl;dv bot leaves on decline, Gong cancels recording). Turn the notice on by default for attendees in all-party-consent jurisdictions; a call or venue that states no AI gets the off mode, enforced in capture and server, not only hidden in the UI."
+  decided_where: chief-of-staff overnight build plan 12-10
+  last_checked: '2026-12-10'
+  owner: travis
+  how: copy
+  tags: [vizier, consent, privacy, calls]
+  aliases: [recording consent, call consent, two-party consent, all-party consent, AI notice]
+  ring: adopt
+  role: prior_art
+- id: eagle-open-core-apache-cloud
+  domain: eagle
+  feeds: [platform]
+  target: "Open-core licensing and cloud offer (Supabase Apache-2.0, PostHog MIT + ee/, Cal.com AGPL + ee/, GitLab buyer-based tiers, Sentry FSL, n8n SUL)"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - https://github.com/supabase/supabase
+    - https://newsletter.posthog.com/p/the-hidden-benefits-of-being-an-open
+    - https://cal.com/blog/changing-to-agplv3-and-introducing-enterprise-edition
+    - https://handbook.gitlab.com/handbook/product/tiering-guidance-for-features/
+    - https://blog.sentry.io/introducing-the-functional-source-license-freedom-without-free-riding
+    - https://docs.n8n.io/n8n-community-license/sustainable-use-license
+  copy: "Keep the core under an OSI license (Apache-2.0: patent grant, star-friendly) and sell the hosted cloud (Supabase). Paid self-host features, when they exist, go in an ee/ folder under a separate license (PostHog, Cal.com). Tier a feature by its buyer: what an individual developer wants stays open, what a manager or company buys is paid (GitLab). Source-available licenses (FSL, SUL) only if a hosted clone is the main risk; they cost community goodwill."
+  decided_where: chief-of-staff overnight build plan 12-10
+  last_checked: '2026-12-10'
+  owner: travis
+  how: copy
+  tags: [open-source, license, pricing, cloud]
+  aliases: [open core, open source license, apache vs mit, ee folder, cloud offer]
+  ring: adopt
+  role: prior_art
+- id: eagle-reuse-spdx-license-hygiene
+  domain: eagle
+  feeds: [platform]
+  target: "REUSE spec 3.3 + SPDX identifiers: one license source of truth per repo"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - https://reuse.software/spec-3.3/
+    - https://reuse.software/faq/
+  copy: "One license chosen; text in LICENSE (or LICENSES/<SPDX-ID>.txt for mixed repos); every metadata field (package.json, app config, README badge, site footer, profile docs) uses the same SPDX id; third-party packs keep theirs via REUSE.toml; `reuse lint` in CI so a mismatch fails the build. Releases already shipped under another license stay under it."
+  decided_where: chief-of-staff overnight build plan 12-10
+  last_checked: '2026-12-10'
+  owner: travis
+  how: run
+  tags: [open-source, license, ci]
+  aliases: [license mismatch, spdx, reuse lint]
+  ring: adopt
+  role: prior_art
+- id: companies-devtools-valuation-signals
+  domain: companies
+  feeds: [finance, platform]
+  target: "Valuation signals for early dev-tool / AI companies (Redpoint stars study, Runa ROSS, Cowboy VC, CRV, SaaStr/Redpoint multiples)"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - https://redpoint.com/start/written/so-how-many-stars-is-enough
+    - https://runacap.com/ross-index/methodology/
+    - https://cowboy.vc/news/can-my-open-source-company-raise-series-a
+    - https://www.crv.com/content/ai-startup-funding
+    - https://www.saastr.com/redpoint-latest
+  copy: "Show in this order: (1) paid design partners using it in production (pilots that converted to budgeted spend, not pilot counts); (2) ARR, even small, with seats and net retention; (3) GitHub star growth (median about 2,850 stars at seed, 4,980 at Series A in Redpoint's 80-company sample; ROSS ranks by star growth above 1,000). Open-source companies need about $100k ARR by Series A (Cowboy VC). Private AI rounds price at tens of times ARR; public SaaS under 5x."
+  caveat: "Design-partner and pre-seed guidance partly from VC blogs; treat as opinion."
+  decided_where: chief-of-staff overnight build plan 12-10
+  last_checked: '2026-12-10'
+  owner: travis
+  how: copy
+  tags: [valuation, fundraising, open-source, arr]
+  aliases: [valuation, arr multiple, github stars, design partners]
+  ring: assess
+  role: prior_art
+- id: voice-mock-interview-practice
+  domain: voice
+  feeds: [hunts]
+  target: "Mock-interview practice products (Final Round AI, Yoodli, Interviewing.io, Pramp/Exponent)"
+  kind: product
+  evidence: read
+  pointers:
+    docs:
+    - https://www.masaischool.com/blog/best-ai-mock-interview-tools/
+    - https://resumly.ai/best/best-ai-interview-prep-tools
+    - https://tryexponent.com/blog/pramp-joining-exponent
+  copy: "Practice mode = a timed spoken mock with the venue's own format (AI video interviewer, ~20-30 min), a question bank per role, answers built from the candidate's real projects as STAR stories, then a scored replay (pace, filler words, structure: Yoodli). Practice happens before the interview; during an assessment that bars AI the tool is off."
+  decided_where: chief-of-staff overnight build plan 12-10
+  last_checked: '2026-12-10'
+  owner: travis
+  how: copy
+  tags: [vizier, interviews, practice]
+  aliases: [mock interview, interview practice, interview prep]
+  ring: trial
+  role: prior_art
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
