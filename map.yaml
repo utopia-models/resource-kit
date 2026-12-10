@@ -9640,6 +9640,102 @@ entries:
   role: copied_design
   local:
   - interview/interview-working-independently.yaml
+- id: acct-success-plan-single-source
+  domain: client_relations
+  feeds: [roosts]
+  target: 'GitLab Handbook, CSM Success Plans (one work item per request or workstream; the plan is the single source of truth per account)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://handbook.gitlab.com/handbook/customer-success/csm/success-plans/', 'https://handbook.gitlab.com/handbook/customer-success/csm/']
+  what_we_copy: |
+    One record per account that holds every open request and workstream, so meeting prep, handoffs, health and reviews read from documented work instead of memory. GitLab (CSM handbook, read 2026-12-10): "The success plan is the single source of truth for every account." Every request gets a work item: "A customer asks, you open the ticket, send them the link, and work it there." Keep it focused: "Open a work item for each real request or workstream, not for every email, task, or meeting"; follow-ups go as comments on the existing item; close items when done. The plan then feeds meeting prep ("agendas built from real open items"), handoffs ("the full history of the account, not someone's memory"), health snapshots and reviews.
+    Fleet use: every account (client, partner, or person we hand tools to) gets one account record with its open work items; the agent that drafts a check-in or a review builds it from the open items, and a handoff between seats reads the record, not the chat.
+  caveat: Written for a large software vendor's customer success team with many accounts per manager; we copy the single-record rule and the work-item discipline, not the EBR calendar or the headcount.
+  decided_where: 'Tyler ask 9057 (2026-12-10): "continue to run research and integrate resources for our accounts domain"; UTO-12786'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [accounts, account management, success plan, single source of truth, handoff, customer success]
+- id: acct-health-red-yellow-green
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Account health rating: GitLab Handbook health triage (Green, Yellow, Red with named signals) plus HubSpot health score inputs'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://handbook.gitlab.com/handbook/customer-success/csm/health-score-triage/', 'https://blog.hubspot.com/service/customer-health-score']
+  what_we_copy: |
+    A three-colour health rating per account with written signals for each colour, and a named owner who drives a plan when an account leaves green. GitLab (read 2026-12-10): Green = "very likely to renew and/or expand with no known or assumed risk"; signals: progress on the success plan, alignment with stakeholders, "Regular communication and engagement in meetings", positive feedback. Yellow = "Potential risk or significant lack of information leading to uncertainty"; signals: slow or blocked adoption, "Customer lacks definition of goals or success criteria", "Lack of engagement, responsiveness or participation", "Loss of sponsor or champion". The owner "is responsible for coordinating with all relevant parties to develop a plan to address account risks" and logs updates until the account is green again. HubSpot (read 2026-12-10) defines a health score as "a composite metric that combines behavioral, engagement, and outcome signals"; common inputs: adoption and usage, engagement, support interactions, lifecycle activity, upgrades and renewals; "What 'healthy' means varies by business model, product complexity, customer segment, and lifecycle stage"; use it to flag at-risk accounts early and to trigger alerts "when health scores cross defined thresholds". ChurnZero's page (https://www.churnzero.com/blog/customer-health-score/, read 2026-12-10, not a pointer because it rate-limits the checker with 429) lists the same inputs plus risk factors and loyalty measurements.
+    Fleet use (Eagle Eye accounts view, ask 9052): each account row shows its colour, the dated signal that set it (last reply, last delivered work item, last payment, open asks) and the owner; a move to yellow or red files one task for the owner. Lack of information counts as yellow, as GitLab says.
+  caveat: GitLab's rating is a manager's sentiment with guidance, not a computed score; HubSpot and ChurnZero pages are vendor marketing. Start with the sentiment rule plus dated signals; compute a score only when there are enough accounts to calibrate it.
+  decided_where: 'Tyler ask 9057 and ask 9052 ("Eagle Eye upgraded ... better insight on the leads and the accounts"), 2026-12-10; UTO-12786'
+  last_checked: '2026-12-10'
+  owner: eagle
+  ring: trial
+  role: copied_design
+  tags: [accounts, account health, health score, churn, eagle eye, red yellow green, triage]
+- id: acct-raci-roles
+  domain: ops_practice
+  feeds: [roosts, platform]
+  target: 'RACI responsibility matrix (Responsible, Accountable, Consulted, Informed) with Atlassian Team Playbook roles and responsibilities play'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://en.wikipedia.org/wiki/Responsibility_assignment_matrix', 'https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities']
+  what_we_copy: |
+    Placing each person in the accounts structure by role per deliverable rather than by title. RACI (Wikipedia, read 2026-12-10): Responsible = "Those who complete the task"; Accountable = "The one ultimately answerable for the correct completion of the deliverable or task"; Consulted = two-way, "whose opinions are sought"; Informed = one-way, "kept up-to-date on progress". Rule copied: exactly one Accountable per deliverable ("there must be only one accountable stakeholder specified for each task or deliverable"). Atlassian's Roles and Responsibilities play is the workshop form: list the work, name who owns what, surface gaps and overlaps.
+    Fleet use (asks 9054, 9055, 9056: who sits in accounts, who is back office): an account roster where each partner or collaborator has one row per account deliverable with R, A, C or I; a person who is A for client-facing delivery sits in accounts, a person who is only R on internal work (books, filings, infrastructure) sits in back office. The roster answers "is this person accounts or back office" from what they own, not from a label.
+  caveat: RACI is a project-management convention, not an empirical finding; the one-Accountable rule is stated "according to some theories". Wikipedia lists variants (DACI, RASCI) if a Support or Driver role is needed.
+  decided_where: 'Tyler asks 9054/9055/9056 (organize people within accounts; back office or accounts?) and 9057, 2026-12-10; UTO-12786'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: trial
+  role: copied_design
+  tags: [accounts, roles, raci, org structure, back office, delegation, partners]
+- id: acct-pay-what-you-can
+  domain: finance
+  feeds: [finance, roosts]
+  target: 'Pay what you want / pay what you can pricing (Gneezy, Gneezy, Nelson and Brown 2010 field experiment; Humble Bundle; Panera Cares)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://en.wikipedia.org/wiki/Pay_what_you_want', 'https://en.wikipedia.org/wiki/Pay_what_you_can']
+    company: https://www.humblebundle.com/
+  what_we_copy: |
+    How to price the tools we hand to other users when Tyler's rule is "Have them pay as much as they're able to pay" (ask 9063). Evidence (Wikipedia, read 2026-12-10): in the Gneezy et al. 2010 amusement-park experiment, plain PWYW sold many more photos but the average paid was "$0.92, resulting in no income increase"; when PWYW was paired with a cause (half to charity) the average rose "to $6.50" and income rose. Gneezy 2012 follow-up: "individuals feel bad when they pay less than the 'appropriate' price, causing them to pass on the opportunity to purchase" (PWYW can deter buyers). Conditions that make it work: "low marginal cost", "fair-minded customer", a product credible "at a wide range of prices", "a strong relationship between buyer and seller". Humble Indie Bundle (2010) ran PWYW with a buyer-set charity split and raised $1.27M on its first sale. Panera Cares cafes (2010) ran PWYC and the last one closed in 2019. A floor and a suggested price are standard options.
+    Fleet use: offer the tool with a stated suggested price and a low floor, show what the payment funds, ask after the user has seen value (ex post), and record the amount per account so health and finance can read it. Never free-and-silent: zero with no anchor reproduced the $0.92 result.
+  caveat: Wikipedia summarizes the papers (the Science and PubMed pages refused the fetcher with 403 and a browser check); read the 2010 Science paper before quoting figures externally. PWYC is the charity-oriented form based on ability to pay; PWYW is value-oriented; Tyler's words match PWYC.
+  decided_where: 'Tyler asks 9062 (give tools to other people) and 9063 ("Have them pay as much as they are able to pay"), 2026-12-10; UTO-12786'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [accounts, pricing, pay what you want, pay what you can, pwyw, pwyc, partners, tools]
+- id: acct-executive-review
+  domain: client_relations
+  feeds: [roosts]
+  target: 'GitLab Handbook, Executive Business Reviews (outcomes and ROI review with the account, prepared from the success plan)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://handbook.gitlab.com/handbook/customer-success/csm/ebr/']
+  what_we_copy: |
+    A periodic review with each paying account that is about outcomes, not activity. GitLab (read 2026-12-10): an EBR is "a strategic partnership meeting where key stakeholders from both organizations assess progress and align on future priorities", focused "on measurable business outcomes and return on investment"; the customer shares "evolving business objectives" and both sides leave with action plans. Steps copied in small form: internal alignment on goals, agree focus areas with the customer, validate the agenda with the customer before the meeting, deliver, then follow up on the actions.
+    Fleet use: for a retained client, a short written review every month or at each milestone (what shipped, what it changed for them, what is next, one question), built from the account's success plan items (acct-success-plan-single-source); pairs with acct-client-check-in for the message itself.
+  caveat: GitLab plans EBRs three months ahead for enterprise executives; for one-person clients the same structure fits in one page and one call. Vendor practice, no controlled evidence.
+  decided_where: 'Tyler ask 9057 (2026-12-10); UTO-12786'
+  last_checked: '2026-12-10'
+  owner: architect
+  ring: assess
+  role: copied_design
+  tags: [accounts, review, qbr, ebr, retention, client, outcomes]
 
 rings:
   adopt: in production use, the default
