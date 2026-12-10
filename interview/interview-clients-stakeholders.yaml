@@ -1,0 +1,84 @@
+id: interview-clients-stakeholders
+title: Working with clients and non-technical stakeholders, and ambiguity
+question_variants:
+  - "Tell me about a time you explained a technical concept to a non-technical stakeholder."
+  - "How do you work with clients or business stakeholders who aren't technical?"
+  - "Tell me about a time the requirements were unclear or kept changing."
+  - "How do you handle a client who asks for something that isn't the right solution?"
+  - "How do you make sure you build what the client actually needs?"
+what_interviewer_scores: "Hello Interview (page read): the question is not testing how technical the concept was; strong answers optimize for what the listener needs to understand, weak ones for technical completeness. Chitamoor's prep guide (page read): engineering and business concerns connected, plain language without condescension, outcomes, risks and trade-offs over implementation detail. https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm"
+structure:
+  - step: headline
+    say: "One sentence: who the stakeholder was and what they needed to decide or understand."
+    seconds: 10
+  - step: stakes
+    say: "What was at stake for them in their terms (money, customers, deadline), not the technology."
+    seconds: 10
+  - step: translation
+    say: "How I explained or clarified it: lead with the impact, one plain analogy or example, no jargon."
+    seconds: 25
+  - step: check
+    say: "How I checked it landed (asked if it made sense, wrote a short summary they could reuse); for ambiguity, what I confirmed in writing."
+    seconds: 15
+  - step: result
+    say: "The outcome they got, with an about-number if there is one."
+    seconds: 15
+examples:
+  - source: "Hello Interview community question: Explain a technical concept to non-technical stakeholders (junior-level 'great answer' summary)"
+    url: https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm
+    quote: close_paraphrase
+    text: "A customer was getting two emails for one action. The support team kept asking me whether it was a bug. I told them, in plain words, that in some cases our system was treating one customer action like it happened twice. I wrote that up as a short summary, and support used it to answer customers while I fixed it."
+    why_strong: "The only fully verbatim phrase on the page is: 'I restarted and said that, in some cases, our system was treating one customer action like it happened twice.' The rest condenses the page's description (the answer ends with support using a written summary). Names the listener's need, not the code."
+    fit: "engineer (junior-level example on the page); the first-person text above is our condensation, not the page's full wording."
+  - source: "Chitamoor, interview-prep: communicate technical to non-technical (STAR response)"
+    url: https://chitamoor.github.io/interview-prep/category/communication-and-influence/q01_communicate_technical_to_non_technical
+    quote: verbatim
+    text: "Today, a single bug can take down our entire platform. Think of it like a restaurant. ... Does that make sense, or should I go deeper on any part? ... The CFO later said it was the first time he'd understood why we needed a technical investment."
+    why_strong: "Leads with business impact, one analogy, an explicit comprehension check, and a result in the stakeholder's own words. Elisions (...) mark text we skipped; the sentences are the page's."
+    fit: "engineer; the page's sample is an engineering-to-CFO story. Verbatim fragments only, gaps between them not reproduced."
+  - source: "Jacob Kaplan-Moss, Interview questions: explain a topic (search listing only)"
+    url: https://jacobian.org/2021/feb/8/interview-questions-explain-a-topic/
+    quote: close_paraphrase
+    text: "(not opened) Practice by explaining a foundational web concept first to a non-developer such as a designer or product manager, then to a peer."
+    why_strong: "Practice drill only. NOT an example answer; cited from search listing."
+    fit: "engineer; not read, do not quote."
+copy_rules:
+  - "Open with the stakeholder and what they needed, not the technology (Hello Interview: you are not tested on how technical it was)."
+  - "Lead with impact, then one plain analogy; no acronyms (Chitamoor; search-listing advice 'explain the value first')."
+  - "Say how you checked it landed, in one sentence (Chitamoor: 'Does that make sense, or should I go deeper...')."
+  - "For unclear requirements, say what you wrote down and who confirmed it (synthesis)."
+  - "Never blame the client for vague requirements; say what you did to get clarity (synthesis)."
+  - "End on the outcome for them, with about-numbers (synthesis)."
+slot_map:
+  - slot: situation
+    fills_step: headline
+    from: top_projects
+    fallback: "Ask for one real client or stakeholder story; never invent one."
+  - slot: stakeholder_need
+    fills_step: stakes
+    from: free_text
+    fallback: "Leave the stakes sentence out."
+  - slot: result
+    fills_step: result
+    from: top_projects
+    fallback: "End with what the client could do afterwards, no number."
+template: "On {situation}, the person I was working with wasn't technical and needed to {stakeholder_need}. The thing at stake for them was {stakes_in_their_terms}, so I started with that rather than how it worked. I explained it like {plain_analogy}, and then asked whether that made sense or if I should go further on any part. I also sent a short written summary so they could use it with their own people. {result}. That's how I usually work with clients: start from what they need, say it plainly, and confirm in writing."
+anti_patterns:
+  - "Explaining everything in technical detail and calling it thorough (Hello Interview poor answer)."
+  - "Stopping at 'I explained it simply' with no listener outcome (Hello Interview)."
+  - "Condescending tone or jargon (Chitamoor)."
+  - "Blaming the client for vague requirements (synthesis)."
+sources:
+  - url: https://www.hellointerview.com/community/questions/technical-concept-stakeholders/cmhy2ye2s009m08adsset1nrm
+    title: Hello Interview community question
+    read: partial
+  - url: https://chitamoor.github.io/interview-prep/category/communication-and-influence/q01_communicate_technical_to_non_technical
+    title: Chitamoor interview-prep q01
+    read: partial
+  - url: https://www.greatfrontend.com/behavioral-interview-guidebook/collaboration
+    title: GreatFrontEnd collaboration guide
+    read: search_listing_only
+  - url: https://jacobian.org/2021/feb/8/interview-questions-explain-a-topic/
+    title: Jacob Kaplan-Moss
+    read: search_listing_only
+fetch_notes: "GreatFrontEnd returned HTTP 429; not quoted. Fetch returns are model-summarized extracts, so quotes were taken from those extracts. Only 2 real examples; no example addresses ambiguous requirements; that part is synthesis. Both examples are engineer-oriented but short."

@@ -1,0 +1,89 @@
+id: interview-cloud-aws
+title: Describe your AWS and cloud experience (services, trade-offs, cost, incident)
+question_variants:
+  - "Tell me about your experience with AWS."
+  - "Which AWS services have you used and why?"
+  - "Tell me about a time you reduced cloud cost."
+  - "Describe a cloud incident you handled."
+  - "How do you decide between cost and reliability?"
+what_interviewer_scores: "Interviewers look for specific details of your own accomplishments and honesty about what you do not know (Indeed, 7 AWS Interview Questions, https://ca.indeed.com/career-advice/interviewing/aws-interview-questions: 'Prepare to talk about specific details'; 'Be truthful'). The AWS Well-Architected Framework frames the substance: cost is balanced against security, reliability, performance and operational effort, and judged by business impact (https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md)."
+structure:
+  - step: headline
+    say: "One sentence: your cloud role and the kind of workload you ran on AWS, current role first."
+    seconds: 10
+  - step: services_and_why
+    say: "Three or four services you actually used, each tied to what it was for."
+    seconds: 20
+  - step: one_trade_off
+    say: "One decision where you balanced cost against reliability, performance or effort, and what you chose."
+    seconds: 20
+  - step: cost_or_incident
+    say: "One concrete cost reduction or incident: what you saw, what you changed, how you verified."
+    seconds: 20
+  - step: result_and_lesson
+    say: "Result as 'about' and one lesson or thing you would revisit."
+    seconds: 10
+examples:
+  - source: "Hackernoon, From $823 to $200: A Practical AWS Cost Optimization Case Study"
+    url: https://hackernoon.com/from-%24823-to-%24200-a-practical-aws-cost-optimization-case-study
+    quote: close_paraphrase
+    text: "I started with the bill, not the servers. About two NAT gateways were a big slice of the fixed charges, so I targeted the hourly fees first, with three constraints: no long production downtime, keep a path to scaling, and no removals based on guesswork. I consolidated load balancers behind one per environment, right-sized the Fargate tasks after checking low CPU and memory, removed an idle Aurora reader, and made staging on-demand. I accepted trade-offs: single tasks mean brief interruptions on failure, and failover without a reader is slower. I projected roughly 73 to 77 percent lower spend and said plainly that it was an estimate until a full billing cycle confirmed it."
+    why_strong: "Starts from data, states constraints, names the trade-offs honestly, and labels the result as an estimate."
+    fit: "engineer (a first-person write-up by an infrastructure engineer; the text is a spoken condensation of it, not a transcript). Candidate must use their own project, not this one."
+  - source: "AWS Well-Architected Framework, Understanding trade-offs"
+    url: https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md
+    quote: close_paraphrase
+    text: "On a past system we had a single-Region deployment to keep costs down, and a regional event caused a four-hour outage. I would frame the fix by business impact: moving to a multi-Region active-passive setup raised monthly cost, but it matched what customers and regulators expected. I would document the decision with the cost, the success metric and a date to revisit it, instead of just saying 'it's more reliable now'."
+    why_strong: "Ties a cost increase to business outcome and documents the decision with a review date."
+    fit: "general. The scenario (financial services app, four-hour disruption, multi-Region active-passive) is AWS's own illustrative case, not an engineer's real account; use only as a pattern for how to state a cost-versus-reliability trade-off, never as the candidate's history."
+  - source: "Indeed, 7 AWS Interview Questions (With Sample Answers and Tips)"
+    url: https://ca.indeed.com/career-advice/interviewing/aws-interview-questions
+    quote: close_paraphrase
+    text: "For a non-essential background service I used spot instances because the work could be interrupted and the discount was worth it, while the customer-facing parts stayed on on-demand instances. That kept the cost down without risking the part users see."
+    why_strong: "Matches the instance pricing model to how critical the workload is."
+    fit: "engineer, but the page's sample answer is short and partly a definition; this text is a condensed version. Use only for the cost-trade-off beat."
+copy_rules:
+  - "Lead with your role and workload, then services, each with its purpose. (synthesis; Indeed: prepare specific details)"
+  - "Frame trade-offs by business impact, not by the cheapest option. (AWS Well-Architected, Understanding trade-offs)"
+  - "Use one real number, said as 'about', and say if it is an estimate. (Hackernoon case study; synthesis)"
+  - "Say what you verified before and after a change. (Hackernoon case study)"
+  - "If you are unsure about a service, say so; do not bluff. (Indeed: 'Be truthful')"
+  - "Keep to 110 to 220 words; no blaming past employers. (synthesis)"
+slot_map:
+  - slot: cloud_role
+    fills_step: headline
+    from: current_role
+    fallback: "Leave out the title; say 'I run and maintain services on AWS' only if the notes show AWS work."
+  - slot: services
+    fills_step: services_and_why
+    from: skills
+    fallback: "Name only services in the notes; if none listed, ask, never invent."
+  - slot: trade_off
+    fills_step: one_trade_off
+    from: top_projects
+    fallback: "Skip the beat and say it generically in one clause."
+  - slot: cost_or_incident
+    fills_step: cost_or_incident
+    from: free_text
+    fallback: "Ask for one real cost or incident story; if none, drop the step."
+  - slot: result
+    fills_step: result_and_lesson
+    from: top_projects
+    fallback: "State the outcome without a number."
+template: "I {cloud_role}, running workloads on AWS. The main services I used were {services}, each chosen for a specific job. One decision I weighed was {trade_off}: I balanced cost against reliability and chose based on what an outage would cost the business. On the cost and operations side, {cost_or_incident}. I checked the change in monitoring before and after rather than assuming it worked. The result was {result}, and one thing I would revisit is how often we review that decision as the system grows."
+anti_patterns:
+  - "A feature list of services with no link to a business requirement (search-listing summary of Himalayas guidance; not opened)."
+  - "Optimizing cost alone without naming the reliability or performance trade-off (AWS Well-Architected)."
+  - "Bluffing on services you have not used (Indeed: 'Be truthful')."
+  - "Quoting a savings figure as final before it is confirmed (Hackernoon case study treats its numbers as estimates)."
+sources:
+  - url: https://ca.indeed.com/career-advice/interviewing/aws-interview-questions
+    title: Indeed, 7 AWS Interview Questions (With Sample Answers and Tips)
+    read: partial
+  - url: https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-understanding-tradeoffs.md
+    title: AWS Well-Architected Framework, Understanding trade-offs
+    read: full
+  - url: https://hackernoon.com/from-%24823-to-%24200-a-practical-aws-cost-optimization-case-study
+    title: From $823 to $200, a practical AWS cost optimization case study
+    read: partial
+fetch_notes: "Opened through a summarizing fetch tool; Indeed refused to reproduce more than a short excerpt, so its sample answer is paraphrased only. tealhq.com (cloud engineer and AWS pages) returned 403; levelup.gitconnected.com Lambda cold-start article returned 403; both not read. Exponent and interviewing.io have no AWS-specific page that I opened. No published spoken first-person AWS interview answer with a real incident was found; the incident beat has no verified example, so the incident slot relies on candidate notes only."

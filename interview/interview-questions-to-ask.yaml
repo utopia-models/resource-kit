@@ -1,0 +1,72 @@
+id: interview-questions-to-ask
+title: Questions to ask the interviewer or recruiter
+question_variants:
+  - "Do you have any questions for me?"
+  - "What would you like to know about the team?"
+  - "Anything you want to ask about the role?"
+  - "Any questions about the company?"
+what_interviewer_scores: "Interest in the role and judgment. Tech Interview Handbook's author notes that candidates with no questions may come across as less interested in the role (https://techinterviewhandbook.org/questions-to-ask, search listing only, page 403). freeCodeCamp advises asking only questions whose answers affect your decision (https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/)."
+structure:
+  - step: headline
+    say: "Ask 2 or 3 questions matched to who is in the room."
+    seconds: 5
+  - step: role_question
+    say: "One on the work: what the first months or biggest challenge look like."
+    seconds: 15
+  - step: team_question
+    say: "One on team process: code review, deploys, onboarding."
+    seconds: 15
+  - step: process_question
+    say: "Confirm next steps and timeline before ending."
+    seconds: 10
+examples:
+  - source: "freeCodeCamp (Amber Wilkie), Twelve questions to ask at tech interviews"
+    url: https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/
+    quote: verbatim
+    text: "What is the hiring process? / Tell me a little about the tech team. / What are the biggest challenges for this role? / Describe the code review process. / What are the plans for onboarding new hires?"
+    why_strong: "Questions sorted by stage: screener, technical, final. Joined fragments from the page's list."
+    fit: "engineer. These are questions, not a spoken paragraph."
+  - source: "Arc.dev, 31 Questions to Ask at an Interview for Software Development Jobs"
+    url: https://arc.dev/talent-blog/questions-to-ask-at-an-interview/
+    quote: verbatim
+    text: "Why is this job open? / How big is the team and what does it look like? / How are projects planned and prioritized? / Where is your tech debt and are you doing anything to address it? / What excites you the most about the company's future?"
+    why_strong: "Mix of role, team, process, and company; includes the early why is the job open."
+    fit: "engineer."
+  - source: "DEV Community (Educative), best questions to ask in software engineering interviews"
+    url: https://dev.to/educative/the-best-questions-to-ask-during-software-engineering-interviews-59e2
+    quote: verbatim
+    text: "What do day-to-day tasks look like for a software engineer on the team? / How are decisions made within the team? Is it a top-down approach or more collaborative? / Can you describe the deployment process and release cycles?"
+    why_strong: "Grouped by culture, team, stack, growth, performance, vision."
+    fit: "engineer."
+copy_rules:
+  - "Ask 2 or 3, not all (freeCodeCamp: only questions whose answers matter)."
+  - "Match to the audience; no technical questions to a non-technical screener, no pay questions to peers (freeCodeCamp, Arc)."
+  - "Skip compensation and vacation early (Arc)."
+  - "Confirm next steps before closing (freeCodeCamp)."
+  - "Follow up on the why behind answers (Arc)."
+  - "Synthesis: say each question in one spoken sentence, no preamble."
+slot_map:
+  - slot: interviewer_role
+    fills_step: headline
+    from: free_text
+    fallback: "Ask a general role question."
+  - slot: stack_detail
+    fills_step: team_question
+    from: posting
+    fallback: "Ask about code review and deploys without naming a stack."
+  - slot: stage
+    fills_step: process_question
+    from: free_text
+    fallback: "Ask about next steps."
+template: "Thanks, I have a couple. First, what does success look like in the first few months for someone in this role? Second, how does the team handle {stack_detail}, for example code review and releases? And last, what are the next steps and timeline from here?"
+anti_patterns:
+  - "No questions at all (Tech Interview Handbook, from listing)."
+  - "Asking questions just for the sake of it (Arc)."
+  - "Compensation or vacation too early (Arc)."
+  - "Wrong audience for the question (Arc, freeCodeCamp)."
+sources:
+  - {url: "https://www.freecodecamp.org/news/how-to-interview-your-interviewers-when-youre-looking-for-a-job-d848bc3a910/", title: "freeCodeCamp twelve questions", read: full}
+  - {url: "https://arc.dev/talent-blog/questions-to-ask-at-an-interview/", title: "Arc.dev 31 questions", read: full}
+  - {url: "https://dev.to/educative/the-best-questions-to-ask-during-software-engineering-interviews-59e2", title: "Educative on DEV", read: full}
+  - {url: "https://techinterviewhandbook.org/questions-to-ask", title: "Tech Interview Handbook questions to ask", read: search_listing_only}
+fetch_notes: "techinterviewhandbook.org 403, so only its search snippet is cited. Examples are question lists, not 45-90s paragraphs. WebFetch returns model-summarized text; quotes unchecked against raw page."

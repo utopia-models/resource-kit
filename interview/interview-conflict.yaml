@@ -1,0 +1,101 @@
+id: interview-conflict
+title: Conflict or disagreement with a teammate
+question_variants:
+  - "Tell me about a time you disagreed with a teammate."
+  - "Tell me about a conflict with a coworker and how you resolved it."
+  - "Describe a technical disagreement and how you handled it."
+  - "Tell me about a time you had to work with a difficult person."
+what_interviewer_scores: >-
+  Jacob Kaplan-Moss's interviewer guide looks for both points of view explained, a resolution both sides accept, "we" language and admitting your own position had drawbacks (https://jacobian.org/2021/feb/11/interview-questions-disagreement/). Hello Interview lists resolving conflicts as a scored competency and checks the story fits your level (https://hellointerview.com/blog/ace-faang-behavioral-interview). Google re:Work: every answer is graded on one scale against a rubric (https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices).
+structure:
+  - step: headline
+    say: "One sentence: the disagreement, with whom (role only), and what was at stake."
+    seconds: 10
+  - step: other_view
+    say: "State the other person's reasoning fairly."
+    seconds: 12
+  - step: your_actions
+    say: "Talk to them directly first; shared goal; your evidence; listen; propose the joint path."
+    seconds: 30
+  - step: outcome
+    say: "What shipped and how the working relationship changed; concede a point if true."
+    seconds: 15
+  - step: lesson
+    say: "One thing you do differently now."
+    seconds: 8
+examples:
+  - source: "Hello Interview community, conflict with a coworker (labeled strong 1, bug-fix disagreement)"
+    url: https://www.hellointerview.com/community/questions/coworker-conflict-resolution/cm5ehcf6e0599838oop9wivfq
+    quote: close_paraphrase
+    text: "On a small bug fix, a teammate and I disagreed about whether to patch the symptom quickly. I asked to talk one-on-one and learned they were blocked on something else. We agreed on a focused plan: a small patch now, and a documented follow-up for the deeper fix."
+    why_strong: "Direct conversation first, finds the real reason, ends in a documented plan. Page notes strong answers 'show initiative, self-awareness, and proportionate use of support' (reported as a quote by the fetch tool)."
+    fit: "engineer, junior scope; paraphrase of the page's summary, only the first clause is reported as the page's wording."
+  - source: "Hello Interview community, teammate conflict (labeled great, checkout form validation)"
+    url: https://www.hellointerview.com/community/questions/teammates-conflict-resolution/cm6jwyl1100p7ui4bkmhhy3rt
+    quote: close_paraphrase
+    text: "In my first months I disagreed with a teammate about how much validation a checkout-form fix needed before shipping. I talked it through with them and learned they were worried about a past production issue. We shipped a small fix covering the one high-risk case and logged the broader cleanup as a follow-up."
+    why_strong: "Learns the other person's reason, then splits the work so both concerns are met."
+    fit: "engineer; the fetch tool would not reproduce the page verbatim, so this is a close paraphrase."
+  - source: "AlgoMaster, conflict with teammate (clean version, Go vs Python)"
+    url: https://algomaster.io/learn/behavioral/conflict-with-teammate
+    quote: close_paraphrase
+    text: "A teammate and I disagreed on Go versus Python for a new microservice. I started with a coffee conversation, showed benchmark data, and listened to their concern about maintaining an unfamiliar language. We settled on Python with a narrow async section, and I documented the performance tradeoff."
+    why_strong: "Evidence plus listening, a real concession, and a written tradeoff."
+    fit: "engineer; summary of a longer page answer."
+copy_rules:
+  - "Pick a work disagreement where both sides are defensible; no villain (AlgoMaster)."
+  - "Explain the other view fairly before yours (Kaplan-Moss)."
+  - "Talk to them directly first; escalate only after trying (AlgoMaster, Hello Interview)."
+  - "Bring evidence such as benchmarks or incident data, not opinion (AlgoMaster)."
+  - "Concede one point and name any leftover cost; a too-clean ending sounds rehearsed (AlgoMaster)."
+  - "Say we for the team and I for your actions; never blame an employer or person by name. (Amazon, Hello Interview substack)"
+  - "Match scope to level; a peer tooling debate sounds underleveled at senior. (AlgoMaster)"
+slot_map:
+  - slot: the_disagreement
+    fills_step: headline
+    from: free_text
+    fallback: "Ask for one real example; never invent."
+  - slot: tech_stack
+    fills_step: your_actions
+    from: skills
+    fallback: "Describe generically as 'the approach'."
+  - slot: current_role
+    fills_step: headline
+    from: current_role
+    fallback: "Say 'on a recent project'."
+template: "On a recent project, a teammate and I disagreed about {the_disagreement}. Their concern was real: they were worried about risk and maintainability, and I wanted to move faster. I asked to talk one-on-one before it went into the review thread. We agreed on the shared goal, then I brought data from {tech_stack} while they explained what had gone wrong for them before. I gave up the part of my plan that carried the most risk, and they agreed to ship the smaller version first. It shipped on time, and we kept the larger cleanup as a follow-up. We work together well since, and I now ask for the other person's reason before I argue mine."
+anti_patterns:
+  - "Claiming you have never had a conflict (AlgoMaster)."
+  - "Using the story to prove you were right (AlgoMaster)."
+  - "Escalating to a manager as the first move, or 'they would not listen' (Hello Interview, AlgoMaster)."
+  - "Giving up to keep the peace, or resolving by avoidance or pulling rank (Kaplan-Moss)."
+  - "Dismissive 'their side' language (Kaplan-Moss)."
+sources:
+  - url: https://www.hellointerview.com/community/questions/coworker-conflict-resolution/cm5ehcf6e0599838oop9wivfq
+    title: Hello Interview, conflict with coworker
+    read: full
+  - url: https://www.hellointerview.com/community/questions/teammates-conflict-resolution/cm6jwyl1100p7ui4bkmhhy3rt
+    title: Hello Interview, teammate conflict
+    read: full
+  - url: https://algomaster.io/learn/behavioral/conflict-with-teammate
+    title: AlgoMaster, conflict with teammate
+    read: partial
+  - url: https://jacobian.org/2021/feb/11/interview-questions-disagreement/
+    title: Jacob Kaplan-Moss, interview questions on disagreement
+    read: full
+  - url: https://hellointerview.com/blog/ace-faang-behavioral-interview
+    title: Hello Interview, Ace FAANG behavioral
+    read: full
+  - url: https://hellointerview.substack.com/p/how-behavioral-interviews-really
+    title: Hello Interview, how behavioral interviews really work
+    read: full
+  - url: https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    title: Exponent/Aced Google behavioral guide
+    read: full
+  - url: https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices
+    title: Google re:Work
+    read: full
+  - url: https://www.techinterviewhandbook.org/behavioral-interview-questions/
+    title: Tech Interview Handbook behavioral questions
+    read: search_listing_only
+fetch_notes: "Tech Interview Handbook 403 (not read). Amazon page gives no conflict guidance. Fetch tool summarizes pages, so no verbatim answers; all examples close_paraphrase, 45-70 words, below the 110-220 target. The Hello Interview checkout-form and bug-fix answers were summarized by the tool, not reproduced."

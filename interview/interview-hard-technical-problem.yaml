@@ -1,0 +1,102 @@
+id: interview-hard-technical-problem
+title: Hardest technical problem / project you are proud of
+question_variants:
+  - "Tell me about the hardest technical problem you have solved."
+  - "Tell me about your most challenging project."
+  - "What project are you most proud of?"
+  - "Tell me about a technical challenge you faced and how you overcame it."
+  - "Describe a time the plan broke and you had to adapt."
+what_interviewer_scores: >-
+  Hello Interview (https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u) lists clarity under ambiguity, ownership and perseverance, a challenge that is credible for your level, tradeoffs and judgment, and concrete reflection. For debugging-style stories it adds disciplined root-cause work and evidence the fix worked (https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6). Amazon asks for "I" over "we" and quantified results (https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview).
+structure:
+  - step: headline
+    say: "Name the project and why it was hard in one sentence: the stakes, the constraint, what would break if nothing changed."
+    seconds: 12
+  - step: your_role_and_ambiguity
+    say: "State your own role and the unclear or broken part; how you turned it into concrete next steps."
+    seconds: 12
+  - step: actions_and_tradeoffs
+    say: "Two or three actions in order, the option you rejected and why, what you protected and what you let go. Use I."
+    seconds: 30
+  - step: result_with_numbers
+    say: "Before and after, with about-numbers; who used it."
+    seconds: 12
+  - step: lesson
+    say: "One concrete habit or technique you now use."
+    seconds: 8
+examples:
+  - source: "Hello Interview community, Tell me about your most challenging project (labeled strong answer, internal support dashboard)"
+    url: https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u
+    quote: close_paraphrase
+    text: "I had never owned a feature across backend and UI, and the request was vague. I met with a support teammate and wrote down the exact questions the dashboard needed to answer, then built a small first version to confirm I was solving the right problem. When I found that one service's data lagged and made the page misleading, I traced the cause and added a freshness indicator instead of implying real-time data."
+    why_strong: "Turns ambiguity into concrete questions, validates early, and states a tradeoff openly."
+    fit: "engineer, junior-level scope; the page's wording was returned condensed by the fetch tool, so treat as paraphrase. Only the excerpt 'I started by meeting with one support teammate, writing down the exact questions they needed' was reported as verbatim."
+  - source: "Hello Interview community, Tell me about a technical challenge you faced (labeled strong, debugging)"
+    url: https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6
+    quote: close_paraphrase
+    text: "An endpoint I owned failed only for certain customer names, even though normal test data passed. I compared a failing request with a passing one, built a minimal reproduction, and traced it to a formatting step that dropped characters. I fixed the logic, added a regression test with the exact failing case, and had a teammate check my reasoning before merging."
+    why_strong: "Shows a repeatable debugging process: reproduce, isolate, confirm cause, lock in with a test."
+    fit: "engineer, junior-level; paraphrase of the page's summary, not a full spoken answer."
+  - source: "Exponent (now Aced), The Complete Google Behavioral Interview Guide (example outline, hardest-project)"
+    url: https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    quote: close_paraphrase
+    text: "We had six weeks to migrate a payments service while two senior engineers disagreed on the architecture. I set a decision deadline, ran a short design review with explicit tradeoffs, and asked each engineer to own one milestone. We finished on time with no payment failures in the first month."
+    why_strong: "Names the constraint, the decision mechanism, and a measurable outcome."
+    fit: "engineer, mid/senior scope; this is an outline on the page, not a full answer; fetched via the old tryexponent URL which redirected."
+copy_rules:
+  - "Open with the stakes and the constraint, not the backstory (Hello Interview, https://hellointerview.substack.com/p/how-behavioral-interviews-really)."
+  - "Say I for your own actions, we only for team results (Amazon, aboutamazon.com interview guide)."
+  - "Spend most of the time on your actions and the tradeoff you made, not on how hard it was (AlgoMaster, https://algomaster.io/learn/behavioral/delivering-under-challenge)."
+  - "Give a before-and-after with about-numbers; if no exact numbers, use relative terms (Hello Interview substack)."
+  - "Pick a challenge that fits your level; not a trivial task (Hello Interview community page)."
+  - "End with one concrete habit you kept."
+  - "Professional register, 45-90 seconds spoken. (synthesis)"
+slot_map:
+  - slot: project_name_and_stakes
+    fills_step: headline
+    from: top_projects
+    fallback: "Ask for the project; never invent one."
+  - slot: tech_stack
+    fills_step: actions_and_tradeoffs
+    from: skills
+    fallback: "Leave out the stack mention."
+  - slot: biggest_result
+    fills_step: result_with_numbers
+    from: top_projects
+    fallback: "Say the outcome in words without a number."
+  - slot: domain
+    fills_step: headline
+    from: domain
+    fallback: "Omit the domain."
+template: "The hardest problem I have worked on was {project_name_and_stakes}. The difficulty was that the requirements were unclear and the constraint was tight. I owned the work, and first I pinned down exactly what had to be true for it to count as done. Then I did two things: I built a small first version to test the riskiest part using {tech_stack}, and I chose one approach over another because it was easier to roll back, accepting a slower first release. {biggest_result}. What I took from it is to validate the riskiest assumption early, and I still start projects that way."
+anti_patterns:
+  - "Describing suffering instead of strategy, such as 'I did not sleep for a week' (AlgoMaster)."
+  - "Hiding tradeoffs by claiming nothing was sacrificed (AlgoMaster)."
+  - "Mostly following existing patterns and asking a teammate each time; shows no independent problem-solving (Hello Interview, labeled weak)."
+  - "Guessing until tests pass with no root cause (Hello Interview, labeled weak)."
+sources:
+  - url: https://www.hellointerview.com/community/questions/challenging-project/cmnbz8oyk01uo0dadn40oq74u
+    title: Hello Interview, Tell me about your most challenging project
+    read: full
+  - url: https://www.hellointerview.com/community/questions/challenge-solution/cmohhxbvh159n07adk60d79g6
+    title: Hello Interview, technical challenge you faced
+    read: full
+  - url: https://algomaster.io/learn/behavioral/delivering-under-challenge
+    title: AlgoMaster, delivering under challenge
+    read: partial
+  - url: https://hellointerview.substack.com/p/how-behavioral-interviews-really
+    title: Hello Interview, How behavioral interviews really work
+    read: full
+  - url: https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview
+    title: Amazon, leadership principles interview
+    read: full
+  - url: https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    title: Exponent/Aced, Complete Google behavioral guide
+    read: full
+  - url: https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices
+    title: Google re:Work structured interviewing
+    read: full
+  - url: https://www.techinterviewhandbook.org/behavioral-interview/
+    title: Tech Interview Handbook behavioral
+    read: search_listing_only
+fetch_notes: "Tech Interview Handbook returned 403 (not read). The first re:Work URL returned 404; the intl guide URL worked. The fetch tool summarizes pages, so almost all example text is close_paraphrase, not verbatim. Source examples are shorter than 110 words; the spoken-length target is met by the template. Only three examples found; no senior-level full spoken answer found."

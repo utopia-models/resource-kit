@@ -1,0 +1,82 @@
+id: interview-leadership-no-authority
+title: Leading without authority, influencing
+question_variants:
+  - "Tell me about a time you led without authority."
+  - "Tell me about a time you influenced someone who disagreed with you."
+  - "How do you get buy-in for a technical decision?"
+  - "Tell me about a time you pushed back on a design."
+what_interviewer_scores: "AceRound (page read) lists five scored parts: real stakes and a deadline, named resistance, a concrete lever (data, pilot, trade), a measurable outcome, and a retrospective note. https://www.aceround.app/blog/influence-without-authority-interview-answer/ Chitamoor: persuasion, data and relationships over title; listen first, advocate second."
+structure:
+  - step: headline
+    say: "One sentence: who I needed to persuade and what for."
+    seconds: 10
+  - step: resistance
+    say: "Who disagreed and why their view made sense from where they sat."
+    seconds: 15
+  - step: lever
+    say: "What I did: data, prototype, pilot, or a trade, not just talking."
+    seconds: 25
+  - step: outcome
+    say: "What changed, measurable."
+    seconds: 15
+  - step: retrospective
+    say: "One thing I'd do earlier or differently."
+    seconds: 10
+examples:
+  - source: "AceRound, influence without authority interview answer (software engineer example)"
+    url: https://www.aceround.app/blog/influence-without-authority-interview-answer/
+    quote: close_paraphrase
+    text: "A senior engineer on another team proposed a shared caching layer for a feature I owned. I was fairly sure it would introduce a race condition under our traffic pattern. Instead of arguing it in the design review, I built a small load-test prototype over two days that reproduced it under realistic concurrency. I shared the repro and a proposed lock strategy, and he agreed to add the fix before we merged. In hindsight, I should have raised the traffic-pattern concern earlier in the design doc phase."
+    why_strong: "Evidence instead of argument, a concrete lever, a clear outcome and an honest retrospective. Fragments are verbatim from the page, joined with minimal connectors."
+    fit: "engineer"
+  - source: "Chitamoor, interview-prep q02 influence without authority"
+    url: https://chitamoor.github.io/interview-prep/category/communication-and-influence/q02_influence_without_authority
+    quote: verbatim
+    text: "I couldn't mandate anything—I had to persuade. I started by understanding each team's motivations. When we had a recommendation, I socialized it informally before the formal review so no one was surprised."
+    why_strong: "Names the no-authority constraint, listens first, and aligns people before the formal meeting."
+    fit: "engineer (cross-team platform story); fragments only."
+  - source: "Tech Interview (techinterview.org), What senior engineers say differently in behavioral rounds"
+    url: https://www.techinterview.org/post/3233476405/senior-engineers-behavioral-interview-answers/?format=md
+    quote: verbatim
+    text: "You found the one engineer who thought the project was a bad idea."
+    why_strong: "A strong answer finds and understands the main objector, and the page says to state the lesson as a behavior you now do differently."
+    fit: "engineer; a description of a good answer, not a full answer."
+copy_rules:
+  - "Name the person who disagreed and say why they had a fair point (AceRound)."
+  - "Use evidence or a small pilot, not persuasion alone (AceRound, Chitamoor)."
+  - "Listen to motivations first; frame the proposal around their goals (Chitamoor)."
+  - "Align people before the formal meeting (Chitamoor)."
+  - "End with a lesson stated as something you now do (techinterview.org)."
+  - "Keep to one story, 45-90 seconds (synthesis)."
+slot_map:
+  - slot: disagreement
+    fills_step: resistance
+    from: top_projects
+    fallback: "Ask for a real disagreement; don't invent a person."
+  - slot: lever
+    fills_step: lever
+    from: skills
+    fallback: "Say 'I tested it and showed the result' only if notes support a test."
+  - slot: outcome
+    fills_step: outcome
+    from: top_projects
+    fallback: "State the decision that changed, no number."
+template: "On {disagreement}, I didn't have the authority to decide, and the other person had a reasonable view from where they sat. Rather than argue it, I {lever} and showed them the result. They agreed, and {outcome}. Looking back, I'd raise it earlier in the design stage. In general I try to understand what each person cares about first, then bring evidence they can look at themselves."
+anti_patterns:
+  - "A vague 'I explained my view' with no lever (AceRound)."
+  - "Taking all the credit (search-listing guidance)."
+  - "Treating the other person as the problem (synthesis)."
+sources:
+  - url: https://www.aceround.app/blog/influence-without-authority-interview-answer/
+    title: AceRound
+    read: partial
+  - url: https://chitamoor.github.io/interview-prep/category/communication-and-influence/q02_influence_without_authority
+    title: Chitamoor q02
+    read: partial
+  - url: https://www.techinterview.org/post/3233476405/senior-engineers-behavioral-interview-answers/?format=md
+    title: techinterview.org
+    read: partial
+  - url: https://sheldonwangrjt.github.io/interviews/behavioral-leading-without-authority
+    title: Sheldon Wang
+    read: search_listing_only
+fetch_notes: "sheldonwangrjt.github.io returned 404. Fetched pages are model-extracted fragments, not full text. AceRound text is stitched from verbatim fragments, so marked close_paraphrase. Two full examples plus one partial."

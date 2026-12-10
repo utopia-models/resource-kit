@@ -1,0 +1,99 @@
+id: interview-failure-mistake
+title: A failure or mistake
+question_variants:
+  - "Tell me about a time you failed."
+  - "Tell me about a mistake you made and how you handled it."
+  - "Describe a time you shipped a bug to production."
+  - "What is the biggest mistake of your career?"
+  - "Tell me about a decision you got wrong."
+what_interviewer_scores: >-
+  Hello Interview scores an honest real mistake, clear ownership, diagnosis, corrective action and lasting change (https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd). Amazon says to bring up "mistakes you've learned from" and values genuine learning over perfect answers (https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview).
+structure:
+  - step: headline
+    say: "State the mistake plainly, in first person, early. No long setup."
+    seconds: 10
+  - step: impact
+    say: "What broke and who it affected, in one sentence."
+    seconds: 8
+  - step: responsibility_and_cause
+    say: "Your specific decision or assumption, and why it happened. No blame."
+    seconds: 15
+  - step: containment_and_repair
+    say: "How you limited damage, told the right people, fixed it."
+    seconds: 20
+  - step: permanent_change
+    say: "The check, test, review step or habit you added, and that it held since."
+    seconds: 20
+examples:
+  - source: "Hello Interview community, Tell me about a time you made a mistake (labeled strong 1, untested edge case in an API change)"
+    url: https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd
+    quote: close_paraphrase
+    text: "I shipped a small API change and assumed existing validation covered every input. It passed my local tests, but a teammate found an edge case that saved bad data and blocked their work. I owned it right away, fixed the bug, added tests for the inputs I had missed, and asked that teammate to review the fix. I realized I had only tested the happy path and filled in requirement gaps myself instead of asking. Now I use a short input-handling checklist and ask clarifying questions earlier."
+    why_strong: "Specific error, consequence, fix, and a changed habit."
+    fit: "engineer, junior scope; the page text came through a summarizing fetch, so marked paraphrase."
+  - source: "Educative, Failure and Conflict Answers Without Blame (illustrative answer, DevOps)"
+    url: https://www.educative.io/courses/grokking-the-devops-engineer-interview/failure-and-conflict-answers-without-blame
+    quote: close_paraphrase
+    text: "I approved a Friday deployment that included a database schema change. About 40 minutes after release, checkout requests started failing for some customers. I had approved it without confirming the rollback script was tested, so that gap was mine. Staging used a much smaller dataset than production, which hid the problem. I rolled back and watched error rates until they returned to baseline. Afterward I made a tested rollback a required pipeline check and set up a regular production-sized staging refresh."
+    why_strong: "Owns the gap, names contributing conditions without deflecting, ends with prevention."
+    fit: "engineer (DevOps); page labels it illustrative, and the fetch notes say the example may be the tool's own illustration, so treat as a shape not a quote."
+  - source: "DEV Community, How to Answer 'Tell Me About a Time You Failed' in a Tech Interview (production outage)"
+    url: https://dev.to/feng_zhang_cedb4581bee881/how-to-answer-tell-me-about-a-time-you-failed-in-a-tech-interview-1n05
+    quote: close_paraphrase
+    text: "A database schema change I made broke an older service that depended on column order, and checkout was partly down for a short time. I rolled it back quickly and told the incident channel the change was mine. Afterward I built a pipeline step that tests schema changes against a production-like database."
+    why_strong: "Confesses early, protects users first, then fixes the system."
+    fit: "engineer; condensed from the page's summary, not verbatim."
+copy_rules:
+  - "Name the mistake in the first sentence, using I (DEV Community, 'transparent confession')."
+  - "Spend more time on repair and the permanent change than on the failure; about 20-30% failure, 20-30% response, 40-60% fix and lesson (DEV Community)."
+  - "Own your specific part; name contributing conditions only without pointing fingers (Educative)."
+  - "Pick a real mistake with some consequence, not a disguised strength (Hello Interview)."
+  - "Make the lesson a concrete change, a checklist or test, not a slogan (AlgoMaster)."
+  - "No blaming past employers or teammates (Hello Interview substack)."
+  - "Say numbers as about. (synthesis)"
+slot_map:
+  - slot: the_mistake
+    fills_step: headline
+    from: free_text
+    fallback: "Ask for one real mistake; never invent."
+  - slot: tech_stack
+    fills_step: responsibility_and_cause
+    from: skills
+    fallback: "Leave out the sentence."
+  - slot: current_role
+    fills_step: headline
+    from: current_role
+    fallback: "Say 'in a recent project'."
+template: "In my work as {current_role}, I made a mistake: {the_mistake}. It affected users for a short time, about a few hours. The cause was my own assumption. I had tested the main path and not the edge cases. As soon as I saw it, I told my lead, fixed it, and checked for similar cases. Then I added a test and a review step so the same kind of issue gets caught before release. Since then that check has caught problems twice, and I now ask clarifying questions earlier instead of filling gaps myself."
+anti_patterns:
+  - "Fake failure or humblebrag, like caring too much (AlgoMaster, Hello Interview)."
+  - "Blame shifting to team, process or externals (AlgoMaster)."
+  - "Vague learning like 'plan better' (AlgoMaster)."
+  - "A tidy redemption arc with no cost sounds rehearsed (AlgoMaster)."
+  - "A disaster so large it raises judgment concerns, or claiming you never failed (AlgoMaster)."
+sources:
+  - url: https://www.hellointerview.com/community/questions/handling-work-mistake/cmrkcdr1611am09adp6u79lcd
+    title: Hello Interview, made a mistake
+    read: full
+  - url: https://algomaster.io/learn/behavioral/time-when-you-failed
+    title: AlgoMaster, time you failed
+    read: partial
+  - url: https://dev.to/feng_zhang_cedb4581bee881/how-to-answer-tell-me-about-a-time-you-failed-in-a-tech-interview-1n05
+    title: DEV Community failure guide
+    read: full
+  - url: https://www.educative.io/courses/grokking-the-devops-engineer-interview/failure-and-conflict-answers-without-blame
+    title: Educative, failure and conflict without blame
+    read: partial
+  - url: https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview
+    title: Amazon leadership principles interview
+    read: full
+  - url: https://www.aced.io/blog/the-complete-google-behavioral-interview-guide
+    title: Exponent/Aced Google behavioral guide
+    read: full
+  - url: https://hellointerview.substack.com/p/how-behavioral-interviews-really
+    title: Hello Interview, how behavioral interviews really work
+    read: full
+  - url: https://levelup.gitconnected.com/the-production-incident-question-in-senior-interviews-how-to-answer-it-78c4e82fdf96
+    title: LevelUp, production incident question
+    read: search_listing_only
+fetch_notes: "LevelUp/gitconnected returned 403 (not quoted). Tech Interview Handbook 403. AlgoMaster full sample answers are premium. No verbatim answers captured; all examples are close_paraphrase because the fetch tool summarizes. Source examples are 50-100 words, shorter than the 110-220 target."

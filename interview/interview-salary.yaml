@@ -1,0 +1,41 @@
+id: interview-salary
+title: Salary question on a recruiter call
+see_map_entry: interview-salary-deflect
+question_variants: ["What are your salary expectations?", "What are you making now?", "What range are you looking for?"]
+what_interviewer_scores: "The recruiter is qualifying you against a budget, not testing you. Whoever names a number first loses information (interviewing.io, https://interviewing.io/blog/negotiate-salary-recruiter)."
+structure:
+  - {step: deflect_current_pay, say: "Decline to share current pay, warmly, in one sentence.", seconds: 8}
+  - {step: no_number_yet, say: "Say you do not have a specific number and want to learn the role first.", seconds: 8}
+  - {step: ask_range, say: "If pushed, ask for their range and say whether it is in the ballpark.", seconds: 10}
+  - {step: back_to_scope, say: "Return to the work: one question about the role.", seconds: 8}
+examples:
+  - source: "Josh Doody, The Dreaded Salary Question (level 1)"
+    url: https://fearlesssalarynegotiation.com/the-dreaded-salary-question/
+    quote: close_paraphrase
+    text: "I'd rather not share my current salary, and I don't have a specific number in mind yet. I'd like to learn more about the role first."
+    why_strong: "Does not name a number, stays positive, redirects to fit."
+    fit: general
+  - source: "Josh Doody, The Dreaded Salary Question (level 2)"
+    url: https://fearlesssalarynegotiation.com/the-dreaded-salary-question/
+    quote: close_paraphrase
+    text: "It sounds like you're trying to qualify me for a salary range. If you want to tell me what that range is, I'm happy to tell you if it's in the ballpark."
+    why_strong: "Hands the number back to the party who holds the budget."
+    fit: general
+  - source: "interviewing.io, How to negotiate salary with a recruiter"
+    url: https://interviewing.io/blog/negotiate-salary-recruiter
+    quote: close_paraphrase
+    text: "I don't have the data yet to give you a number I'd stand behind. I'd rather understand the role and then talk before anything is decided."
+    why_strong: "Frames the delay as diligence and promises a later conversation."
+    fit: general
+copy_rules:
+  - "Never name a number first and never give current pay (Doody; interviewing.io)."
+  - "If the posting shows a range, confirming it is in the ballpark is not a concession: say it once, warmly, then move to scope."
+  - "Never say a figure below the posted range; never 'upper end' unprompted (see kit entry interview-salary-deflect)."
+slot_map:
+  - {slot: posted_range, fills_step: ask_range, from: posting, fallback: "omit; ask for their range"}
+template: "I'd rather not share my current pay, and I don't have a specific number in mind yet. I'd like to understand the scope first. If you can share the range for the role, I'm happy to tell you whether it's in the ballpark. What does the day to day look like?"
+anti_patterns: ["Naming a number first", "Giving current salary", "Volunteering a floor or flexibility"]
+sources:
+  - {url: "https://fearlesssalarynegotiation.com/the-dreaded-salary-question/", title: "The Dreaded Salary Question", read: partial}
+  - {url: "https://interviewing.io/blog/negotiate-salary-recruiter", title: "Negotiate salary with a recruiter", read: partial}
+fetch_notes: "Condensed from the already-merged map entry interview-salary-deflect (PR 13)."

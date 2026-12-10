@@ -1,0 +1,71 @@
+id: interview-why-this-role-company
+title: Why this role and why this company
+question_variants:
+  - "Why do you want to work here?"
+  - "Why this role?"
+  - "Why are you interested in this company?"
+  - "What do you know about us?"
+  - "Why us?"
+what_interviewer_scores: "Whether you want this job specifically, not any job. Codecademy's talent director: \"We don't want to hire people that want any job — we want people that want this job\" (https://www.codecademy.com/resources/blog/company-mission-interview-question). Built In adds that they look for real knowledge of the product and its problems (https://builtin.com/job-interview/why-do-you-want-work-here)."
+structure:
+  - step: headline
+    say: "One specific thing about the product, mission or problem that draws you."
+    seconds: 15
+  - step: proof
+    say: "One accomplishment of yours that connects to that problem."
+    seconds: 25
+  - step: role_fit
+    say: "What about this role (from the posting) fits your next step."
+    seconds: 15
+  - step: close
+    say: "What you would contribute, phrased as teamwork."
+    seconds: 10
+examples:
+  - source: "Robert Half, How to answer Why do you want to work here"
+    url: https://www.roberthalf.com/ca/en/insights/landing-job/how-to-answer-why-do-you-want-to-work-here
+    quote: verbatim
+    text: "I am excited about the opportunity to join XYZ Company as a Software Developer ... In my previous role as a Software Engineer at ABC Tech in Toronto, I led a team in developing a new feature ... I am confident that my ability to write clean, efficient code, solve complex problems"
+    why_strong: "Role named, one past accomplishment, skills matched to the job. Weakness: opens on excitement, not a company specific."
+    fit: "engineer. Fragments only; it is the one engineer-written sample found."
+  - source: "Built In, How to Answer Why Do You Want to Work Here"
+    url: https://builtin.com/job-interview/why-do-you-want-work-here
+    quote: verbatim
+    text: "I'm a user of [the product] and I really believe in the fact that it's going to change the game ... I understand the issues you're trying to solve, and I believe I can help because I have intimate knowledge of the product."
+    why_strong: "Product-user specifics. The page also describes two FeatureBase engineers citing the open source product and the same problems (described, not quoted)."
+    fit: "general; page has no engineer sample. Note the page warns against sounding like a savior, so pair with team framing."
+copy_rules:
+  - "Name a specific product, mission or problem; no generic praise like 'I appreciate your values' (Robert Half, Built In)."
+  - "Back it with one accomplishment of yours (Built In)."
+  - "Frame it as what you'd add to the team, not what you'd fix alone (Built In)."
+  - "Do not lead with pay, perks or needing a job (Built In, Zippia from listing)."
+  - "Do not imply the role is a stepping stone (Built In)."
+  - "Synthesis: one company fact must come from the posting or a page actually read; if none, say less."
+slot_map:
+  - slot: company_fact
+    fills_step: headline
+    from: company_research
+    fallback: "Use a fact from the posting; if none, skip the company sentence and speak to the role only."
+  - slot: related_win
+    fills_step: proof
+    from: top_projects
+    fallback: "Leave out the proof sentence."
+  - slot: role_detail
+    fills_step: role_fit
+    from: posting
+    fallback: "Ask for the posting; do not invent duties."
+  - slot: tech_stack
+    fills_step: role_fit
+    from: skills
+    fallback: "Omit."
+template: "What draws me is {company_fact}. I've worked on something close to that: {related_win}. And the role itself, {role_detail}, is the kind of work I want more of, especially with {tech_stack}. I'd see myself helping the team with that, and I'd learn a lot from the people already doing it."
+anti_patterns:
+  - "Generic praise that fits any company (Robert Half, Built In)."
+  - "Mentioning only salary or commute (Robert Half, Built In)."
+  - "Negativity about past employers (Robert Half)."
+  - "Sounding like a savior with heavy I statements (Built In)."
+  - "Stepping stone framing (Built In)."
+sources:
+  - {url: "https://builtin.com/job-interview/why-do-you-want-work-here", title: "Built In why do you want to work here", read: full}
+  - {url: "https://www.roberthalf.com/ca/en/insights/landing-job/how-to-answer-why-do-you-want-to-work-here", title: "Robert Half why work here", read: full}
+  - {url: "https://www.codecademy.com/resources/blog/company-mission-interview-question", title: "Codecademy company mission question", read: full}
+fetch_notes: "Only one engineer sample (Robert Half) and one general. Could not find a second real engineer-written example; none padded. Tech Interview Handbook, Exponent, Big Interview not opened. WebFetch returns model-summarized text; quotes unchecked against raw page."
