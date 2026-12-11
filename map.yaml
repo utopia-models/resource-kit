@@ -58,8 +58,10 @@ owned:                                  # material we OWN that the entries only 
   local:
   - fazio-applied/ (current VSL, cold email, Upwork and offer rules; README.md = the re-apply routine)
   - sources/fazio/ (the course as our own LLM-friendly knowledge base; lessons under notes/course/<module>/<lesson>/transcript.md)
+  - sources/fazio-notes/COURSE-DIGEST.md (what the whole course teaches, module by module, every point cited to its lesson; read this first)
+  - sources/fazio-notes/COURSE-MAP.md (all 470 lessons on one page, one-line summary each)
   - sources/fazio-notes/ (our principles, digest, cards and scorecard on the course)
-  note: sources/fazio/README.md is the entry point (14 modules, 470 lessons; each lesson folder holds a README.md synthesis and a transcript.md). Modules 02 offers, 03 website and VSL, 04 client acquisition
+  note: sources/fazio-notes/COURSE-DIGEST.md is the entry point for understanding the course; sources/fazio/README.md is the corpus index (14 modules, 470 lessons; each lesson folder holds a README.md synthesis and a transcript.md). Modules 02 offers, 03 website and VSL, 04 client acquisition
     (Dream 100, cold email, Upwork, cold call), 05 sales, 08 cold email agency.
 - id: sales-psychology-sources
   title: Sales psychology, persuasion and VSL craft (glossary with graded sources)
@@ -93,6 +95,12 @@ owned:                                  # material we OWN that the entries only 
   local:
   - sources/personal-brand/
   note: INDEX.md lists each note and its kit entry ids. playbook_pharaoh.md is the channel format (Fireship copied exactly); playbook_modules.md is the README template and launch checklist for every module. Built copies live in ~chief-of-staff/clients/tyler-profile/brand/ on Ra.
+- id: client-relations-copy
+  title: Client-relations copy from agencies and companies (verbatim quoted templates for emails, voice calls, voicemail and roost texts; 12-11, ask 5846)
+  keywords: [client relations, client-relations, client email, status update, delay, bad news, scope change, check-in, follow-up, payment reminder, onboarding, voicemail, call opener, phone call, voice, roost, roost text, sms, text message, review ask, referral ask, agency, agencies, companies, hubspot, help scout, asana, teamwork, close, gong, podium, dean jackson]
+  local:
+  - sources/client-relations-copy/
+  note: INDEX.md lists each file, its message kinds and the kit entry ids it feeds. Every `> ` line is verbatim from the source URL above it (short attributed excerpts); each kind ends with an `In Tyler's voice` line that is our own wording. client-relations-style.md says which entry each drafted kind copies.
 entries:
 - id: oneshot-agentskills
   domain: agents-tools
@@ -3139,7 +3147,7 @@ entries:
 - id: copy-fazio
   domain: outbound
   feeds: [hunts]
-  target: Daniel Fazio course (ocp.wiki mirror)
+  target: Daniel Fazio course (AI Assisted Agency, all 470 lessons held; start at sources/fazio-notes/COURSE-DIGEST.md)
   kind: person
   evidence: read
   pointers:
@@ -3156,7 +3164,7 @@ entries:
   tags: [cold email, cold outreach, outbound, vsl, video sales letter, upwork, proposal, offer, offers, niche, landing page,
     funnel, dream 100, cold call, linkedin, sales call, closing, copywriting, follow-up, follow ups, lead gen, agency, fazio]
   local: sources/fazio
-  local_index: sources/fazio/README.md
+  local_index: sources/fazio-notes/COURSE-DIGEST.md
   local_principles: sources/fazio-notes/FAZIO-PRINCIPLES.md
   modules:
   - path: "sources/fazio/notes/course/01 - Introduction"
@@ -4615,7 +4623,7 @@ entries:
   status: chosen
   evidence: read
   pointers:
-    blog: https://www.close.com/blog
+    blog: [https://www.close.com/blog, https://www.close.com/blog/voicemail-scripts]
   copy: 'voice: opener names who and why in 10 seconds, one question, voicemail under 30 seconds with callback number said twice'
   decided_where: T-004491 (ask 5846)
   last_checked: 2026-11-29
@@ -4631,7 +4639,7 @@ entries:
   status: chosen
   evidence: read
   pointers:
-    blog: https://www.gong.io/blog/
+    blog: [https://www.gong.io/blog/, https://www.gong.io/blog/cold-call-opening-lines]
   copy: 'voice: lead with their problem, ask permission, talk less than listen, send a recap text right after the call'
   decided_where: T-004491 (ask 5846)
   last_checked: 2026-11-29
@@ -4734,6 +4742,125 @@ entries:
   owner: eagle
   how: copy
   tags: [agencies, company, funnel]
+- id: ag-asana-where-are-we-updates
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'Asana: five moments clients ask where are we on this'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://asana.com/inside-asana/five-moments-clients-ask-where-are-we-on-this
+  refs: [sources/client-relations-copy/]
+  copy: 'status and bad-news updates: what happened, what it changes, what we will do about it; send before the client asks'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, doc, roosts]
+- id: ag-teamwork-pm-email-templates
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'Teamwork: project management email templates'
+  kind: company
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.teamwork.com/blog/project-management-email-templates/
+  refs: [sources/client-relations-copy/]
+  copy: 'agency project emails: kickoff, status update, delay, scope change, feedback request; subject names the project'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, company, roosts]
+- id: ag-smashing-web-client-emails
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'Smashing Magazine: 18 email templates for web designers and developers'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.smashingmagazine.com/2013/06/email-templates-web-designers-developers-pdf-odt-txt/
+  refs: [sources/client-relations-copy/]
+  copy: 'freelance web studio client emails: inquiry reply, quote, late payment, scope change, project wrap-up'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, doc, roosts]
+- id: ag-hubspot-agency-follow-up
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'HubSpot agency blog: follow up with a client without being annoying'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://blog.hubspot.com/agency/follow-up-client-without-being-annoying
+  refs: [sources/client-relations-copy/]
+  copy: 'agency follow-ups: add value each time, reference the last exchange, give a deadline or a choice'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, doc, roosts]
+- id: cr-salesgravy-voicemail-scripts
+  domain: client_relations
+  feeds: [roosts]
+  ring: trial
+  target: 'Sales Gravy: voicemail scripts that get calls returned'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://salesgravy.com/7-voicemail-scripts-that-get-your-prospecting-calls-returned/
+  refs: [sources/client-relations-copy/]
+  copy: 'voice: short voicemail scripts, name and number twice, one reason to call back'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [client_relations, doc, roosts]
+- id: cr-kixie-voicemail-scripts
+  domain: client_relations
+  feeds: [roosts]
+  ring: trial
+  target: 'Kixie: effective sales voicemail scripts'
+  kind: company
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.kixie.com/sales-blog/5-most-effective-sales-voicemail-scripts/
+  refs: [sources/client-relations-copy/]
+  copy: 'voice: voicemail tied to an email, referral and follow-up voicemail scripts'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [client_relations, company, roosts]
+- id: cr-podium-text-templates
+  domain: client_relations
+  feeds: [roosts]
+  ring: trial
+  target: 'Podium: text message templates'
+  kind: company
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.podium.com/article/text-message-templates/
+  refs: [sources/client-relations-copy/]
+  copy: 'roost text: appointment confirmation, reminder, follow-up after service, review ask templates'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [client_relations, company, roosts]
 - id: co-basecamp-handbook
   domain: companies
   feeds: [platform]
@@ -9760,6 +9887,2519 @@ entries:
   ring: assess
   role: copied_design
   tags: [accounts, review, qbr, ebr, retention, client, outcomes]
+- caveat: The article states no minimum or maximum amount and no low-balance notice. Terms page is dated
+    2024; help text can change.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - platform
+  how: copy
+  id: bill-anthropic-console-credits-auto-reload
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://support.claude.com/en/articles/8977456-api-credits
+    - https://www.anthropic.com/legal/credit-terms
+  ring: assess
+  role: copied_design
+  tags:
+  - prepaid
+  - credits
+  - top-up
+  - auto-reload
+  - buy credits
+  - balance
+  - expiry
+  - non-refundable
+  - pay what you can
+  target: Claude Console prepaid credits and auto-reload help article (Anthropic, date read 2026-12-11)
+  what_we_copy: 'Source: Anthropic help center "API credits" (support.claude.com/en/articles/8977456)
+    plus Supplemental Credit Terms (effective Mar 4, 2024).
+
+    Made by: Anthropic.
+
+    Result reported: no result reported (reference doc).
+
+    Structure/copy to reuse: Buy flow in 4 steps: "Log in to the Console with an Admin or Billing role."
+    > "Go to the Billing page" > "Click "Buy credits."" > "Enter the amount of credits you want to purchase
+    and confirm." Then one availability line: "Purchased credits are available immediately." Auto-reload
+    block: "Auto-reload purchases additional credits automatically when your balance falls below a threshold
+    you set." Button "Set up auto-reload" (becomes "Manage auto-reload" when on); two fields "When credit
+    balance reaches" and "Bring credit balance back up to."; confirm "Turn on" or "Update"; if already
+    at or below threshold the button becomes "Turn on and purchase" / "Update and purchase" and charges
+    immediately. Off path: "Manage auto-reload" > "Turn off" > "Turn off". Rules in plain sentences: "Credits
+    expire one year from the purchase date, and the expiration date can''t be extended." "All credit purchases
+    are non-refundable." "If you run out of credits, you can no longer call the API or use the playground
+    until you add more." Terms split credit kinds: Usage Credits expire "one calendar year" from issue;
+    Promotional Credits "expire at the time indicated when issued"; "Customer may not transfer or sell
+    Credits".
+
+    Use when: writing the buy / auto-reload screen and its terms for any Utopia prepaid tool; two-field
+    "reaches / back up to" is the cleanest auto top-up form.
+
+    '
+- caveat: Fetched through a page-summarizer, so quotes are as returned; re-open the page before putting
+    them in public copy. Includes a region-specific expiry (Japan, 180 days after November 13, 2026).
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - platform
+  how: copy
+  id: bill-openai-prepaid-auto-recharge
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://help.openai.com/en/articles/8264644-how-can-i-set-up-prepaid-billing
+  ring: assess
+  role: copied_design
+  tags:
+  - prepaid
+  - credits
+  - minimum purchase
+  - default amount
+  - auto recharge
+  - monthly limit
+  - refund
+  - expiry
+  - top-up
+  target: OpenAI prepaid billing and auto-recharge help article (OpenAI, date read 2026-12-11)
+  what_we_copy: 'Source: OpenAI Help Center, "How can I set up prepaid billing?" (help.openai.com/en/articles/8264644).
+
+    Made by: OpenAI.
+
+    Result reported: no result reported (reference doc).
+
+    Structure/copy to reuse: Setup as 6 numbered steps with exact UI labels: open the API billing overview
+    > "Add payment details" > choose the initial credit purchase amount > review "Use auto-reload" (on
+    by default; turn off to avoid automatic purchases) > set threshold, restore-to balance and optional
+    monthly limit > confirm. Other labels: "Buy credits", "Add to credit balance". Amount rules as stated:
+    "The minimum purchase is $5, and the default amount is $10." Max depends on tier: "Your trust tier
+    determines the maximum credit balance your account can hold". Auto-recharge: "Auto recharge adds credits
+    when your balance falls below the threshold you set." "The minimum recharge amount is $5." Optional
+    monthly recharge limit caps automatic buys; "Manual credit purchases do not count toward this limit."
+    Expiry: "Purchased credits expire after one year." and "OpenAI cannot extend the expiration date of
+    purchased credits or credit grants." Refund: "Credits are non-refundable unless required by law or
+    contract, or an approved exception applies." with named exceptions (verified billing error, confirmed
+    unauthorized use).
+
+    Use when: choosing floor, default and cap for a pay-what-you-can top-up ($5 floor, $10 default pattern),
+    and when adding a monthly cap on automatic top-ups.
+
+    '
+- caveat: The page gives no minimum purchase and no low-balance alert text. Fee figures are the PayGo
+    Standard plan and may change.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - platform
+  how: copy
+  id: bill-openrouter-credits-fees-refunds
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://openrouter.ai/docs/faq
+  ring: assess
+  role: copied_design
+  tags:
+  - prepaid
+  - credits
+  - deposits
+  - fees
+  - refund window
+  - 24 hours
+  - expiry
+  - auto top up
+  - balance
+  target: 'OpenRouter credits FAQ: deposits, fees, expiry, refunds, auto top-up (OpenRouter, date read
+    2026-12-11)'
+  what_we_copy: 'Source: OpenRouter docs FAQ (openrouter.ai/docs/faq), credits sections.
+
+    Made by: OpenRouter.
+
+    Result reported: no result reported (reference doc).
+
+    Structure/copy to reuse: Plain-language credit definition: "Credits are simply deposits on OpenRouter
+    that you use for LLM inference." Base unit: "the base currency is US dollars." Deduction line: "When
+    you use the API or chat interface, we deduct the request cost from your credits." Fee shown on top,
+    never inside the balance: "Purchase fees are added on top of the credit amount you buy rather than
+    deducted from your credits." with a worked example: "purchasing $10 in credits adds $10.00 to your
+    credit balance and charges $10.80 by card" (card fee "5.5% ($0.80 minimum)"; crypto 5%). Delay notice:
+    "Please allow up to one hour." Expiry: "we reserve the right to expire unused credits after one year
+    of purchase." Refund window: "Refunds for unused Credits may be requested within twenty-four (24)
+    hours from the time the transaction was processed." After that "any unused Credits become non-refundable";
+    "the platform fees are non-refundable"; "cryptocurrency payments are never refundable". Auto top-up:
+    "set up auto top up so that the balance is replenished when it gets below the set threshold."
+
+    Use when: stating fees and a short refund window on a top-up screen; worked-example line ("buy $10,
+    balance +$10.00, charged $10.80") is the format to copy.
+
+    '
+- caveat: Built around Stripe metered subscriptions and invoices; we copy the model (grants, ledger vs
+    available, order of use), not the API. No result figures reported.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - platform
+  how: copy
+  id: bill-stripe-billing-credits-grants
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://docs.stripe.com/billing/subscriptions/usage-based/billing-credits
+  ring: assess
+  role: copied_design
+  tags:
+  - prepaid
+  - credits
+  - credit grants
+  - ledger
+  - available balance
+  - promotional credits
+  - expiry
+  - draw-down order
+  target: 'Stripe Billing credits: credit grants, states, balance summary (Stripe, date read 2026-12-11)'
+  what_we_copy: 'Source: Stripe docs "Billing credits" (docs.stripe.com/billing/subscriptions/usage-based/billing-credits).
+
+    Made by: Stripe.
+
+    Result reported: no result reported (reference doc).
+
+    Structure/copy to reuse: Data model for a prepaid balance. Two grant kinds: "Prepayment" and "Promotional
+    offering" (promotional credits "typically with an expiration date"). Grant states and meaning: Pending,
+    Granted, Depleted, Expired, Voided. Expiry rule: "Credits won''t expire unless you set this field."
+    Two balances shown to the customer: "Ledger balance" ("A credit grant is backed by an immutable, append-only
+    ledger.") and "Available balance" ("equal to the ledger balance less any expired credits or unrecorded
+    transactions"). Every change is a Credit Balance Transaction (credit for funding, debit for use).
+    Draw-down order when several grants exist: 1 priority, 2 earlier expires_at, 3 promotional first,
+    4 earlier effective_at, 5 earlier created. Limits: "Customers can have up to 100 unused credit grants
+    at a time." Rule to copy: "Issuing a Credit Note doesn''t refund credit grants applied to an invoice.
+    To restore those billing credits, you must create a new credit grant." Prohibited uses: no gift cards,
+    no stored value, no payments to third parties, no digital wallets.
+
+    Use when: designing the balance ledger for any Utopia prepaid tool; spend promo credit before paid
+    credit; keep an append-only transaction list.
+
+    '
+- caveat: Stripe-specific vocabulary; invoice balance here is not the same thing as prepaid billing credits,
+    which the page itself warns about.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - platform
+  how: copy
+  id: bill-stripe-credit-types-and-reversals
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://docs.stripe.com/billing/customer/balance
+  ring: assess
+  role: copied_design
+  tags:
+  - prepaid
+  - credit balance
+  - refund
+  - credit note
+  - adjustment
+  - goodwill credit
+  - ledger
+  - reversal
+  - admin screen
+  target: 'Stripe customer invoice balance: choose how to credit, expiry and reversals table (Stripe,
+    date read 2026-12-11)'
+  what_we_copy: 'Source: Stripe docs "Customer invoice balance" (docs.stripe.com/billing/customer/balance).
+
+    Made by: Stripe.
+
+    Result reported: no result reported (reference doc).
+
+    Structure/copy to reuse: The "Choose how to credit a customer" table, columns "Customer outcome |
+    Mechanism | Eligibility and purpose", five rows: reduce a future invoice (invoice balance adjustment),
+    prepaid or promotional credit for future usage (billing credit grant), return unspent bank transfer
+    funds (cash balance), correct a finalized invoice (credit note), return money collected (refund).
+    Second table "Timing, expiration, and reversals" with one column per mechanism. Key lines: "A refund
+    doesn''t replenish a billing credit grant." "A credit note isn''t stored credit." Dashboard labels
+    for a manual adjustment: "Customer invoice balance" > "Adjust balance" > "Credit balance adjustment"
+    modal with fields "Adjustment type" (credit or debit), "Currency", "Amount", "Internal note" ("Visible
+    to Dashboard users, but not to the customer"). Sign rule: "Negative values are treated as a credit".
+    Undo rule: "To reverse a credit or debit adjustment, create an opposite adjustment." Four verification
+    rows (balance, grant, cash, refund): check by ID, not by the amount shown.
+
+    Use when: deciding what a refund, a goodwill credit and a top-up each mean in Utopia billing, and
+    writing the admin screen to adjust a balance with an internal note.
+
+    '
+- caveat: The two Lago pages disagree on the wallet cap in search snippets (5 vs 6) because docs changed;
+    the page we fetched says 6. Recurring top-ups may need a premium license (changelog, not fetched).
+    No result reported.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - platform
+  how: copy
+  id: bill-lago-wallet-recurring-top-up
+  kind: repo
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company: https://getlago.com/
+    docs:
+    - https://getlago.com/docs/guide/wallet-and-prepaid-credits/wallet-top-up-and-void
+    - https://getlago.com/docs/guide/wallet-and-prepaid-credits/overview.md
+  ring: assess
+  role: copied_design
+  tags:
+  - prepaid
+  - wallet
+  - credits
+  - recurring top-up
+  - threshold
+  - target balance
+  - void credits
+  - credit rate
+  target: 'Lago prepaid credit wallets: top-up, void, recurring top-up rules (Lago, date read 2026-12-11)'
+  what_we_copy: 'Source: Lago docs, "Top-up and void credits" and wallet overview (getlago.com/docs/guide/wallet-and-prepaid-credits/...).
+
+    Made by: Lago (open-source billing).
+
+    Result reported: no result reported (reference doc).
+
+    Structure/copy to reuse: Wallet = prepaid balance with a credit rate: "Set the credit value (e.g.
+    1 credit = $5);". Limits as stated: "up to 6 active wallets per customer"; wallet priority "from 1
+    to 50, where 1 is applied first and 50 last". Page order for top-ups: "Credit purchases and top-ups"
+    > "Invoicing top-up after successful payment option" > "Void credits" > "Setup recurring top-ups"
+    > "Fixed recurring top-up" > "Target recurring top-up" > "Interval trigger" > "Threshold trigger"
+    > "Expiration date". Rules: "Two methods are available, `fixed` and `target`." "Both are triggered
+    either by an `interval` or by a `threshold`." Fixed adds "a predetermined number of credits"; target
+    "adds a variable number of credits to the wallet to reach a target balance." Threshold: "if it falls
+    to or below the defined credit threshold, an automatic top-up is initiated." Void: "You can deduct
+    an exact number of credits from the balance of a wallet." "This action is instantaneous and cannot
+    be undone." Invoice option: delay the invoice "until a successful payment is made". Rule expiry: "Once
+    that date is reached, the rule is terminated and generates no further top-up."
+
+    Use when: building our own wallet (no Stripe subscription) with auto top-up; pick "target" (fill back
+    up to N) with a threshold trigger.
+
+    '
+- caveat: Essay is old (Dropbox 2007 era); the live YC form changes by batch and the question list is
+    not on this page. WebFetch paraphrased some sections, so only the sentences quoted above are verified
+    verbatim.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - universe
+  how: copy
+  id: fund-yc-how-to-apply
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.ycombinator.com/howtoapply
+  ring: assess
+  role: copied_design
+  tags:
+  - funding application
+  - y combinator
+  - yc
+  - how to apply
+  - matter of fact
+  - solo founder
+  - wildcard
+  - investors
+  target: How to Apply to Y Combinator (Paul Graham / Y Combinator, date read 2026-12-11)
+  what_we_copy: 'Source: https://www.ycombinator.com/howtoapply (also served at /howtoapply.html).
+
+    Made by: Paul Graham, Y Combinator.
+
+    Result reported: no result reported (advice essay, no numbers on the page).
+
+    Structure/copy to reuse: nine headings in this order: "Introduction", "Matter of Fact Answers", "The
+    Founders", "Insight", "Further Exploration", "The Wildcard", "Help Us Out", "Example Application",
+    "Notes". Rules to apply to every funding answer: "Whatever you have to say, give it to us right in
+    the first sentence, in the simplest possible terms." "The best answers are the most matter of fact."
+    "It''s a mistake to use marketing-speak to make your idea sound more exciting." "As with all questions
+    on the application, the best answers are the most specific." "Paradoxically, it is for this reason
+    better to disclose all the flaws in your idea than to try to conceal them." "We shouldn''t be able
+    to come up with objections you haven''t thought of." Core question: "What is your company going to
+    make?" Wildcard question: "Please tell us about the time you most successfully hacked some (non-computer)
+    system to your advantage." with "We''re looking for people who like to beat the system." Close: "So
+    before submitting your application, print it out and take a red pen and cross out every word you don''t
+    need." The reader also checks the demo and video: "I''ll check out the demo." "I''ll take a look at
+    the video, if there is one."
+
+    Use when: writing any funding answer for Utopia (YC, Z Fellows, grants). Draft each answer as one
+    plain first sentence, one specific number about people helped, then the known flaw and how we handle
+    it, then cut every spare word. Pair with fund-yc-dropbox-2007-application for filled-in answers.
+
+    '
+- caveat: 2007 form; today's YC form differs. The page shows the answer text only, with no outcome stated.
+    WebFetch capped quotes at 125 characters, so long answers are quoted from their opening only.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - universe
+  how: copy
+  id: fund-yc-dropbox-2007-application
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.ycombinator.com/apply/dropbox
+    - https://www.ycombinator.com/howtoapply
+  ring: assess
+  role: copied_design
+  tags:
+  - funding application
+  - y combinator
+  - yc
+  - example application
+  - dropbox
+  - solo founder
+  - demo
+  - competitors
+  - progress
+  target: Dropbox Summer 2007 YC application, the example YC publishes (Drew Houston, date read 2026-12-11)
+  what_we_copy: 'Source: https://www.ycombinator.com/apply/dropbox , linked from YC''s How to Apply page
+    as the "Example Application".
+
+    Made by: Drew Houston (founder of Dropbox), published by Y Combinator.
+
+    Result reported: no result reported on the page (it is the application text only).
+
+    Structure/copy to reuse: 25 fields in 7 groups. Company: name, URL, demo URL, what it makes. Founders:
+    usernames, location in summer, details, most impressive non-startup achievement, project built together,
+    how long they have known each other, who commits exclusively, other commitments. Progress: time spent
+    building, stage of development. Idea: what''s new, competitors, industry insight, revenue model. Equity:
+    incorporation, planned split. Legal: noncompetes/IP, code by non-founders. Others: other ideas considered,
+    surprising discovery. Verbatim answer patterns: what it makes, one line: "Dropbox synchronizes files
+    across your/your team''s computers." Demo is a link, not a claim: "Here''s a screencast that I''ll
+    also put up on news.yc: http://www.getdropbox.com/screencast/". Achievement: "Programming since age
+    5; startups since age 14; 1600 on SAT". Progress by stage: "Prototype - done in Feb. Beta - in people''s
+    hands now. Version I can charge for: 6-8 weeks?" Honest competitors line: "Carbonite and Mozy do a
+    good job with hassle-free backup, and a move into sync would make sense." Insight: "Competing products
+    work at the wrong layer of abstraction and/or force the user to constantly think and do things." Revenue:
+    "The current plan is a freemium approach, where we give away free 1GB accounts and charge for additional
+    storage".
+
+    Use when: filling a YC-style form as a solo founder. Slot Utopia facts into each field: one-line product,
+    a live demo link, stage in three words, a named competitor with a fair concession, and a one-line
+    insight. For impact, replace Dropbox''s code-size progress with a count of real people helped.
+
+    '
+- caveat: FAQ is dated and edited by YC; check /apply for current deadlines and terms. The fetch did not
+    show the full question list or any video requirement.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - universe
+  how: copy
+  id: fund-yc-faq-solo-founders
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.ycombinator.com/faq
+  ring: assess
+  role: copied_design
+  tags:
+  - funding application
+  - y combinator
+  - yc faq
+  - solo founder
+  - reapply
+  - 500000
+  - deadline
+  - feedback
+  target: YC Frequently Asked Questions (Y Combinator, date read 2026-12-11)
+  what_we_copy: 'Source: https://www.ycombinator.com/faq
+
+    Made by: Y Combinator.
+
+    Result reported: the page states the deal, not outcomes: "We invest $500,000 in each company." and
+    "at least half of the startups we fund don''t need the money."
+
+    Structure/copy to reuse: the policy lines an applicant plans around. Solo: "We regularly accept solo
+    founders." with the warning "one-person startups are tough and you''re more likely to succeed with
+    a co-founder." Timing: apply "as soon as you have a founding team and an idea you are excited about."
+    Reapplying: "Having made progress since your last application is a strong signal to us." Feedback:
+    "We don''t provide feedback on application results unless you are invited to interview with us." Money:
+    it is "only a small part of what YC does". Late applications are "those submitted after the application
+    deadlines"; dates live on /apply.
+
+    Use when: deciding if and when Utopia applies as a one-person company. Plan the answer to the solo-founder
+    objection (name how the fleet covers the missing cofounder, with a number of people helped), and reapply
+    only with new measurable progress, since no feedback is given.
+
+    '
+- caveat: Government program for research-grade technical risk; Utopia must show a genuine R&D question,
+    not an app. A full proposal follows only after invitation. Character limits from NSF's page today;
+    rules may change.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - universe
+  how: copy
+  id: fund-nsf-sbir-project-pitch
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://seedfund.nsf.gov/apply/project-pitch-information/
+    - https://seedfund.nsf.gov/project-pitch
+  ring: assess
+  role: copied_design
+  tags:
+  - funding application
+  - grant
+  - nsf
+  - sbir
+  - project pitch
+  - character limits
+  - non-dilutive
+  - market opportunity
+  - team
+  target: NSF America's Seed Fund Project Pitch (U.S. National Science Foundation, date read 2026-12-11)
+  what_we_copy: 'Source: https://seedfund.nsf.gov/apply/project-pitch-information/ and https://seedfund.nsf.gov/project-pitch
+
+    Made by: U.S. National Science Foundation, America''s Seed Fund (SBIR/STTR).
+
+    Result reported: no applicant success rate on the pages. Process outcome: NSF gives an "official invitation
+    for the company to submit a full proposal" if the pitch fits; otherwise a brief explanation. Response
+    "takes about 1-2 months".
+
+    Structure/copy to reuse: four sections with hard character limits. 1 "The Technology Innovation. (Up
+    to 3500 characters)": "Explain the core high-risk technical innovation to be researched and developed
+    during a Phase I project." 2 "The Technical Objectives and Challenges. (Up to 3500 characters)": "Clearly
+    explain the specific research and development required to prove that the foundational technology works".
+    3 "The Market Opportunity. (Up to 1750 characters)": "Explain the value of the technological innovation
+    including the potential uses and those who will benefit". 4 "The Company and Team. (Up to 1750 characters)":
+    "Explain the team''s suitability to successfully execute the project based on the proposed innovation".
+    Rule: "Each small business can only submit one Project Pitch at a time."
+
+    Use when: a non-dilutive grant slot for the fleet''s core technique (autonomous multi-agent work).
+    Section 3 is where "those who will benefit" is answered with counted people helped, which is the proof
+    Tyler wants shown. Write each section to its character limit before any form is opened.
+
+    '
+- caveat: The exact form questions and word limit are inside the form, not on these pages. A search snippet
+    (not fetched) said "no more than 1,500 words", so confirm in the live form. The AI-rejection rule
+    is a hard blocker for any generated draft.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - universe
+  how: copy
+  id: fund-emergent-ventures
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.mercatus.org/emergent-ventures
+    - https://www.mercatus.org/emergentventures/application
+    - https://www.mercatus.org/economic-insights/expert-commentary/behind-scenes-look-emergent-ventures-so-far
+  ring: assess
+  role: copied_design
+  tags:
+  - funding application
+  - grant
+  - emergent ventures
+  - tyler cowen
+  - mercatus
+  - ai-written rejected
+  - feasibility
+  - fellowship
+  target: Emergent Ventures application and selection notes (Tyler Cowen, Mercatus Center, date read 2026-12-11)
+  what_we_copy: 'Source: the Emergent Ventures program page, the application page and Cowen''s "Behind
+    the scenes" commentary on mercatus.org.
+
+    Made by: Tyler Cowen, Faculty Director, Mercatus Center at George Mason University.
+
+    Result reported: no grant amounts, counts or outcome statistics on these pages; the commentary calls
+    the first accepted projects "extremely diverse" and gives examples (a travel grant, a charter-city
+    effort, a teenager in India designing brain-computer interfaces).
+
+    Structure/copy to reuse: program frame: "a low-overhead fellowship and grant program" backing "highly
+    scalable, "zero to one" ideas". Rules: "Please submit only one application per applicant and project."
+    "The application includes all instructions needed to complete and submit your proposal." AI rule:
+    "We will test all submissions and reject those using AI for anything other than proofreading." Cowen''s
+    stated rejection reasons: proposals that "lack sufficient detail to convince me that they are feasible";
+    ideas in areas that "fall into areas where there has already been plenty of capital thrown around";
+    applicants who "failed to follow the application process instructions". The page says staff cannot
+    "Advise on applications, provide feedback on decisions, or share status updates".
+
+    Use when: applying for a fast, person-judged grant. The fleet may research and outline, but the final
+    text must be written by hand in Tyler''s own words, with a feasibility detail and a plain count of
+    people helped. Never submit fleet-generated text.
+
+    '
+- caveat: Vendor claims about alumni, unverified. The form questions were not visible on the page. Terms
+    (cap, amount) are current as read and can change.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: finance
+  evidence: read
+  feeds:
+  - finance
+  - universe
+  how: copy
+  id: fund-z-fellows
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company:
+    - https://www.zfellows.com/
+  ring: assess
+  role: copied_design
+  tags:
+  - funding application
+  - z fellows
+  - 10000
+  - safe
+  - solo founder
+  - rolling
+  - builders
+  - accelerator
+  target: Z Fellows program page (Z Fellows, date read 2026-12-11)
+  what_we_copy: 'Source: https://www.zfellows.com/
+
+    Made by: Z Fellows (program run by its founders; the page names no individual in the fetched text).
+
+    Result reported: "Z Fellows alumni have raised billions of dollars from top investors." The page lists
+    alumni valuations: Cursor ($60B), Cognition ($26B), Etched ($21B), Whop ($5.1B), Micro1 ($4B), Mach
+    ($1.8B), and Aaru and Avoca ($1B each). These are the page''s own claims, not independently verified.
+
+    Structure/copy to reuse: the offer is one line: "1 week. $10,000." with "We can give you a $10,000
+    investment at a $1B valuation cap." and "This $10,000 investment will convert into stock at your next
+    priced round." Money is optional: "You can participate without money." Application mechanics: a single
+    "Apply Now" Google Form; "You can fill out just one application for your team."; "You can apply solo
+    or with your co-founders."; "Applications are reviewed on a rolling basis and there is no deadline
+    to submit an application."; "there''s no age restriction to apply!" Format: "A one-week experience
+    bringing together ten builders with founders of billion dollar companies."
+
+    Use when: a fast, rolling, solo-friendly application for a small safe. Applying solo is explicitly
+    allowed. The list of questions sits in the form (not fetched), so a worker must open the form and
+    record the exact fields before any draft; the application answer should lead with people helped, not
+    output counts.
+
+    '
+- caveat: Definition only, from the dev mirror of the catalog; the page's own citation still references
+    v5.2 (2021). Does not say what number is "good". We must have real unique people before using it.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: imp-iris-client-individuals
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://irisdev.thegiin.org/metric/5.3/PI4060
+    - https://irisdev.thegiin.org/metric/5.3/pi7954
+    - https://irisdev.thegiin.org/metric/5.3/PI9327
+  ring: assess
+  role: copied_design
+  tags:
+  - impact metrics
+  - people served
+  - clients served
+  - unique individuals
+  - iris+
+  - giin
+  - investors
+  - funders
+  - people impacted
+  target: 'IRIS+ metric Client Individuals: Total, PI4060 (GIIN, date read 2026-12-11)'
+  what_we_copy: 'Source: IRIS+ catalog v5.3, the impact-investing industry''s standard metric list (dev
+    mirror irisdev.thegiin.org; production site is iris.thegiin.org). Made by: GIIN (Global Impact Investing
+    Network).
+
+    Result reported: no result reported; this is a definition, not a case study. It is the metric funders
+    and impact investors already use for "people served".
+
+    Structure/copy to reuse: Metric name "Client Individuals: Total", ID PI4060, level "Product/Service,
+    Organization". Definition, verbatim: "Number of unique individuals who were clients of the organization
+    during the reporting period." Sibling metrics: "Client Households: Total" (PI7954): "Number of unique
+    households that were clients of the organization during the reporting period." and "Client Individuals:
+    Active" (PI9327): "Number of unique individuals who were active clients of the organization as of
+    the end of the reporting period." (PI9327 page says it "will be deprecated"). Guidance, openings:
+    "This metric is intended to capture the number of unique clients"; "This metric is intended to capture
+    the unique number of specific individuals served."; "Many organizations may not be able to report
+    on the number of clients" (estimates allowed but must be footnoted). Our slot template: "Client Individuals:
+    Total (IRIS+ PI4060): <N> unique people, <period start> to <period end>. Method: <how counted, deduped
+    by what id>. Estimates: <footnote>." Count each person once, not each task or transaction.
+
+    Use when: any investor/funder card or deck line that says how many people Utopia has served. Replaces
+    "changes shipped" with unique people, deduplicated, with a period and a footnote.
+
+    '
+- caveat: Kiva's "people impacted" is a vendor count with no stated method on this page, and no as-of
+    date. The 60 Decibels survey is from 2022. Kiva has about 20 years of history; we are pre-revenue,
+    so copy the structure, not the scale. Page 404s on /about/impact; use /impact.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: imp-kiva-people-impacted
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company: https://www.kiva.org/impact
+  ring: assess
+  role: copied_design
+  tags:
+  - people impacted
+  - impact metrics
+  - loans funded
+  - outcome survey
+  - headline stats
+  - investors
+  - nonprofit impact page
+  - people reached
+  target: 'Kiva impact page: headline stats plus third-party outcome survey (Kiva, date read 2026-12-11)'
+  what_we_copy: 'Source: https://www.kiva.org/impact (no as-of date shown; footer "2026 Kiva"). Made by:
+    Kiva.
+
+    Result reported: "6M" "people impacted"; "2.9M" "loans funded"; "$2.4B" "in life-changing loans";
+    "1 person" "supported every 90 seconds".
+
+    Structure/copy to reuse: (1) four all-time tiles, each a big number over a plain label: people impacted,
+    loans funded, dollars, one-person-every-90-seconds rate. (2) Outcomes from an outside survey, named
+    and dated: "60 Decibels Microfinance Index (2022)", "Assessed outcomes for 5,200 lenders from 26 Kiva
+    Lending Partners", then three percent lines: "90%" "of borrowers surveyed said their quality of life
+    had improved."; "88%" "said their business income had increased."; "85%" "said they were better able
+    to manage their finances." (3) A by-region table titled "Impact over 20 years" with columns People
+    Reached / Loans funded (e.g. Africa: 2.4 million / $638 million). Slot template: "<N> people impacted
+    | <N> <thing delivered> | <N>% of <surveyed group> said <outcome> (<surveyor>, <year>, n=<size>)".
+
+    Use when: the headline number for investors. Pair the count with an outcome percent from a surveyed
+    sample, as Kiva does, so the number is about people and not output.
+
+    '
+- caveat: GiveDirectly states no method for "people reached" (the how-it-works page does not define it),
+    and the home page figures carry no date. Delivers cash, so the unit is clearly a person; ours is a
+    service, so define the unit first (see imp-iris-client-individuals).
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: imp-givedirectly-people-reached
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company: https://www.givedirectly.org/
+    docs:
+    - https://www.givedirectly.org/how-it-works/
+    - https://www.givedirectly.org/financials/
+  ring: assess
+  role: copied_design
+  tags:
+  - people reached
+  - impact metrics
+  - nonprofit impact page
+  - exact count
+  - studies
+  - overhead
+  - funders
+  - people served
+  target: GiveDirectly home page and how-it-works impact lines (GiveDirectly, date read 2026-12-11)
+  what_we_copy: 'Source: https://www.givedirectly.org/ , /how-it-works/ , /financials/. Made by: GiveDirectly.
+
+    Result reported: "2,342,431" "people reached"; "$1B+" "delivered to people across three continents";
+    "160,000+" "donors have given directly"; "24" "academic studies on our programs". How-it-works page:
+    "Since 2009, we''ve delivered over $1 billion to more than 2 million people."
+
+    Structure/copy to reuse: the exact people count (7 digits, not rounded) with the label "people reached",
+    then the evidence count right beside it ("academic studies on our programs"), then cost honesty on
+    the financials page: "$87 of every $100 you give goes to someone in extreme poverty as cash" and "11%
+    of our budget goes to overhead". Then one named, dated outcome per story (a place, a number of people,
+    a time). Slot template: "<exact N> people reached | <N> studies or checks on our work | <N>% of every
+    $100 goes to <the people>".
+
+    Use when: showing funders the proof beside the count: an exact number plus independent evidence, plus
+    a clear cost split.
+
+    '
+- caveat: 2012 essay, written for software startups in the YC program; the page text read here did not
+    define "active". The YC library pages (/library/4D... and /library/2153...) did not load, so we do
+    not cite them.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: imp-pg-growth-active-users
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://paulgraham.com/growth.html
+  ring: assess
+  role: copied_design
+  tags:
+  - growth rate
+  - active users
+  - weekly growth
+  - pre-revenue
+  - investors
+  - ycombinator
+  - key metric
+  - users served
+  - people impacted
+  target: 'How to measure growth before revenue: Startup = Growth essay (Paul Graham, Y Combinator, date
+    read 2026-12-11)'
+  what_we_copy: 'Source: https://paulgraham.com/growth.html , dated "September 2012" on the page. Made
+    by: Paul Graham, Y Combinator founder.
+
+    Result reported: no result reported; this is a benchmark, not a case.
+
+    Structure/copy to reuse: the rule for a startup that does not charge yet, verbatim: "The best thing
+    to measure the growth rate of is revenue." and "The next best, for startups that aren''t charging
+    initially, is active users." Cadence: "During Y Combinator we measure growth rate per week". Benchmarks:
+    "A good growth rate during YC is 5-7% a week." and "If you can hit 10% a week you''re doing exceptionally
+    well." Principle: "If there''s one number every founder should always know, it''s the company''s growth
+    rate." Slot template for an investor line: "<N> active <users or people> this week, up <X>% on last
+    week, <N> weeks in a row".
+
+    Use when: Utopia has no revenue yet and an investor card needs ONE number. Use people who actively
+    used the product each week and the week-on-week percent, not a count of output or changes.
+
+    '
+- caveat: Buffer is a revenue business (SaaS), so MRR/ARR do not apply to us yet; copy the open-page shape
+    and show 0 honestly. Figures are the page at read time and change. A page-render fetch, not a quote
+    of a dated report.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: imp-buffer-open-metrics
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company: https://buffer.com/open
+  ring: assess
+  role: copied_design
+  tags:
+  - open metrics
+  - transparency
+  - monthly active users
+  - public page
+  - investors
+  - startup
+  - users served
+  - funders
+  target: 'Buffer Open: public metrics and transparency page (Buffer, date read 2026-12-11)'
+  what_we_copy: 'Source: https://buffer.com/open (the live page, read 2026-12-11). Made by: Buffer.
+
+    Result reported: as shown on the page when read: "MAU (Monthly Active Users)" 417,356; "MRR (Monthly
+    Recurring Revenue)" $2.5M; "ARPU (Average Revenue Per User)" $27.61; "ARR (Annual Recurring Revenue)"
+    $29.7M.
+
+    Structure/copy to reuse: one public page, with these section headings in order: "Open metrics", "Shareholder
+    updates", "A brief history", "What your subscription supports", "Time off", "Product roadmap", "Signups",
+    "What we''re reading", "Our open blog". Metrics sit at the top as four acronym tiles, each spelled
+    out in full beside its abbreviation, followed by transparent salaries. Our slot template: "Open metrics:
+    users served <N> | active this month <N> | revenue <$N or 0> | what each dollar supports <list>".
+
+    Use when: publishing our own open page for funders so the number, the definition and the update history
+    are public and dated. Public by default gives trust that a deck cannot.
+
+    '
+- caveat: Figures change daily and carry no as-of date; this is a fiscal host, so "projects served" is
+    infrastructure for projects, not end-user impact. Use for money transparency, not as the people-impacted
+    number.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: imp-open-collective-osc-ledger
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company: https://opencollective.com/opensource
+  ring: assess
+  role: copied_design
+  tags:
+  - public ledger
+  - transparency
+  - funding application
+  - fiscal host
+  - projects served
+  - contributors
+  - finance
+  - impact metrics
+  target: 'Open Source Collective page: public ledger stats (Open Collective, date read 2026-12-11)'
+  what_we_copy: 'Source: https://opencollective.com/opensource . Made by: Open Collective (Open Source
+    Collective, 501(c)(6) fiscal host).
+
+    Result reported: as shown when read: "a network of over 3,000 projects"; Total income $11,414,873.47
+    USD; Total disbursed $10,462,573.72 USD; Expenses paid 1795; Contributions received 695; Our contributors
+    424; Top organizational contributor Morgan Stanley, $1,763,743.19 USD since Dec 2018.
+
+    Structure/copy to reuse: a ledger block of paired figures that anyone can audit: money in, money out,
+    today''s balance, count of expenses paid with amount disbursed, count of contributions with amount
+    collected, count of contributors, a named top contributor with its start date. Slot template: "Total
+    income <$> | Total disbursed <$> | Today''s balance <$> | <N> projects served | <N> contributors".
+    Plus a tiered way to give ("Supporting Contributor: $1 USD/month" to "Major Contributor: $500 USD/month").
+
+    Use when: showing a funder what we received and what reached people, from a ledger and not from our
+    own narrative. Good fit for the finance side of a funding application.
+
+    '
+- caveat: Sequoia describes a deck outline, with no benchmarks. The page text has no date in the fetched
+    copy (it mentions "refinements from years of use"). The Airbnb outcome is Sequoia's own telling.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: inv-sequoia-pitch-template
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.sequoiacap.com/article/writing-a-business-plan/
+  ring: assess
+  role: copied_design
+  tags:
+  - investor
+  - pitch deck
+  - pre-revenue
+  - company purpose
+  - why now
+  - problem
+  - market
+  - funding
+  - sequoia
+  target: Writing a Business Plan, Sequoia's pitch guide (Sequoia Capital, Team Sequoia, date read 2026-12-11)
+  what_we_copy: 'Source: Sequoia Capital, "Writing a Business Plan", by Team Sequoia.
+
+    Made by: Sequoia Capital.
+
+    Result reported: the page says that Airbnb''s founders "came across Sequoia''s guide for how to write
+    a business plan and the rest is history. They made a great deck." No metric reported.
+
+    Structure/copy to reuse (ten sections, in this order, with Sequoia''s own one-line instructions):
+    1 Company purpose "define your company in a single declarative sentence. This is harder than it looks.
+    It''s easy to get caught up listing features instead of communicating your mission." 2 Problem "Describe
+    the pain of your customer." 3 Solution "Explain your eureka moment." 4 Why now? "Nature hates a vacuum
+    - so why hasn''t your solution been built before now?" 5 Market potential "Some of the best companies
+    invent their own markets." 6 Competition / alternatives "Show that you have a plan to win." 7 Business
+    model "How do you intend to thrive?" 8 Team "Tell the story of your founders and key team members."
+    9 Financials "If you have any, please include." 10 Vision "If all goes well, what will you have built
+    in five years?"
+
+    Sequoia also states what it weighs: "it wasn''t really the slides we liked - it was their ideas, the
+    clarity of their thinking, and the scope of their ambition."
+
+    Use when: building the Utopia investor page or deck skeleton. Fill Problem with the person who has
+    the pain, and put Financials as "none yet" honestly. Lead with one sentence of purpose, then the people
+    helped.
+
+    '
+- caveat: Opinion essay by an investor from 2013, no data. Written for founders pitching in person, so
+    adapt it to a page.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: inv-pg-how-to-convince-investors
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://paulgraham.com/convince.html
+  ring: assess
+  role: copied_design
+  tags:
+  - investor
+  - pitch
+  - pre-revenue
+  - evidence
+  - truth
+  - market
+  - why now
+  - founders
+  - funding
+  target: How to Convince Investors (Paul Graham, Y Combinator, August 2013, date read 2026-12-11)
+  what_we_copy: 'Source: Paul Graham, "How to Convince Investors", August 2013.
+
+    Made by: Paul Graham, Y Combinator co-founder.
+
+    Result reported: no result reported (an essay). It cites Dropbox, rejected by Boston investors and
+    then funded by Sequoia in a Series A.
+
+    Structure/copy to reuse: investors need three things from a startup: "formidable founders, a promising
+    market, and (usually) some evidence of success so far." The recipe, verbatim: "Make something worth
+    investing in. Understand why it''s worth investing in. Explain that clearly to investors." And: "Make
+    the truth good, then just tell it." Market section: "Founders think of startups as ideas, but investors
+    think of them as markets." Pre-revenue standard: "A three month old company at Demo Day only needs
+    to be a promising experiment that''s worth funding to see how it turns out." Why-now test: ask "why
+    hasn''t someone else already done it?" Unknown-answer rule: "explain how you''d figure out the answer."
+    Length: "Just be concise."
+
+    Page order to copy: (1) who we are and why we are formidable (what we have done), (2) the market with
+    a total number and the first small hop into it, (3) the one why-now trend, (4) evidence so far, stated
+    as it is.
+
+    Use when: deciding what the investor page leads with at zero revenue. Claims must be ones we can back
+    up, with real evidence of people helped.
+
+    '
+- caveat: Written by a venture firm, 2015, aimed at revenue businesses (GMV, MRR). The "people helped"
+    analogue is our adaptation. The guide does not cover impact counts.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: inv-a16z-16-startup-metrics
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://a16z.com/16-startup-metrics/
+  ring: assess
+  role: copied_design
+  tags:
+  - investor
+  - metrics
+  - active users
+  - cumulative chart
+  - vanity metric
+  - growth
+  - retention
+  - pre-revenue
+  - funding
+  target: 16 Startup Metrics (Jeff Jordan, Anu Hariharan, Frank Chen, Preethi Kasireddy, a16z, Aug 21
+    2015, date read 2026-12-11)
+  what_we_copy: 'Source: a16z "16 Startup Metrics".
+
+    Made by: Jeff Jordan, Anu Hariharan, Frank Chen and Preethi Kasireddy, Andreessen Horowitz, August
+    21, 2015.
+
+    Result reported: no result reported (guidance). The authors write that they meet "thousands of entrepreneurs
+    every year" and compiled "the most common or confusing" metrics.
+
+    Structure/copy to reuse: define every metric before charting it. Their own rule on user counts: "Be
+    clear on how you define ''active.''" The directly relevant rules on charts:
+
+    "Cumulative charts by definition always go up and to the right for any business that is showing any
+    kind of activity. But they are not a valid measure of growth." Investors prefer "monthly GMV, monthly
+    revenue, or new users/customers per month to assess the growth in early stage businesses."
+
+    Chart tricks to avoid: "not labeling the Y-axis; shrinking scale to exaggerate growth; and only presenting
+    percentage gains without presenting the absolute numbers."
+
+    Retention: "Investors want to see engagement, ideally expressed as cohort retention on metrics that
+    matter for that business." Growth rate formula: CMGR = (Latest Month/First Month)^(1/# of Months)
+    - 1.
+
+    Closing line: "good metrics aren''t about raising money from VCs - they''re about running the business
+    in a way where founders know how and why certain things are working (or not)."
+
+    Use when: choosing the headline number. A running total of changes shipped is a cumulative count and
+    fails this guide. Use per-month people helped, with the activity defined, shown with absolute numbers
+    and a labeled axis.
+
+    '
+- caveat: Buffer is a revenue company with 417,356 monthly users. Utopia has no revenue, so the money
+    rows start empty. Numbers on the live page change monthly, so quote only with the read date.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: inv-buffer-open-metrics-page
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company:
+    - https://buffer.com/transparency
+  ring: assess
+  role: copied_design
+  tags:
+  - investor
+  - open startup
+  - transparency
+  - metrics page
+  - shareholder updates
+  - monthly update
+  - pre-revenue
+  - funding
+  target: Open Buffer / Open metrics page (Buffer, December 2025 reports listed, date read 2026-12-11)
+  what_we_copy: 'Source: Buffer, "Open metrics" page, "A transparent company since 2010".
+
+    Made by: Buffer (social media scheduling company).
+
+    Result reported: the page shows, as of read date, "MAU Monthly Active Users 417,356", "MRR Monthly
+    Recurring Revenue $2.5M", "ARPU Average Revenue Per User $27.61", "ARR Annual Recurring Revenue $29.7M".
+
+    Structure/copy to reuse, top to bottom: (1) one-line headline "A transparent company since 2010";
+    (2) why: "Since 2013, we''ve been open with Buffer''s finances and our team''s salaries, among many
+    other metrics. We share openly because we believe in the power of transparency to build trust, hold
+    us accountable to a high standard, and push our industry forward."; (3) "This is a dashboard for anyone
+    to see how we''re building Buffer."; (4) four monthly metrics, each as acronym, full name, value;
+    (5) "Shareholder updates" as a list of monthly reports (December 2025 down to August 2025), each with
+    "Read report"; (6) transparent salaries; (7) "A brief history" as a dated timeline of both wins and
+    failures, e.g. "2011 August Buffer was accepted into AngelPad startup accelerator, with initial $120,000
+    investment" and "2016 June We had a cash-flow crisis resulting in several financial changes at Buffer,
+    including a round of lay offs"; (8) "What your subscription supports"; (9) latest posts from an open
+    blog.
+
+    Use when: building the public metrics and updates page for Utopia. Copy the four-metrics row, with
+    our own honest numbers (for example people helped this month, active users defined, cash, burn), the
+    monthly update list and the history timeline that includes setbacks. Zero is shown as zero.
+
+    '
+- caveat: Nonprofit with 19 years of data. Utopia can copy the order of the page, not the scale. The impact
+    dashboard values on Kiva's page load by script and were not in the fetched text, so only the sentences
+    above are quoted.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: inv-kiva-impact-page
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company:
+    - https://www.kiva.org/about
+  ring: assess
+  role: copied_design
+  tags:
+  - investor
+  - impact
+  - people impacted
+  - nonprofit
+  - mission
+  - first customer story
+  - independent survey
+  - funding
+  - outcomes
+  target: About Us, mission and impact section (Kiva, nonprofit, date read 2026-12-11)
+  what_we_copy: 'Source: Kiva "About Us" page.
+
+    Made by: Kiva, a 501(c)3 US nonprofit founded 2005 (named on the page).
+
+    Result reported: "Nineteen years later, 5 million people have used Kiva loans to change theirs." Also
+    "2 of every 3 Kiva loans have gone to women" since founding. Impact figures are marked "*From clients
+    of Kiva Lending Partners surveyed by independent researchers 60 Decibels."
+
+    Structure/copy to reuse, in order: (1) OUR MISSION, one sentence: "Kiva expands financial access to
+    help underserved communities thrive." (2) the problem with a number: "There are over a billion unbanked
+    people around the world." (3) what the company is: "By connecting people through crowdfunded loans,
+    Kiva puts the power of financial inclusion in all our hands." (4) OUR IMPACT: "A commitment to real
+    impact", opening with one named person and one amount: "It all began in March 2005, when the first
+    loan on kiva.org was funded. Elizabeth, a woman in Uganda, used her $500 Kiva loan to expand her fish-mongering
+    business... That $500 changed her life." Then the count of people, then a footnote naming who measured
+    it. (5) "Go beyond the numbers: The data tells one story - our emails show you the people behind it."
+    (6) who we focus on, as four named communities.
+
+    Use when: the investor page needs to show how many people were impacted. Order: first person helped,
+    then the count, then the independent source, then the communities.
+
+    '
+- caveat: Nonprofit marketing page with its own selected stories. Figures are as stated on the page and
+    tied to external studies we did not open. Utopia needs its own measured outcomes, so use the layout
+    and keep the labels.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - finance
+  how: copy
+  id: inv-givedirectly-evidence-stats
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company:
+    - https://www.givedirectly.org/
+  ring: assess
+  role: copied_design
+  tags:
+  - investor
+  - impact
+  - outcomes
+  - stat tiles
+  - testimonials
+  - people impacted
+  - evidence
+  - nonprofit
+  - funding
+  target: 'GiveDirectly home page: stat tiles plus named recipient stories (GiveDirectly, date read 2026-12-11)'
+  what_we_copy: 'Source: GiveDirectly home page, "Why cash?" section and stories.
+
+    Made by: GiveDirectly (nonprofit sending cash to people living in poverty).
+
+    Result reported (stated on page): "87% Funds to families in need"; "48% Lower infant mortality"; "90%
+    Refugees preferred cash over in-kind aid" (2022 UNHCR survey); "2.5x Local economic multiplier"; "1,000+
+    studies on cash"; "A" CharityWatch rating.
+
+    Structure/copy to reuse: four tiles, each = one-word claim, one plain sentence, one big number with
+    a label that says what it measures, one photo of a named person with country: "Simple" (87%), "Proven"
+    (48%), "Respectful" (90%), "Transformative" (2.5x). Where the source is not theirs it is named in
+    the label ("in a 2022 UNHCR survey"). After the tiles, "Read independent reviews and real-world coverage
+    of our work" with quoted press lines, then first-person recipient stories with a headline result,
+    e.g. "Didier upgraded his barbershop and doubled his income" followed by his own words ("My income
+    has risen to $400 per month. I even hired another employee.").
+
+    Use when: showing outcomes for the people Utopia helps. Each tile = one outcome number per person
+    helped, its measurement source in the label, a named person and a quote with their consent. Outside
+    reviews go beside our own numbers.
+
+    '
+- caveat: AGPL, so copy the shape, not the code. The main branch is under active change (migrations dated
+    through 2026-12-10), so re-read before pinning field names. Monica is built for friends and family,
+    not sales; no company or deal object.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: sales_crm
+  evidence: read
+  feeds:
+  - roosts
+  how: copy
+  id: pcrm-monica-contact-schema-and-markdown-brief
+  kind: repo
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://github.com/monicahq/monica/blob/main/database/migrations/2026_08_09_000007_create_contacts_table.php
+    - https://github.com/monicahq/monica/blob/main/database/migrations/2026_12_07_000002_create_contact_rhythms_table.php
+    - https://github.com/monicahq/monica/blob/main/database/migrations/2026_09_23_000000_create_life_events_table.php
+    - https://github.com/monicahq/monica/blob/main/database/migrations/2026_09_10_000005_create_relationships_table.php
+    - https://github.com/monicahq/monica/blob/main/app/ViewModels/Vaults/ContactMarkdownViewModel.php
+    repo:
+    - https://github.com/monicahq/monica
+  ring: assess
+  role: copied_design
+  tags:
+  - personal crm
+  - relationship context
+  - person record
+  - last interaction
+  - timeline
+  - life events
+  - reminders
+  - keep in touch
+  - context brief
+  target: 'Monica main branch: contacts, contact_rhythms, life_events, reminders, relationships migrations
+    and the ExportContactMarkdown document (monicahq, date read 2026-12-11)'
+  what_we_copy: 'Source: the Monica repo, main branch, read 2026-12-11. Made by: the Monica Team and contributors
+    (monicahq), AGPL-3.0, so read and re-implement, do not embed.
+
+    Result reported: no result figure reported. The files are the artifact.
+
+    Structure/copy to reuse:
+
+    PERSON row (contacts): first_name, last_name, nickname ("what they are actually called"), is_me, is_partial
+    ("whether the contact came from a mention and is not filled in yet"), is_archived, last_interaction_at
+    ("date of the latest life event the contact and the Me contact both took part in").
+
+    TIMELINE row (life_events): life_event_type, happened_on, ended_on, date_precision (default ''day''),
+    happened_at_time, duration_in_minutes, title, narrative ("the free account of what happened"), location,
+    participants (many contacts per event).
+
+    CADENCE row (contact_rhythms, one per contact): interval_count, interval_unit (day, week, month or
+    year), started_on, snoozed_until.
+
+    PROMISE/FOLLOW-UP row (reminders): name (what the reminder says when it fires), source (manual or
+    field_value), starts_on, cadence, is_active.
+
+    LINK row (relationships): relationship_type, contact_a_id, contact_b_id, status, started_on, ended_on,
+    notes ("context written by the user").
+
+    ONE-DOCUMENT BRIEF (ExportContactMarkdown, read by the person or an assistant of their choice): "#
+    <name>", then "Exported on :date from the vault :vault.", then Names, the template pages and sections,
+    Relationships, Life events (each: date, title, "With :names", duration, location, narrative), Groups,
+    Reminders ("Next on :date"), Loans.
+
+    Use when: designing the per-person record and the one brief an agent reads before drafting. Store:
+    person, dated events with narrative, one cadence, reminders as open promises.
+
+    '
+- caveat: 'AGPL: re-implement the interface. Tool names come from one repo snapshot and may change. Monica
+    itself is a human-first app; the agent layer is newer than its CRM core.'
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: sales_crm
+  evidence: read
+  feeds:
+  - roosts
+  how: copy
+  id: pcrm-monica-mcp-agent-read-tools
+  kind: repo
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://github.com/monicahq/monica/blob/main/docs/MCP_ANNOTATIONS.md
+    - https://github.com/monicahq/monica/blob/main/app/Mcp/Tools/GetContactMarkdown.php
+    - https://github.com/monicahq/monica/blob/main/app/Mcp/Tools/GetContactRhythm.php
+    - https://github.com/monicahq/monica/blob/main/database/migrations/2026_10_23_000000_create_mcp_calls_table.php
+    repo:
+    - https://github.com/monicahq/monica
+  ring: assess
+  role: copied_design
+  tags:
+  - personal crm
+  - mcp
+  - agent context
+  - contact brief
+  - audit log
+  - last in touch
+  - search people
+  - relationship context
+  target: 'Monica MCP server: contact tools, annotations and call audit table (monicahq, date read 2026-12-11)'
+  what_we_copy: 'Source: Monica main branch, app/Mcp/Tools (284 files listed in the directory on 2026-12-11)
+    plus docs/MCP_ANNOTATIONS.md. Made by: the Monica Team and contributors, AGPL-3.0.
+
+    Result reported: no result figure reported. The changelog (docs/FEATURES.md) states the audit goal:
+    Recorded every tool call an assistant makes, with its real result, including reads, refusals, invalid
+    parameters, errors and calls that never finished.
+
+    Structure/copy to reuse:
+
+    Tools an agent needs before it drafts: get-contact-markdown ("Return everything recorded about one
+    contact as a single Markdown document: names, fields, relationships, life events, groups, reminders
+    and loans."), search-records (Search the people, entities and life events of a vault, or of every
+    vault, for every word given, typing mistakes tolerated.), list-contact-summaries (check whether a
+    person already exists before adding them), get-contact-rhythm ("the rhythm, Last in touch, the next
+    suggested day, a snooze, and a status of disabled, upcoming, due_today, overdue or snoozed").
+
+    Reminder answer states: remembered, forgotten, or no answer. A missing answer never means forgotten.
+
+    Every tool declares IsReadOnly, IsDestructive and IsOpenWorld; creating a reminder is marked "destructive
+    and open-world because a delivered notification cannot be recalled". Copy this rule: any tool that
+    can send something outward is flagged.
+
+    Audit table mcp_calls: tool, operation, subject_type, subject_id, subject_label, result (succeeded,
+    refused, invalid_parameters, error or interrupted), parameters (masked, at most 16 384 bytes), response,
+    started_at, duration_in_milliseconds.
+
+    Use when: building the read-only context tool the drafting agent calls first, and the log that proves
+    which person record an agent read before a send.
+
+    '
+- caveat: Files are from the main branch on 2026-12-11 and Twenty ships often. The objects docs page lists
+    purposes only, not fields (it says the People object stores contacts). Twenty is already named in
+    roosts-personal-crm-monica; this entry adds the verified field and timeline structure.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: sales_crm
+  evidence: read
+  feeds:
+  - roosts
+  how: copy
+  id: pcrm-twenty-person-timeline-model
+  kind: repo
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://github.com/twentyhq/twenty/blob/main/packages/twenty-server/src/modules/person/standard-objects/person.workspace-entity.ts
+    - https://github.com/twentyhq/twenty/blob/main/packages/twenty-server/src/modules/timeline/standard-objects/timeline-activity.workspace-entity.ts
+    - https://docs.twenty.com/getting-started/core-concepts/calendar-and-email.md
+    - https://docs.twenty.com/user-guide/data-model/capabilities/objects
+    repo:
+    - https://github.com/twentyhq/twenty
+  ring: assess
+  role: copied_design
+  tags:
+  - personal crm
+  - person record
+  - timeline activity
+  - notes
+  - tasks
+  - email linked to person
+  - interaction history
+  - relationship context
+  target: 'Twenty standard objects: Person, Note, Task, TimelineActivity, Message entities (twentyhq/twenty,
+    date read 2026-12-11)'
+  what_we_copy: 'Source: Twenty server source (workspace-entity files) and docs.twenty.com, read 2026-12-11.
+    Made by: Twenty (twentyhq), open-source CRM.
+
+    Result reported: no result reported.
+
+    Structure/copy to reuse:
+
+    Person fields: name, emails, linkedinLink, jobTitle, phones, avatarUrl, company (companyId), createdBy,
+    updatedBy. Person relations: pointOfContactForOpportunities, taskTargets, noteTargets, calendarEventTargets,
+    messageThreadTargets, messageParticipants, calendarEventParticipants, attachments, timelineActivities.
+
+    Note: title, noteTargets (a note attaches to any record). Task: title, dueAt, status, assignee, taskTargets.
+
+    TimelineActivity (one append-only feed row): happensAt, timelineActivityTypeId, properties (JSON),
+    linkedRecordCachedName, linkedRecordId, workspaceMember, plus one nullable target per object: targetPerson,
+    targetCompany, targetOpportunity, targetNote, targetTask.
+
+    Message: subject, text, receivedAt, messageThread, messageParticipants, isDraft.
+
+    The pattern: notes, tasks, emails and calendar events never live on the person; they link to it through
+    target join rows, and one timeline table shows all of them. Docs: "Emails are automatically linked
+    to the matching Company and People records" and "Full email threads are visible on each record''s
+    timeline." You choose which email folders sync and can block senders or domains.
+
+    Use when: our person record must show every thread, call, note and open task for one person in one
+    query, and a friend who becomes a client stays one person record.
+
+    '
+- caveat: Vendor docs; the connection-strength formula is not published, only its inputs (recency, response
+    frequency). The Next-interaction wording comes from the help center, the attribute table from enriched-data.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: sales_crm
+  evidence: read
+  feeds:
+  - roosts
+  how: copy
+  id: pcrm-attio-interaction-attributes
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://attio.com/help/reference/managing-your-data/enriched-data.md
+    - https://attio.com/help/reference/managing-your-data/objects/manage-standard-objects
+    - https://attio.com/help/reference/attio-101/productivity/communications-intelligence.md
+    - https://docs.attio.com/docs/attribute-types/attribute-types-interaction.md
+  ring: assess
+  role: copied_design
+  tags:
+  - personal crm
+  - last interaction
+  - connection strength
+  - strongest connection
+  - relationship context
+  - interaction history
+  - person record
+  - next task
+  target: Attio People object and interaction attributes (Attio, date read 2026-12-11)
+  what_we_copy: 'Source: Attio help center and developer docs, read 2026-12-11. Made by: Attio (CRM vendor).
+
+    Result reported: no result reported; these are product definitions.
+
+    Structure/copy to reuse:
+
+    People attributes: Email addresses, Company ("Person''s primary place of employment"), Job title,
+    Phone numbers, Description ("Brief summary about the person"), Primary location, social profile URLs,
+    Associated deals, List Entries, "Next due task" ("Due date of the next upcoming task linked to the
+    person"), Created by.
+
+    Computed interaction block, never typed by hand: First interaction, Last interaction ("The most recent
+    interaction any workspace member had with the record"), Next interaction ("The soonest upcoming interaction
+    any member of your workspace has scheduled with a record"), Connection strength ("No Connection, Very
+    Weak, Weak, Good, Strong, or Very Strong", "based on all workspace members'' interactions with the
+    record, and factors like response frequency and recency"), Strongest connection ("The workspace member
+    with the strongest connection with the record"). Also per type: First/Last email interaction, First/Last/Next
+    calendar interaction.
+
+    API value shape: attribute_type "interaction" with interaction_type ("email" or "calendar-event"),
+    interacted_at (ISO8601) and owner_actor (the workspace member).
+
+    Use when: our agents (not people) hold the conversations, so store who on our side last talked to
+    this person, when, by which channel, and a connection-strength label computed from recency and reply
+    rate; draft nothing to a person whose Last interaction owner is another agent without reading that
+    thread.
+
+    '
+- caveat: Vendor docs. The page does not list the frequency choices. The MCP server requires a Dex Professional
+    plan, so we copy the tool shape, not the product.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: sales_crm
+  evidence: read
+  feeds:
+  - roosts
+  how: copy
+  id: pcrm-dex-keep-in-touch-and-mcp
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://getdex.com/docs/workflows/keep-in-touch
+    - https://getdex.com/docs/ai/mcp-server
+  ring: assess
+  role: copied_design
+  tags:
+  - personal crm
+  - keep in touch
+  - last interaction
+  - follow-up reminders
+  - mcp
+  - meeting prep
+  - notes
+  - relationship context
+  target: Dex keep-in-touch rule and Dex MCP server tool list (Dex, date read 2026-12-11)
+  what_we_copy: 'Source: Dex documentation, read 2026-12-11. Made by: Dex (getdex.com, personal CRM).
+
+    Result reported: no result reported.
+
+    Structure/copy to reuse:
+
+    NEXT-CONTACT RULE: "Dex calculates the next KIT reminder based on two factors:" the last interaction
+    date and the KIT (keep-in-touch) frequency, such as every 3 or 6 months. With no last interaction
+    it "can only infer that the next interaction should be the current date" plus the frequency. A message
+    you sent counts as an interaction. Done state: "They drop off the list, and their next reminder is
+    counted from today."
+
+    MCP tool names (verbatim): dex_search_contacts, dex_filter_contacts, dex_get_contact, dex_complete_keep_in_touch,
+    dex_list_notes, dex_create_note (log a meeting, call, or interaction), dex_list_reminders, dex_create_reminder,
+    dex_set_custom_field_values, dex_list_calendar_events, dex_search_emails (metadata only, not full
+    bodies).
+
+    Meeting-prep prompt, verbatim: "I''m meeting Priya Raman tomorrow. Pull up her contact and recent
+    notes so I''m ready." The assistant opens the contact card, lists the notes and writes a brief from
+    them.
+
+    Use when: defining when an agent may nudge a person again (last interaction plus a per-person frequency)
+    and the minimum tool set (find, get, notes, reminders, mark done) behind a pre-draft context lookup.
+    After any send, log a note and reset the clock.
+
+    '
+- caveat: A short opinion post, not tested data. It names Cloze and Monica as tools and says he wrote
+    his own. It does not cover promises or commitments tracking.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: sales_crm
+  evidence: read
+  feeds:
+  - roosts
+  how: copy
+  id: pcrm-sivers-database-of-people
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://sive.rs/dbt
+  ring: assess
+  role: copied_design
+  tags:
+  - personal crm
+  - database of people
+  - private notes
+  - tags
+  - next contact date
+  - communication history
+  - relationship context
+  - keep in touch
+  target: Why you need a database (Derek Sivers, 2018-02-09, date read 2026-12-11)
+  what_we_copy: 'Source: https://sive.rs/dbt, "Why you need a database", dated 2018-02-09. Made by: Derek
+    Sivers.
+
+    Result reported: no figure. His claim: "Using a database is one of the most powerful things you can
+    do for your career."
+
+    Structure/copy to reuse: beyond the email address book and email history, keep four things per person:
+    "your private notes about people" (example: "served in the army, loves talking politics"), "tags to
+    help you find people" (example: "drummer, programmer, agent"), "physical location" (example: "London,
+    England"), and "when you should contact this person next" (example: "3 weeks from today").
+
+    What it enables, in his words: find "every agent you know in London"; send personalized messages ("Hey
+    James. How are you?"); "It will keep a history of your communication with everyone"; "It can remind
+    you who they are, and show you the last time you spoke"; find "just the people you haven''t heard
+    from in over a year"; calendar reminders to follow up.
+
+    Use when: setting the minimum viable record before any build: private notes, tags, location, next-contact
+    date, plus the full communication history. If a person record lacks the last time we spoke, the agent
+    drafts nothing until it finds it.
+
+    '
+- caveat: Vendor-published format for a weekly leadership team; our review is periodic and Tyler-facing,
+    so IDS shrinks to a decision list. The page does not give a rating scale.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: ops_practice
+  evidence: read
+  feeds:
+  - platform
+  how: copy
+  id: rev-eos-level-10-agenda
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.eosworldwide.com/level-10-meeting
+  ring: assess
+  role: copied_design
+  tags:
+  - board review
+  - level 10
+  - eos
+  - scorecard
+  - rock review
+  - ids
+  - issues list
+  - weekly review
+  - decisions
+  target: Level 10 Meeting agenda (EOS Worldwide, date read 2026-12-11)
+  what_we_copy: 'Source: EOS Worldwide, "What Is a Level 10 Meeting?" page (read 2026-12-11). Made by:
+    EOS Worldwide (the company behind Traction / EOS).
+
+    Result reported: no result reported on that page; it is a prescribed weekly format, 90 minutes.
+
+    Structure/copy to reuse (order and minutes as listed): 1 Segue (5): "Start by reconnecting as people
+    and shifting your attention from working in the business to working on the business." 2 Scorecard
+    (5): "Review your weekly Measurables and identify anything that''s off track." 3 Rock Review (5):
+    "Check whether each Rock is on track or off track." plus "Move Issues to the Issues List rather than
+    solving them during the review." 4 Customer and Employee Headlines (5): "Share important news about
+    customers and people that everyone needs to know." 5 To-Do List (5): "Review last week''s To-Dos and
+    confirm what''s done and not done." 6 IDS (60): "Identify, Discuss, and Solve the most important Issues
+    on your Issues List." and "This is where you spend most of the meeting." 7 Conclude (5): "Recap new
+    To-Dos, confirm any messages that need to be shared, and rate the meeting." then "Then end on time."
+
+    Key design: the status sections only mark on/off track and push every problem to an Issues List; solving
+    happens in one block, ranked by importance.
+
+    Use when: the periodic board review. Map Scorecard = epic goal numbers, Rock Review = features on/off
+    track, To-Do List = last review''s tasks done/not done, IDS = only the items that need Tyler''s decision
+    (each ends in a decision), Conclude = recap decisions and end on time.
+
+    '
+- caveat: Secondary source and Amazon-scale; we copy the static deck plus exception-only commentary, not
+    the 60-minute live meeting.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: ops_practice
+  evidence: read
+  feeds:
+  - platform
+  how: copy
+  id: rev-amazon-wbr-exception-driven
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://commoncog.com/the-amazon-weekly-business-review/
+  ring: assess
+  role: copied_design
+  tags:
+  - board review
+  - wbr
+  - weekly business review
+  - exception
+  - metrics deck
+  - amazon
+  - status
+  - stuck
+  - what moved
+  target: Amazon Weekly Business Review (WBR) as described by Commoncog from Colin Bryar's account (Cedric
+    Chin, Commoncog, date read 2026-12-11)
+  what_we_copy: 'Source: Commoncog, "The Amazon Weekly Business Review" (read 2026-12-11). Made by: Cedric
+    Chin (Commoncog), writing up Amazon''s WBR. Secondary account of an Amazon practice; no Amazon-published
+    page was fetched.
+
+    Result reported: no result reported.
+
+    Structure/copy to reuse: "The meeting lasts 60 minutes". A facilitator "(typically from Finance)"
+    covers follow-ups from the prior week, then "everyone turns to the WBR deck and looks at their first
+    graph." "Each metrics owner will speak up for their graph." "The WBR is exception-driven": for routine
+    variation the owner says "nothing to see here"; for an exception the owner explains it; if unknown,
+    "we don''t know and are still investigating" and the facilitator notes a follow-up. "You are not allowed
+    to skip metrics, even if it displays just routine variation." Three goal questions: "What did our
+    customers experience last week?", "How did our business do last week?", "Are we on track to hit targets?"
+    "Discussions on strategy or on problem solving are not allowed during the WBR." "The WBR deck is static":
+    same formats every week; each graph shows six trailing weeks plus the trailing year.
+
+    Use when: the review needs a fixed deck so Tyler reads it the same way every time. Copy: same page
+    layout each period, every epic metric shown, silent when normal, a written reason only for exceptions,
+    unknowns stated as unknown, fixes moved out of the review.
+
+    '
+- caveat: Basecamp attendance is the CEO, CTO, a senior programmer and a strategist; ours is Tyler plus
+    the Architect. Self-reported method, no metrics.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: ops_practice
+  evidence: read
+  feeds:
+  - platform
+  how: copy
+  id: rev-shapeup-betting-table
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://basecamp.com/shapeup/2.2-chapter-08
+  ring: assess
+  role: copied_design
+  tags:
+  - board review
+  - betting table
+  - shape up
+  - decisions
+  - prioritization
+  - cycle plan
+  - pitches
+  - no backlog
+  target: The Betting Table, Shape Up chapter 8 (Ryan Singer, Basecamp, date read 2026-12-11)
+  what_we_copy: 'Source: Shape Up, "The Betting Table" chapter (read 2026-12-11). Made by: Basecamp (Ryan
+    Singer, Shape Up).
+
+    Result reported: no numeric result reported; this is Basecamp''s own operating method.
+
+    Structure/copy to reuse: a short decision meeting, not a status meeting. Candidates are limited: "The
+    potential bets to consider are either new pitches shaped during the last six weeks, or possibly one
+    or two older pitches that someone specifically chose to revive." "Once the call starts, it''s all
+    about looking at the options that made it to the table and making decisions." "there''s no ''grooming''
+    or backlog to organize. Just a few good options to consider." Commitment is explicit: "If we bet six
+    weeks, then we commit to giving the team the entire six weeks to work exclusively on that thing with
+    no interruptions." Output is one artifact: "The output of the call is a cycle plan." and "There''s
+    no ''step two'' to validate the plan or get approval."
+
+    Use when: Tyler has to choose what the fleet works on next. Card = a few shaped options (not the whole
+    backlog), his answer = the next period''s plan, no second approval step.
+
+    '
+- caveat: Six-week cycles are Basecamp's; we copy the default-cancel rule and two-part extension test,
+    with our own time budget.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: ops_practice
+  evidence: read
+  feeds:
+  - platform
+  how: copy
+  id: rev-shapeup-circuit-breaker
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://basecamp.com/shapeup/3.5-chapter-14
+  ring: assess
+  role: copied_design
+  tags:
+  - board review
+  - stuck
+  - blocked
+  - circuit breaker
+  - cool-down
+  - extend
+  - cancel
+  - shape up
+  - overdue
+  target: Decide When to Stop, circuit breaker and cool-down, Shape Up chapter 14 (Basecamp, date read
+    2026-12-11)
+  what_we_copy: 'Source: Shape Up, chapter 14 "Decide When to Stop" and glossary (read 2026-12-11). Made
+    by: Basecamp (Ryan Singer).
+
+    Result reported: no numeric result reported.
+
+    Structure/copy to reuse: the rule for stuck work. "Recall that the six-week bet has a circuit breaker—if
+    the work doesn''t get done, the project doesn''t happen." Glossary: "Cancel projects that don''t ship
+    in one cycle by default instead of extending them by default." Extension test, both required: "First,
+    the outstanding tasks must be true must-haves that withstood every attempt to scope hammer them."
+    "Second, the outstanding work must be all downhill. No unsolved problems; no open questions." Also:
+    "Any uphill work at the end of the cycle points to an oversight in the shaping or a hole in the concept."
+    Cool-down: "A two-week break between cycles to do ad-hoc tasks, fix bugs, and hold a betting table."
+    Diagnosis line: "Running into cool-down either points back to a problem in the shaping process or
+    a performance problem with the team."
+
+    Use when: the review''s STUCK section. For each feature past its time budget show one of: shipped,
+    cancelled by default, or extended only if both tests pass (named), and the cause (shaping or execution).
+    Ask Tyler only when a feature meets neither test.
+
+    '
+- caveat: Fetch returned a summary with partial quotes; only the short quoted strings are verbatim. Re-read
+    the guide before quoting more. Built for software teams with fixed sprints.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: ops_practice
+  evidence: read
+  feeds:
+  - platform
+  how: copy
+  id: rev-scrum-guide-sprint-review
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://scrumguides.org/scrum-guide.html
+  ring: assess
+  role: copied_design
+  tags:
+  - board review
+  - sprint review
+  - scrum
+  - outcomes
+  - goal progress
+  - stakeholders
+  - timebox
+  - adapt backlog
+  target: Sprint Review, The Scrum Guide (Ken Schwaber and Jeff Sutherland, scrumguides.org, date read
+    2026-12-11)
+  what_we_copy: 'Source: The Scrum Guide, Sprint Review section (read 2026-12-11). Made by: Ken Schwaber
+    and Jeff Sutherland (authors of the Scrum Guide).
+
+    Result reported: no result reported; it is a definition of an event.
+
+    Structure/copy to reuse: purpose is to "inspect the outcome of the Sprint and determine future adaptations."
+    Attendees: the Scrum Team and key stakeholders. Agenda order: the team presents work results and progress
+    toward the Product Goal is discussed; attendees look at what was accomplished and what changed in
+    the environment; then they collaborate on what to do next; the backlog is adjusted for new opportunities.
+    It is a working session, not just a presentation (paraphrased; the guide says the team should avoid
+    limiting it to a presentation). Timebox: "timeboxed to a maximum of four hours for a one-month Sprint",
+    shorter for shorter sprints.
+
+    Use when: framing the review as outcomes against the goal. Order for our review: progress toward the
+    epic goal, what changed outside, then the decisions about what next, ending with the backlog (board)
+    changed in the same sitting.
+
+    '
+- caveat: Product docs of a tracker, not a meeting format; the 2% threshold is Linear's setting, tune
+    ours from board data. No outcome data reported.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: ops_practice
+  evidence: read
+  feeds:
+  - platform
+  how: copy
+  id: rev-linear-project-initiative-updates
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://linear.app/docs/initiative-and-project-updates
+  ring: assess
+  role: copied_design
+  tags:
+  - board review
+  - status update
+  - health
+  - on track
+  - at risk
+  - off track
+  - what moved
+  - delta
+  - initiative
+  - epic
+  - linear
+  target: Initiative and project updates (Linear docs, date read 2026-12-11)
+  what_we_copy: 'Source: Linear docs, "Initiative and project updates" (read 2026-12-11). Made by: Linear
+    (product documentation).
+
+    Result reported: no result reported; it is a product feature.
+
+    Structure/copy to reuse: each epic (initiative) and feature (project) carries a status update with
+    a health value: "Select a health indicator—On track, At risk, or Off track—to represent the current
+    state of the Initiative or Project." Authorship: "The owner or lead is responsible for posting the
+    first update, after which any workspace member can write subsequent updates." Reminders go to the
+    owner for active items, "daily or at a set interval (e.g., weekly or biweekly)", with follow-ups "1
+    working day later, and 2 working days after this." Auto-summary shows only what changed: a concise
+    overview "since the last update" (delays, target date changes, new leads, milestone progress); progress
+    is shown only when it "must have changed by more than 2% since the last update"; for initiatives a
+    change in owner, target date or status is included automatically; "Write with Agent" "reviews changes
+    made since the last update" and drafts for the author.
+
+    Use when: the review''s "what moved" section. Per epic: health (three values), then only the deltas
+    since the last review (status, date, owner, progress beyond a threshold). No change means no line.
+    Agents draft, the owner edits.
+
+    '
+- caveat: A 1997 public-company letter; Amazon was at scale we are not. Copy the form (customers first,
+    rule for tradeoffs, next-year goals), never the numbers. Our own count of people impacted must come
+    from our own data.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  how: copy
+  id: vis-amazon-1997-shareholder-letter
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.sec.gov/Archives/edgar/data/1018724/000119312513151836/d511111dex991.htm
+  ring: assess
+  role: copied_design
+  tags:
+  - shareholder letter
+  - investor letter
+  - long term
+  - customers served
+  - vision
+  - people impacted
+  - story
+  - funder update
+  target: Amazon 1997 letter to shareholders (Jeff Bezos, reprinted in the April 2013 shareholder letter,
+    date read 2026-12-11)
+  what_we_copy: 'Source: SEC Exhibit 99.1, Amazon.com shareowner letter of April 2013, which reprints
+    the 1997 letter. Made by: Jeffrey P. Bezos, Founder and CEO, Amazon.
+
+    Result reported: "1,510,000" customer accounts, up 738% from 180,000; sales of $147.8 million in 1997,
+    up 838% from $15.7 million; repeat-customer orders from over 46% to over 58%; employees 158 to 614.
+    The count is people served, not changes shipped.
+
+    Structure/copy to reuse: five headings in this order: "It''s All About the Long Term", "Obsess Over
+    Customers", "Infrastructure", "Our Employees", "Goals for 1998". Opens on the year''s milestones with
+    customer count first, then states how decisions will be judged. Verbatim lines: "Because of our emphasis
+    on the long term, we may make decisions and weigh tradeoffs differently than some companies." "From
+    the beginning, our focus has been on offering our customers compelling value." "We don''t celebrate
+    a 10% increase in the stock price like we celebrate excellent customer experience." Cover line of
+    the 2013 reprint: "Our approach remains the same, and it''s still Day 1."
+
+    Slot template: Year milestones (customers served N, up X% from M) -> "It''s All About the Long Term"
+    (how we will weigh tradeoffs) -> "Obsess Over Customers" (value offered, repeat rate) -> infrastructure
+    built -> team size then vs now -> next-year goals as numbers.
+
+    Use when: an investor or funder letter or the Universe page needs a single honest scoreboard of people
+    served plus a stated long-term decision rule.
+
+    '
+- caveat: Written for an IPO by two founders with a working product serving millions; the voice is first-person
+    and plain, copy that, not the claims. The structure was read through a fetch summary, so reread the
+    page before copying exact headings.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  how: copy
+  id: vis-google-founders-ipo-letter
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://abc.xyz/investor/founders-letters/2004-ipo-letter/
+  ring: assess
+  role: copied_design
+  tags:
+  - founders letter
+  - vision
+  - mission
+  - why we exist
+  - long term
+  - investors
+  - not a conventional company
+  - aspiration
+  target: Google Founders' IPO Letter (Larry Page and Sergey Brin, in the 2004 S-1, date read 2026-12-11)
+  what_we_copy: 'Source: Alphabet investor site, "Founders'' IPO Letter (from the S-1 Registration Statement)".
+    Made by: Larry Page and Sergey Brin, Google.
+
+    Result reported: no single outcome figure for the pitch; the letter states commitments: employees
+    may spend "20%" of their time on projects they think will benefit Google; the company would fund projects
+    with "a 10% chance of earning a billion dollars"; the Google Foundation to receive about 1% of equity
+    and profits; supports over 90 languages.
+
+    Structure/copy to reuse: eleven short sections in this order: introduction, serving end users, long
+    term focus, risk vs reward in the long run, executive roles, corporate structure, IPO pricing and
+    allocation, Googlers, "Don''t be evil.", making the world a better place, summary. The letter opens
+    by declaring what the company is not: "Google is not a conventional company. We do not intend to become
+    one." Second section states why it exists: "Sergey and I founded Google because we believed we could
+    provide an important service to the world". Third: "As a private company, we have concentrated on
+    the long term, and this has served us well." Closes by repeating the opening line. Ends on a purpose
+    line: "We aspire to make Google an institution that makes the world a better place."
+
+    Slot template: "<Company> is not a conventional company. We do not intend to become one." -> why we
+    were founded -> long-term focus -> how we make bets -> how we treat the team -> how we aspire to serve
+    the world -> repeat the opening line.
+
+    Use when: writing the founder-voice vision page or funder letter that explains why Utopia is built
+    differently (one person plus an AI fleet) and what it aspires to for users.
+
+    '
+- caveat: Mission wording is borrowed by Oxide from Sun Microsystems' Scott McNealy per the page. Text
+    was read through a fetch summary; reread before quoting beyond the lines above. Values page is a culture
+    signal, not proof of impact.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  how: copy
+  id: vis-oxide-mission-principles-values
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    company:
+    - https://oxide.computer/about
+    docs:
+    - https://oxide.computer/principles
+  ring: assess
+  role: copied_design
+  tags:
+  - mission
+  - values
+  - principles
+  - about page
+  - company culture
+  - customers
+  - vision
+  - story
+  target: 'Oxide Principles page: mission, principles, values (Oxide Computer Company, date read 2026-12-11)'
+  what_we_copy: 'Source: oxide.computer/principles (oxide.computer/about loads the same page). Made by:
+    Oxide Computer Company.
+
+    Result reported: no result reported; the page contains no figures. It is a values and mission statement
+    page.
+
+    Structure/copy to reuse: section order is: intro paragraph, "Our Mission" (five bolded headings, one
+    or two sentences each), a "We''re hiring" call to action, "Our Principles" (three headings: "Integrity",
+    "Honesty", "Decency"), then "Our Values" (fifteen headings: Candor, Courage, Curiosity, Diversity,
+    Empathy, Humor, Optimism, Resilience, Responsibility, Rigor, Teamwork, Thriftiness, Transparency,
+    Urgency, Versatility). Mission one-liner, verbatim: "Kick butt, have fun, don''t cheat, love our customers
+    and change computing forever." The five mission headings are "Kick Butt", "Have Fun", "Don''t Cheat",
+    "Love Our Customers", "Change Computing Forever". The intro says the mission is "not mere corporate
+    bromides". Customer line: "We recognize that our customers take a risk on us, and we love them for
+    it." Value entries are a heading plus about three sentences: a belief, its practical effect, then
+    a limit (Transparency: "We believe that secrets are often corrosive").
+
+    Slot template: one-line mission of five verbs -> one heading per verb with 1-2 sentences -> principles
+    (3 words) -> values (alphabetical, heading + belief/effect/limit paragraph).
+
+    Use when: the "what we stand for" block of Utopia''s story page; shows a small company''s values as
+    commitments to customers and not slogans.
+
+    '
+- caveat: Explains how a product team works, not why the company exists or who it serves; use it for the
+    "how we build" section only. Read through a fetch summary; reread before quoting more.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  - platform
+  how: copy
+  id: vis-linear-method
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://linear.app/method
+    - https://linear.app/method/introduction
+  ring: assess
+  role: copied_design
+  tags:
+  - method page
+  - how we build
+  - principles
+  - practices
+  - numbered sections
+  - build in public
+  - product vision
+  - story
+  target: The Linear Method (Linear, date read 2026-12-11)
+  what_we_copy: 'Source: linear.app/method and its Introduction page "Principles & Practices". Made by:
+    Linear.
+
+    Result reported: no result reported; it is a published way of working, not a metrics page.
+
+    Structure/copy to reuse: title "The Linear Method", headline "Practices for building", subhead: "There
+    is a lost art of building true quality software. To bring back the right focus, here are the foundational
+    ideas Linear is built on." Three numbered sections, eleven numbered items: 1 Introduction (1.1 Principles
+    & Practices); 2 Direction (2.1 Set the product direction, 2.2 Set useful goals, 2.3 Prioritize enablers
+    and blockers, 2.4 Scope projects down); 3 Building (3.1 Generate momentum, 3.2 Write issues not user
+    stories, 3.3 Manage design projects, 3.4 Build with users, 3.5 Launch and keep launching, 3.6 Build
+    in public). The introduction splits into 8 Principles and 12 Practices; principle names include "Build
+    for the creators", "Purpose-built", "Say no to busy work", "Simple first, then powerful", "Decide
+    and move on". Verbatim claims: "A tool should work for you, not the other way around." "Short specs
+    are more likely to be read."
+
+    Slot template: Headline "Practices for ..." + one-sentence belief subhead -> numbered chapters (Direction,
+    Building) -> short imperative item titles (verb first) -> principles (short sentence each) paired
+    with practices (concrete habits).
+
+    Use when: publishing how Utopia''s fleet works as a public "method" page that shows the vision through
+    habits, with numbered verb-first titles.
+
+    '
+- caveat: Stripe's scale figures are its own claims and dated 2026; our equivalent count must be our own
+    real number, or an honest empty state while pre-revenue. The page has no headings, so section order
+    is inferred from the visible text blocks via a fetch summary.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  how: copy
+  id: vis-stripe-about
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://stripe.com/about
+  ring: assess
+  role: copied_design
+  tags:
+  - about page
+  - mission
+  - purpose
+  - people served
+  - businesses served
+  - vision
+  - why now
+  - investors
+  - story
+  target: Stripe About page (Stripe, date read 2026-12-11)
+  what_we_copy: 'Source: stripe.com/about. Made by: Stripe.
+
+    Result reported: "More than 5 million" businesses build on Stripe; the company processes "trillions
+    of dollars a year", stated as "around 1.7% of global GDP". Vendor figures as stated on the page.
+
+    Structure/copy to reuse: no separate headline. The page opens on one sentence of purpose: "Stripe
+    is a technology company focused on improving the conditions for economic growth and prosperity." Then
+    in order: what we build ("We build programmable financial infrastructure, rethinking from first principles
+    how financial services should work,"), who it serves with the count (more than 5 million businesses),
+    why growth is shared ("We therefore invest back into our technology at an unusual rate."), the open-markets
+    argument ("While economic growth makes everyone better off, open markets also enable greater variety."),
+    the long-term bets line ("make unconventional bets that we think will have a long-term impact on growth."),
+    and three closing prompts as the only headings: "Have a question?", "Building with Stripe?", "Want
+    to work at Stripe?", each with one link.
+
+    Slot template: one sentence of purpose -> "We build <thing>, rethinking <field> from first principles"
+    -> N people or businesses served -> why their success is ours -> why the wider world gains -> three
+    audience prompts with one link each.
+
+    Use when: the short About block on Utopia''s Universe page or an investor one-pager: purpose, thing
+    built, people served as a count, three audience links.
+
+    '
+- caveat: 'Pre-revenue Utopia has no customer count yet, so the "what happened" step must be honest: say
+    what is real today. The essay''s sentences were read through a fetch summary, so only the six short
+    quotes above are verbatim.'
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: personal_brand
+  evidence: read
+  feeds:
+  - universe
+  how: copy
+  id: vis-basecamp-where-we-came-from
+  kind: company
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://basecamp.com/about
+  ring: assess
+  role: copied_design
+  tags:
+  - origin story
+  - founder story
+  - where we came from
+  - about page
+  - story
+  - vision
+  - why we built it
+  - people served
+  target: 'Basecamp About: Where we came from (Jason Fried, 37signals, date read 2026-12-11)'
+  what_we_copy: 'Source: basecamp.com/about, essay headed "Where we came from", signed by Jason Fried,
+    Co-founder and CEO. Made by: Jason Fried, 37signals.
+
+    Result reported: after launch the product "was generating more revenue for us than our web design
+    business."; "tens of thousands of other companies had similar struggles"; Jason has run 37signals
+    for 27 years, the company has operated 23 years; "Join more than 200,000 people who get our email
+    newsletter." Vendor claims as stated on the page.
+
+    Structure/copy to reuse: a first-person origin essay, not a mission statement. Arc in order: desperate
+    need (no spark of genius), the founders'' design firm overloaded, quality slipping and clients noticing
+    first ("We were disorganized, we were dropping balls, and stuff was slipping."), existing tools failing,
+    building their own ("So we had to build our own project management system from scratch."), clients
+    asking to use it, launching it, demand from other companies, revenue passing the old business which
+    was then dropped, steady improvement, sign-off. Closing lines: "Basecamp defined a category, and continues
+    to constantly push that category forward in innovative ways." "We''re here for them, 23 years and
+    running." The page then offers a newsletter signup.
+
+    Slot template: our own problem -> what failed -> what we built for ourselves -> who asked to use it
+    -> what happened (number) -> what we owe the people who use it -> thanks and a way to reach us.
+
+    Use when: telling Utopia''s origin story (a one-person company that built an AI fleet for its own
+    needs) before any mission text; fits Tyler''s "who it serves" angle when the number is people helped.
+
+    '
+- caveat: Provider caps are maximums; Google says they can change without notice. Not a deliverability
+    recommendation. HubSpot figures are for HubSpot sending, not our stack.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: outbound
+  evidence: read
+  feeds:
+  - hunts
+  how: copy
+  id: vol-google-workspace-send-limits
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://knowledge.workspace.google.com/admin/gmail/gmail-sending-limits-in-google-workspace
+    - https://knowledge.hubspot.com/connected-email/sales-email-send-limits
+  ring: assess
+  role: copied_design
+  tags:
+  - gmail sending limit
+  - google workspace
+  - 2000 per day
+  - daily send cap
+  - external recipients
+  - cold email volume
+  - mailbox limit
+  - hubspot send limit
+  target: Gmail sending limits in Google Workspace + HubSpot sales email send limits (Google, HubSpot,
+    date read 2026-12-11)
+  what_we_copy: 'Source: Google Workspace admin knowledge page "Gmail sending limits in Google Workspace"
+    and HubSpot Knowledge Base "sales email send limits". Made by: Google; HubSpot.
+
+    Result reported: Google lists "Daily sending limit per user account" of 2,000 messages (mail merge
+    1,500, trial accounts 500); total recipients per day 10,000 (1,500 for mail merge); external recipients
+    per day 3,000, defined as "Email addresses outside your primary domain, including domain aliases and
+    alternate domains." Limits apply over a rolling 24-hour period and "can change without notice." Past
+    a limit, users "can''t send new messages for up to 24 hours"; repeat offenders "might be suspended."
+    HubSpot: connected Gmail Free "350 emails per day"; Google Apps, Office 365, Exchange and generic
+    inboxes "1000 emails per day"; Sequences "500 emails per day" per Professional seat, "1,000 emails
+    per day" per Enterprise seat.
+
+    Structure/copy to reuse: treat these as hard platform ceilings, never targets. Our 50 touches a day
+    is under 3% of one Workspace seat''s 2,000 cap, so the binding limit is reputation (see vol-smartlead-per-mailbox-benchmark),
+    not the provider cap. Budget external recipients (3,000) not messages, and never mail-merge from the
+    primary mailbox. Log a "limit reached" error as an incident.
+
+    Use when: a card sets or justifies a per-mailbox or per-day send number, or someone proposes raising
+    volume "because Gmail allows 2,000".
+
+    '
+- caveat: Thresholds are written for bulk senders; for small senders they are guidance on what mailbox
+    providers watch. Complaint rate is only visible in Postmaster Tools at volume. Extends cold-google-yahoo-sender-rules
+    with the 5,000 definitions, 7-day recovery and Microsoft rules.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: outbound
+  evidence: read
+  feeds:
+  - hunts
+  how: copy
+  id: vol-bulk-sender-thresholds-google-microsoft-yahoo
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://support.google.com/a/answer/14229414
+    - https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlooks-new-requirements-for-high%E2%80%90volume-senders/4399730
+    - https://senders.yahooinc.com/best-practices/
+  ring: assess
+  role: copied_design
+  tags:
+  - spam rate
+  - 0.1%
+  - 0.3%
+  - bulk sender
+  - 5000 per day
+  - outlook
+  - microsoft
+  - yahoo
+  - dmarc
+  - deliverability
+  - unsubscribe 2 days
+  target: Bulk-sender spam-rate and volume thresholds (Google, Microsoft Defender for Office 365 team,
+    Yahoo, date read 2026-12-11)
+  what_we_copy: 'Source: Google Workspace Admin Help (email sender requirements FAQ), Microsoft Tech Community
+    post "Strengthening Email Ecosystem: Outlook''s new requirements for high-volume senders", Yahoo Sender
+    Hub best practices. Made by: Google, Microsoft, Yahoo.
+
+    Result reported: Google defines a bulk sender as one sending "close to 5,000 messages or more to personal
+    Gmail accounts within a 24-hour period" (same primary domain counts together). Keep user-reported
+    spam rate "below 0.1%"; prevent it "reaching 0.3% or higher"; above 0.3% a bulk sender is ineligible
+    for mitigation, and becomes eligible again after staying below 0.3% "for 7 consecutive days." Microsoft:
+    high-volume means "domains sending more than 5,000 emails per day"; SPF must pass, DKIM must pass,
+    DMARC "At least p=none and align with either SPF or DKIM (preferably both)"; after May 5th, 2025 Outlook
+    routes messages from high-volume non-compliant domains to Junk (paraphrase of the Microsoft Tech Community
+    post) Yahoo: "Keep your spam rate below 0.3%" and "Honor unsubscribes within 2 days."
+
+    Structure/copy to reuse: at 50 touches a day we sit about 100x under the 5,000/day bulk definition,
+    so the bulk-sender regime does not formally apply, but the spam-rate bar does (0.1% = 1 complaint
+    per 1,000 mails, i.e. at most 1 complaint in 20 days of full volume). Keep SPF, DKIM, aligned DMARC
+    anyway, plus a working unsubscribe line. Pause a domain on any complaint.
+
+    Use when: justifying why volume stays small and per-mailbox, or setting the complaint tripwire on
+    a hunt card.
+
+    '
+- caveat: Vendor guidance and vendor data, with an incentive to sell more mailboxes. Platform median describes
+    real usage, not what is safe. Page shows no separate publication date.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: outbound
+  evidence: read
+  feeds:
+  - hunts
+  how: copy
+  id: vol-smartlead-per-mailbox-benchmark
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.smartlead.ai/faq/daily-sending-limits
+    - https://www.smartlead.ai/benchmarks/how-many-cold-emails-per-day-per-mailbox
+  ring: assess
+  role: copied_design
+  tags:
+  - cold emails per day
+  - per mailbox
+  - smartlead
+  - 25-30
+  - mailbox ramp
+  - warmup
+  - bounce 2%
+  - how many cold emails
+  - daily send limit
+  - 50 a day
+  target: Smartlead daily-sending-limits FAQ and per-mailbox benchmark (Smartlead, date read 2026-12-11)
+  what_we_copy: 'Source: Smartlead FAQ "daily sending limits" and Smartlead benchmark page "how many cold
+    emails per day per mailbox". Made by: Smartlead (cold-email sending platform).
+
+    Result reported: "Send 25-30 cold emails per mailbox per day at most once the mailbox is warmed up."
+    Platform median "14 cold emails per mailbox per day." Benchmark (more than 850 million emails, senders
+    with at least 500 emails in period, coverage 2026-01/2026-06): "The median mailbox sends 14 cold emails
+    a day"; "Half of all mailboxes send between 8 and 24"; busiest 10% send 42 or more, busiest 5% 70
+    or more. "keep cold plus warmup comfortably under about 50 a day"; "support discourages raising any
+    mailbox toward 100 a day."
+
+    Structure/copy to reuse: ramp "start at around 15 cold emails a day per mailbox ... add about 5 a
+    week, and level off at 25-30." "During the first 14 days a new mailbox should only be warming up,
+    with no cold emails." "Hold or reduce volume if bounces climb above 2% or replies drop." Note "warmup
+    emails and replies go out on top of" the campaign limit.
+
+    Use when: sizing mailboxes for 50 emails a day. One mailbox at 25-30 covers roughly half of it; 2-3
+    warmed mailboxes across separate domains reach 50 inside the median-to-upper-quartile band (14 median,
+    24 upper quartile) with no mailbox past 30. Stop at bounce above 2%.
+
+    '
+- caveat: Vendor help pages, written to keep customers deliverable, not independent studies. lemlist numbers
+    are for Gmail/Google Workspace; Instantly 20 applies to its own AirMail mailboxes only.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: outbound
+  evidence: read
+  feeds:
+  - hunts
+  how: copy
+  id: vol-lemlist-instantly-mailbox-caps
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://help.lemlist.com/en/articles/4508367-understand-sending-limits-in-lemlist
+    - https://help.instantly.ai/en/articles/6248612-account-and-campaign-limits
+  ring: assess
+  role: copied_design
+  tags:
+  - lemlist
+  - instantly
+  - daily limit per mailbox
+  - 30 per day
+  - campaign limit
+  - domain limit 100
+  - warmup score 90
+  - ramp
+  - cold email volume
+  - sending limit
+  target: lemlist and Instantly per-account sending-limit help articles (lemlist, Instantly, date read
+    2026-12-11)
+  what_we_copy: 'Source: lemlist Help Center "Understand sending limits in lemlist"; Instantly Help Center
+    "Account and campaign limits". Made by: lemlist; Instantly.
+
+    Result reported: lemlist (Gmail/Google Workspace): "Start at 10-15/day through lemlist per mailbox",
+    "add 5 per week", "cap at 25-30/day", "warm-up plus campaigns stay at or below 50/day per mailbox";
+    "0 cold emails" before 14 days of stabilization; "No campaign starts under a Warmup Score of 90";
+    new domain "Keep the whole domain under 100 emails/day"; after a pause "the ramp increment is 3".
+    Instantly: "We recommend 30 campaign emails per account per day" (AirMail mailboxes: "up to the maximum
+    of 20 emails per account per day"); campaign limit = "Number of non-Airmail accounts x 30"; "Warmup
+    emails don''t count toward either limit"; Campaign Slow Ramp "gradually increase by 2 campaign emails
+    per day until the maximum daily limit is reached."
+
+    Structure/copy to reuse: three independent caps: per account (30), per campaign (accounts x 30), per
+    domain (under 100 while new). For 50 a day: 2 accounts x 25 or 3 x 17, never 1 x 50. Ramp +2 to +5
+    per week, gate on a warmup score of 90 and 14 clean days.
+
+    Use when: writing the numbers on a mailbox or domain card, or checking that a sender-tool config matches
+    vendor guidance. Agrees with vol-smartlead-per-mailbox-benchmark and cold-instantly-slow-ramp from
+    independent vendors.
+
+    '
+- caveat: The 100/week figure is community observation relayed by a vendor, not LinkedIn policy; LinkedIn
+    says the limit varies by account. A one-week lockout is the cost of being wrong.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: outbound
+  evidence: read
+  feeds:
+  - hunts
+  how: copy
+  id: vol-linkedin-invitation-limit
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.linkedin.com/help/billing/answer/a550555
+    - https://phantombuster.com/blog/social-selling/linkedin-connection-request-limit/
+  ring: assess
+  role: copied_design
+  tags:
+  - linkedin
+  - connection requests
+  - invitation limit
+  - 100 per week
+  - weekly limit
+  - sales navigator
+  - 20 a day
+  - restriction
+  - outreach volume
+  - touches per day
+  target: LinkedIn Help 'Invitation limit reached' + PhantomBuster observed weekly numbers (LinkedIn,
+    PhantomBuster, date read 2026-12-11)
+  what_we_copy: 'Source: LinkedIn Help article "Invitation limit reached" (official); PhantomBuster blog
+    "LinkedIn connection request limit" (observed data). Made by: LinkedIn; PhantomBuster (LinkedIn automation
+    vendor).
+
+    Result reported: LinkedIn publishes no number. It says "Invitation limits are in place to prevent
+    misuse and promote thoughtful networking." "If you reach the limit, your account may be temporarily
+    restricted from sending invitations." "This restriction typically lasts one week." LinkedIn "cannot
+    remove or shorten the wait period"; "Withdrawing pending invitations will not remove the restriction";
+    advice: "only send invitations to people you know and trust." PhantomBuster: "LinkedIn caps you at
+    approximately 100 weekly connection requests for free users and Premium accounts"; Sales Navigator
+    "often between 150 to 200 weekly"; "LinkedIn doesn''t officially publish these numbers, but users
+    across the platform have consistently observed them."
+
+    Structure/copy to reuse: plan LinkedIn at 20 a day, 5 days = 100 a week, as the ceiling for free or
+    Premium, with margin; PhantomBuster''s table says 20 daily for Free/Premium, 30-40 for Sales Navigator.
+    New or cold account: "Start slow: 10-20 daily invites", ramp over several weeks; after a limit pause
+    4-5 days. Personalize, because acceptance protects the account.
+
+    Use when: allocating the LinkedIn share of the 50 touches. 20 invites a day is the most that channel
+    should take, leaving 30 for email, calls and applications.
+
+    '
+- caveat: Bridge Group is a survey of SaaS-heavy B2B SDR teams with quota, not solo operators or freelancers;
+    the report's own page gave these figures, the earlier blog page gave only sample size. Gong data is
+    per-seller aggregate across its customers. Activity counts measure workload, not outcome.
+  decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
+  domain: outbound
+  evidence: read
+  feeds:
+  - hunts
+  how: copy
+  id: vol-bridge-group-sdr-activity-2025
+  kind: doc
+  last_checked: '2026-12-11'
+  owner: architect
+  pointers:
+    docs:
+    - https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group
+    - https://help.gong.io/docs/engage-analytics-benchmarks-and-best-practices
+  ring: assess
+  role: copied_design
+  tags:
+  - sdr activities per day
+  - 112
+  - 50 touches a day
+  - benchmark
+  - phone email linkedin mix
+  - quality conversations
+  - reply rate
+  - bridge group
+  - gong
+  - outreach volume
+  target: Bridge Group 2025 SDR Models & Metrics Report + Gong Engage benchmarks (The Bridge Group, Gong,
+    date read 2026-12-11)
+  what_we_copy: 'Source: The Bridge Group "2025 SDR Models & Metrics Report" (survey of "351 B2B companies",
+    data "collected in 2025"); Gong Help Center "Engage analytics: benchmarks and best practices" (2024
+    data). Made by: The Bridge Group; Gong.
+
+    Result reported: Bridge Group median daily activity "112 (44 phone, 41 email, 19 LinkedIn, 8 text/other)"
+    producing a median "4.1 QCs/day" (quality conversations). "Phone-centric teams average 56 dials and
+    4.6 QCs per day, compared with 28 dials and 3.4 QCs for email-centric teams." Gong (median baseline
+    vs top-performing): reply rate "1.8%" vs "3.9%"; bounce "2.7%" vs "0.5%"; manual email reply "2.1%"
+    vs automated "1.1%"; dialer call connect (non-flow) "2.9%" vs "8.9%".
+
+    Structure/copy to reuse: a full-time SDR does about 112 touches a day with a 39% phone / 37% email
+    / 17% LinkedIn mix. Utopia''s 50 a day is under half of a full-time SDR team''s median and from one
+    person plus fleet, so it is a realistic target, not a stretch. Plan from reply rates: 50 touches x
+    1.8% = about 1 reply a day at median, about 2 at 3.9% top quartile. Manual-feeling emails reply about
+    2x automated.
+
+    Use when: a card needs a benchmark for how many touches a day is normal, or to convert touches into
+    expected replies.
+
+    '
 
 rings:
   adopt: in production use, the default
