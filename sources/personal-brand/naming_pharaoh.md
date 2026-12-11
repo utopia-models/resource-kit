@@ -1,17 +1,17 @@
-# Naming note: "Pharaoh" as the brand name (12-05 advice from Omar)
+# Naming note: "Pharaoh" as the brand name (12-05 advice from contact A)
 
 Status: Tyler decides. Nothing has been renamed.
 
 ## Why this note exists
-On 12-05 at 17:37 MST Tyler asked Omar Benallal (thread 101) and Osman Khalid (thread 82) what Pharaoh means in Islam, because PharaohLive / Pharaoh is the planned brand character (playbook_pharaoh.md).
+On 12-05 at 17:37 MST Tyler asked contact A (thread 101) and contact B (thread 82) what Pharaoh means in Islam, because PharaohLive / Pharaoh is the planned brand character (playbook_pharaoh.md).
 
-## Omar Benallal (thread 101), verbatim
+## Contact A (thread 101), verbatim
 Message id 1796517963518-999529 (received 1796517962537 epoch):
 > I wouldn’t recommend using the term pharaoh because of the context and history behind him
 
-Omar's longer reasoning (Pharaoh was a tyrant and claimed to be god himself) came in the same thread per Tyler's brief; only the message above was found by keyword search in the comms log, so the other messages need their ids added from thread 101.
+Contact A's longer reasoning (Pharaoh was a tyrant and claimed to be god himself) came in the same thread per Tyler's brief; only the message above was found by keyword search in the comms log, so the other messages need their ids added from thread 101.
 
-## Osman Khalid (thread 82)
+## Contact B (thread 82)
 No answer found as of 2026-12-06 (comms log searched for "pharaoh").
 
 ## Quranic passages the objection rests on (quran.com, Dr. Mustafa Khattab translation)
