@@ -101,6 +101,12 @@ owned:                                  # material we OWN that the entries only 
   local:
   - sources/client-relations-copy/
   note: INDEX.md lists each file, its message kinds and the kit entry ids it feeds. Every `> ` line is verbatim from the source URL above it (short attributed excerpts); each kind ends with an `In Tyler's voice` line that is our own wording. client-relations-style.md says which entry each drafted kind copies.
+- id: cold-email-systems
+  title: Cold email campaign systems we copy (one page, stage by stage; 12-11, ask 5506)
+  keywords: [cold email, cold-email, cold email campaign, cold email system, cold email systems, campaign system, outbound email, deliverability, domains, inboxes, warmup, lead list, list building, sequence, inbox management, reply handling, smartlead, instantly, listkit, lemlist, leadbird, nick abraham, listmonk, postal, mautic, n8n]
+  local:
+  - cold-email-systems.md
+  note: The campaign is cut into seven stages (offer, infrastructure, list, copy, sending, replies, measurement); each stage names the system we copy, the Fazio lesson and the kit entry ids. Start here for any cold email card, then open copy-fazio for the lesson text.
 entries:
 - id: oneshot-agentskills
   domain: agents-tools
@@ -4962,41 +4968,43 @@ entries:
   feeds: [hunts]
   target: listmonk (self-hosted campaign manager, open source)
   kind: repo
-  evidence: verify
+  evidence: read
   how: run
   tags: [outbound, repo, hunts]
   ring: assess
   role: runs
+  license: AGPL-3.0
   pointers:
     repo: https://github.com/knadh/listmonk
     docs: https://listmonk.app/docs/
   what_we_copy: Single-binary campaign engine (lists, templates, SMTP queue, rate limits, bounce handling, API); candidate to run our own cold sends through a tenant mailbox without a paid platform. Built for opted-in lists, so cold use needs per-recipient 1:1 templating and our own unsubscribe/suppression rules.
-  decided_where: ask 5506 (T-004329)
-  last_checked: 2026-11-29
+  decided_where: ask 5506 (T-004329; pointers read and repo facts checked on the GitHub API in UTO-14287)
+  last_checked: 2026-12-11
   owner: architect
 - id: cold-postal-mta
   domain: outbound
   feeds: [hunts]
   target: Postal (self-hosted mail delivery platform, open source)
   kind: repo
-  evidence: verify
+  evidence: read
   how: run
   tags: [outbound, repo, hunts]
   ring: assess
   role: runs
+  license: MIT
   pointers:
     repo: https://github.com/postalserver/postal
     docs: https://docs.postalserver.io/
   what_we_copy: Own the sending layer (SMTP/API, per-domain DKIM/SPF, IP pools, click/open tracking, webhooks). Pair with a campaign engine; deliverability, warmup and Google/Yahoo sender rules stay ours (see cold-google-yahoo-sender-rules).
-  decided_where: ask 5506 (T-004329)
-  last_checked: 2026-11-29
+  decided_where: ask 5506 (T-004329; pointers read and repo facts checked on the GitHub API in UTO-14287)
+  last_checked: 2026-12-11
   owner: architect
 - id: cold-mautic-sequences
   domain: outbound
   feeds: [hunts]
   target: Mautic (open source marketing automation with drip campaigns)
   kind: repo
-  evidence: verify
+  evidence: read
   how: copy
   tags: [outbound, repo, hunts]
   ring: assess
@@ -5005,15 +5013,15 @@ entries:
     repo: https://github.com/mautic/mautic
     docs: https://docs.mautic.org/
   what_we_copy: Campaign-builder model (triggers, delays, conditions on reply/open, contact scoring, stop-on-reply). Copy the design into Eagle Eye sequences; do not run the PHP stack.
-  decided_where: ask 5506 (T-004329)
-  last_checked: 2026-11-29
+  decided_where: ask 5506 (T-004329; pointers read and repo facts checked on the GitHub API in UTO-14287)
+  last_checked: 2026-12-11
   owner: architect
 - id: cold-mailwizz-platform
   domain: outbound
   feeds: [hunts]
   target: MailWizz (self-hosted email campaign application)
   kind: product
-  evidence: verify
+  evidence: read
   how: copy
   tags: [outbound, product, hunts]
   ring: assess
@@ -5021,8 +5029,81 @@ entries:
   pointers:
     docs: https://www.mailwizz.com/
   what_we_copy: Reference for multi-sender-server rotation and per-server sending quotas on self-hosted infrastructure. Paid license, so copy the design only.
-  decided_where: ask 5506 (T-004329)
-  last_checked: 2026-11-29
+  decided_where: ask 5506 (T-004329; pointers read and repo facts checked on the GitHub API in UTO-14287)
+  last_checked: 2026-12-11
+  owner: architect
+- id: cold-listkit-all-in-one
+  domain: outbound
+  feeds: [hunts]
+  target: ListKit (all-in-one cold email stack - domains, inboxes, warmup, leads, verification, AI scripts, sending)
+  kind: product
+  evidence: read
+  how: copy
+  tags: [outbound, cold email, cold email system, cold email campaign, campaign engine, domains, inboxes, warmup, lead list, product, hunts]
+  ring: assess
+  role: prior_art
+  pointers:
+    docs: https://www.listkit.io/
+  what_we_copy: 'The stack Fazio''s module 08 delivery playbook is built on (lessons 281-291): one subscription priced by daily send volume that provisions domains and inboxes, warms them, pulls and verifies leads and sends. Copy the shape: a campaign is a list of 1,000+ verified leads, 3 steps, 4+ variants per step, plain text with no links or images; pre-warmed inboxes go live in 2-3 days instead of 2-3 weeks. See cold-email-systems.md stage 2 and 4.'
+  caveat: vendor home page; volume and deliverability figures on it are the vendor's own; prices change with promotions
+  decided_where: ask 5506 (UTO-14287); course lessons 283 and 285 in sources/fazio
+  last_checked: 2026-12-11
+  owner: architect
+- id: cold-leadbird-nick-abraham
+  domain: outbound
+  feeds: [hunts]
+  target: LeadBird (Nick Abraham's done-for-you cold email agency) and his 2026 scale-ops keynote in the Fazio course
+  kind: company
+  evidence: read
+  how: copy
+  tags: [outbound, cold email, cold email system, cold email agency, lead gen agency, reply handling, retargeting, company, hunts]
+  ring: assess
+  role: copied_design
+  pointers:
+    docs: https://www.leadbird.io/
+    people: [Nick Abraham]
+  local: "sources/fazio/notes/course/08 - Cold Email Lead Gen Agency [BUSINESS MODEL]/280 - BONUS How to get cold email clients & how to scale ops by Nick Abraham"
+  what_we_copy: 'How a cold email agency runs at scale (lesson 280): service lead magnets as the offer, retargeting past repliers as its own campaign (he quotes about 9% reply), cold email plus LinkedIn together, and ops that grow clients without growing headcount. Read the lesson synthesis before copying a tactic; every number in it is his.'
+  caveat: practitioner talk, no controlled data; the company page is a marketing page
+  decided_where: ask 5506 (UTO-14287)
+  last_checked: 2026-12-11
+  owner: architect
+- id: cold-instantly-infrastructure
+  domain: outbound
+  feeds: [hunts]
+  target: Instantly "Cold email infrastructure - how to build and scale safely" (Hans Dekker, updated 2026-12-04)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [outbound, cold email, cold email infrastructure, deliverability, domains, inboxes, warmup, inbox rotation, reply handling, doc, hunts]
+  ring: trial
+  role: copied_design
+  pointers:
+    docs: https://instantly.ai/blog/cold-email-infrastructure/
+  what_we_copy: 'Infrastructure checklist: SPF/DKIM/DMARC on 2-5 alternate domains (never the main domain), 2-3 person-named inboxes per domain (john@, not sales@), a custom tracking CNAME, 4-6 weeks warmup, rotate sends across inboxes, about 30 cold a day per fully warmed inbox with warmup counted in the cap, inbox-placement test before each campaign, bounce under 2-3%, and a reply router (interested to CRM/booking, later to nurture, unsubscribe and not-interested suppressed).'
+  caveat: vendor guide that sells its own DFY setup; the per-inbox cap differs from cold-instantly-slow-ramp and Fazio lesson 268 (20/day), so use the lower number
+  decided_where: ask 5506 (UTO-14287)
+  last_checked: 2026-12-11
+  owner: architect
+- id: cold-n8n-workflows
+  domain: outbound
+  feeds: [hunts]
+  target: n8n workflow library (n8n.io templates and the Zie619/n8n-workflows collection) for cold email ops
+  kind: repo
+  evidence: read
+  how: copy
+  license: MIT
+  tags: [outbound, cold email, cold email workflow, campaign reports, bounce alerts, domain health, personalization, n8n, repo, hunts]
+  ring: assess
+  role: prior_art
+  pointers:
+    repo: https://github.com/Zie619/n8n-workflows
+    docs: https://n8n.io/workflows/
+  local: "sources/fazio/notes/course/08 - Cold Email Lead Gen Agency [BUSINESS MODEL]"
+  what_we_copy: 'The seven cold email ops workflows in Fazio lessons 292-298 (domain health analyzer with alerts, client onboarding, prospecting into a CRM, mass personalizer, scriptwriter, booked-meeting research doc, daily campaign report with bounce-rate alerts). Copy each as a fleet job or Eagle Eye check, not as a hosted n8n flow; the public libraries are where to read the node graphs.'
+  caveat: the GitHub collection is a community scrape of public workflows (about 57k stars, MIT); check each workflow before copying
+  decided_where: ask 5506 (UTO-14287); course lessons 292-298
+  last_checked: 2026-12-11
   owner: architect
 - id: agents-gas-city
   domain: agents-fleets
