@@ -29,7 +29,7 @@ In Tyler's voice: "Hi [Name], it's Tyler. I'm calling about next week's handoff 
 ### Sales Gravy
 Source: https://salesgravy.com/7-voicemail-scripts-that-get-your-prospecting-calls-returned/ (read 2026-12-11)
 > “Hi _________, this is ________ _________ getting back with you at (your company).
-> Do me a favor when you get this message and please give me a call back at 844-447-3737. That number again is area code 844-447-3737. I look forward to speaking with you!”
+> Do me a favor when you get this message and please give me a call back at [toll-free number redacted]. That number again is area code [toll-free number redacted]. I look forward to speaking with you!”
 What it does: Frames the call as continuing an existing conversation, then gives one clear callback ask with the number said twice.
 
 ### Kixie
