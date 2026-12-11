@@ -293,50 +293,42 @@ parts of 04, 03 for the VSL, and 05 for the call. The Dream 100 "build it first,
 - [[207 - Sales Checklists & Call Reviewer]]: the checklist-over-script approach and post-call review.
 
 ## 07 - Ads Funnels Copywriting Agency [BUSINESS MODEL] (55 lessons)
-**What this module is for:** How to run a full-stack paid-acquisition agency that owns the ads, funnel pages, backend email and even the client's sales process, not just the media buying. Guest coach Evan Siech teaches most of it (client selection, Meta setup, funnel types, ClickFunnels builds, Dream 100 outreach). Daniel Fazio teaches a block on AI copywriting in Manus and Gamma, and nine n8n workflow demos automate strategy, copy and ad research.
+**What this module is for:** How to run a full-stack paid-acquisition agency that owns the ads, funnel, backend email and the client's sales process, not just the media buying. Guest coach Evan Siech teaches most of it. Daniel Fazio teaches AI copywriting in Manus, and n8n demos automate strategy, copy and ad research.
 
 **Core teaching:**
-- Only take clients who pocket $5K+ per sale (ideally $10K+ LTV) and can spend at least $250/day on ads, preferably businesses already doing $30-50K+/month. Vet the person as well as the business, and warn them up front that ads take 14-30 days to work. [[212 - What Type of Clients to Work With]]
-- Run the agency as a daily bottleneck loop: pull the full KPI stack for every account (CTR, CPM, visitors, application rate, book-call rate, cost per call, show rate, close rate, AOV, ROAS), find the metric that is lagging and assign a fix. Audit accounts that already run ads on 7/14/30-day data. Ad fatigue shows as cost per result rising while volume falls. [[213 - Day to Day Operations]]
-- Ad copy follows hook → body → CTA. The hook names a specific pain the prospect has right now, or leads with proof. Spend on audio before camera, and shoot in the platform's native ratio (9:16 or 4:5 for Meta, 16:9 for YouTube). For testing, write 3 creatives with 5 hooks each, where only the first 2-5 seconds change. [[215 - What Makes a Good Ad]] [[248 - Writing Video Ad Scripts with AI]]
-- A funnel runs from click to close. Check four things: congruent messaging at every stage, the "power of one" (one avatar, one pain, one solution), a crisp mobile-first design, and a conversion mechanism that matches how much education the offer needs. [[216 - Anatomy of a Winning Funnel]]
-- Use the VSL call funnel 80-90% of the time. Add low-ticket ascension, live webinar (never evergreen), lead magnet or challenge funnels when the call funnel plateaus. Fire the pixel only on the qualified confirmation page. On ClickFunnels 2.0 the event code goes in the footer. [[217 - Every Funnel Type Explained]] [[223 - How to Set Up Pixel and Standard Event Code]]
-- In Meta, use CBO to test audiences and ABO to force spend onto a proven combination; the choice matters less than the creative and the offer. Turn off Audience Network and most Advantage+ enhancements, label batches (DCT101+), keep copy variants below Meta's maximum, and publish from campaign level. [[220 - ABO vs CBO]] [[221 - Building an ABO]] [[222 - Launching Ads]]
-- Sell the outcome, not the deliverable, and widen the market before blaming the ads. Accounts spending under $500/day need lower funnel friction so Meta gets enough conversions to settle. [[224 - BONUS 3 things you need to make ads run on easy mode by Evan Seech]]
-- Copywriting is about 90% of fulfillment, and AI cuts a funnel's copy from about 80 hours to a couple of hours. Every AI copy tool is just a model plus a context profile. Build everything in one Manus thread, starting from market research mined from sales call transcripts, with confidence scores and disclosure of anything the model invented. [[241 - Introduction to AI Copywriting]] [[242 - Automated Market Research (with & without sales call transcripts)]] [[243 - AI Sales Page Copy]]
-- For email, tell the AI never to invent proof and to copy the structure of example emails but not their voice. Rotate broadcast cadences and go back to value-heavy emails when bookings slow. Raise show rate with about 10 breakout videos on the thank-you page and 1-2 pre-call emails a day. [[245 - Writing Optin Sequences with AI]] [[246 - Writing Broadcast Emails with AI]] [[247 - Writing Breakout Videos & Pre-call Emails with AI]]
-- Plain-text static ads win at low spend but stop scaling past about $100/day. Static traffic produces more no-shows, so add friction to booking. [[249 - Making Static Ads with AI]]
-- Dream 100 outreach: list 100 qualified prospects, research a specific gap for each, build the finished fix, and send it unasked on every channel. Then run at least 10 follow-ups on a Kanban board, about every 2 days. [[251 - 1 - Dream 100 Overview]] [[253 - 2 - The Dream 100 Process]] [[257 - 6 - The Follow-Up Process]] [[258 - 7 - Mistakes to Avoid]]
-- Layer channels by revenue: Dream 100 alone at $0-10K/month, add cold email at $10-25K, and add paid ads at $30K+ while Dream 100 narrows to "whales." [[263 - 12 - Path to Scaling Your Agency With Dream 100]]
+- Only take clients who make $5K+ per sale and can spend $250+/day on ads. Warn them ads take 14-30 days. [[212 - What Type of Clients to Work With]]
+- The daily job is a bottleneck loop: pull every account's KPIs from CTR through ROAS, find the metric that lags and assign the fix. Ad fatigue shows as cost per result rising while volume falls. [[213 - Day to Day Operations]]
+- Ads follow hook → body → CTA, with a hook about a specific, current pain. Audio beats camera, and you shoot in each platform's native ratio. For testing, write 3 creatives with 5 hooks each, where only the first 2-5 seconds change. [[215 - What Makes a Good Ad]] [[248 - Writing Video Ad Scripts with AI]]
+- A funnel runs from click to close. It needs congruent messaging, the "power of one" (one avatar, pain and solution), a mobile-first design, and a mechanism that matches how much education the offer needs. [[216 - Anatomy of a Winning Funnel]]
+- Use the VSL call funnel 80-90% of the time, and run webinars live, never evergreen. Fire the pixel only on the qualified confirmation page; on ClickFunnels 2.0 the code goes in the footer. [[217 - Every Funnel Type Explained]] [[223 - How to Set Up Pixel and Standard Event Code]]
+- Use CBO to test audiences and ABO to force spend; the choice matters less than the creative and the offer. Turn off Audience Network and most Advantage+ toggles, and publish from campaign level. [[220 - ABO vs CBO]] [[222 - Launching Ads]]
+- AI cuts a funnel's copy from about 80 hours to a couple. An AI copy tool is just a model plus a context profile. Start one Manus thread from market research mined from sales call transcripts, with confidence scores and invented content flagged. [[241 - Introduction to AI Copywriting]] [[242 - Automated Market Research (with & without sales call transcripts)]]
+- Ban invented proof, copy the structure of example emails but not their voice, and rotate broadcast cadences. Raise show rate with breakout videos and 1-2 pre-call emails a day. [[246 - Writing Broadcast Emails with AI]] [[247 - Writing Breakout Videos & Pre-call Emails with AI]]
+- Plain-text static ads work at under $100/day but bring more no-shows, so add friction to booking. [[249 - Making Static Ads with AI]]
+- Dream 100 outreach: research 100 prospects, build each a finished fix, send it unasked on every channel, then do at least 10 follow-ups on a Kanban board. [[253 - 2 - The Dream 100 Process]] [[258 - 7 - Mistakes to Avoid]]
+- Layer channels by revenue: Dream 100 alone at $0-10K/month, add cold email at $10-25K, add ads at $30K+. [[263 - 12 - Path to Scaling Your Agency With Dream 100]]
 
 **Key frameworks and templates:**
-- Five funnel structures with a qualified/disqualified pixel split. [[217 - Every Funnel Type Explained]]
-- 8-point offer checklist (cognitive fluency, painkiller, push-button ease, timeframe, outcome, explained how, believable, risk reversal). [[224 - BONUS 3 things you need to make ads run on easy mode by Evan Seech]]
-- Webinar funnel: "masterclass" framing, objection-handling confirmation page, personal "finishing up the deck" SMS. [[219 - Webinar Funnel Structure]]
-- Three importable ClickFunnels templates (call, low-ticket/challenge, webinar) plus an opt-in page block. [[230 - Funnel Templates (Import These)]] [[231 - Funnel Templates Adding in Optin Page to VSL Funnel]]
-- Per-client stylesheets in ClickFunnels. [[225 - 1 - Workplace Settings & Style Sheets]] [[229 - 5 - Stylesheets]]
-- n8n agents: funnel strategy doc [[232 - WORKFLOW Funnel Outline & Strategy Agent]], full funnel copy [[233 - WORKFLOW Funnel Copywriter]], Ad Library swipe file [[234 - WORKFLOW Facebook Ad Library Analysis Automation]], 4-agent VSL writer [[235 - WORKFLOW VSL Funnel Writer Agent]], Dream 100 IG DMs [[236 - WORKFLOW Dream 100 Instagram Personalized DM Automation]], 5-agent webinar generator [[237 - WORKFLOW Webinar Funnel Generator Agent]], static ad images [[238 - WORKFLOW Static Ad Generator Automation]], Reddit pain points to Villain-Hero/PAS/BAB scripts [[239 - WORKFLOW Social Media Pain Point Scraper & Ad Script Generator]], CRO report [[240 - WORKFLOW Landing Page CRO Analyzer]]
-- Research persona line: "act as a direct response copywriter who…has generated billions of dollars of sales through advertising." [[242 - Automated Market Research (with & without sales call transcripts)]]
-- Gamma-doc VSL and talking-head VSL mega-prompts. [[244 - AI VSL Scripts (Gamma Doc VSL's + Talking Head VSL's)]]
+- Five funnel types with a qualified/disqualified pixel split. [[217 - Every Funnel Type Explained]]
+- 8-point offer checklist (fluency, painkiller, ease, timeframe, outcome, how, believability, risk reversal). [[224 - BONUS 3 things you need to make ads run on easy mode by Evan Seech]]
+- Importable ClickFunnels templates for call, low-ticket/challenge and webinar funnels. [[230 - Funnel Templates (Import These)]]
+- n8n agents: funnel strategy doc [[232 - WORKFLOW Funnel Outline & Strategy Agent]], Ad Library swipe file [[234 - WORKFLOW Facebook Ad Library Analysis Automation]], VSL writer [[235 - WORKFLOW VSL Funnel Writer Agent]], webinar generator [[237 - WORKFLOW Webinar Funnel Generator Agent]], Reddit-to-ad-script (PAS/BAB/Villain-Hero) [[239 - WORKFLOW Social Media Pain Point Scraper & Ad Script Generator]].
 - Broadcast cadences: Trust-then-Strike, Gentle Drip, Enduring Pitch, Freestyle. [[246 - Writing Broadcast Emails with AI]]
-- Dream 100 outreach doc and message anatomy (observation, named problem, completed deliverable, confidence line, no-pitch line, low-friction ask). [[254 - 3 - Dream 100 Deliverables]] [[256 - 5 - Reaching Out to Prospects]]
-- Day 1-5 multi-channel follow-up cadence [[259 - 8 - Common FAQs]]; 18 escalation tactics [[262 - 11 - Increasing Response Rates]]
+- Dream 100 message anatomy (observation, problem, completed deliverable, guarantee, no-pitch line, short ask). [[256 - 5 - Reaching Out to Prospects]]
 
 **Numbers he quotes:**
-- Agency pricing: $15K/month plus 10% net revenue share; under 10% annual churn; about 5 hrs/week inside ad accounts. [[213 - Day to Day Operations]]
-- Low-ticket products cost $7-97; webinars go direct to checkout only at $3K or less. [[217 - Every Funnel Type Explained]] Webinar follow-up is 7-10 emails, and the presenter stays live 30-45 min after the pitch. [[219 - Webinar Funnel Structure]]
-- Meta wants about 50 conversions/week to stabilise; a booked call costs $150-300+. [[224 - BONUS 3 things you need to make ads run on easy mode by Evan Seech]]
-- A full funnel in Manus costs $5-10 in credits. [[241 - Introduction to AI Copywriting]] A talking-head VSL runs 12-15 min, paced at 160-180 wpm. [[244 - AI VSL Scripts (Gamma Doc VSL's + Talking Head VSL's)]]
-- Breakout videos lift show rate by 10-30 points. [[247 - Writing Breakout Videos & Pre-call Emails with AI]]
-- Dream 100 KPIs: 40% response, 30% booked, 50% consume the deliverable, 10% close as the floor. [[260 - 9 - KPIs & Targets]] Commit 2-3 hrs/day for 90 days. [[264 - 13 - Your Action Items]]
-- Deliverable effort: 3-5 hrs each, 2-3 a week (case-study route), or 1-2 hrs each, 1-2 a day (money route). [[254 - 3 - Dream 100 Deliverables]]
+- Agency pricing: $15K/month plus 10% net revenue share; churn under 10%. [[213 - Day to Day Operations]]
+- Low-ticket products cost $7-97; a webinar goes direct to checkout only at $3K or less. [[217 - Every Funnel Type Explained]]
+- A full funnel costs $5-10 in Manus credits. [[241 - Introduction to AI Copywriting]]
+- Breakout videos add 10-30 points of show rate. [[247 - Writing Breakout Videos & Pre-call Emails with AI]]
+- Dream 100 targets: 40% response, 30% booked, 10% close as the floor. [[260 - 9 - KPIs & Targets]]
 
 **Read first:**
-- [[217 - Every Funnel Type Explained]]: the funnel decision rules everything else builds on.
-- [[213 - Day to Day Operations]]: what the agency actually does each day and how it prices.
-- [[224 - BONUS 3 things you need to make ads run on easy mode by Evan Seech]]: the offer checklist and small-account mechanics.
-- [[242 - Automated Market Research (with & without sales call transcripts)]]: the research doc that feeds every AI copy asset.
-- [[254 - 3 - Dream 100 Deliverables]]: how to build the free work that wins clients.
+- [[217 - Every Funnel Type Explained]]: the funnel decision rules.
+- [[213 - Day to Day Operations]]: what the agency actually does and charges.
+- [[224 - BONUS 3 things you need to make ads run on easy mode by Evan Seech]]: offer checklist.
+- [[242 - Automated Market Research (with & without sales call transcripts)]]: the base for all AI copy.
+- [[254 - 3 - Dream 100 Deliverables]]: how to build free work that wins clients.
 
 ## 08 - Cold Email Lead Gen Agency [BUSINESS MODEL] (33 lessons)
 **What this module is for:** The full cold-email lead-gen agency model. The first half covers selling and running cold email: KPIs, pay-per-call pricing, copy, Smartlead, inbox handling and testing. The second half is a delivery playbook (onboarding to hiring) built on ListKit, plus n8n workflows. The North Star metric is calls booked per client per month.
@@ -382,52 +374,45 @@ parts of 04, 03 for the VSL, and 05 for the call. The Dream 100 "build it first,
 - [[286 - Module 5 -Inbox Management]] - turning replies into bookings.
 
 ## 09 - AI Automation Agency [BUSINESS MODEL] (21 lessons)
-**What this module is for:** A full playbook for an AI automation agency: what to sell, to whom, with which tools, how to get leads, close on a two-call process, onboard, manage clients and scope builds. Guest coach Shenny opens the module. The core message is to productize one outcome-based system for one niche and stop acting as a technician who takes custom work.
+**What this module is for:** A full playbook for an AI automation agency: offer, niche, tools, lead gen, a two-call close, onboarding, client management and scoping. Guest coach Shenny opens it. The core message is to productize one outcome-based system for one niche instead of taking custom technician work.
 
 **Core teaching:**
-- The model: find a client losing money or time, sell the fix as a lump sum or retainer, build it to be repeatable, hand it off and stay on for maintenance. Then resell the same build into the same niche and keep the offer for at least 6 months. Sell the outcome, never "AI agents." [[299 - 1 - The Automation Agency Model In A Nutshell]]
-- Five sellable offers: sales systems, ops systems, GTM systems, chatbots/voice agents and vibe-coded infrastructure. Sell the last one only as an upsell. Pick one. [[300 - 2 - What Do You Sell]]
-- Choose a niche that already pays staff, vendors or ad platforms to solve the problem. With no relevant background, default to agencies, local home services or professional services. Commit for 90 days and sell one system to 5-10 clients. SaaS ranks last because annual contracts are small. [[301 - 3 - Who Do You Sell To]]
-- You need only 2-3 tools to close the first client. Make is the default, and n8n is cheaper and better for AI (don't self-host it). Match the stack to the build type. [[302 - 4 - Tools Of The Trade]]
-- Offer ladder: an intro offer at about $2-3K delivered in 7-14 days (above $250/hr effective), then a main project or retainer, then a maintenance retainer. The client should get 5-10x the fee in value. Pitch a quantified before/after, not the build. [[303 - 5 - Automation Agency Offers]]
-- Lead-gen order by proof: network (50+ names, 20 messages) → Upwork (5-10 Loom proposals/day) → LinkedIn (20-40 connections/day) → cold email (once the offer is demand-gen) → Meta ads (only at $15-30K/month). [[309 - 11 - Lead Gen - TLDR]] [[307 - 9 - Lead Gen - Network]]
-- Upwork: bid only on jobs with fewer than 20 proposals, apply within about 2 hours of posting, reply with a 2-3 minute Loom and book the meeting the moment the client answers. [[308 - 10 - Lead Gen - Upwork]]
-- LinkedIn: fix the 5-part profile first and send connection requests with no note. Cold email: about 10 sends per inbox per day, 1-2 follow-ups, never say "AI agent," and move every reply to a call. [[306 - 8 - Lead Gen - LinkedIn]] [[305 - 7 - Lead Gen - Cold Email]]
-- Ads only after a 20%+ close rate, 2-3 recorded case studies, a delivery team and $5-10K you can afford to burn. [[304 - 6 - Lead Gen - Ads]]
-- Two-call close. Call one: set the frame in 30 seconds, run BANT discovery, dig with SPIN implication questions, use a tie-down, give the three-pillar pitch and book the scoping call (never send a cold proposal). Call two: map the process (remove, simplify, then automate), price it, handle objections, then send the agreement and take payment on the call. [[310 - 12 - Sales - Part 1]] [[311 - 13 - Sales - Part 2]] [[312 - 14 - Sales - Example Discovery Call]] [[313 - 15 - Sales - Example Scoping Call]]
-- Onboarding: the signed contract triggers automations (Slack, CRM, email, Drive), followed by a long intake form with tool access and a recorded 45-60 min call. Client management: a call every 2 weeks with a fixed agenda, done/next/needed updates 2-3x a week, replies within 2-4 hrs, out-of-scope work quoted separately, and a handover in short Looms. Treat the handover as a sales call. [[314 - 16 - Onboarding Process]] [[315 - 17 - Client Management]] [[319 - WORKFLOW AI Customer Onboarding Automation]]
-- Scope before you build. Write the goal statement, inventory what the client already has ("effectual reasoning"), then flowchart input → black box → output with decisions and error handling. Check trigger fields in the API docs and test a single module first. Build product-first, eliminate steps, send failures to Slack and chunk large automations. [[316 - 18 - Project Scoping]] [[317 - 19 - Scoping Process Breakdown]] [[318 - 20 - Product Design Underlying Principles]]
+- Fix a client's money or time problem with a repeatable build, hand it off, keep a maintenance retainer, and resell the same build in the same niche for at least 6 months. Never sell "AI agents." [[299 - 1 - The Automation Agency Model In A Nutshell]]
+- There are five offers: sales, ops and GTM systems, chatbots/voice agents, and vibe-coded infrastructure (upsell only). Pick one. [[300 - 2 - What Do You Sell]]
+- Pick a niche that already pays staff, vendors or ads to solve the problem. Commit for 90 days and sell one system to 5-10 clients. [[301 - 3 - Who Do You Sell To]]
+- You need only 2-3 tools to close the first client. Make is the default; n8n is cheaper and better for AI work, but don't self-host it. [[302 - 4 - Tools Of The Trade]]
+- Offer ladder: an intro offer at about $2-3K delivered in 7-14 days (above $250/hr effective), then a main project or retainer, then maintenance. The client gets 5-10x the fee in value. [[303 - 5 - Automation Agency Offers]]
+- Lead-gen order by proof: network (50 names, 20 messages) → Upwork (5-10 Loom proposals/day) → LinkedIn (20-40 connections/day, no note) → cold email once the offer is demand-gen → Meta ads at $15-30K/month. [[309 - 11 - Lead Gen - TLDR]]
+- Upwork: bid only on jobs with fewer than 20 proposals, within about 2 hours of posting. Cold email: about 10 sends per inbox per day, 1-2 follow-ups, and every reply moved to a call. [[308 - 10 - Lead Gen - Upwork]] [[305 - 7 - Lead Gen - Cold Email]]
+- Run ads only once you have a 20%+ close rate, 2-3 recorded case studies, a delivery team and $5-10K you can afford to burn. [[304 - 6 - Lead Gen - Ads]]
+- Call one: set the frame in 30 seconds, run BANT discovery, dig with SPIN implication questions, use a tie-down, give a light pitch, then book the scoping call. Never send a cold proposal. [[310 - 12 - Sales - Part 1]] [[312 - 14 - Sales - Example Discovery Call]]
+- Call two: map the process (remove, simplify, then automate), pitch the three pillars with prices, then send the agreement within the hour and take payment and book onboarding on the call. [[311 - 13 - Sales - Part 2]] [[313 - 15 - Sales - Example Scoping Call]]
+- After signing, automations fire (Slack, CRM, email, Drive), then come a long access form and a recorded call. Hold calls every 2 weeks, send done/next/needed updates 2-3x a week and quote out-of-scope work separately. The handover is "a sales call in disguise." [[314 - 16 - Onboarding Process]] [[315 - 17 - Client Management]]
+- Scope as goal → existing inputs → input/black box/output flowchart. Work product-first and eliminate steps first; send failures to Slack. [[316 - 18 - Project Scoping]] [[317 - 19 - Scoping Process Breakdown]] [[318 - 20 - Product Design Underlying Principles]]
 
 **Key frameworks and templates:**
-- Four leverage types, with code leverage as the agency's lever, and the technician vs. business-owner contrast. [[299 - 1 - The Automation Agency Model In A Nutshell]]
-- Problem-solution loop (horizontal vs. vertical) behind the intro → main → retainer ladder. [[303 - 5 - Automation Agency Offers]]
-- Cold email angle formula: "selling [solution] to [ICP] looking to solve [problem] so that they can focus on [X]." [[305 - 7 - Lead Gen - Cold Email]]
-- LinkedIn profile checklist and the "sandwich" connection message. [[306 - 8 - Lead Gen - LinkedIn]]
-- Network referral ask ("who do you know that would be a great fit for this") and direct-pitch message. [[307 - 9 - Lead Gen - Network]]
-- Four-beat Loom proposal. [[308 - 10 - Lead Gen - Upwork]]
-- BANT + SPIN discovery; three pillars (Build, Handover, Manage & Customize). [[310 - 12 - Sales - Part 1]]
-- "I need to think about it" diagnosis (four root causes) and the disqualification close. [[311 - 13 - Sales - Part 2]]
-- Four-page Lucidchart scoping template, broken down as department → function → steps. [[313 - 15 - Sales - Example Scoping Call]]
-- Onboarding form access section and the "One Thing" focusing question. [[314 - 16 - Onboarding Process]]
-- Five-part catch-up agenda; done/next/needed update. [[315 - 17 - Client Management]]
-- Eight product-design principles and an HTTP status-code cheat sheet. [[318 - 20 - Product Design Underlying Principles]]
-- n8n onboarding workflow (form → GHL contact and tasks, Drive, Slack, Gmail). [[319 - WORKFLOW AI Customer Onboarding Automation]]
+- Problem-solution loop (horizontal vs. vertical). [[303 - 5 - Automation Agency Offers]]
+- Cold email angle: "selling [solution] to [ICP] looking to solve [problem] so that they can focus on [X]." [[305 - 7 - Lead Gen - Cold Email]]
+- 5-part LinkedIn profile checklist and "sandwich" connection message. [[306 - 8 - Lead Gen - LinkedIn]]
+- Network referral ask: "who do you know that would be a great fit for this." [[307 - 9 - Lead Gen - Network]]
+- Three pillars: Build, Handover, Manage & Customize. [[310 - 12 - Sales - Part 1]]
+- "I need to think about it" traced to four causes. [[311 - 13 - Sales - Part 2]]
+- Four-page Lucidchart scoping template; department → function → steps. [[313 - 15 - Sales - Example Scoping Call]]
+- n8n onboarding workflow (form → GHL tasks, Drive, Slack, Gmail). [[319 - WORKFLOW AI Customer Onboarding Automation]]
 
 **Numbers he quotes:**
-- A sales-system build starts at an easy $5K one-time; GTM scope is 50-100 inboxes and about 50,000 contacts. [[300 - 2 - What Do You Sell]]
-- Main project: $5K-50K; retainer: $2K-10K+/month; a full three-offer sequence earns $30-60K per client. Businesses under about $30K/month balk at these prices. [[303 - 5 - Automation Agency Offers]]
-- Intro offer $500-3K; main project $5K-20K+; customization retainer $500-1,500/month. Worked example: $8,750 in month one from about 10 hours of work. Deals under $10K split over no more than 2 months. [[311 - 13 - Sales - Part 2]]
-- Cold email costs at least $200/month; 20 inboxes reach about 1,000 contacts/week and book about 1 call/week. [[305 - 7 - Lead Gen - Cold Email]]
-- LinkedIn: 20-40% response rate; 500+ connections. [[306 - 8 - Lead Gen - LinkedIn]] Upwork Connects: $50-100/month. [[308 - 10 - Lead Gen - Upwork]]
-- About 90% of calls need a separate scoping call; scoping calls run 45-60 min. [[310 - 12 - Sales - Part 1]]
+- Main project: $5-50K; retainer: $2-10K+/month; a full three-offer sequence earns $30-60K per client. [[303 - 5 - Automation Agency Offers]]
+- Split payments over no more than 2 months on deals under $10K. [[311 - 13 - Sales - Part 2]]
+- Cold email costs at least $200/month; 20 inboxes book about 1 call/week. [[305 - 7 - Lead Gen - Cold Email]]
+- LinkedIn connections reply at 20-40%. [[306 - 8 - Lead Gen - LinkedIn]]
 - Scoping is "95 percent of the work"; feature-first builds break 30% of the time. [[318 - 20 - Product Design Underlying Principles]]
 
 **Read first:**
-- [[303 - 5 - Automation Agency Offers]]: the offer ladder and pricing math that drive the business.
-- [[309 - 11 - Lead Gen - TLDR]]: the whole lead-gen decision tree in four minutes.
+- [[303 - 5 - Automation Agency Offers]]: the offer ladder and pricing math.
+- [[309 - 11 - Lead Gen - TLDR]]: the whole lead-gen decision tree.
 - [[310 - 12 - Sales - Part 1]]: the discovery-call framework.
 - [[311 - 13 - Sales - Part 2]]: scoping, objections, payment terms and closing.
-- [[316 - 18 - Project Scoping]]: the design method that the instructor says drives about 90% of sales.
+- [[316 - 18 - Project Scoping]]: the scoping method.
 
 ## 10 - Content Marketing Agency [BUSINESS MODEL] (30 lessons)
 **What this module is for:** How to run an agency that sells brands "traffic" as video and image content: long-form YouTube, short-form clips and ad creatives. Lessons 320-340 (guest coach Camillo, plus Lucas on n8n workflows) cover production. Lessons 341-349 (guest coach Eamon, a content-agency owner) cover the offer, ICP, outreach, pricing, tools and delivery.
