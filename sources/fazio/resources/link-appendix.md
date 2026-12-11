@@ -10,7 +10,7 @@ updated: 2026-10-09
 derived_from: [_system/manifest.json]
 generated_by: _system/scripts/10_build_resources.py
 link_count: 246
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, resources, links, appendix, derived]
 ---
 

@@ -14,7 +14,7 @@ review_required: true
 reviewed_by: null
 reviewed_at: null
 resource_count: 243
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, resources, localization, worklist, agent-actionable, needs-review]
 ---
 

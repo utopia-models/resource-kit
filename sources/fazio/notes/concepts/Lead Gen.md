@@ -11,7 +11,7 @@ concept_name: Lead Gen
 lesson_count: 8
 kind: concept
 tool_section_share: 0.0
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, concept, lead-gen]
 ---
 

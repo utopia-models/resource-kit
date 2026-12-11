@@ -21,8 +21,8 @@ source_corpus:
   external_links: 437
   attachments: 15
   acquired_at: 2026-09-09
-  acquisition_method: "Kajabi lesson capture → video archive → host captions or local STT → agent synthesis"
-  access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+  acquisition_method: "lesson capture → video archive → host captions or local STT → agent synthesis"
+  access_basis: "Our own copy, held in the resource kit"
 references: [ADR-020]
 tags: [course, client-ascension, ai-assisted-agency, agency, source-corpus, ocp]
 ---

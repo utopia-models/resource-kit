@@ -22,16 +22,16 @@ THIS course happens to use.
 
 # Auth Recipes
 
-How to get the session credential the pipeline needs, for the operator's own paid account, on
+How to get the session credential the pipeline needs, for the operator's own account, on
 whatever platform this course lives on.
 
 ## What this is (and isn't)
 
-This is ordinary authenticated self-service access: you already pay for this course, you are
-logged into it in your own browser right now, and this is about capturing that same session so a
+This is ordinary authenticated self-service access: you are
+logged into this course in your own browser right now, and this is about capturing that same session so a
 script on your own machine can fetch pages, assets, and video you're already entitled to see — for
-personal offline study. It is not account sharing, not credential theft, and not circumventing a
-paywall you haven't paid. If you can't currently see the content logged in through a normal
+personal offline study. It is not account sharing, not credential theft, and not circumventing
+access controls. If you can't currently see the content logged in through a normal
 browser, nothing here changes that, and it shouldn't.
 
 ## Standing constraints
