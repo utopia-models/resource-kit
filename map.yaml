@@ -5024,6 +5024,30 @@ entries:
   tags: [engine, repo, platform]
   ring: adopt
   role: runs
+- id: engine-paperclip-chief-of-staff
+  domain: engine
+  feeds: [platform]
+  target: Paperclip chief-of-staff onboarding agent (the first hired agent)
+  kind: doc
+  evidence: read
+  pointers:
+    repo:
+    - https://github.com/paperclipai/paperclip
+    docs:
+    - https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/chief-of-staff/AGENTS.md
+    - https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/README.md
+    - https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md
+    - https://github.com/paperclipai/paperclip/blob/master/server/src/routes/onboarding-seed.ts
+    - https://github.com/paperclipai/paperclip/blob/master/server/src/services/onboarding-seed.ts
+  refs:
+  copy: "Paperclip's first hire and onboarding agent. The onboarding seed service hires the first agent with role `ceo` and title `Chief of Staff`, seeds the company goal from the mission, and installs the `first-task` skill plus a greeting, opening question card, hidden brief, and the chief-of-staff AGENTS.md persona. The persona tells the agent to speak in plain language, name tasks by identifier (e.g. PIX-3), and read areas and responsibilities first. The first-task skill governs interview-or-task path, plan proposal with confirmation cards, acceptance resolution, and accepted-scope execution — never hiring or executing before acceptance. All onboarding text is plain markdown under server/src/onboarding-assets/first-task/, editable without touching TypeScript."
+  decided_where: Tyler ask 6378 (UTO-13157)
+  last_checked: 2026-12-11
+  owner: architect
+  how: run
+  tags: [chief of staff, onboarding, first-task, seed, ceo agent, paperclip]
+  ring: adopt
+  role: prior_art
 - id: engine-paperclip-assigned-work-invariant
   domain: engine
   feeds: [platform]
