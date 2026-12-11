@@ -4,6 +4,16 @@ Ask 4155, Tyler 2026-11-25: "We can use the zip file that Max gave us exactly, r
 
 **Decision (one line):** "the zip" is the Client Ascension "AI Assisted Agency" material Max sent on 2026-09-24 (Drive file "AI Assisted Agency - Client Ascension.zip", 404 for tyler@, see `wi/work/reference/max-forbang-cold-email-brief.md` section 0.3); Tyler's own card calls it "the Daniel Fazio zip file" (#18994). Because the Drive zip is unreadable, the research runs on the course mirror captured from the same material through the stored course login, in this folder. No new capture was possible in this run.
 
+## Current state (UTO-13258, ask 6084, 2026-12-11): the whole course is held and digested
+
+The coverage figures further down are from the 2026-11-25 run on the older mirror and are superseded. The full course,
+the same *AI Assisted Agency* material as the zip, now sits in `sources/fazio/`: **14 modules, 470 lessons, 129.1 hours,
+470/470 with a transcript and a synthesis** (measured by `build_course_map.py`). Read in this order:
+
+1. [COURSE-DIGEST.md](COURSE-DIGEST.md): what the whole course teaches, module by module, every point cited to its lesson.
+2. [COURSE-MAP.md](COURSE-MAP.md): every lesson on one page with its one-line summary.
+3. `sources/fazio/notes/course/<module>/<lesson>/README.md` (synthesis) and `transcript.md` (every word).
+
 ## What the research already is (read these, do not redo)
 | artifact | what it answers |
 |---|---|
