@@ -95,6 +95,12 @@ owned:                                  # material we OWN that the entries only 
   local:
   - sources/personal-brand/
   note: INDEX.md lists each note and its kit entry ids. playbook_pharaoh.md is the channel format (Fireship copied exactly); playbook_modules.md is the README template and launch checklist for every module. Built copies live in ~chief-of-staff/clients/tyler-profile/brand/ on Ra.
+- id: client-relations-copy
+  title: Client-relations copy from agencies and companies (verbatim quoted templates for emails, voice calls, voicemail and roost texts; 12-11, ask 5846)
+  keywords: [client relations, client-relations, client email, status update, delay, bad news, scope change, check-in, follow-up, payment reminder, onboarding, voicemail, call opener, phone call, voice, roost, roost text, sms, text message, review ask, referral ask, agency, agencies, companies, hubspot, help scout, asana, teamwork, close, gong, podium, dean jackson]
+  local:
+  - sources/client-relations-copy/
+  note: INDEX.md lists each file, its message kinds and the kit entry ids it feeds. Every `> ` line is verbatim from the source URL above it (short attributed excerpts); each kind ends with an `In Tyler's voice` line that is our own wording. client-relations-style.md says which entry each drafted kind copies.
 entries:
 - id: oneshot-agentskills
   domain: agents-tools
@@ -4617,7 +4623,7 @@ entries:
   status: chosen
   evidence: read
   pointers:
-    blog: https://www.close.com/blog
+    blog: [https://www.close.com/blog, https://www.close.com/blog/voicemail-scripts]
   copy: 'voice: opener names who and why in 10 seconds, one question, voicemail under 30 seconds with callback number said twice'
   decided_where: T-004491 (ask 5846)
   last_checked: 2026-11-29
@@ -4633,7 +4639,7 @@ entries:
   status: chosen
   evidence: read
   pointers:
-    blog: https://www.gong.io/blog/
+    blog: [https://www.gong.io/blog/, https://www.gong.io/blog/cold-call-opening-lines]
   copy: 'voice: lead with their problem, ask permission, talk less than listen, send a recap text right after the call'
   decided_where: T-004491 (ask 5846)
   last_checked: 2026-11-29
@@ -4736,6 +4742,125 @@ entries:
   owner: eagle
   how: copy
   tags: [agencies, company, funnel]
+- id: ag-asana-where-are-we-updates
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'Asana: five moments clients ask where are we on this'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://asana.com/inside-asana/five-moments-clients-ask-where-are-we-on-this
+  refs: [sources/client-relations-copy/]
+  copy: 'status and bad-news updates: what happened, what it changes, what we will do about it; send before the client asks'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, doc, roosts]
+- id: ag-teamwork-pm-email-templates
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'Teamwork: project management email templates'
+  kind: company
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.teamwork.com/blog/project-management-email-templates/
+  refs: [sources/client-relations-copy/]
+  copy: 'agency project emails: kickoff, status update, delay, scope change, feedback request; subject names the project'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, company, roosts]
+- id: ag-smashing-web-client-emails
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'Smashing Magazine: 18 email templates for web designers and developers'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.smashingmagazine.com/2013/06/email-templates-web-designers-developers-pdf-odt-txt/
+  refs: [sources/client-relations-copy/]
+  copy: 'freelance web studio client emails: inquiry reply, quote, late payment, scope change, project wrap-up'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, doc, roosts]
+- id: ag-hubspot-agency-follow-up
+  domain: agencies
+  feeds: [roosts]
+  ring: trial
+  target: 'HubSpot agency blog: follow up with a client without being annoying'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://blog.hubspot.com/agency/follow-up-client-without-being-annoying
+  refs: [sources/client-relations-copy/]
+  copy: 'agency follow-ups: add value each time, reference the last exchange, give a deadline or a choice'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [agencies, doc, roosts]
+- id: cr-salesgravy-voicemail-scripts
+  domain: client_relations
+  feeds: [roosts]
+  ring: trial
+  target: 'Sales Gravy: voicemail scripts that get calls returned'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://salesgravy.com/7-voicemail-scripts-that-get-your-prospecting-calls-returned/
+  refs: [sources/client-relations-copy/]
+  copy: 'voice: short voicemail scripts, name and number twice, one reason to call back'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [client_relations, doc, roosts]
+- id: cr-kixie-voicemail-scripts
+  domain: client_relations
+  feeds: [roosts]
+  ring: trial
+  target: 'Kixie: effective sales voicemail scripts'
+  kind: company
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.kixie.com/sales-blog/5-most-effective-sales-voicemail-scripts/
+  refs: [sources/client-relations-copy/]
+  copy: 'voice: voicemail tied to an email, referral and follow-up voicemail scripts'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [client_relations, company, roosts]
+- id: cr-podium-text-templates
+  domain: client_relations
+  feeds: [roosts]
+  ring: trial
+  target: 'Podium: text message templates'
+  kind: company
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://www.podium.com/article/text-message-templates/
+  refs: [sources/client-relations-copy/]
+  copy: 'roost text: appointment confirmation, reminder, follow-up after service, review ask templates'
+  decided_where: UTO-13492 (ask 5846)
+  last_checked: 2026-12-11
+  owner: eagle
+  how: copy
+  tags: [client_relations, company, roosts]
 - id: co-basecamp-handbook
   domain: companies
   feeds: [platform]
