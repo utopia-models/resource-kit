@@ -15,3 +15,12 @@ Code: `eagle/kit/kit.py` (loader), `eagle/server/send/followups.py` (drafter), `
 
 ## Voice and roost messaging (T-004491, ask 5846)
 Added `cr-helpscout-phrases`, `cr-hubspot-service-templates` (wording), `cr-podium-text-messaging` (roost texts) and `cr-close-call-voicemail`, `cr-gong-call-openers` (voice calls and voicemail). They sit in `client_relations` but are not in `copy_kinds`, which stays the five written kinds.
+
+### The copy itself (UTO-13492, ask 5846, 2026-12-11)
+The entries above were pointers; the wording they hold is now quoted in `sources/client-relations-copy/` (owned id
+`client-relations-copy`): `client-emails.md`, `agency-playbook.md`, `voice-calls.md` and `roost-texts.md`, one section per
+message kind. Each `> ` line is verbatim from the linked agency or company page, and each kind ends with an
+`In Tyler's voice` line in our own words that a drafter can start from. New entries: `ag-asana-where-are-we-updates`,
+`ag-teamwork-pm-email-templates`, `ag-smashing-web-client-emails`, `ag-hubspot-agency-follow-up`,
+`cr-salesgravy-voicemail-scripts`, `cr-kixie-voicemail-scripts`, `cr-podium-text-templates`; `cr-close-call-voicemail` and
+`cr-gong-call-openers` now point at the exact article.

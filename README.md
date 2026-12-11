@@ -72,6 +72,7 @@ Private pointers (`github.com/utopia-models/...`) are checked through the GitHub
 ## Domains
 agents-tools (33) · desks (26) · outbound (26) · ci_cd (19) · engine (15) · finance (14) · sales_crm (14) · compute (13) · agents-harness (12) · roosts (12) · inbound (11) · one_shot (11) · board (10) · agents-fleets (9) · vsl (9) · ops_practice (8) · client_relations (8) · voice (7) · eagle (6) · agencies (6) · companies (6) — 279 entries
 personal_brand (19, added 2026-12-01: Tyler Youk copied from leerob.com, Justin Welsh and Hussein Nasser; the Pharaoh channel format copied from Fireship, module publishers Unsloth / Willison / Instructor / skills, held text-brand references; sources/personal-brand/)
+client-relations copy (added 2026-12-11, ask 5846): quoted email, agency, voice-call, voicemail and roost-text templates from HubSpot, Help Scout, Asana, Teamwork, Close, Gong, Podium and others; sources/client-relations-copy/ (owned id `client-relations-copy`)
 
 Eagle's one line: `Resource kit domains: engine, ci_cd, agents, desks, inbound, roosts, outbound_copy, vsl, one_shot, remote_compute, voice, board_tracking, eagle, org_practice, sales pipeline/CRM, finance/spend.`
 
