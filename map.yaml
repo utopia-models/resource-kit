@@ -58,8 +58,10 @@ owned:                                  # material we OWN that the entries only 
   local:
   - fazio-applied/ (current VSL, cold email, Upwork and offer rules; README.md = the re-apply routine)
   - sources/fazio/ (the course as our own LLM-friendly knowledge base; lessons under notes/course/<module>/<lesson>/transcript.md)
+  - sources/fazio-notes/COURSE-DIGEST.md (what the whole course teaches, module by module, every point cited to its lesson; read this first)
+  - sources/fazio-notes/COURSE-MAP.md (all 470 lessons on one page, one-line summary each)
   - sources/fazio-notes/ (our principles, digest, cards and scorecard on the course)
-  note: sources/fazio/README.md is the entry point (14 modules, 470 lessons; each lesson folder holds a README.md synthesis and a transcript.md). Modules 02 offers, 03 website and VSL, 04 client acquisition
+  note: sources/fazio-notes/COURSE-DIGEST.md is the entry point for understanding the course; sources/fazio/README.md is the corpus index (14 modules, 470 lessons; each lesson folder holds a README.md synthesis and a transcript.md). Modules 02 offers, 03 website and VSL, 04 client acquisition
     (Dream 100, cold email, Upwork, cold call), 05 sales, 08 cold email agency.
 - id: sales-psychology-sources
   title: Sales psychology, persuasion and VSL craft (glossary with graded sources)
@@ -3139,7 +3141,7 @@ entries:
 - id: copy-fazio
   domain: outbound
   feeds: [hunts]
-  target: Daniel Fazio course (ocp.wiki mirror)
+  target: Daniel Fazio course (AI Assisted Agency, all 470 lessons held; start at sources/fazio-notes/COURSE-DIGEST.md)
   kind: person
   evidence: read
   pointers:
@@ -3156,7 +3158,7 @@ entries:
   tags: [cold email, cold outreach, outbound, vsl, video sales letter, upwork, proposal, offer, offers, niche, landing page,
     funnel, dream 100, cold call, linkedin, sales call, closing, copywriting, follow-up, follow ups, lead gen, agency, fazio]
   local: sources/fazio
-  local_index: sources/fazio/README.md
+  local_index: sources/fazio-notes/COURSE-DIGEST.md
   local_principles: sources/fazio-notes/FAZIO-PRINCIPLES.md
   modules:
   - path: "sources/fazio/notes/course/01 - Introduction"
