@@ -14,7 +14,7 @@ module:
   lesson_count: 51
   runtime: "9:12:35"
 summary: "51 lessons, 9:12:35 of material."
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, model-ecom-email, module-index]
 ---
 

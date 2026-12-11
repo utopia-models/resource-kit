@@ -11,7 +11,7 @@ concept_name: Poppy AI
 lesson_count: 12
 kind: concept
 tool_section_share: 0.32
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, concept, poppy-ai]
 ---
 

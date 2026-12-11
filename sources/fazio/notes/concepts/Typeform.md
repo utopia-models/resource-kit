@@ -11,7 +11,7 @@ concept_name: Typeform
 lesson_count: 18
 kind: tool
 tool_section_share: 1.0
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, concept, tool, typeform]
 ---
 

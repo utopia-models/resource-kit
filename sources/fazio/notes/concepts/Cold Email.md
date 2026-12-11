@@ -11,7 +11,7 @@ concept_name: Cold Email
 lesson_count: 109
 kind: concept
 tool_section_share: 0.33
-access_basis: "Shared workspace seat on the publisher's own platform (two seat holders)"
+access_basis: "Our own copy, held in the resource kit"
 tags: [ai-assisted-agency, client-ascension, concept, cold-email]
 ---
 

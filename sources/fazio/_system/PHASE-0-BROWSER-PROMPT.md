@@ -31,7 +31,7 @@ You are doing **Phase 0 (Course Genesis)** of a course-to-knowledge-base convers
 
 ## Situation
 
-I own a paid license to Client Ascension's *AI Assisted Agency* course and I am converting it, for my own offline study, into a local markdown knowledge base — one directory per lesson, with transcripts, structured syntheses, and every linked resource preserved. You are already logged into my account in this browser.
+I have access to Client Ascension's *AI Assisted Agency* course and I am converting it, for my own offline study, into a local markdown knowledge base — one directory per lesson, with transcripts, structured syntheses, and every linked resource preserved. You are already logged into my account in this browser.
 
 - Course home: `https://learn.clientascension.com/products/ai-assisted-agency`
 - Platform: **Kajabi** (confirmed — the site sets a `_kjb_session` cookie and sits behind Cloudflare)

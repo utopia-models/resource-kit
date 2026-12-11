@@ -16,7 +16,7 @@ tags: [phase-1, prompt, manifest, kajabi, client-ascension]
 
 You are doing **Phase 1** of a course-to-knowledge-base conversion. This is a **read-only enumeration task.** You will not download any course media. You will produce exactly one artifact: `manifest.json`, handed back as a downloadable file, plus a short chat report.
 
-I own a paid license to Client Ascension's *AI Assisted Agency*. I am archiving it for my own offline study. You are already logged into my account in this browser. A Phase 0 reconnaissance pass has already mapped this site precisely — everything below is verified fact about *this* site, not a guess. Trust it, but if reality contradicts it, **say so in your report rather than silently working around it.**
+I have access to Client Ascension's *AI Assisted Agency*. I am archiving it for my own offline study. You are already logged into my account in this browser. A Phase 0 reconnaissance pass has already mapped this site precisely — everything below is verified fact about *this* site, not a guess. Trust it, but if reality contradicts it, **say so in your report rather than silently working around it.**
 
 - Course home: `https://learn.clientascension.com/products/ai-assisted-agency`
 - Platform: Kajabi, behind Cloudflare

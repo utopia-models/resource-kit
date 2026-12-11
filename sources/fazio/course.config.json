@@ -17,10 +17,10 @@
     "source_url": "https://learn.clientascension.com/products/ai-assisted-agency",
     "platform": "Kajabi",
     "acquired_at": "2026-09-09",
-    "access_basis": "Shared workspace seat on the publisher's own platform (two seat holders)",
+    "access_basis": "Our own copy, held in the resource kit",
     "copyright_notice": null,
     "$comment_copyright_notice": "Deliberately null. When this carries a string, _common.frontmatter() stamps it onto every generated note; null means no such line appears on any note. Advisory in Phase 11, so the gate warns rather than fails — what this field says, or whether it says anything, is the operator's decision about their own material and not the framework's.",
-    "$comment_access_basis": "How this corpus was obtained — a licence, a seat, a purchase. KEEP IT IMPERSONAL: _common.frontmatter() stamps this string onto every generated note, so a name, an email address or an account id written here propagates into hundreds of files and into any archive or public repository made from them. Describe the ARRANGEMENT, not the people: 'single-seat licence', 'shared workspace seat (two holders)'. The point of the field is to record that access was legitimate and of what kind, which needs no identities."
+    "$comment_access_basis": "Where this corpus is held. KEEP IT IMPERSONAL: _common.frontmatter() stamps this string onto every generated note, so a name, an email address or an account id written here propagates into hundreds of files and into any archive or public repository made from them. Describe where the copy lives, not the people. No course pricing or purchase detail goes here: the kit holds this course as our own copy."
   },
   "corpus": {
     "tenant": "personal",

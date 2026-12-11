@@ -714,7 +714,7 @@ def frontmatter(role: str, config: "Config", *, artifact_type: str = "note",
     # `course.copyright_notice` and `course.access_basis` existed only in course.config.json — one
     # file out of 1,478 in a real corpus. But the unit a reader or an agent actually handles is a
     # single lesson directory, a `zipwiki` extract, or one README pasted into a context window, and
-    # none of those carry the config. For material extracted from a paid third-party course this is
+    # none of those carry the config. For material derived from a third-party course this is
     # the one rule whose absence has consequences OUTSIDE the corpus, so it is emitted here — the
     # single chokepoint every generated note's frontmatter passes through — rather than asked for.
     for key, field_name in (("course.copyright_notice", "copyright"),
