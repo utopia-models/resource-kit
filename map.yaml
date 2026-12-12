@@ -12559,6 +12559,96 @@ entries:
   tags: [diagram_standard, system_design, universe]
   ring: trial
   role: copied_design
+- id: rundown-studio-cue-model
+  domain: vsl
+  feeds: [universe, hunts, platform]
+  target: "Rundown Studio (run-of-show with a synced teleprompter)"
+  kind: product
+  status: chosen
+  evidence: read
+  pointers:
+    site: https://www.rundownstudio.app/
+  copy: 'The cue model, not the hosted product: one ordered list of numbered cues, each with start time, duration, title, assigned role, script text for a teleprompter that follows the active cue, files and status; durations recalculate later start times; the view scrolls to the active cue; changes sync live; an HTTP API and WebSocket let a controller advance it; CSV import. For the video pipeline: the prompter is the rundown view, a cue exists only from a complete brief, the cue-shown time is logged, and the operator (a service) handles skips and reorders so the talent never touches tooling. Failure handling is the showcaller practice: skip or reorder, never stop, keep an exported static copy as the offline fallback. Hosted and paid, so we copy the model.'
+  decided_where: catalog proposal and prior-art note of the video pipeline build, 2026-12-12 (Part of fleet#1970, build step 2); Tyler D21 12-08, he presses the arrows himself, so cues never auto-advance
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [rundown, teleprompter, cue_list, video_pipeline, universe, vsl]
+  ring: assess
+  role: copied_design
+- id: watch-folder-ingest
+  domain: engine
+  feeds: [universe, hunts, platform]
+  target: "Watch-folder ingest from the OBS record-stopped event"
+  kind: pattern
+  status: chosen
+  evidence: read
+  pointers:
+    obs_websocket: https://github.com/obsproject/obs-websocket/blob/master/docs/generated/protocol.md
+    watchdog: https://github.com/gorakhargosh/watchdog
+  copy: 'Ingest by file drop, no human step: the recorder stops, OBS emits RecordStateChanged with the finished output path (obs-websocket), a watcher (the watchdog pattern for a folder, or the event itself) registers one take row with the cue id from the cue-shown log and the file path, and a take that fails to ingest is queued from the OBS folder while the cue moves on. The take hub already does this in the full-vsl flow ("recorder posts the file to the take hub the moment OBS stops"); this entry names the pattern so one watcher serves every domain instead of three consumers.'
+  decided_where: prior-art note of the video pipeline build, 2026-12-12 (section 4, watch-folder ingest; Part of fleet#1970, build steps 3 and 8)
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [ingest, watch_folder, obs, video_pipeline, take_hub]
+  ring: assess
+  role: copied_design
+- id: job-queue-idempotent-stages
+  domain: engine
+  feeds: [universe, hunts, platform]
+  target: "Durable job stages keyed by (item, stage, input hash)"
+  kind: pattern
+  status: chosen
+  evidence: read
+  pointers:
+    temporal: https://docs.temporal.io/workflows
+    hatchet: https://github.com/hatchet-dev/hatchet
+    bors_design: https://github.com/rust-lang/bors/blob/main/docs/design.md
+  copy: 'The rule to copy, not a product: every stage of a take is keyed by (take_id, stage, input_hash), writes its output and then a status row, and can re-run with no side effect; only the delivery stage has an external effect. A consumer claims one row at a time (serial queue with a status per item, as in bors), resumes unfinished rows on start (Temporal and Hatchet durable steps), and alerts when a row sits over its stage limit. The cursor advances after the stage output is written, never before, which is the failure that stranded take bacce7. We implement it on Postgres fleet.events plus a per-take status table, with no new service.'
+  decided_where: prior-art note of the video pipeline build, 2026-12-12 (section 4, job queue with idempotent stages; Part of fleet#1970, build step 3); kit cicd-rust-lang-bors is the owned serial-queue reference
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [job_queue, idempotent, stages, video_pipeline, take_consumer]
+  ring: assess
+  role: copied_design
+- id: change-freeze-pragmatic-engineer
+  domain: ops_practice
+  feeds: [universe, platform]
+  target: "Code freezes (Pragmatic Engineer survey of Podia, Amazon, Auth0, Meta)"
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    article: https://newsletter.pragmaticengineer.com/p/code-freezes
+    sre_launch: https://sre.google/sre-book/reliable-product-launches/
+  copy: 'A freeze targets production deploys only: staging keeps receiving, branches keep working, and the window is used for debt work on branches. Exceptions are emergency fixes only, with a named approver (Podia: the CTO reviews; Amazon: Director or VP by day class; Auth0: on-call only, no code to prod) and a rollback to the frozen build; Meta runs yellow and red periods. For the video pipeline: from preflight to the end of a recording session nothing deploys to the prompter, the rundown or ingest; a mid-session idea goes to a backlog, and a deploy attempt is refused with the unit named. The staging copy of the prompter is our own design (no source found), standard blue/green practice.'
+  decided_where: prior-art note of the video pipeline build, 2026-12-12 (section 5, change control; Part of fleet#1970, build steps 0 and 13)
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [change_freeze, deploy_guard, preflight, session_guard, video_pipeline]
+  ring: assess
+  role: copied_design
+- id: board-ali-notion-statuses
+  domain: vsl
+  feeds: [universe, hunts, platform]
+  target: "Ali Abdaal team Notion content board (status per video)"
+  kind: doc
+  status: candidate
+  evidence: verify
+  pointers:
+    workflow: https://rosetta.to/u/aliabdaal/my-creative-workflow-with-notion
+    triage: https://www.descript.com/blog/article/ai-video-workflow-hubspot-media
+  copy: 'One board row per video with a status that moves idea, script review, ready to film, filmed, with editor, ready for publication, published, owned by a producer; the HubSpot Media workflow adds a triage queue where an editor checks clips before a producer publishes. For the video pipeline: one row per take (script_ready, ready_to_film, filmed, ingested, cut, in_review, delivered, held with a reason), a per-domain filter, red when a row sits too long. Evidence is thin: the Ali page is a third-party description read via search, with no first-party filming-day account (verify before leaning on it); the Descript page on HubSpot Media was read in full.'
+  decided_where: prior-art note of the video pipeline build, 2026-12-12 (section 4, status reporting model; Part of fleet#1970, build step 1)
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [status_board, notion, triage_queue, video_pipeline, producer]
+  ring: assess
+  role: copied_design
 
 rings:
   adopt: in production use, the default
