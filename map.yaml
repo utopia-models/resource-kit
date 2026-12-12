@@ -12481,6 +12481,57 @@ entries:
     expected replies.
 
     '
+- id: diagram-standard-google-cloud-architecture
+  domain: personal_brand
+  feeds: [universe]
+  target: "Google Cloud Architecture Center diagrams and official icons"
+  kind: standard
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://cloud.google.com/architecture
+  copy: 'The default look for every Universe system design walkthrough diagram: Google Cloud Architecture Center reference-architecture style with the official Google Cloud icon set.'
+  decided_where: Tyler card 4959f4d1 (2026-12-12 06:06Z), answer "Google Cloud plus C4, plus AWS"
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [diagram_standard, system_design, universe]
+  ring: adopt
+  role: copied_design
+- id: diagram-standard-c4-model
+  domain: personal_brand
+  feeds: [universe]
+  target: "C4 model (context, containers, components, code)"
+  kind: standard
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://c4model.com
+  copy: 'The zoom levels for Universe system design walkthroughs: start at system context, zoom to containers, then components, then code only when needed. One diagram per level.'
+  decided_where: Tyler card 4959f4d1 (2026-12-12 06:06Z), answer "Google Cloud plus C4, plus AWS"
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [diagram_standard, system_design, universe]
+  ring: adopt
+  role: copied_design
+- id: diagram-standard-aws-reference-architectures
+  domain: personal_brand
+  feeds: [universe]
+  target: "AWS reference architecture diagrams"
+  kind: standard
+  status: chosen
+  evidence: read
+  pointers:
+    docs: https://aws.amazon.com/architecture/reference-architecture-diagrams/
+  copy: 'The alternate diagram look when the Google Cloud style does not fit a walkthrough: AWS reference architecture diagram conventions.'
+  decided_where: Tyler card 4959f4d1 (2026-12-12 06:06Z), answer "Google Cloud plus C4, plus AWS"
+  last_checked: '2026-12-12'
+  owner: architect
+  how: copy
+  tags: [diagram_standard, system_design, universe]
+  ring: trial
+  role: copied_design
 
 rings:
   adopt: in production use, the default
