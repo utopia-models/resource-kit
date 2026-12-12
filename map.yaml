@@ -5905,12 +5905,39 @@ entries:
     - https://justinwelsh.me/essays/optimize-your-linkedin-for-2024
   refs:
   - sources/personal-brand/INDEX.md
-  copy: 'Tyler Youk''s LinkedIn (Tyler 12-01: full personal brand). Banner, value-statement headline ("be clear, not clever"), story About with proof numbers, 1-2 Featured items that send people off LinkedIn, daily 210-character hook posts, the week''s video as the hub. sources/personal-brand/playbook_tyler_youk.md.'
+  copy: 'Tyler Youk''s LinkedIn (Tyler 12-01: full personal brand). Banner, value-statement headline ("be clear, not clever"), story About with proof numbers, 1-2 Featured items that send people off LinkedIn, daily 210-character hook posts, the week''s video as the hub. sources/personal-brand/playbook_tyler_youk.md (not in the tree as of 12-12). Scope for a hiring profile (12-12): layout rules only; the headline stays role + domain + stack and a Featured card names only what exists; see brand-hiring-profile-evidence.'
   decided_where: Tyler 12-01 (Pharaoh = Utopia Models, videos and modules only); sources/personal-brand/
   last_checked: '2026-12-01'
   owner: architect
   how: copy
   tags: [personal_brand, person, universe]
+  ring: adopt
+  role: copied_design
+- id: brand-hiring-profile-evidence
+  domain: personal_brand
+  feeds: [hunts, universe]
+  target: "Hiring-brand evidence for the Tyler Youk LinkedIn profile: founder penalty (Yale, Rutgers, London Business School, Babson), recruiter screening, open-source maintainer framing, census of engineers' headlines"
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://insights.som.yale.edu/insights/startup-founders-are-at-disadvantage-when-applying-for-jobs
+    - https://www.rutgers.edu/news/can-former-business-owner-be-problem-your-resume
+    - https://www.london.edu/think/iepc-the-founding-penalty
+    - https://www.babson.edu/media/babson/assets/bcerc-dc-translations/22-Williamson-Final.pdf
+    - https://arxiv.org/html/2510.25180v1
+    - https://softwarefinder.com/resources/hiring-managers-social-media-recruiting-screening
+    - https://www.testgorilla.com/blog/sourcing-linkedin-recruiter/
+    - https://enhancv.com/blog/open-source-on-resume/
+  refs:
+  - sources/personal-brand/hiring_profile_evidence.md
+  copy: 'For any change to the Tyler Youk LinkedIn or resume: no Founder, CEO or "my company" line on a surface that carries his name (callbacks 24% to 13.6% entry-level SWE, Yale; about 35% fewer interviews, LBS; 60% of recruiters less favorable, Rutgers); the headline is role + domain + stack because recruiters search titles and skills; open source is stated plainly as "creator and maintainer of open-source Eagle Eye" and only while checkable; a part-time side project reads as a plus (Babson); the profile states only what exists today, so no videos or series in the headline or Featured before one is published. Overrides brand-justin-welsh-linkedin on headline form and content-as-engine; keeps its layout rules.'
+  decided_where: Tyler 12-12 correction (check the live profile and the wired resource before proposing a change); ~/research_notes/brand-split-1212/ (thesis.md, sources.md, census.md, linkedin-today.md)
+  last_checked: '2026-12-12'
+  owner: travis
+  how: copy
+  tags: [personal_brand, doc, hunts, universe]
   ring: adopt
   role: copied_design
 - id: brand-leerob-bio
