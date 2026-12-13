@@ -11,7 +11,7 @@ Tyler, 12-01: "focus on as much content and videos as possible, and have the fle
 | Hub and spoke, templated | **Justin Welsh, Content OS** (learn.justinwelsh.me/the-content-os) | one hub piece a week → 6-12 spokes; a winner becomes a template; scheduled in advance. |
 
 ## The machine (daily)
-1. **Take (Tyler, the only human step).** One take a day, on Vizier's teleprompter, one of: a Hussein deep dive
+1. **Take (Tyler, the only human step).** One take a day, on Eagle Live's teleprompter, one of: a Hussein deep dive
    (tyler-youk/videos-hussein.md) or a 100 Seconds / Pharaoh Report (pharaoh/videos-1-5.md), plus the one-shot VSLs he is
    already recording. Uploaded to the take inbox.
 2. **Cut (fleet).** The clipper (`net/brand/youtube/clipper/clip.py`) cuts every take into 3-5 vertical Shorts and 1
@@ -21,7 +21,7 @@ Tyler, 12-01: "focus on as much content and videos as possible, and have the fle
    the one CTA and the next video ("watch next").
 4. **Outbound (fleet).** Every founder one-shot and Upwork proposal carries a video: its own VSL first; else the nearest
    matching deep dive or 100 Seconds clip (picked by the job's stack: monitoring → exporter video, agents → dispatch or
-   Eagle Eye, voice/calls → Vizier). The message links the video in line 1 (kit `vsl-mohamed-first-sentence`).
+   Eagle Eye, voice/calls → Eagle Live). The message links the video in line 1 (kit `vsl-mohamed-first-sentence`).
 5. **Funnel back.** Every video ends on one CTA (Book a call, tyleryouk.com/call, for Tyler; the module repo + "watch
    next" for Pharaoh); every reply is carried to a paid invoice by the reply-to-paid jobs (UTO-4076).
 6. **Score (fleet, nightly).** Takes recorded, pieces published, outbound sent with a video, replies, calls booked, cash

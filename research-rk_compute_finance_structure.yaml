@@ -451,7 +451,7 @@ structure:
       - {name: board, was: board_tracking, feature: 2018, note: "task contract, ADR, feeds"}
       - {name: desks, was: desks, feature: 2461, note: "computer-use drivers, human pacing"}
       - {name: devices, was: NEW, feature: 2007, note: "phones, browsers, signed-in desks, 2FA, tailnet; nothing in the kit covers fleet#2007 (access pattern sources: Tailscale, Neko/Selkies are in desks)"}
-      - {name: eagle, was: eagle, feature: 2097, note: "Eagle Eye, Vizier, laptop presence"}
+      - {name: eagle, was: eagle, feature: 2097, note: "Eagle Eye, Eagle Live, laptop presence"}
       - {name: inbound, was: inbound, feature: 2608, note: "one inbox, contact lock"}
       - {name: roosts, was: roosts, feature: 2486, note: "friend help, OpenClaw, owner model"}
       - {name: outbound, was: outbound_copy, feature: "2022, 2060", note: "cold copy, sequences, personalization; rename drops 'copy' which every entry would otherwise claim"}

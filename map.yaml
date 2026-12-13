@@ -2100,17 +2100,17 @@ entries:
   tags: [eagle, repo, hunts]
   ring: assess
   role: runs
-- id: eagle-vizier
+- id: eagle-eagle-live
   domain: eagle
   feeds: [hunts]
-  target: Vizier into Eagle Eye thesis
+  target: Eagle Live into Eagle Eye thesis
   kind: doc
   evidence: read
   pointers:
-    repo: https://github.com/utopia-models/vizier
-    docs: https://github.com/utopia-models/fleet/blob/main/docs/features/upwork-oneshot/research/vizier_into_eagle_eye_thesis.md
-  copy: merge Vizier surface into the product
-  decided_where: RN/vizier_into_eagle_eye_thesis.md
+    repo: https://github.com/utopia-models/eagle-live
+    docs: https://github.com/utopia-models/fleet/blob/main/docs/features/upwork-oneshot/research/eagle_live_into_eagle_eye_thesis.md
+  copy: merge Eagle Live surface into the product
+  decided_where: RN/eagle_live_into_eagle_eye_thesis.md
   last_checked: 2026-11-29
   owner: eagle
   how: copy
@@ -8491,10 +8491,10 @@ entries:
   ring: assess
   role: copied_design
   tags: [sales, follow-up, cadence, client-messages]
-- id: ui-vizier-teleprompter-bigvu
+- id: ui-eagle-live-teleprompter-bigvu
   domain: ui
   feeds: [platform]
-  target: "BIGVU Teleprompter (mobile screen to copy for Vizier)"
+  target: "BIGVU Teleprompter (mobile screen to copy for Eagle Live)"
   kind: product
   status: chosen
   evidence: read
@@ -8505,11 +8505,11 @@ entries:
     - https://screensdesign.com/articles/mobile-teleprompter-scroll-recording-controls-ux/
   copy: "Full-bleed script, one record button with a 5 s countdown then scroll and camera together, tap again stops, speed/size/mirror tray. Keep four states separate: script movement, countdown, active capture, accepted take (ScreensDesign article). Open the App Store and ScreensDesign screenshots in a real browser and attach them to the build issue before any restyle."
   caveat: "Layout is from the listing text and the ScreensDesign article; screenshots were not pulled (App Store and Mobbin pages need a browser). The old pointer bigvu.tv/teleprompter-app.html returns 404 and is replaced by /tutorials/teleprompter."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: copy
-  tags: [ui, mobile, vizier, teleprompter]
+  tags: [ui, mobile, eagle-live, teleprompter]
   ring: adopt
   role: copied_design
 
@@ -8525,11 +8525,11 @@ entries:
     - https://www.raycast.com
     - https://github.com/raycast/extensions
   copy: "Compact dark window, keyboard-first, bottom action bar listing each shortcut as a key-cap chip, one accent. Copy the look and density, not code: the app is a closed product, only the extensions repo is open (LICENSE read: MIT, Raycast, 2021)."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: copy
-  tags: [ui, desktop, tauri, vizier]
+  tags: [ui, desktop, tauri, eagle-live]
   ring: adopt
   role: copied_design
 
@@ -8546,11 +8546,11 @@ entries:
     - https://github.com/founded-labs/react-native-reusables
     - https://www.nativewind.dev
   copy: "MIT (LICENSE file read, Founded Labs 2025; GitHub API MIT, 8.7k stars, last push 2026-11-17). NativeWind is MIT too (LICENSE read, 8.1k stars, push 2026-12-04). shadcn tokens on RN so mobile and desktop share one design language. Use Button, ToggleGroup, Slider, Dialog. Needs NativeWind (Tailwind) added to the Expo app."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: fork
-  tags: [ui, mobile, expo, vizier]
+  tags: [ui, mobile, expo, eagle-live]
   ring: adopt
   role: component_kit
 
@@ -8567,11 +8567,11 @@ entries:
     - https://github.com/jpudysz/react-native-unistyles
   copy: "Licence is MIT by declaration only: packages/unistyles/package.json says MIT (v3.9.0) and the README says MIT with an MIT badge, but the repository has no LICENSE file at the root or in packages/unistyles (only packages/nitro-ui/LICENSE, MIT, Jacek Pudysz) and the GitHub API reports no licence. 3.0k stars. Runner-up to Reusables if no kit is wanted. Needs react-native-nitro-modules, react-native >=0.85 (peer deps read) and a dev build."
   caveat: "No licence file to quote; a licence-sensitive use should ask the author for one."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: run
-  tags: [ui, mobile, expo, vizier]
+  tags: [ui, mobile, expo, eagle-live]
   ring: assess
   role: alternative
 
@@ -8587,12 +8587,12 @@ entries:
     - https://tamagui.dev
     - https://gluestack.io
     - https://callstack.github.io/react-native-paper
-  copy: "Considered for Vizier mobile and passed: Tamagui too heavy for one screen, gluestack thinner than Reusables, Paper looks like Material, not a recorder. Licences read from LICENSE files (Tamagui, Paper) and packages/gluestack-ui/LICENSE (gluestack; the GitHub API shows no licence for that repo because the file sits in a subfolder; npm @gluestack-ui/core also says MIT)."
-  decided_where: architect Vizier UI research 12-08
+  copy: "Considered for Eagle Live mobile and passed: Tamagui too heavy for one screen, gluestack thinner than Reusables, Paper looks like Material, not a recorder. Licences read from LICENSE files (Tamagui, Paper) and packages/gluestack-ui/LICENSE (gluestack; the GitHub API shows no licence for that repo because the file sits in a subfolder; npm @gluestack-ui/core also says MIT)."
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: copy
-  tags: [ui, mobile, vizier]
+  tags: [ui, mobile, eagle-live]
   ring: hold
   role: alternative
 
@@ -8609,11 +8609,11 @@ entries:
     - https://github.com/shadcn-ui/ui
     - https://www.radix-ui.com/primitives
   copy: "MIT (LICENSE.md read; Radix primitives MIT per GitHub API), 130k stars. Desktop: copy its token set as CSS variables into the vanilla app.html now; adopt components only with a Vite build. The fleet already runs a shadcn MCP server in the fleet-doctrine plugin."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: fork
-  tags: [ui, desktop, tauri, web, vizier]
+  tags: [ui, desktop, tauri, web, eagle-live]
   ring: adopt
   role: component_kit
 
@@ -8629,11 +8629,11 @@ entries:
     - https://www.radix-ui.com/colors
     - https://github.com/radix-ui/colors
   copy: "MIT (npm @radix-ui/colors 3.0.0 LICENSE and package.json read). Steps 1-2 backgrounds, 3-5 components, 6-8 borders, 9-10 solid, 11-12 text. Dark hex read from the package files: sand 1 #111110, 2 #191918, 3 #222221, 4 #2a2a28, 5 #31312e, 6 #3b3a37, 7 #494844, 8 #62605b, 9 #6f6d66, 10 #7c7b74, 11 #b5b3ad, 12 #eeeeec. amber 1 #16120c, 2 #1d180f, 3 #302008, 4 #3f2700, 5 #4d3000, 6 #5c3d05, 7 #714f19, 8 #8f6424, 9 #ffc53d, 10 #ffd60a, 11 #ffca16, 12 #ffe7b3. red 1 #191111, 2 #201314, 3 #3b1219, 4 #500f1c, 5 #611623, 6 #72232d, 7 #8c333a, 8 #b54548, 9 #e5484d, 10 #ec5d5e, 11 #ff9592, 12 #ffd1d9. green 1 #0e1512, 2 #121b17, 3 #132d21, 4 #113b29, 5 #174933, 6 #20573e, 7 #28684a, 8 #2f7c57, 9 #30a46c, 10 #33b074, 11 #3dd68c, 12 #b1f1cb. amber-9 is the single accent; record red-9, done green-9 as ring or tint only."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: fork
-  tags: [ui, tokens, vizier]
+  tags: [ui, tokens, eagle-live]
   ring: adopt
   role: tokens
 
@@ -8650,11 +8650,11 @@ entries:
     - https://github.com/rsms/inter
     - https://github.com/vercel/geist-font
   copy: "Both SIL OFL 1.1 (Inter LICENSE.txt read; Geist LICENSE.txt, GitHub API OFL-1.1). Inter for UI and script, Geist Mono for timers. Scale: script 28-64 (40 default), title 17, meta 13, status 12."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: run
-  tags: [ui, type, vizier]
+  tags: [ui, type, eagle-live]
   ring: adopt
   role: type
 
@@ -8672,11 +8672,11 @@ entries:
     - https://phosphoricons.com
     - https://github.com/phosphor-icons/react
   copy: "Free. Lucide LICENSE read: ISC, plus the MIT licence (Cole Bemis) for the icons it derives from Feather, which is why the GitHub API shows no single licence. Phosphor LICENSE read: MIT. Lucide primary (matches shadcn; lucide-react-native for mobile, inline SVG on desktop). Phosphor when a weight variant is needed. Replace glyph arrows and text buttons."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: run
-  tags: [ui, icons, vizier]
+  tags: [ui, icons, eagle-live]
   ring: adopt
   role: icons
 
@@ -8693,11 +8693,11 @@ entries:
     - https://m3.material.io
   copy: "Free. Use for numbers only: 44 pt / 48 dp touch targets, FAB 56 dp, round record button with stop morphing to square, 8 pt grid."
   caveat: "Both sites return 200 but are JavaScript apps; the numbers are from the research notes and were not re-read on the pages for this entry (evidence: verify)."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: copy
-  tags: [ui, guidance, vizier]
+  tags: [ui, guidance, eagle-live]
   ring: adopt
   role: prior_art
 
@@ -8712,11 +8712,11 @@ entries:
     docs:
     - https://www.refactoringui.com
   copy: "Paid one-time: refactoringui.com lists The Essentials $99 and The Complete Package $149 (USD plus taxes). Use: hierarchy by size, weight and colour, not borders; limit the palette; de-emphasize secondary actions. Not a flat subscription, so a purchase goes through the fleet card process."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: copy
-  tags: [ui, guidance, vizier]
+  tags: [ui, guidance, eagle-live]
   ring: assess
   role: prior_art
 
@@ -8734,11 +8734,11 @@ entries:
     - https://pageflows.com
     - https://screenlane.com
   copy: "Mobbin pricing page read: Pro $10 per month billed yearly, Team $16 per member per month billed yearly; login is fleet-held. ScreensDesign articles are free to read. Use to pull the exact screens of BIGVU, Riverside, Descript, Loom and Voice Memos into the build issue before any restyle."
-  decided_where: architect Vizier UI research 12-08
+  decided_where: architect Eagle Live UI research 12-08
   last_checked: '2026-12-08'
   owner: architect
   how: copy
-  tags: [ui, screenshots, vizier]
+  tags: [ui, screenshots, eagle-live]
   ring: adopt
   role: prior_art
 - id: ui-playwright-visual-comparisons
@@ -8842,7 +8842,7 @@ entries:
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
-  tags: [interview, recruiter screen, phone screen, logistics, location, travel, work authorization, start date, prep, prep sheet, vizier, copy]
+  tags: [interview, recruiter screen, phone screen, logistics, location, travel, work authorization, start date, prep, prep sheet, eagle-live, copy]
   ring: adopt
   role: copied_design
 - id: interview-salary-deflect
@@ -8864,7 +8864,7 @@ entries:
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
-  tags: [interview, salary, compensation, salary expectations, recruiter, negotiation, doody, qureshi, deflect, range, rate, prep, vizier]
+  tags: [interview, salary, compensation, salary expectations, recruiter, negotiation, doody, qureshi, deflect, range, rate, prep, eagle-live]
   ring: adopt
   role: copied_design
 - id: interview-story-answers
@@ -8885,7 +8885,7 @@ entries:
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
-  tags: [interview, behavioral, story, star, answers, hard problem, tell me about yourself, why this role, prep, prep sheet, vizier, spoken]
+  tags: [interview, behavioral, story, star, answers, hard problem, tell me about yourself, why this role, prep, prep sheet, eagle-live, spoken]
   ring: adopt
   role: copied_design
 
@@ -8963,7 +8963,7 @@ entries:
   - Name only tools and results that are in the candidate's notes; leave a sentence out rather than invent one. (synthesis)
   what_we_copy: Full structure, examples, slot map and template in interview/interview-ai-llm-agents.yaml (`tools/interview get ai-llm-agents`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -8972,7 +8972,7 @@ entries:
   - ai llm agents
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - describe your experience building with llms.
@@ -9028,7 +9028,7 @@ entries:
   - End on the outcome for them, with about-numbers (synthesis).
   what_we_copy: Full structure, examples, slot map and template in interview/interview-clients-stakeholders.yaml (`tools/interview get clients-stakeholders`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9037,7 +9037,7 @@ entries:
   - clients stakeholders
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about a time you explained a technical concept to a non-technical stakeholder.
@@ -9100,7 +9100,7 @@ entries:
   - Keep to 110 to 220 words; no blaming past employers. (synthesis)
   what_we_copy: Full structure, examples, slot map and template in interview/interview-cloud-aws.yaml (`tools/interview get cloud-aws`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9109,7 +9109,7 @@ entries:
   - cloud aws
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about your experience with aws.
@@ -9172,7 +9172,7 @@ entries:
   - Match scope to level; a peer tooling debate sounds underleveled at senior. (AlgoMaster)
   what_we_copy: Full structure, examples, slot map and template in interview/interview-conflict.yaml (`tools/interview get conflict`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9181,7 +9181,7 @@ entries:
   - conflict
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about a time you disagreed with a teammate.
@@ -9243,7 +9243,7 @@ entries:
   - Say numbers as about. (synthesis)
   what_we_copy: Full structure, examples, slot map and template in interview/interview-failure-mistake.yaml (`tools/interview get failure-mistake`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9252,7 +9252,7 @@ entries:
   - failure mistake
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about a time you failed.
@@ -9317,7 +9317,7 @@ entries:
   - Professional register, 45-90 seconds spoken. (synthesis)
   what_we_copy: Full structure, examples, slot map and template in interview/interview-hard-technical-problem.yaml (`tools/interview get hard-technical-problem`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9326,7 +9326,7 @@ entries:
   - hard technical problem
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about the hardest technical problem you have solved.
@@ -9383,7 +9383,7 @@ entries:
   - Keep to one story, 45-90 seconds (synthesis).
   what_we_copy: Full structure, examples, slot map and template in interview/interview-leadership-no-authority.yaml (`tools/interview get leadership-no-authority`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9392,7 +9392,7 @@ entries:
   - leadership no authority
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about a time you led without authority.
@@ -9448,7 +9448,7 @@ entries:
   - Have the start-date line ready before the call (Formation).
   what_we_copy: Full structure, examples, slot map and template in interview/interview-logistics.yaml (`tools/interview get logistics`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9457,7 +9457,7 @@ entries:
   - logistics
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - where are you located / are you open to relocating
@@ -9513,7 +9513,7 @@ entries:
   - 'Synthesis: say each question in one spoken sentence, no preamble.'
   what_we_copy: Full structure, examples, slot map and template in interview/interview-questions-to-ask.yaml (`tools/interview get questions-to-ask`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9522,7 +9522,7 @@ entries:
   - questions to ask
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - do you have any questions for me
@@ -9585,7 +9585,7 @@ entries:
   - At screen level, stay at 110 to 220 words and only claim systems and scale numbers in the candidate's notes. (synthesis)
   what_we_copy: Full structure, examples, slot map and template in interview/interview-system-design-screen.yaml (`tools/interview get system-design-screen`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9594,7 +9594,7 @@ entries:
   - system design screen
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - how would you design a rate limiter
@@ -9662,7 +9662,7 @@ entries:
   - 'Synthesis: tune depth to audience; recruiter short and keyword-focused, technical peer more architecture (ClimbTheLadder).'
   what_we_copy: Full structure, examples, slot map and template in interview/interview-tell-me-about-yourself.yaml (`tools/interview get tell-me-about-yourself`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9671,7 +9671,7 @@ entries:
   - tell me about yourself
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about yourself.
@@ -9725,7 +9725,7 @@ entries:
   - Tie it to the role's posting (Codecademy).
   what_we_copy: Full structure, examples, slot map and template in interview/interview-why-leaving.yaml (`tools/interview get why-leaving`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9734,7 +9734,7 @@ entries:
   - why leaving
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - why are you leaving your current job
@@ -9791,7 +9791,7 @@ entries:
   - 'Synthesis: one company fact must come from the posting or a page actually read; if none, say less.'
   what_we_copy: Full structure, examples, slot map and template in interview/interview-why-this-role-company.yaml (`tools/interview get why-this-role-company`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9800,7 +9800,7 @@ entries:
   - why this role company
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - why do you want to work here
@@ -9858,7 +9858,7 @@ entries:
   - Don't claim you work well alone if you don't; use a real story (FlexJobs via search listing; synthesis).
   what_we_copy: Full structure, examples, slot map and template in interview/interview-working-independently.yaml (`tools/interview get working-independently`). Candidate notes fill slots only, never structure or wording.
   caveat: 'Examples are condensed or paraphrased from fetched extracts, not controlled studies; pages that returned 403/404 are not cited as read (see fetch_notes). License per source: interview/sources.yaml.'
-  decided_where: 'Tyler 12-10: better examples and Vizier wired to the kit; research by Eagle 12-10'
+  decided_where: 'Tyler 12-10: better examples and Eagle Live wired to the kit; research by Eagle 12-10'
   last_checked: '2026-12-10'
   owner: eagle
   how: copy
@@ -9867,7 +9867,7 @@ entries:
   - working independently
   - prep
   - prep sheet
-  - vizier
+  - eagle-live
   - answer
   - spoken
   - tell me about a time you worked independently.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""interview: the interview-answer kit, machine-readable for Vizier.
+"""interview: the interview-answer kit, machine-readable for Eagle Live.
 
   interview build                 write interview/index.json (curated types) and corpus/all.jsonl from interview/*.yaml + corpus/*.jsonl
   interview list                  type ids

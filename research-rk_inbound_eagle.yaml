@@ -403,10 +403,10 @@ change:
     copy: Eagle is a Claude Code session, woken by the deterministic filter (inbound-eagle-event-filter), that reads live state at SessionStart (context pack, feature index, owner model) instead of a static brief; takes calls via voice-* entries, records via eagle-meeting-capture-*, drives desks via desks-cua
     how: copy
   why: the rebuild is decided, not a candidate; the copy line now names the pieces so a card can cite them.
-- id: eagle-vizier
+- id: eagle-eagle-live
   fields:
     status: reference
-    copy: merge the Vizier surface into Eagle Eye as one product; superseded in scope by eagle-rebuild, read for surface inventory only
+    copy: merge the Eagle Live surface into Eagle Eye as one product; superseded in scope by eagle-rebuild, read for surface inventory only
 - id: voice-livekit-pipecat
   fields:
     copy: RUN the cascaded STT-LLM-TTS pipeline (no open speech-to-speech model has full-duplex plus tool calling plus small VRAM); LiveKit for rooms and SIP, Pipecat for flows and turn detection. LiveKit agents pushed 2026-11-29
