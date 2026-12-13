@@ -3749,28 +3749,6 @@ entries:
   pointers.docs: https://close.com/blog/cold-email-templates (200)
   ring: assess
   role: prior_art
-- id: operators
-  target: Named operators (Nick Saraev, Liam Ottley, Daniel Fazio)
-  copy: 'Superseded: Saraev, Ottley, Herk are now separate entries (saraev-upwork-loom, ottley-first-client, nate-herk-ai-automation) with one named video each. Remove Fazio from this entry.'
-  decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
-  last_checked: 2026-11-29
-  domain: sales_crm
-  feeds: [roosts]
-  owner: eagle
-  how: copy
-  tags: [sales_crm, other, roosts]
-  pointers:
-    docs:
-    - https://www.nicksaraev.com
-    - https://www.skool.com/makerschool
-    - https://www.youtube.com/@NickSaraev
-    - https://www.youtube.com/@LiamOttley
-    - https://www.youtube.com/@DanielFazio
-    - https://www.morningsideai.com
-  evidence: read
-  pointers.docs: Delete the entry after the three splits land; if kept, status rejected for sales_pipeline (none of them publishes a pipeline).
-  ring: assess
-  role: prior_art
 - id: twenty
   target: Twenty CRM (open source, self-host via Docker Compose, Postgres/NestJS/GraphQL)
   copy: Object/pipeline data model (people, companies, opportunities, stages); fallback if Eagle Eye outgrows hunts/roosts
