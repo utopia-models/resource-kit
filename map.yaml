@@ -12811,6 +12811,26 @@ entries:
   ring: assess
   role: copied_design
 
+- id: ops-external-dependency-second-path
+  domain: ops_practice
+  feeds: [platform]
+  target: 'Any job that depends on one outside party (a vendor reply, a platform review, a support form): parallel paths from day one and a 24 h fallback deadline'
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - https://sre.google/sre-book/addressing-cascading-failures/
+    - https://sre.google/sre-book/service-best-practices/
+    - https://aws.amazon.com/builders-library/minimizing-correlated-failures-in-distributed-systems/
+  copy: 'Google SRE and the AWS Builders Library both treat a single outside dependency as a failure you plan for before it happens: keep a second source ready and fall back on a deadline instead of waiting. For the fleet: a job that needs an outside party starts at least two paths the same day (for example AWS Activate, Daytona and a small VPS provider for an outbound port), takes whichever works first, and sets a 24 h fallback deadline. A block on one names it as `blocked_by: external:<party>` with a `second_path:` line; the hourly board-clear flags any block on one outside party older than 24 h with no second path. Origin: the email checker (Reacher) waited on one VPS vendor for port 25 (fleet-8nxxl, 12-14).'
+  decided_where: fleet-8nxxl (Travis, 12-14); enforced in fleet paperclip-plugin/paperfleet/boardclear.py single_path_waits and contract.EXTERNAL
+  last_checked: '2026-12-14'
+  owner: travis
+  how: copy
+  tags: [external_dependency, vendor, fallback, deadline, board_clear]
+  ring: adopt
+  role: copied_design
+
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
