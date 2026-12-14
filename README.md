@@ -1,3 +1,5 @@
+<p><picture><source media="(prefers-color-scheme: dark)" srcset=".github/resource-kit-lockup-dark.svg"><img src=".github/resource-kit-lockup-light.svg" alt="Resource kit" height="40"></picture></p>
+
 # FLEET RESOURCE KIT: who we copy, clone, fork or run
 
 **Fork it for your own Eagle Eye and Eagle Live:** [FORK.md](FORK.md).
