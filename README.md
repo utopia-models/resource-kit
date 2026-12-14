@@ -1,5 +1,7 @@
 # FLEET RESOURCE KIT: who we copy, clone, fork or run
 
+**Fork it for your own Eagle Eye and Eagle Live:** [FORK.md](FORK.md).
+
 This repository is the kit (`utopia-models/resource-kit`, Apache-2.0). It was a folder in the fleet repository until 2026-11-30 and is now its own public repository; the fleet reads it from a checkout at `/srv/resource-kit` on both of its servers.
 
 A living map of pointers (repos, docs, companies, devs). We copy them; we don't store copies of them. Every plan and card starts here. `map.yaml` holds the entries; each has a domain, target, pointers, what we copy, status (chosen / candidate / reference / rejected), where it was decided, and last checked.
