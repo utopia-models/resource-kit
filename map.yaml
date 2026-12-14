@@ -50,6 +50,7 @@ copy_kinds:
   account_thank_you: acct-thank-you-after-interview
   account_scheduling: acct-scheduling-slots-and-time-zones
   account_check_in: acct-client-check-in
+  account_correction: acct-correction-after-wrong-email
   onboarding: cr-bonsai-onboarding
 owned:                                  # material we OWN that the entries only point at; `kit lookup` and the planners attach it
 - id: copy-fazio
@@ -8290,6 +8291,26 @@ entries:
   ring: adopt
   role: copied_design
   tags: [client_relations, accounts, recruiter, reschedule, missed call, scheduling]
+- id: acct-correction-after-wrong-email
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Correcting our own wrong or stray email to a recruiter, then asking for the next step (Rontar disregard-email samples, Coursera recruiter follow-up samples)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.rontar.com/blog/please-disregard-my-previous-email/', 'https://www.coursera.org/articles/how-to-follow-up-with-recruiter']
+  what_we_copy: |
+    Pattern: when our last message to a recruiter was a mistake (sent in error, wrong dates, a stray line), reply in the same thread, say in one line which message to ignore and why, then put the thread back on the real next step. Rontar (11 ways to say please disregard my previous email, with sample emails): one short line, no long explanation, the corrected point or next step follows. Coursera (How to Follow Up with a Recruiter, initial and second follow-up samples): thank them for the call, then ask about the next steps.
+    Example lines (verbatim, adapt only the slots; a <slot> stands where the template names its own specifics): "Thank you for taking the time to speak with me <when and role>." (Coursera, initial follow-up; the template says yesterday about the UX designer position at Company X). "Please ignore my last email, <what was wrong>." (Rontar sample 1; the template says there was a mistake in the dates I provided). "You can disregard my previous email <about what>, got my dates mixed up." (Rontar sample 6). "My earlier email is no longer valid." (Rontar alternative 7). "Please let me know about the next steps." (Coursera, initial follow-up). "I enjoyed speaking with you <when> and look forward to hearing about the next steps in the interview process." (Coursera, second follow-up).
+    Do: answer inside the thread that holds the wrong message; name the wrong message once; end on the next step. Do not: re-ask what the wrong message asked; explain how it happened; apologize more than once (house voice states it and moves on).
+  caveat: Publisher advice and sample emails, no controlled data. Rontar is a marketing-tool blog; Coursera samples are candidate-side.
+  decided_where: 'Card 069fe0c8 (12-14, Fix copy, then card it): a stray line and a wrong reschedule ask were emailed to a recruiter; the copy system had no correction source'
+  last_checked: '2026-12-14'
+  owner: travis
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, recruiter, correction, sent in error, follow-up, next steps]
 - id: acct-follow-up-after-silence
   domain: client_relations
   feeds: [roosts]
