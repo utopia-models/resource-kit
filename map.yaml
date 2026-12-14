@@ -51,6 +51,7 @@ copy_kinds:
   account_scheduling: acct-scheduling-slots-and-time-zones
   account_check_in: acct-client-check-in
   account_correction: acct-correction-after-wrong-email
+  account_partner_list_ask: acct-partner-list-share-or-buy
   onboarding: cr-bonsai-onboarding
 owned:                                  # material we OWN that the entries only point at; `kit lookup` and the planners attach it
 - id: copy-fazio
@@ -8311,6 +8312,26 @@ entries:
   ring: adopt
   role: copied_design
   tags: [client_relations, accounts, recruiter, correction, sent in error, follow-up, next steps]
+- id: acct-partner-list-share-or-buy
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Asking a partner or vendor to share their full list or data export, and for a quote to buy or license the whole list (Fyxer partnership templates, Maestro Labs quotation email samples)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.fyxer.com/blog/partnership-email-templates', 'https://maestrolabs.com/how-to/quotation-email']
+  what_we_copy: |
+    Pattern: name the specific arrangement you want from the partner (share the full list, an export, ongoing access), then ask the price plainly as a quote request; keep it short and make clear you are only after a price at this stage. Fyxer (partnership email templates, warm ask): one line naming the arrangement, then how to share details. Maestro Labs (How to write a quotation email, samples 1 and 3): state what you want to purchase and the quantity, ask for a quote, say you are simply looking for a price.
+    Example lines (verbatim, adapt only the slots; a <slot> stands where the template names its own specifics): "I'm writing to ask whether <their company> would be open to <the specific arrangement you want>." (Fyxer). "If you're interested, tell me the best way to share details, including what you'd need from us." (Fyxer). "We're interested in purchasing <number> of <product>." (Maestro Labs sample 3). "Can you please provide us with a quote?" (Maestro Labs sample 3). "At this stage, we're simply looking for a price." (Maestro Labs). "If it works for us both, we can take the conversation further." (Maestro Labs).
+    Do: name the exact data (companies, contacts, fields) and the use (add companies ourselves); ask one price question. Do not: name a price first; promise a purchase before the quote; ask for data without saying what it is for.
+  caveat: Vendor guidance and sample emails, no controlled reply-rate data. Buying a contact list carries CAN-SPAM and consent duties; the load step dedupes, verifies and tags the source before any send.
+  decided_where: 'Bead fleet-68n63.1 (Tyler 12-14: ask Max for his whole leads database and what he would sell it for); copy_draft refused on account_correspondence with no source line'
+  last_checked: '2026-12-14'
+  owner: travis
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, partner, data export, lead list, license, quote, purchase]
 - id: acct-follow-up-after-silence
   domain: client_relations
   feeds: [roosts]
