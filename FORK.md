@@ -55,16 +55,12 @@ Everything lives in `map.yaml`; the field list is under **Format** in the [READM
 ## 3. Point Eagle Eye at it
 
 Eagle Eye's server reads the kit's `map.yaml` from the file named by `FLEET_RESOURCE_KIT` (default `/srv/resource-kit/map.yaml`).
-In the self-host module, add to `self-host/.env`:
+The self-host module (`eagle-eye/self-host/`) already mounts a folder at `/kit` and sets `FLEET_RESOURCE_KIT=/kit/map.yaml`;
+name your checkout in `self-host/.env` and restart:
 
 ```bash
-FLEET_RESOURCE_KIT=/kit/map.yaml
-```
-
-and mount your checkout into the server container (`docker-compose.yml`, service `eagle-server`, `volumes:`):
-
-```yaml
-      - ~/resource-kit:/kit:ro
+EAGLE_KIT_DIR=/home/you/resource-kit     # an absolute path to your clone
+docker compose up -d
 ```
 
 Running the server without Docker: `FLEET_RESOURCE_KIT=~/resource-kit/map.yaml npm start` in `eagle/server`. Restart after an edit
@@ -83,7 +79,8 @@ Eagle Live reads the kit in this order, first hit wins:
 So in Eagle Live's env file (`self-host/.env`, or `eagle-live.env` for a plain install):
 
 ```bash
-EAGLE_LIVE_KIT_MAP=/kit/map.yaml        # with ~/resource-kit mounted at /kit; without Docker: ~/resource-kit/map.yaml
+EAGLE_LIVE_KIT_DIR=/home/you/resource-kit   # the self-host module mounts it read-only at /kit
+EAGLE_LIVE_KIT_MAP=/kit/map.yaml            # without Docker: ~/resource-kit/map.yaml
 ```
 
 To bake your entries into Eagle Live's offline snapshot instead, run from an Eagle Live checkout:
