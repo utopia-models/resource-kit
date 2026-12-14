@@ -8644,6 +8644,36 @@ entries:
   ring: assess
   role: copied_design
   tags: [sales, follow-up, cadence, client-messages]
+- id: brand-logo-family-references
+  domain: ui
+  feeds: [platform]
+  target: "Logo and product-family references for Utopia and Eagle marks (paired, mirrored and geometric symbols; families with one badge per product)"
+  kind: reference-set
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.pentagram.com/work/mastercard/story
+    - https://atlassian.design/foundations/logos
+    - https://workspace.google.com/blog/product-announcements/introducing-google-workspace
+    - https://linear.app/brand
+    - https://vercel.com/geist/brands
+    - https://arc.net/
+    - https://www.raycast.com/press
+    - https://stripe.com/newsroom/brand-assets
+    - https://developer.apple.com/design/human-interface-guidelines/app-icons
+    - https://www.pentagram.com/work
+    - https://www.logobook.com/
+    - https://www.underconsideration.com/brandnew/
+  copy: "Pairing and symmetry: Mastercard's two equal shapes on one axis (the symbol works without the name), Vercel's symmetric monochrome triangle. Families: Atlassian and Google Workspace keep one shape language, grid and colour logic across every product; a product differs by one element only. Small sizes: Apple's app icon guidance (one light source, two flat tones, a simplified glyph), Linear's one-colour mark on light and dark, Pentagram's test that a symbol works as a stamp, an avatar and an app icon. Depth only from a subtle gradient (Raycast), never a glow. Before choosing, check the mark against Logobook precedents and the Brand New reviews. Applied in utopia-models/brand eagle-ui-work/logo-design (references.yaml, gen-twin.mjs) and shown at https://brand.utopiamodels.ai/eagle-ui/twin/."
+  decided_where: "Tyler 12-14 (research other companies that have logos, integrate resources); UTO-19728"
+  last_checked: '2026-12-14'
+  owner: travis
+  how: copy
+  tags: [ui, brand, logo, icon, family, favicon]
+  ring: adopt
+  role: copied_design
+
 - id: ui-vizier-teleprompter-bigvu
   domain: ui
   feeds: [platform]
