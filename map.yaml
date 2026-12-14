@@ -3720,6 +3720,96 @@ entries:
   evidence: read
   ring: assess
   role: copied_design
+- id: gainsight
+  target: Gainsight
+  copy: 'Health scores (weighted inputs, red/yellow/green), Cockpit call-to-action playbooks, success plans with objectives, timeline of touches. Enterprise-priced; copy the model only.'
+  decided_where: UTO-19353 (Tyler 12-14 "research how account managers run their book of clients and copy the best tool into our accounts system"); see research-ra-accounts.md
+  last_checked: '2026-12-14'
+  domain: sales_crm
+  feeds: [roosts]
+  owner: architect
+  how: copy
+  tags: [sales_crm, accounts, customer success]
+  pointers:
+    docs: https://www.gainsight.com/customer-success/
+  evidence: verify
+  ring: assess
+  role: copied_design
+- id: churnzero
+  target: ChurnZero
+  copy: 'Health score from usage, engagement, support and sentiment inputs; plays triggered when a score crosses a threshold; renewal pipeline view.'
+  decided_where: UTO-19353 (Tyler 12-14 "research how account managers run their book of clients and copy the best tool into our accounts system"); see research-ra-accounts.md
+  last_checked: '2026-12-14'
+  domain: sales_crm
+  feeds: [roosts]
+  owner: architect
+  how: copy
+  tags: [sales_crm, accounts, customer success]
+  pointers:
+    docs: https://www.churnzero.com/blog/customer-health-score/
+  evidence: verify
+  ring: assess
+  role: copied_design
+- id: vitally
+  target: Vitally
+  copy: 'Account hub with traits, health score, playbooks and tasks per segment; lightweight for small books.'
+  decided_where: UTO-19353 (Tyler 12-14 "research how account managers run their book of clients and copy the best tool into our accounts system"); see research-ra-accounts.md
+  last_checked: '2026-12-14'
+  domain: sales_crm
+  feeds: [roosts]
+  owner: architect
+  how: copy
+  tags: [sales_crm, accounts, customer success]
+  pointers:
+    docs: https://docs.vitally.io/
+  evidence: verify
+  ring: assess
+  role: copied_design
+- id: planhat
+  target: Planhat
+  copy: 'Account objects with health, lifecycle phases, renewal and expansion opportunities, workflows on triggers.'
+  decided_where: UTO-19353 (Tyler 12-14 "research how account managers run their book of clients and copy the best tool into our accounts system"); see research-ra-accounts.md
+  last_checked: '2026-12-14'
+  domain: sales_crm
+  feeds: [roosts]
+  owner: architect
+  how: copy
+  tags: [sales_crm, accounts, customer success]
+  pointers:
+    docs: https://www.planhat.com/
+  evidence: verify
+  ring: assess
+  role: copied_design
+- id: hubspot-cs
+  target: HubSpot Customer Success workspace
+  copy: 'Customer health score as composite of behavioral, engagement and outcome signals; renewal and at-risk alerts on thresholds.'
+  decided_where: UTO-19353 (Tyler 12-14 "research how account managers run their book of clients and copy the best tool into our accounts system"); see research-ra-accounts.md
+  last_checked: '2026-12-14'
+  domain: sales_crm
+  feeds: [roosts]
+  owner: architect
+  how: copy
+  tags: [sales_crm, accounts, customer success]
+  pointers:
+    docs: https://blog.hubspot.com/service/customer-health-score
+  evidence: verify
+  ring: assess
+  role: copied_design
+- id: salesforce-accounts
+  target: Salesforce account plans
+  copy: 'Account plan per key account: goals, stakeholders, whitespace, next steps; tier by value.'
+  decided_where: UTO-19353 (Tyler 12-14 "research how account managers run their book of clients and copy the best tool into our accounts system"); see research-ra-accounts.md
+  last_checked: '2026-12-14'
+  domain: sales_crm
+  feeds: [roosts]
+  owner: architect
+  how: copy
+  tags: [sales_crm, accounts, customer success]
+  pointers:
+    docs: https://www.salesforce.com/sales/account-based-selling/
+  evidence: verify
+  ring: assess
+  role: copied_design
 - id: clay
   target: Clay
   copy: Enrichment waterfall idea for hunts (credit-priced; pay-per-use, so conflicts with fleet rule)
