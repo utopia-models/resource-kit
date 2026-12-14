@@ -52,6 +52,7 @@ copy_kinds:
   account_check_in: acct-client-check-in
   account_correction: acct-correction-after-wrong-email
   account_partner_list_ask: acct-partner-list-share-or-buy
+  account_business_request: acct-business-request-email
   onboarding: cr-bonsai-onboarding
 owned:                                  # material we OWN that the entries only point at; `kit lookup` and the planners attach it
 - id: copy-fazio
@@ -8422,6 +8423,26 @@ entries:
   ring: adopt
   role: copied_design
   tags: [client_relations, accounts, partner, data export, lead list, license, quote, purchase]
+- id: acct-business-request-email
+  domain: client_relations
+  feeds: [roosts]
+  target: 'Routine business email to a vendor, platform or partner: a support or account-change request, a thank-you that carries one question, a status question (Hostinger business email examples, Grammarly professional email examples)'
+  kind: doc
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://www.hostinger.com/tutorials/business-email-examples/', 'https://www.grammarly.com/blog/professional-email-examples/']
+  what_we_copy: |
+    Pattern: say why you are writing in the first sentence, give the one fact the reader needs (the account, the use, the volume), make one specific request, and close with a thank-you; 50 to 125 words. Hostinger (Business email examples: structure, business inquiry, invoice inquiry, thank-you, common phrases): put the main request in the first two sentences, one topic per email, ask for the exact action. Grammarly (Professional email examples, 10 types): state your situation, then the specific question; a thank-you names the specific reason.
+    Example lines (verbatim, adapt only the slots; a <slot> stands where the page has brackets): "I'm writing to <purpose>." (Hostinger). "Would you be able to share <information>?" (Hostinger). "Would it be possible to <request>?" (Hostinger). "I'd appreciate it if you could <action>." (Hostinger). "Thanks in advance for your help." (Hostinger). "Could you confirm the status of <this payment>?" (Hostinger, invoice inquiry). "Thank you for looking into this." (Hostinger). "The insights you shared about <detail> were especially helpful, and I'll be putting them into action as we move forward with <project or next step>." (Hostinger, thank-you). "I am currently <briefly explain your situation or interest>." (Grammarly). "Thank you again, and I look forward to <future interactions/working together>." (Grammarly).
+    Do: name the account and the exact change or permission; one request per email; facts only from the record. Do not: stack several asks; claim volumes or uses the record does not hold; open with filler.
+  caveat: Writing-guide samples, no controlled reply-rate data. The fleet copy (policy/copy_examples hostinger-business-email-phrases, hostinger-business-inquiry-thank-you, grammarly-professional-email-examples) holds the lines word for word.
+  decided_where: 'UTO-19514 (12-14: copy_draft refused a vendor support request, a credits thank-you reply and a partner data ask with no source line)'
+  last_checked: '2026-12-14'
+  owner: travis
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, accounts, vendor, support request, account change, thank you, question, partner]
 - id: acct-follow-up-after-silence
   domain: client_relations
   feeds: [roosts]
