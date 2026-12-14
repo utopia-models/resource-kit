@@ -12830,6 +12830,53 @@ entries:
   tags: [external_dependency, vendor, fallback, deadline, board_clear]
   ring: adopt
   role: copied_design
+- id: resume-swe-guides-core
+  domain: personal_brand
+  feeds: [hunts]
+  target: 'Software-engineer resume guides: Tech Interview Handbook, r/EngineeringResumes wiki, Gayle Laakmann McDowell, Laszlo Bock XYZ formula'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.techinterviewhandbook.org/resume/
+    - https://www.reddit.com/r/EngineeringResumes/wiki/index
+    - https://www.gayle.com/blog/2008/06/great-resumes-for-software-engineers
+    - https://www.calstatela.edu/sites/default/files/formula_for_a_winning_resume.docx
+  refs:
+  - resume/reference/guidance.yaml (fleet repo, UTO-20183)
+  copy: 'Read 12-14. One page under 10 years; bullet = Accomplished X as measured by Y by doing Z, number first; 10.5+ pt, margins 0.4+ in, single column; skills grouped and comma-separated; no summary unless senior; GPA only if high; past-tense strong verbs, no we/I. Sources disagree on summary, pipes vs commas and date format, so cite the rule id (resume/reference/guidance.yaml), never merge.'
+  decided_where: Tyler 12-14 in-session ("add more resources and references"); fleet resume/reference/guidance.yaml
+  last_checked: '2026-12-14'
+  owner: eagle
+  how: copy
+  tags: [resume, software_engineering, personal_brand]
+  ring: adopt
+  role: copied_design
+- id: resume-swe-guides-ats-and-orgs
+  domain: personal_brand
+  feeds: [hunts]
+  target: 'Resume parsing and employer guidance: Greenhouse parse and format support pages, Levels.fyi, Pragmatic Engineer, Indeed, Stanford, MIT, Harvard guides'
+  kind: doc
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse
+    - https://www.levels.fyi/blog/how-to-write-a-good-resume.html
+    - https://thetechresume.com/A_Good_Tech_Resume.pdf
+    - https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/
+    - https://capd.mit.edu/resources/resumes/
+  refs:
+  - resume/reference/guidance.yaml (fleet repo, UTO-20183)
+  copy: 'Measurable parse rules: file under 2.5 MB, extractable text not an image, no tables, headers or footers, single column, no graphics. At most 5-6 bullets per role (Levels.fyi), 10-12 pt body, Month YYYY dates, no photo, no personal details, no skill-level words. See resume/reference/guidance.yaml for 186 rules with ids, sources and metrics.'
+  decided_where: Tyler 12-14 in-session ("add more resources and references"); fleet resume/reference/guidance.yaml
+  last_checked: '2026-12-14'
+  owner: eagle
+  how: copy
+  tags: [resume, software_engineering, personal_brand]
+  ring: adopt
+  role: copied_design
 
 rings:
   adopt: in production use, the default
