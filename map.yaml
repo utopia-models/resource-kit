@@ -49,6 +49,7 @@ copy_kinds:
   account_follow_up: acct-follow-up-after-silence
   account_thank_you: acct-thank-you-after-interview
   account_scheduling: acct-scheduling-slots-and-time-zones
+  recruiter_replies: recruiter-replies-tyler
   account_check_in: acct-client-check-in
   account_correction: acct-correction-after-wrong-email
   account_partner_list_ask: acct-partner-list-share-or-buy
@@ -8503,6 +8504,29 @@ entries:
   ring: adopt
   role: copied_design
   tags: [client_relations, accounts, recruiter, scheduling, time zones, booking link]
+- id: recruiter-replies-tyler
+  domain: client_relations
+  feeds: [roosts]
+  target: "Tyler's own recruiter replies (67 threads, dev@ + main@ sent mail 2025-01..2026-12): what he sends for a booking link, an invite, an availability ask, after a call, and a withdrawal"
+  kind: corpus
+  evidence: read
+  how: copy
+  pointers:
+    docs: ['https://support.greenhouse.io/hc/en-us/articles/115002605483-Candidate-availability-and-timezones']
+    local: ['ra:/home/chief-of-staff/audit/recruiter-comms/patterns.md', 'ra:/home/chief-of-staff/audit/recruiter-comms/threads.csv']
+  what_we_copy: |
+    Booking link from the recruiter (the usual case): book on THEIR calendar first, then one line: "Just booked, thank you James." / "Just booked for Tuesday 7am MST".
+    Calendar invite: accept it, then "Thank you Sara! I accepted the calendar invite. I look forward to speaking with the team on Monday."
+    Availability ask: blocks in the recruiter's zone, the zone named once ("share my availability for this week and next (all times Pacific): Tue 10/27: 1-4pm"), the booking link only as an extra ("Please feel free to send me a calendar invite based on the availability below").
+    After a call: a same-day thank-you naming the people. Withdrawal: one reason, door left open ("Are there any remote roles you could direct me to?").
+    Formal per 12-17: no contractions, "Thank you", signed Tyler Youk. Never Cairo or Egypt (a 10-2026 Goldman reply named "Cairo time"); never an agent-signed note.
+  caveat: two older job mailboxes could not be read (no delegation); LinkedIn messages not included. Recruiter names and addresses stay in the local corpus, not here.
+  decided_where: 'Tyler 12-18 00:28 Cairo (relayed by Travis): "review how I have communicated with recruiters in the past... organize it"; D-157'
+  last_checked: '2026-12-18'
+  owner: travis
+  ring: adopt
+  role: copied_design
+  tags: [client_relations, recruiter, scheduling, time zones, booking link, calendar invite, tyler voice]
 - id: acct-client-check-in
   domain: client_relations
   feeds: [roosts]
