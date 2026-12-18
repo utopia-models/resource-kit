@@ -1,0 +1,67 @@
+{
+  "id": "arena-visual-sourcing@1",
+  "source_reel": "instagram.com/reel/DeZ6zgVv9fR",
+  "verified_at": "2026-12-18",
+  "usage": "Reference visuals for B-roll beats; check license or redraw diagrams before public use.",
+  "sources": [
+    {
+      "key": "chattering-teeth",
+      "title": "Chattering Teeth",
+      "owner": "chattering-teeth",
+      "url": "https://www.are.na/chattering-teeth",
+      "kind": "index",
+      "description": "Photography / Art referenced (curated collections index)",
+      "beats": ["visual-sourcing", "curated-collections", "premium-look"],
+      "crop": "1:1",
+      "label": "Are.na: Chattering Teeth"
+    },
+    {
+      "key": "false-planets",
+      "title": "False planets",
+      "owner": "chattering-teeth",
+      "url": "https://www.are.na/chattering-teeth/false-planets",
+      "kind": "channel",
+      "description": "Terrestrially sourced worlds",
+      "approx_blocks": 853,
+      "beats": ["other-worlds", "scale", "hook", "surreal-landscape"],
+      "crop": "1:1",
+      "label": "Are.na: False Planets"
+    },
+    {
+      "key": "pained-expressions",
+      "title": "Pained expressions",
+      "owner": "chattering-teeth",
+      "url": "https://www.are.na/chattering-teeth/pained-expressions",
+      "kind": "channel",
+      "description": "Disfigurement on human fascimile",
+      "approx_blocks": 258,
+      "beats": ["tension", "contradiction", "hard-to-find", "distorted-figure"],
+      "crop": "4:5",
+      "label": "Are.na: Pained Expressions"
+    },
+    {
+      "key": "diagrams-of-thought",
+      "title": "Diagrams Of Thought",
+      "owner": "martin-murphy",
+      "url": "https://www.are.na/martin-murphy/diagrams-of-thought",
+      "kind": "channel",
+      "description": "a diagram",
+      "approx_blocks": 1300,
+      "beats": ["complex-thought", "concept-map", "diagram", "systems"],
+      "crop": "1:1",
+      "label": "Are.na: Martin Murphy - Diagrams of Thought"
+    },
+    {
+      "key": "justesses",
+      "title": "Justesses",
+      "owner": "amelie-barnathan",
+      "url": "https://www.are.na/amelie-barnathan/justesses",
+      "kind": "channel",
+      "description": "Editorial visual metaphors and illustrations",
+      "approx_blocks": 481,
+      "beats": ["illustrate-a-point", "metaphor", "editorial", "close"],
+      "crop": "4:5",
+      "label": "Are.na: Amélie Barnathan - Justesses"
+    }
+  ]
+}

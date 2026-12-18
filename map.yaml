@@ -5838,6 +5838,31 @@ entries:
   - cursor flow
   - human cursor
   - screen recording pacing
+- id: arena-visual-sourcing
+  domain: personal_brand
+  feeds: [universe]
+  target: Are.na visual-sourcing channels (Chattering Teeth, False Planets, Pained Expressions, Diagrams Of Thought, Justesses)
+  kind: reference
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.are.na/chattering-teeth
+    - https://www.are.na/chattering-teeth/false-planets
+    - https://www.are.na/chattering-teeth/pained-expressions
+    - https://www.are.na/martin-murphy/diagrams-of-thought
+    - https://www.are.na/amelie-barnathan/justesses
+  refs:
+  - sources/personal-brand/arena-visual-sourcing.md
+  - sources/personal-brand/arena-visual-sourcing.json
+  copy: 'Where Tyler''s videos source premium thought-influencer visuals (mined from reel DeZ6zgVv9fR, UTO-23111): False Planets (terrestrially sourced worlds) for scale/hooks, Pained Expressions for tension/contradiction, Martin Murphy''s Diagrams Of Thought for complex-thought concept maps, Amélie Barnathan''s Justesses for editorial visual metaphors. Name the account in a label before showing 3-5 cuts from it; check license or redraw diagrams before public use.'
+  decided_where: Tyler 12-18 ('he sent that reel for its material, not to make a video. Mine it as a visual-sourcing resource for the video engine'); UTO-23111
+  last_checked: '2026-12-18'
+  owner: kimi
+  how: copy
+  tags: [personal_brand, universe, visual-sourcing, broll, arena]
+  ring: adopt
+  role: copied_design
 - id: brand-fireship-100-seconds
   domain: personal_brand
   feeds: [universe]
