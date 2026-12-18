@@ -13012,6 +13012,32 @@ entries:
   aliases: [mock interview, interview practice, interview prep]
   ring: trial
   role: prior_art
+- id: visuals-arena
+  domain: personal_brand
+  feeds: [universe, funnel]
+  target: "Are.na visual sources from the 'Good Visuals = Good Content' reel (Chattering Teeth: False Planets, Pained Expressions; Martin Murphy: Diagrams of Thought; Amelie Barnathan: Justesses)"
+  kind: library
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://www.instagram.com/reel/DeZ6zgVv9fR/
+    - https://www.are.na/chattering-teeth/false-planets
+    - https://www.are.na/chattering-teeth/pained-expressions
+    - https://www.are.na/martin-murphy/diagrams-of-thought
+    - https://www.are.na/amelie-barnathan/justesses
+  refs:
+  - assets/visuals-arena/index.json
+  - tools/visuals_arena.py
+  copy: 'Principle: if you want good content, it starts with good visuals; the best visuals make you think. We take what the reel does: pull the curated Are.na channels through the public API (api.are.na/v2/channels/<slug>/contents), tag every image, keep the source credit. Tyler Brand (Tyler as an engineer) = diagram tag (Diagrams of Thought) for explaining systems and architecture, plus quote-card. Utopia = collage (Justesses), portrait-glitch (Pained Expressions), object (False Planets) and quote-card for a premium thought-leader look. Query: python3 tools/visuals_arena.py query --tag diagram --brand tyler-brand -n 3 --json, or from Python: from visuals_arena import query. Credit the channel in the post notes. A reel is not a video: no Universe entry.'
+  decided_where: Tyler card bd1e0d63 (12-18), UTO-23117
+  last_checked: '2026-12-18'
+  owner: architect
+  how: copy
+  tags: [visuals, are.na, diagram, portrait-glitch, object, collage, quote-card, b-roll, marketing]
+  aliases: [good visuals, arena visuals, diagrams of thought]
+  ring: adopt
+  role: copied_design
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
