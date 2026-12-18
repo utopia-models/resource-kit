@@ -13063,6 +13063,24 @@ entries:
   aliases: [good visuals, arena visuals, diagrams of thought]
   ring: adopt
   role: copied_design
+- id: copy-friction-arbitrage
+  domain: personal_brand
+  feeds: [hunts]
+  target: "Codie Sanchez, friction arbitrage: copy what people already pay for"
+  kind: person
+  evidence: verify
+  how: copy
+  pointers:
+    docs: https://www.instagram.com/reel/DhDxc4sAks_/
+    people: [Codie Sanchez]
+  what_we_copy: "Find what people already pay for and copy it, then use AI to remove its worst step. For every render, design (LUT, overlay set, progress bar, tiles) and public copy, start from a kit entry or a reference reel and cite it as copied_from; originating wastes AI usage."
+  caveat: "from the reel only; Tyler 12-18 card 88a3f55f named it the example to always copy."
+  decided_where: "UTO-23142 (card 88a3f55f)"
+  owner: architect
+  last_checked: '2026-12-18'
+  ring: adopt
+  role: copied_design
+  tags: [copy, friction arbitrage, reference reel, copied_from, never invent, eagle, video]
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
