@@ -3355,6 +3355,27 @@ entries:
   last_checked: '2026-11-29'
   ring: assess
   role: prior_art
+- id: skool-free-course-funnel
+  domain: agencies
+  feeds: [funnel]
+  target: Nate Herk - AI Automation Society free Skool group (about 492k) to AI Automation Society Plus ($129/mo); Charlie Morgan - Imperium Academy free Skool group (about 89k)
+  kind: person
+  evidence: read
+  how: copy
+  tags: [funnel, agencies, person, learning-hub, eagle-eye]
+  pointers:
+    docs:
+    - https://www.youtube.com/@nateherk
+    - https://www.skool.com/ai-automation-society/about
+    - https://www.skool.com/ai-automation-society-plus/about
+    - https://www.skool.com/academy/about
+    research: [~/research/inbox/r10-nate-herk.jsonl, ~/research/inbox/r9-free-course-funnel.jsonl, ~/research/copy-nate-herk-playbook.md]
+  what_we_copy: 'Nate Herk formula: about 10 long videos a week in five title patterns (X Just Changed Forever, I Tested X, 100 Times, numbered lists, X Explains), free 10-hour Build and Sell courses as the biggest videos; every description opens with a free download, then the paid group, then the free group, each link tagged with the video. Free Skool group: classroom, a 7-day challenge with a certificate, levels that unlock posting (5 likes) and the main course (20 likes), three pinned posts (new video, weekly paid-member wins, what you get if you upgrade), and a locked weekly Q&A on the free calendar. Paid group $129/mo adds unlocks at 30 and 90 days and weekly Q&A. Charlie Morgan: free Skool group sold as first client in 6 weeks, first 2 weeks free, the rest is the paid step. Ours copies it but better (Tyler 12-19 ~23:35 Cairo): "ours not even include our users doing work... you come to us for autonomous AI given to you by Utopia... the fleet gives you access." Learning Hub courses stay free, the paid step is hosting ($23/mo Eagle Eye: we host it and keep it updated) and fleet access. Future upgrade, after the current Learning Hub changes land.'
+  decided_where: Tyler card answer 2026-12-19 ~23:25 and ~23:35 Cairo (copy Skool free groups, Nate Herk and Charlie Morgan; future upgrade)
+  owner: travis
+  last_checked: '2026-12-19'
+  ring: trial
+  role: copied_design
 - id: nate-herk-ai-automation
   domain: outbound
   feeds: [hunts]
@@ -3367,10 +3388,10 @@ entries:
     docs:
     - https://www.youtube.com/@nateherk
     - https://www.skool.com/ai-automation-society
-  what_we_copy: Channel only confirmed (200). Candidate third source beside Saraev and Ottley for Upwork-AI-agency applications; extract one video transcript with a named script before promoting.
-  decided_where: this pass
+  what_we_copy: Read 12-19 (research run r10-nate-herk, 38 verbatim rows). His full formula is the entry skool-free-course-funnel; for Upwork applications he stays a third source beside Saraev and Ottley.
+  decided_where: this pass; research r10-nate-herk (2026-12-19)
   owner: architect
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-19'
   ring: assess
   role: copied_design
 - id: saraev-upwork-loom
