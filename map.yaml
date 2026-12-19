@@ -110,6 +110,14 @@ owned:                                  # material we OWN that the entries only 
   local:
   - cold-email-systems.md
   note: The campaign is cut into seven stages (offer, infrastructure, list, copy, sending, replies, measurement); each stage names the system we copy, the Fazio lesson and the kit entry ids. Start here for any cold email card, then open copy-fazio for the lesson text.
+- id: human-writing
+  title: Human-writing guide & deterministic check (plain, natural English as Tyler; no AI slop, no em dashes)
+  keywords: [human writing, natural writing, sound human, ai slop, ai vocabulary, signs of ai writing, proselint, write-good, plain language, no em dashes, concise, grammar, assessment answer, expert work, email, vsl script, voice]
+  local:
+  - human-writing.md (10 plain-English rules + before/after rewrites for assessment answers and client notes)
+  - tools/human_writing.py (stdlib linter: AI-slop words, filler openers, em/en dashes, inflated verbs, monotony, long sentences; --self-test)
+  - tools/test_human_writing.py (pytest fixtures for clean, slop, monotony and long-sentence cases)
+  note: Use for anything written as Tyler (assessment explanations, screening answers, emails, DMs, VSL scripts, call lines). Sounding human means direct, correct, unforced English — never fake slang or invented facts.
 entries:
 - id: oneshot-agentskills
   domain: agents-tools
@@ -13102,6 +13110,67 @@ entries:
   ring: adopt
   role: copied_design
   tags: [copy, friction arbitrage, reference reel, copied_from, never invent, eagle, video]
+- id: hw-wikipedia-ai-writing-signs
+  domain: ops_practice
+  feeds: [platform, hunts]
+  target: "Wikipedia: Signs of AI writing (WikiProject AI Cleanup field guide)"
+  kind: doc
+  evidence: read
+  pointers:
+    docs: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+  copy: "inflated significance, AI vocabulary (delve, tapestry, testament), copula avoidance (serves as, boasts), negative antithesis ('not X, but Y'), rule-of-three padding, em-dash overuse, superficial trailing -ing clauses; codified in human-writing.md + tools/human_writing.py"
+  owner: kimi
+  last_checked: '2026-12-20'
+  how: copy
+  tags: [ops_practice, doc, human-writing, ai-slop, platform]
+  ring: adopt
+  role: copied_design
+- id: hw-proselint
+  domain: ops_practice
+  feeds: [platform]
+  target: "proselint: A linter for prose (amperser/proselint)"
+  kind: repo
+  evidence: read
+  pointers:
+    repo: https://github.com/amperser/proselint
+    docs: https://github.com/amperser/proselint#checks
+  copy: "filler openers ('it's important to note'), weasel words, clichés, redundant intensifiers, jargon; rule patterns adapted into tools/human_writing.py"
+  owner: kimi
+  last_checked: '2026-12-20'
+  how: copy
+  tags: [ops_practice, repo, human-writing, linter, platform]
+  ring: adopt
+  role: copied_design
+- id: hw-write-good
+  domain: ops_practice
+  feeds: [platform]
+  target: "write-good: Naive linter for English prose (btford/write-good)"
+  kind: repo
+  evidence: read
+  pointers:
+    repo: https://github.com/btford/write-good
+  copy: "passive voice, adverb stacking, wordy phrases ('in order to', 'a number of'), hedging and filler; adapted into tools/human_writing.py warnings"
+  owner: kimi
+  last_checked: '2026-12-20'
+  how: copy
+  tags: [ops_practice, repo, human-writing, linter, platform]
+  ring: adopt
+  role: copied_design
+- id: hw-plainlanguage-guidelines
+  domain: ops_practice
+  feeds: [platform, hunts]
+  target: "Plain Language Guidelines (plainlanguage.gov)"
+  kind: doc
+  evidence: read
+  pointers:
+    docs: https://www.plainlanguage.gov/guidelines/
+  copy: "audience-first main point, active voice, short sentences, common words, cutting extra words; core of human-writing.md"
+  owner: kimi
+  last_checked: '2026-12-20'
+  how: copy
+  tags: [ops_practice, doc, human-writing, plain-language, platform]
+  ring: adopt
+  role: copied_design
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
