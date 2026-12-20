@@ -43,12 +43,12 @@ Who we share it with
 We do not sell or rent your personal information. We share it with the services listed above, which process it on our behalf, and we disclose it where the law requires it, to protect our rights or someone else’s, or as part of a merger, acquisition or sale of the business.
 Emails
 If you ask for the playbook, we email it to you, and we may send you further emails about AgencyClients. You can unsubscribe at any time with the link in any of them, or by emailing 
-john@agencyclients.com.
+[contact email on the live page].
 How long we keep it
 We keep applications, bookings and form answers for as long as we need them for the purposes above and as long as the law requires. You can ask us to delete yours at any time.
 Your rights
 You can ask us what personal information we hold about you, ask us to correct it, and ask us to delete it. Residents of California, the EEA and the UK have further rights under the CCPA and the GDPR, including access, portability, restriction and objection, and the right to complain to a supervisory authority. We do not make decisions about you by automated means. Email 
-john@agencyclients.com to use any of these rights; we may need to confirm who you are before we act.
+[contact email on the live page] to use any of these rights; we may need to confirm who you are before we act.
 Some browsers send a “do not track” signal. We do not currently respond to it.
 Children
 This website is for agency owners and people starting an agency. We do not knowingly collect information from anyone under 18, and we delete it if we learn we have.
@@ -58,6 +58,6 @@ Changes
 This policy is effective from the date at the top. When the text changes, that date changes with it.
 Contact
 Questions about this policy, or a request about your information: AgencyClients, 
-john@agencyclients.com.
+[contact email on the live page].
 © 2026 AgencyClients. All rights reserved. · 
 Privacy Policy
