@@ -1,0 +1,72 @@
+handoffTitle: Then We Hand It Off.
+I started in this business as a fresh-faced 19-year-old kid.
+I'm not some Silicon Valley genius. I got a 17 on my ACT. You get about 15 just for writing your name. I started this business because I had zero other options.
+But I was smart enough to know one thing:
+promote: If I sell businesses what they need most: leads, not only will they pay the most for it, they'll never want to leave!
+Look at Zillow, Angi & HomeAdvisor. They sell leads to boring brick-and-mortar businesses, & they've made billions doing it. Real estate agents will always need leads. So will roofers, dentists & contractors.
+That's the model I went all in on.
+In 2019, I was just getting started. I had a podcast with a little traction, but it wasn't paying the bills. So I worked with anyone & everyone, doing anything they'd pay me for.
+I started working with a realtor. It was pure luck of the draw, & to my complete surprise, he got results.
+So I went all in on real estate.
+promote: Within a year, we were doing $2M/yr.
+That one agency went on to collect over $5M in cash & close 771 clients.
+And somewhere along the way, I fell in love with the agency model. I've dedicated my entire career since to building & scaling agencies.
+Soon after, I got recruited to coach in Iman Gadzhi's programs where I became the Chief Product Officer and Head Coach at Educate.io.
+There, I helped over 30,000 students succeed in our agency program.
+Then in 2024, I launched AgencyClients.com & coached 100+ agency owners directly.
+And here's what I learned:
+What people need isn't more information.
+promote: It's a vetted 7 figure team to build out the foundation of their agency properly so they have the best chance to succeed.
+Because the agency model is a lot to set up.
+The brand, the offer, the lead gen systems, the sales process, and fulfillment need a lot of upfront time to get right.
+But here's what's changed:
+AI has made this model better & faster than it's ever been.
+When I started, everything was manual. Today, AI handles the majority of the work. That means better margins, faster results for clients & far less maintenance once the foundation is built.
+I've proven that to myself this year. I launched two new lead generation agencies: AgencyLeads.com and RoofSpark.com. Both operate mostly on autopilot using AI.
+promote: The hard part is the build. Once the foundation is in place, it runs.
+That's why I love starting & launching agencies. And it's why my favorite people to work with are sharp, experienced corporate professionals.
+They're smart. They're high achievers. They'd crush this.
+But they don't have the time to go through a coaching program & build it all themselves. Not while they're working a demanding job & raising a family.
+So we build it for them.
+My team, the same team running my agencies right now, builds the entire business, gets it producing clients & hands it off.
+And once they're ready to go full-time, that's when the coaching comes in.
+promote: You don't need another course. You need the business built.
+That's exactly what we do.
+q: Can I keep my job while you build this?
+a: Yes. That's exactly who this is built for. Most of our partners work full-time jobs & have families. They don't have the time to build an agency from scratch, so we build it for them. You keep your income while we build the asset. When the business is ready, & when you're ready, you decide when to make the jump.
+q: How much of my time does this take?
+a: Far less than building it yourself, but it's not zero. We handle the build, the tech & the client work. Your job is to show up, make decisions with us & learn how to run the business you own. On your intro call, we'll walk you through exactly what the process looks like.
+q: Do I need any tech or AI experience?
+a: No. You don't need to be a tech expert or an AI genius. We build the systems, & the contractor we place runs the client delivery. You need to understand your business. You don't need to understand the code.
+q: Who does the client work once clients come in?
+a: Not you. We find & hire a contractor who handles all of your client delivery. AI handles the majority of the work, & your contractor runs the rest. And we help you structure a pay-as-you-go deal with your contractor, so you're not hiring a full-time team right out of the gate. Your job is to own the business, not work in it.
+q: How will clients trust a brand-new agency?
+a: This is exactly why we build your brand first. Before a prospect ever gets on a call with you, they look you up. What they find decides whether you ever had a shot. So we build your name, brand & website so that the moment they look you up, you look like the #1 agency in your niche. You don't need a stack of case studies to look like the authority. You need to look the part.
+q: What happens after the build?
+a: Once clients are consistently coming in, we hand the business off to you & coach you through the transition until you're running it on your own. Our goal is for you to hire us, so later you can fire us. That said, some partners prefer to keep working with us even after they're running full-time.
+q: I already have an agency, but I'm not getting traction. Can you help?
+a: Of course. We use the same systems we build for every partner. The difference is that we don't start from scratch. We start from where you are. Most agencies that stall have the same problem. They look like everyone else, so prospects don't trust them. Better scripts & more ad spend don't fix that. The foundation does. On your intro call, we'll look at what you've already built, what's worth keeping & what needs to be rebuilt.
+partners
+customer
+q: I'm not in America. Is that okay?
+a: Yes, of course. I only ever met 3 of my clients in person at my first agency, & we closed 771. Geography doesn't close deals. Your positioning & your systems do.
+lead: I’ll Work With You 1:1 to Build a
+mark: $100k/Month Agency
+sub: Whether you’re brand new or already have clients, I’ll install the same systems behind my agencies so you can close high-ticket retainers week in & week out.
+lead: Results From Partners I’ve Worked With
+mark: 1:1
+intro: These partners are using the same systems I’ve used to close 1,000+ clients & consistently scale their agencies, whether they’re brand new or already have clients.
+lead: Book an
+mark: Agency Scaling Session
+tail: with Andres
+body: On this call, my business partner Andres will show you what’s holding your agency back & build you a custom roadmap to scale to $100k/month, whether we work together or not.
+name: AgencyLeads.com
+logo: /brand/agencyleads-wordmark.svg
+href: https://www.agencyleads.com
+name: RoofSpark.com
+logo: /brand/roofspark-wordmark.svg
+href: https://www.roofspark.com
+name: Andres Diaz
+role: CRO · AgencyClients
+portrait: /team/andres.webp
+testimonialsEyebrow: Partners · unscripted

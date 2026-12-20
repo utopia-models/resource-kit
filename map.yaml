@@ -13171,6 +13171,46 @@ entries:
   tags: [ops_practice, doc, human-writing, plain-language, platform]
   ring: adopt
   role: copied_design
+- id: agencyclients
+  domain: agencies
+  feeds: [funnel]
+  target: agencyclients.com (John Danes) - done-for-you "Build & Release" agency build, sold 1:1 through VSL -> application -> booked call with a closer
+  kind: company
+  evidence: read
+  how: copy
+  tags: [funnel, agencies, company, vsl, done-for-you, job-package, eagle-eye]
+  pointers:
+    docs:
+    - https://www.agencyclients.com/
+    - https://www.agencyclients.com/watch
+    - https://www.agencyclients.com/thank-you
+    - https://www.agencyclients.com/resources/agency-ads-profit-playbook
+    sources: [sources/agencyclients/]
+  what_we_copy: 'The whole funnel, page by page (Tyler 12-20 ~04:00 Cairo: "Add ingesting this in the epic as its own feature too, new epic"). Offer: done-for-you, "my team builds it, gets it producing, hands it off, then coaches you" for busy professionals with more money than time ("You don''t need another course. You need the business built."; "hire us, so later you can fire us"). Guarantee: none public; risk reversal by "no percentage of your business", "whether we work together or not". Price: not public, high-ticket upfront fee closed on the call. Funnel steps: VSL page (headline with one highlighted phrase, sub, VSL, one CTA "Apply Now") -> 8 named video testimonials with before/after numbers -> inline 2-minute application (ROASForm, Typeform-style, Hyros tracking) beside the closer''s face, name and title -> calendar booking -> /thank-you pre-call page in 5 steps (why now; confirm your call + "I Know Sender" calendar tip + text/WhatsApp/IG confirmation; 9-question FAQ due diligence; testimonials; bonus videos: case study, podcast interview, a real closing-call recording) -> 45-minute session with the closer -> close. Side door: free 10-chapter playbook for email. /watch page: VSL + chat-bubble FAQ (investment, who are you, is this a course, more results). CTA words: "Apply Now", "Schedule an Intro Call with Andres", "Confirm Your Call". For Utopia: the job package and Eagle Eye as the done-for-you delivery engine.'
+  decided_where: Tyler 2026-12-20 ~04:00 Cairo (copy agencyclients.com, new epic, fold Eagle Eye work)
+  owner: travis
+  last_checked: '2026-12-20'
+  ring: trial
+  role: copied_design
+  primary_for: [utopia-models/fleet#17418]
+- id: bookedagents-offer-kit
+  domain: agencies
+  feeds: [funnel]
+  target: BookedAgents (2024 done-for-you appointment-setting agency) - three sales decks (VSL 34 slides, Demo with talk track 67 slides, Official BA Demo Deck 33 slides), shared privately with Tyler 2026-12-20
+  kind: company
+  evidence: read
+  how: copy
+  tags: [funnel, agencies, company, vsl, guarantee, sales-call, job-package]
+  pointers:
+    docs: [https://bookedagents.com]
+    private: 'Ra fleet evidence folder abdulrahman-1220 (PDF, text and page images of the three decks); kept out of this public kit because the decks were shared privately'
+  what_we_copy: 'A proven guarantee-offer sales kit for the job package. 90-day term with a money-back guarantee (BA: 15/30/45 appointments in 3 months, else refund) and area exclusivity; promise "3-5 deals every 90 days". Tiered pricing: Silver/Gold/Platinum $997-$3,497/mo plus ad spend and a $1k-$3k setup fee, a $297/mo "Automator" downsell, and a free reactivation bonus. 7-day launch timeline (claim area, kickoff, build, launch). Pay-per-call option (15-25 calls a month, no charge for no-shows). Word-for-word demo-call script: what we won''t / will do, five testimonials ($31k-$102k net), three pillars (lead campaign, AI text/email nurture, live callers trying each lead up to 8 times), close with "Heck yeah / Deposit / No". VSL structure ("Client Possession System"): cold email infra (multiple domains, DMARC/SPF/DKIM, 14-day warmup), 50+ lead databases, 4-email sequences, inbox management, LinkedIn matched-audience ads, who it is and is not for. For Utopia: "hired in 90 days or your money back", tiers + downsell, 7-day launch, demo-call script copied line by line.'
+  decided_where: Travis 2026-12-20 (primary copy source for fleet#17418 alongside jobr.pro and agencyclients)
+  owner: travis
+  last_checked: '2026-12-20'
+  ring: trial
+  role: copied_design
+  primary_for: [utopia-models/fleet#17418]
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
