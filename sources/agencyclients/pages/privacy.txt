@@ -1,0 +1,63 @@
+Privacy Policy | AgencyClients
+Effective December 7, 2026
+Privacy Policy
+AgencyClients (“we”, “us”) runs www.agencyclients.com. This policy explains what the website collects, why, who receives it, and what you can ask us to do about it. It covers this website only.
+What we collect
+What you give us. The application form asks for your name, email address, phone number and Instagram handle, and the questions on screen about you and your agency. The playbook form asks for your name, your email address and which option best describes you. If you book a call, the calendar records the time you pick. We do not take payments on this website.
+What is collected automatically. When you visit, your browser and the services below receive basic technical information: your IP address and the approximate location it points to, your device and browser type, the pages you view, and the link that brought you here.
+What stays on your device. If you fill in the worksheets and checklists in the playbook, your answers are saved in your own browser’s storage. They are never sent to us.
+The services this website uses
+Each of these receives some of the information above while doing its job for us. The list was taken from what the pages actually load, not from memory.
+Vercel
+Every page
+Hosts this website. Its servers log each request (your IP address, browser and the page you asked for) to deliver the site and keep it secure.
+Vercel privacy policy
+Google Fonts
+Every page
+Serves the typefaces. Your browser downloads them from Google, so Google receives your IP address and browser details.
+Google Fonts privacy policy
+Vidalytics
+Home page, /thank-you
+Plays the main video. It stores an identifier in a cookie and in your browser’s storage (vidalytics_uid) to recognise a returning viewer, and sends viewing statistics, such as how much of the video was watched, to Vidalytics.
+Vidalytics privacy policy
+YouTube (Google)
+Home page, /thank-you, /watch
+Video thumbnails load from YouTube’s image servers. The player itself loads from youtube-nocookie.com only when you press play; from then on, YouTube handles what it collects about your viewing under its own policy.
+YouTube (Google) privacy policy
+ROASForm
+/apply, /watch, the playbook page
+Runs our forms and receives every answer you type. When a form loads, it looks up the approximate location of your IP address. If you start a form and leave without sending it, the answers you typed are still saved. The application form also records the campaign tags (UTM parameters) in the link that brought you.
+ROASForm privacy policy
+HighLevel
+Behind the forms
+Our CRM. Everything you send through a form goes into it. It runs the calendar you book your call on and sends our emails, including the playbook.
+HighLevel privacy policy
+Google Workspace
+Email and calls
+Our email, and Google Meet, where your call with our team takes place.
+Google Workspace privacy policy
+That is the complete list. This website runs no advertising pixel, no analytics product and no session recording.
+How we use it
+To review your application and book and prepare your call; to send you the playbook and emails about AgencyClients; to see which links and campaigns bring applicants; to run and secure the website; and to meet our legal obligations. If we work together, what you sent through the application becomes part of your client record.
+Who we share it with
+We do not sell or rent your personal information. We share it with the services listed above, which process it on our behalf, and we disclose it where the law requires it, to protect our rights or someone else’s, or as part of a merger, acquisition or sale of the business.
+Emails
+If you ask for the playbook, we email it to you, and we may send you further emails about AgencyClients. You can unsubscribe at any time with the link in any of them, or by emailing 
+[contact email on the live page].
+How long we keep it
+We keep applications, bookings and form answers for as long as we need them for the purposes above and as long as the law requires. You can ask us to delete yours at any time.
+Your rights
+You can ask us what personal information we hold about you, ask us to correct it, and ask us to delete it. Residents of California, the EEA and the UK have further rights under the CCPA and the GDPR, including access, portability, restriction and objection, and the right to complain to a supervisory authority. We do not make decisions about you by automated means. Email 
+[contact email on the live page] to use any of these rights; we may need to confirm who you are before we act.
+Some browsers send a “do not track” signal. We do not currently respond to it.
+Children
+This website is for agency owners and people starting an agency. We do not knowingly collect information from anyone under 18, and we delete it if we learn we have.
+Security
+We take reasonable technical and organisational measures to protect what this website collects. No website can promise perfect security, and we do not.
+Changes
+This policy is effective from the date at the top. When the text changes, that date changes with it.
+Contact
+Questions about this policy, or a request about your information: AgencyClients, 
+[contact email on the live page].
+© 2026 AgencyClients. All rights reserved. · 
+Privacy Policy
