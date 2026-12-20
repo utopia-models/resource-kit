@@ -3874,9 +3874,9 @@ entries:
 - id: twenty
   target: Twenty CRM (open source, self-host via Docker Compose, Postgres/NestJS/GraphQL)
   copy: Object/pipeline data model (people, companies, opportunities, stages); fallback if Eagle Eye outgrows hunts/roosts
-  note: AGPLv3 core; some files under commercial Enterprise license. 61.6k stars.
+  note: AGPLv3 core; some files under commercial Enterprise license. 62.5k stars (read 2026-12-20). Job package fleet#17418 uses it as the seeker pipeline CRM if Eagle Eye hunts outgrow it.
   decided_where: added to this map in fleet#4315 (Tyler cards 11-29)
-  last_checked: 2026-11-29
+  last_checked: '2026-12-20'
   domain: sales_crm
   feeds: [roosts]
   owner: eagle
@@ -4312,9 +4312,9 @@ entries:
   what_we_copy: 'Free pattern-guess check: generate first-initial+last-name and its permutations on the company domain, run each through syntax, MX, SMTP and catch-all checks without sending; send only
     to is_reachable=safe.'
   caveat: needs outbound port 25 (many clouds block it; our servers not probed); small volumes only without SMTP proxies; catch-all domains return risky/unknown
-  cost: free
+  cost: free (MIT, 10,641 stars, last push 2026-12-16; read 2026-12-20; job package fleet#17418 pairs it with jp-theharvester)
   decided_where: fleet#6125
-  last_checked: 2026-11-29
+  last_checked: '2026-12-20'
   owner: architect
 - id: cold-hunter-finder
   domain: sales_crm
@@ -4332,9 +4332,9 @@ entries:
     - https://hunter.io/pricing
   what_we_copy: Database lookup first, then ranked name permutations on the domain, every result verified before return, with a confidence score. Waterfall step 4 in the founder email plan.
   cost: Free 50 credits a month (1 per email found, 0.5 per verification); paid Starter $49 monthly (2,000), Growth $149, Scale $299
-  caveat: pricing page read 2026-11-29
+  caveat: pricing page read 2026-12-20, unchanged (Free 50 credits a month; Starter $49, Growth $149, Scale $299)
   decided_where: fleet#6125
-  last_checked: 2026-11-29
+  last_checked: '2026-12-20'
   owner: architect
 - id: cold-instantly-platform
   domain: outbound
@@ -13211,6 +13211,391 @@ entries:
   ring: trial
   role: copied_design
   primary_for: [utopia-models/fleet#17418]
+- id: jp-jobspy
+  domain: eagle
+  feeds: [hunts]
+  target: "JobSpy (speedyapply/JobSpy): job scraper library for LinkedIn, Indeed, Glassdoor, Google Jobs, ZipRecruiter"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/speedyapply/JobSpy
+  copy: "Run as-is: one search per site, any job title and location, returns one table of postings (title, company, location, salary, posted date, apply URL). Already the jobspy pass of eagle/leads/pollers/tenant_hunt_wide.py; for the job package the search terms come from each seeker's target corporate titles (HR, finance, marketing, ops, PM, sales), not only engineering."
+  note: "MIT, 5,099 stars, last push 2026-11-20. Verdict: run (integrate per seeker). Replaces nothing new: it is the wide-hunt source already in Eagle Eye."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [eagle, repo, job-package, hunts]
+  ring: adopt
+  role: runs
+- id: jp-jobspy-api
+  domain: eagle
+  feeds: [hunts]
+  target: "jobspy-api (rainmanjam/jobspy-api): FastAPI + Docker wrapper around JobSpy"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/rainmanjam/jobspy-api
+  copy: "REST endpoint and Docker image for JobSpy searches with API-key auth, rate limit and caching; the shape to copy if a non-Python worker ever needs JobSpy over HTTP."
+  note: "MIT, 385 stars, last push 2025-05-29 (stale). Verdict: hold; Eagle Eye calls the JobSpy library directly in tenant_hunt_wide.py, so a wrapper adds a service for no gain."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [eagle, repo, job-package, hunts]
+  ring: hold
+  role: tool
+- id: jp-career-ops
+  domain: eagle
+  feeds: [hunts]
+  target: "career-ops (career-ops-hq/career-ops): AI job search agent that runs in Claude Code"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/career-ops-hq/career-ops
+  copy: "Copy the loop: score each posting 1-5 against the seeker's CV, tailor an ATS-friendly resume and cover letter per posting, prep the interview, track the application; the seeker presses Submit. Runs inside Claude Code on a flat subscription, so it fits our no-API-key rule. Replaces the fit scoring in apply/tools/net_fit_body.py and the per-role tailoring step of the apply workers (apply/duties/apply)."
+  note: "MIT, 89,529 stars, last push 2026-12-19. Verdict: copy (fork the prompts and modes into the seeker's Eagle Eye hunt). Role-agnostic: works for any corporate CV, not only engineers."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: copy
+  tags: [eagle, repo, job-package, hunts]
+  ring: trial
+  role: copied_design
+- id: jp-ai-job-search
+  domain: eagle
+  feeds: [hunts]
+  target: "ai-job-search (ai-job-search-dev/ai-job-search): Claude Code job application framework"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/ai-job-search-dev/ai-job-search
+  copy: "Second reference for the same loop as career-ops (evaluate posting, tailor CV, cover letter, interview prep), built as a forkable Claude Code project; copy any mode career-ops lacks."
+  note: "MIT, 76,615 stars, last push 2026-12-18. Verdict: copy (secondary to jp-career-ops)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: copy
+  tags: [eagle, repo, job-package, hunts]
+  ring: assess
+  role: copied_design
+- id: jp-aihawk
+  domain: eagle
+  feeds: [hunts]
+  target: "AIHawk (feder-cr/Jobs_Applier_AI_Agent): AI agent that applies to LinkedIn jobs"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/feder-cr/Jobs_Applier_AI_Agent
+  copy: "Fork pattern: per-application tailored resume and answers to screening questions from one profile YAML, then the apply step. Replaces or feeds the Horus apply workers (apply/duties/apply/net-apply.py). Its LLM calls take API keys; a fork must route them to the fleet's Claude subscription instead."
+  note: "MIT, 32,892 stars, last push 2026-12-10. Verdict: fork (integrate after FormFilla; LinkedIn account risk on bulk apply)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: fork
+  tags: [eagle, repo, job-package, hunts]
+  ring: assess
+  role: tool
+- id: jp-linkedin-auto-applier
+  domain: eagle
+  feeds: [hunts]
+  target: "Auto_job_applier_linkedIn (GodsScion): Selenium LinkedIn Easy Apply bot"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/GodsScion/Auto_job_applier_linkedIn
+  copy: "Copy the Easy Apply question-answer map and the skip rules (blacklisted companies, experience filters); our desks drive the browser already."
+  note: "MIT, 3,088 stars, last push 2026-11-08. Verdict: copy."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: copy
+  tags: [eagle, repo, job-package, hunts]
+  ring: assess
+  role: prior_art
+- id: jp-formfilla
+  domain: eagle
+  feeds: [hunts]
+  target: "FormFilla (AhmadHassan-BTed/FormFilla): local-first browser extension that fills job-application forms"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/AhmadHassan-BTed/FormFilla
+  copy: "Run in the desk browser: fills Workday, Greenhouse, Lever and similar ATS forms from one local JSON profile plus files, with deterministic field matching (no LLM), the open replacement for Simplify-style autofill. Replaces hand field-filling in the apply workers (apply/duties/apply) for any role."
+  note: "MIT, 4,616 stars, last push 2026-12-06. Verdict: run (integrate). Simplify and LazyApply are closed; this is the OSS equivalent."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [eagle, repo, job-package, hunts]
+  ring: trial
+  role: tool
+- id: jp-job-ops
+  domain: eagle
+  feeds: [hunts]
+  target: "job-ops (DaKheera47/job-ops): self-hosted pipeline to track and assist applications"
+  kind: repo
+  evidence: read
+  license: "Commons Clause"
+  pointers:
+    repo: https://github.com/DaKheera47/job-ops
+  copy: "Copy the pipeline stages (discover, score, tailor, apply, track) as a reference for the seeker board in Eagle Eye."
+  note: "Commons Clause license (no right to sell), 4,315 stars, last push 2026-12-18. Verdict: copy design only; never ship its code in the paid package."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: copy
+  tags: [eagle, repo, job-package, hunts]
+  ring: assess
+  role: prior_art
+- id: jp-dossier
+  domain: eagle
+  feeds: [hunts]
+  target: "dossier (AienTech/dossier): self-hosted job search and tailored resume builder"
+  kind: repo
+  evidence: read
+  license: "AGPL-3.0"
+  pointers:
+    repo: https://github.com/AienTech/dossier
+  copy: "Copy the profile-to-tailored-resume and cover-letter flow and its profile schema."
+  note: "AGPL-3.0, 6,174 stars, last push 2026-12-13. Verdict: copy (AGPL; do not link into our hosted code)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: copy
+  tags: [eagle, repo, job-package, hunts]
+  ring: assess
+  role: prior_art
+- id: jp-reactive-resume
+  domain: eagle
+  feeds: [hunts]
+  target: "Reactive Resume (reactive-resume/reactive-resume): free open-source resume builder, self-hosted"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/AmruthPillai/Reactive-Resume
+    docs: https://rxresu.me
+  copy: "Run one self-hosted instance (Docker) as the seeker's resume editor: many templates that suit non-engineer corporate roles, JSON resume import/export, public share link and PDF export. Replaces the per-person resume files and publish step (resume/, apply/tools/resume-publish.d)."
+  note: "MIT, 46,727 stars, last push 2026-12-19. Verdict: run (integrate)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [eagle, repo, job-package, hunts]
+  ring: trial
+  role: tool
+- id: jp-openresume
+  domain: eagle
+  feeds: [hunts]
+  target: "OpenResume (xitanggg/open-resume): resume builder and ATS resume parser"
+  kind: repo
+  evidence: read
+  license: "AGPL-3.0"
+  pointers:
+    repo: https://github.com/xitanggg/open-resume
+    docs: https://www.open-resume.com/resume-parser
+  copy: "Copy only the parser test: show the seeker what an ATS reads from their PDF."
+  note: "AGPL-3.0, 9,025 stars, last push 2024-10-29 (stale). Verdict: copy the parser idea; Reactive Resume is the builder."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: copy
+  tags: [eagle, repo, job-package, hunts]
+  ring: hold
+  role: prior_art
+- id: jp-rendercv
+  domain: eagle
+  feeds: [hunts]
+  target: "RenderCV (rendercv/rendercv): YAML to typeset PDF resume CLI"
+  kind: repo
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/rendercv/rendercv
+    docs: https://docs.rendercv.com
+  copy: "Run as the fleet-side renderer: the tailored resume per posting is written as YAML and rendered to a clean one-column PDF in one CLI call, no editor. Pairs with jp-career-ops tailoring; replaces hand PDF builds under resume/."
+  note: "MIT, 18,157 stars, last push 2026-12-14. Verdict: run (integrate)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [eagle, repo, job-package, hunts]
+  ring: trial
+  role: tool
+- id: jp-resume-matcher
+  domain: eagle
+  feeds: [hunts]
+  target: "Resume-Matcher (srbhr/Resume-Matcher): ATS keyword score of a resume against a job description"
+  kind: repo
+  evidence: read
+  license: "Apache-2.0"
+  pointers:
+    repo: https://github.com/srbhr/Resume-Matcher
+  copy: "Run per application: score resume vs job description, list missing keywords, suggest edits; gate send at a minimum score. Adds an ATS score Eagle Eye lacks next to apply/tools/net_fit_body.py fit scoring."
+  note: "Apache-2.0, 29,644 stars, last push 2026-12-19. Verdict: run (integrate after career-ops)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [eagle, repo, job-package, hunts]
+  ring: trial
+  role: tool
+- id: jp-theharvester
+  domain: outbound
+  feeds: [hunts]
+  target: "theHarvester (laramies/theHarvester): OSINT email, name and subdomain gathering for a domain"
+  kind: repo
+  evidence: read
+  license: "GPL-2.0"
+  pointers:
+    repo: https://github.com/laramies/theHarvester
+  copy: "Run as a CLI on the employer's domain to collect public emails and names, learn the address pattern, then permute the hiring manager's name and verify with Reacher (cold-reacher-verify) before a direct note. Feeds leads/contactdb/collect for job-package outreach to hiring managers."
+  note: "GPL-2.0, 18,695 stars, last push 2026-12-19. Verdict: run (CLI only, no linking, so GPL is fine)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [outbound, repo, job-package, hunts]
+  ring: assess
+  role: tool
+- id: jp-calcom
+  domain: inbound
+  feeds: [roosts, hunts]
+  target: "Cal.com scheduling (hosted free plan; open-source community edition calcom/cal.diy)"
+  kind: product
+  evidence: read
+  license: "MIT"
+  pointers:
+    repo: https://github.com/calcom/cal.diy
+    docs:
+    - https://cal.com/pricing
+  copy: "Run the hosted free plan (one user, unlimited booking links and meetings, Stripe payments, reminders) for the seeker's kickoff and weekly coaching calls; webhooks feed the booking into Eagle Eye. calcom/cal.com now redirects to calcom/cal.diy, the MIT community edition, which the maintainers mark non-production; self-host only if the hosted free plan stops fitting."
+  note: "MIT (cal.diy), 50,961 stars, last push 2026-11-13; hosted Teams $12/user/month yearly. Verdict: run. Complements eagle/job_search/scheduling_autopilot.py, which handles employers' scheduling mail."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [inbound, product, job-package, roosts, hunts]
+  ring: trial
+  role: tool
+- id: jp-stripe-payment-links
+  domain: finance
+  feeds: [finance]
+  target: "Stripe Payment Links: no-code hosted checkout link"
+  kind: product
+  evidence: read
+  license: "proprietary (SaaS)"
+  pointers:
+    docs:
+    - https://stripe.com/payments/payment-links
+    - https://stripe.com/pricing
+  copy: "Run one Payment Link per package tier: shareable URL, QR or buy button, one-time or subscription, 125+ payment methods; refunds from the Dashboard cover the money-back guarantee. No code."
+  note: "Pricing read 2026-12-20: 2.9% + $0.30 per US card charge, no monthly or setup fee. Verdict: run."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [finance, product, job-package, finance]
+  ring: trial
+  role: tool
+- id: jp-tally-forms
+  domain: client_relations
+  feeds: [roosts]
+  target: "Tally forms (free tier)"
+  kind: product
+  evidence: read
+  license: "proprietary (SaaS)"
+  pointers:
+    docs: https://tally.so/pricing
+  copy: "Run the seeker intake form: target titles, locations, salary floor, resume upload, LinkedIn URL; webhook posts each submission into Eagle Eye to start the hunt."
+  note: "Pricing read 2026-12-20: free tier has unlimited forms and submissions, file uploads (10 MB per file), payments and webhooks; Pro $24/month. Verdict: run."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [client_relations, product, job-package, roosts]
+  ring: trial
+  role: tool
+- id: jp-formbricks
+  domain: client_relations
+  feeds: [roosts]
+  target: "Formbricks (formbricks/formbricks): open-source forms and surveys, self-host"
+  kind: repo
+  evidence: read
+  license: "AGPL-3.0 (core) + enterprise dir"
+  pointers:
+    repo: https://github.com/formbricks/formbricks
+  copy: "Self-hosted fallback to Tally for intake and weekly check-in surveys if submissions must stay on our servers."
+  note: "AGPLv3 core, enterprise features under apps/web/modules/ee, SDK packages MIT; 13,418 stars, last push 2026-12-18. Verdict: run only if Tally does not fit."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [client_relations, repo, job-package, roosts]
+  ring: assess
+  role: alternative
+- id: jp-cap
+  domain: client_relations
+  feeds: [roosts, universe]
+  target: "Cap (CapSoftware/Cap): open-source Loom alternative for async screen video"
+  kind: repo
+  evidence: read
+  license: "AGPL-3.0 (core) + MIT crates"
+  pointers:
+    repo: https://github.com/CapSoftware/Cap
+  copy: "Run for async video to seekers: resume teardown and weekly progress walkthroughs as a shareable link, self-hostable."
+  note: "AGPLv3 core, cap-camera and scap crates MIT; 26,835 stars, last push 2026-12-19. Verdict: run."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [client_relations, repo, job-package, roosts, universe]
+  ring: assess
+  role: alternative
+- id: jp-obs-studio
+  domain: vsl
+  feeds: [universe, hunts]
+  target: "OBS Studio (obsproject/obs-studio): open-source recording and streaming"
+  kind: repo
+  evidence: read
+  license: "GPL-2.0"
+  pointers:
+    repo: https://github.com/obsproject/obs-studio
+  copy: "Already the recorder in the video pipeline (see watch-folder-ingest); for the job package it records the course lessons and mock-interview replays."
+  note: "GPL-2.0, 81,271 stars, last push 2026-12-19. Verdict: run (in use)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: run
+  tags: [vsl, repo, job-package, universe, hunts]
+  ring: adopt
+  role: runs
+- id: jp-interviewer
+  domain: interview_prep
+  feeds: [hunts]
+  target: "Interviewer (IliaLarchenko/Interviewer): open-source AI mock interviewer"
+  kind: repo
+  evidence: read
+  license: "Apache-2.0"
+  pointers:
+    repo: https://github.com/IliaLarchenko/Interviewer
+  copy: "Copy the session shape: role-specific questions, spoken answers, then written feedback per answer. Build the voice loop on voice-livekit-pipecat and the practice format in voice-mock-interview-practice, with question banks per corporate role (behavioral, case, HR screen). Replaces nothing yet; extends eagle/ui/interview_prep.py from a prep page to a practice session."
+  note: "Apache-2.0, 127 stars, last push 2025-03-16. Verdict: fork the flow (small repo; no strong OSS mock interviewer exists)."
+  decided_where: "fleet#17418 (Tyler 12-20 ~04:05 Cairo: 'integrate any open source tools we can')"
+  last_checked: '2026-12-20'
+  owner: travis
+  how: fork
+  tags: [interview_prep, repo, job-package, hunts]
+  ring: assess
+  role: prior_art
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
