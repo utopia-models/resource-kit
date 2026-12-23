@@ -13676,6 +13676,221 @@ entries:
   decided_where: UTO-19209 research, built in UTO-19373, UTO-23753
   last_checked: '2026-12-22'
   owner: architect
+- id: jp-applypilot
+  domain: eagle
+  feeds: [hunts]
+  target: ApplyPilot (Pickle-Pixel/ApplyPilot), a 6-stage job application pipeline whose submit step is Claude Code driving Chrome
+  kind: repo
+  evidence: read
+  how: fork
+  tags: [eagle, repo, job-hunt, auto-apply]
+  ring: assess
+  role: prior_art
+  pointers:
+    repo: https://github.com/Pickle-Pixel/ApplyPilot
+  what_we_copy: "Stages: discover (JobSpy boards + 48 Workday employer portals + 30 direct career sites) > enrich (JSON-LD, CSS, then AI extraction of the full description) > score 1-10 with a --min-score threshold > tailor resume (never invent) > cover letter > apply (Claude Code + Playwright MCP fills the form, uploads, answers screening questions, submits; apply -w 3 runs 3 Chromes in parallel; --dry-run fills without submitting; failed jobs can be reset and retried). Copy: JSON-LD-first enrichment, parallel submit workers, and the reset-failed retry instead of a terminal park."
+  caveat: AGPL-3.0, so copy the design, do not paste the code into a closed service. 1,930 stars, last push 2026-03-08 (gh api, 2026-12-23). Its "1,000 applications in two days" is the author's own claim. Scoring defaults to a Gemini API key; we would route it to the Claude subscription.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-ashby-referral-vs-inbound
+  domain: eagle
+  feeds: [hunts]
+  target: Ashby Talent Trends, referrals report (38M applications, 93K jobs, 2021-2024)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [eagle, doc, job-hunt, referrals]
+  ring: adopt
+  role: copied_design
+  pointers:
+    docs: https://www.ashbyhq.com/talent-trends-report/reports/referrals
+  what_we_copy: "Application to interview: referral 40%, sourced 25%, inbound 3%. Interview to offer: referral 16%, sourced 6%, inbound 6%. Inbound offer rate fell from 7 in 1,000 (2021) to 2 in 1,000 (2024). Copy: a cold application alone is a 3% lottery ticket; every application also starts a referral ask (a peer or employee at the company) and a hiring-manager note, so the candidate looks referred or sourced."
+  caveat: Ashby customers skew to US tech startups. Being sourced by a recruiter is not the same as writing to one, so the 25% is an upper bound for outreach.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-ashby-inbound-share
+  domain: eagle
+  feeds: [hunts]
+  target: Ashby Talent Trends, inbound report (about 250K hires, 2021 to mid-2025)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [eagle, doc, job-hunt]
+  ring: assess
+  role: copied_design
+  pointers:
+    docs: https://www.ashbyhq.com/talent-trends-report/reports/inbound
+  what_we_copy: "Inbound made 52% of hires in Q2 2025 (43% four years earlier); referrals about 18%, sourced about 16%. Tech roles skew to sourcing (24%). Copy: volume of clean inbound applications still fills half of all seats, so apply to every fit job AND add a referral or sourced path; neither replaces the other."
+  caveat: Share of hires is not a per-application rate; read it with jp-ashby-referral-vs-inbound.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-apply-timing-evidence
+  domain: eagle
+  feeds: [hunts]
+  target: When applications arrive and whether early ones win (Chicago Booth / St. Louis Fed working paper on DHI data; Wellfound match data; BU Fradkin)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [eagle, doc, job-hunt, speed]
+  ring: adopt
+  role: copied_design
+  pointers:
+    docs:
+    - https://www.chicagobooth.edu/media-relations-and-communications/press-releases/looking-for-a-job-you-may-have-only-9-days-to-apply
+    - https://wellfound.com/blog/how-small-application-changes-create-20-better-results-wellfounds-data-deep
+    - https://www.bu.edu/articles/2025/looking-for-jobs-on-indeed-or-linkedin
+  what_we_copy: "About 39-41% of applications arrive in the first 48 hours and 54-56% in 96 hours; postings effectively close in about 9 days. Wellfound: match rate 8.56% on day one, 7.65% within three days, 4.64% for a month-old post (median post gets 41 applications). Copy: apply in minutes, but the measured edge is day one versus week three, not minute 2 versus minute 30; never skip an older fit post, it still converts at about half the day-one rate."
+  caveat: The often-quoted "8x in the first 96 hours" is a TalentWorks vendor blog with no published method; do not cite it. Wellfound does not state the sample size.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-simplify-copilot
+  domain: eagle
+  feeds: [hunts]
+  target: Simplify Copilot (autofill extension + job tracker)
+  kind: system
+  evidence: read
+  how: copy
+  tags: [eagle, system, job-hunt, autofill]
+  ring: assess
+  role: prior_art
+  pointers:
+    docs:
+    - https://simplify.jobs/copilot
+    - https://help.simplify.jobs/articles/2415391
+  what_we_copy: "Profile-driven autofill across 100+ portals (Workday, Greenhouse, Lever), answer reuse when the same screening question repeats (flagged for staleness), and a detected submission writes the tracker row. The person presses Submit. Claims 1M+ users and 30M+ applications. Copy: one answer bank keyed by normalized question text, reused across ATSs, with a staleness check."
+  caveat: Vendor-reported user counts. Human-submit by design; our pipeline submits itself.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-mass-apply-yield
+  domain: eagle
+  feeds: [hunts]
+  target: "Mass auto-apply services and bots: yield and platform risk (LazyApply, Sonara, AIHawk on LinkedIn)"
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [eagle, doc, job-hunt, auto-apply]
+  ring: hold
+  role: prior_art
+  pointers:
+    docs:
+    - https://www.adzuna.co.uk/blog/lazyapply-review-alternatives/
+    - https://404media.co/i-applied-to-2-843-roles-the-rise-of-ai-powered-job-application-bots
+  what_we_copy: "Lesson, not a tool: board-wide spray tools (LazyApply 2.5/5 Trustpilot, Sonara users reporting 0 interviews from 250+ applications) give low interview yield, and LinkedIn Easy Apply automation gets accounts banned (LinkedIn told 404 Media automated tools are not allowed; AIHawk's author was banned). Copy: apply to every fit job on the employer's own ATS, never by LinkedIn automation, and keep fit scoring in front of volume."
+  caveat: No independent controlled interview-rate study of these tools exists; figures are reviews and vendor or competitor blogs.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-career-ops-contact-and-followup
+  domain: eagle
+  feeds: [hunts]
+  target: career-ops contacto mode and follow-up cadence (career-ops-hq/career-ops)
+  kind: repo
+  evidence: read
+  how: copy
+  tags: [eagle, repo, job-hunt, outreach, followups]
+  ring: trial
+  role: copied_design
+  pointers:
+    repo:
+    - https://github.com/career-ops-hq/career-ops/blob/main/modes/contacto.md
+    - https://github.com/career-ops-hq/career-ops/blob/main/followup-cadence.mjs
+  what_we_copy: "Contact order after applying: hiring manager of the team first, then the assigned recruiter, then a team peer (referral path); stop at the first confirmed person, never guess a name; message tuned by persona (recruiter = hard requirements, hiring manager = impact, peer = no job ask); LinkedIn note at most 300 characters. Follow-up defaults: first at 7 days after applying, then every 7 days, at most 2; 1 day after a reply; thank-you 1 day after an interview."
+  caveat: career-ops never submits or sends; it drafts. 90,215 stars (gh api, 2026-12-23).
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-hunter-state-of-cold-email-2025
+  domain: outbound
+  feeds: [hunts]
+  target: Hunter, The State of Cold Email 2025 (11M cold emails sent in 2024 + 217 decision makers)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [outbound, doc, cold-email]
+  ring: adopt
+  role: copied_design
+  pointers:
+    docs: https://hunter.io/the-state-of-cold-email-2025
+  what_we_copy: "Average reply 4.1%. Campaigns of 50 or fewer recipients 5.8% versus 1,000+ at 2.1%. With follow-ups 4.9% versus 3.0% without; unsubscribes rise after the third follow-up. Tracked campaigns reply less than untracked. Copy: small, specific sends; 2-3 follow-ups; no open-tracking pixel on hiring-manager mail."
+  caveat: Sales cold email, not job seekers; Hunter is a vendor.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-hiring-manager-follow-up
+  domain: outbound
+  feeds: [hunts]
+  target: Cultivated Culture (Austin Belcak), following up on a job application
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [outbound, doc, job-hunt, followups]
+  ring: assess
+  role: copied_design
+  pointers:
+    docs: https://cultivatedculture.com/how-to-follow-up-on-a-job-application/
+  what_we_copy: "Write to the hiring manager, not a generic inbox: they hold the decision. Follow up every 5 business days; the site reports 18% response to email 1, 13% to email 4 and 27% to email 6. Copy: hiring manager as the primary thread, a short value-first note, and a follow-up sequence that keeps going while silent."
+  caveat: The site's own marketing numbers; no sample size or method published.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-bounce-and-catch-all
+  domain: outbound
+  feeds: [hunts]
+  target: Smartlead bounces and bounce protection FAQ (bounce ceilings, catch-all handling)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [outbound, doc, deliverability]
+  ring: adopt
+  role: copied_design
+  pointers:
+    docs: https://www.smartlead.ai/faq/bounces-and-bounce-protection
+  what_we_copy: "Keep bounce under 2%, investigate 2-5%, pause above 5%; auto-pause a campaign at a chosen threshold. Catch-all addresses pass verification but bounce more: label them and send to them at a limited rate rather than drop them. Copy: send to guessed or catch-all addresses through a per-mailbox bounce brake instead of a verified-only gate."
+  caveat: Vendor guidance; the 2% line is consistent across Smartlead and Instantly pages.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-send-time-benchmarks
+  domain: outbound
+  feeds: [hunts]
+  target: Cold email send-time benchmarks (Smartlead 850M+ emails; Belkins 7.5M cold emails in 2025)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [outbound, doc, timing]
+  ring: assess
+  role: copied_design
+  pointers:
+    docs:
+    - https://www.smartlead.ai/benchmarks/best-time-of-day-to-send-cold-email
+    - https://belkins.io/blog/best-time-to-send-email
+  what_we_copy: "Smartlead: replies peak at 7 AM recipient local time (1.34%) and fall to 0.86% by 1 PM. Belkins: 8 AM-12 PM best (0.54%), Wednesday and Thursday best days. Copy: a morning window in the recipient's zone is right, but the spread is under 2x; widen it to the recipient's whole morning (07:00-12:00) so a touch waits hours, not a day."
+  caveat: Vendor data with different reply definitions; directional only.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
+- id: jp-pin-sender-identity
+  domain: outbound
+  feeds: [hunts]
+  target: Pin sender-identity outreach test (recruiting outreach)
+  kind: doc
+  evidence: read
+  how: copy
+  tags: [outbound, doc, recruiting]
+  ring: assess
+  role: copied_design
+  pointers:
+    docs: https://www.pin.com/blog/sender-identity-outreach-test/
+  what_we_copy: "Recruiting first touches: leader-signed 5.27% reply versus recruiter-signed 5.53% (title alone buys nothing); hand-typed first touches got about 2.5x the replies of AI-written cold email. Copy: AI drafts must read hand-typed (specific, plain, no template tells); a run through unslop before send."
+  caveat: Recruiter-to-candidate direction, the reverse of a job seeker writing to a hiring manager.
+  decided_where: research r7 for Travis (job-hunt proven practice), 2026-12-23
+  last_checked: '2026-12-23'
+  owner: architect
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
