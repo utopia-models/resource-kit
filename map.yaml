@@ -13676,6 +13676,25 @@ entries:
   decided_where: UTO-19209 research, built in UTO-19373, UTO-23753
   last_checked: '2026-12-22'
   owner: architect
+- id: sdlc-playbook
+  domain: ops_practice
+  feeds: [fleet]
+  target: "SDLC playbook for one fleet feature: Shape Up (Basecamp) shaping/betting/appetite joined with the Google Ventures Design Sprint map/sketch/decide/prototype/test; phases, exits, tools"
+  kind: playbook
+  status: chosen
+  evidence: read
+  pointers:
+    docs:
+    - https://basecamp.com/shapeup
+    - https://www.thesprintbook.com/
+  how: copy
+  ring: adopt
+  role: copied_design
+  what_we_copy: "Fixed time variable scope; shape and bet before build; decider present only at shape and decide; 5 sketches, one pick, prototype, test, ship"
+  last_checked: '2026-12-24'
+  owner: travis
+  local:
+  - sources/process/sdlc-playbook.md
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
