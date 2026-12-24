@@ -28,3 +28,10 @@ Rules carried over from the sources:
 - **No backlogs** (Shape Up): anything not in the pitch is a new pitch, not a hidden to-do.
 - **Prototype, don't polish before the pick** (Sprint): nothing is built until Decide.
 - `LIFECYCLE.md` in the session's work dir shows the current phase and each exit; Travis reads it for status.
+
+## Tyler's involvement (Tyler 12-24 17:25: "it's not clear what my involvement is")
+- Who he talks to: **Travis** for the pitch (5 minutes) and for anything across features; **the fresh session directly** for its feature.
+- In a session he does exactly three things: answers its research interview, picks 1 of 5, says yes to ship.
+- Every session reply starts: `Phase: <name> · <minutes left>` then `Need from you: <one thing | nothing>`.
+- Background sessions (no taste needed) never talk to him; their result reaches him through Travis.
+- Travis keeps no feature context: he starts, briefs, watches status, handles money $25+ and messages to people, closes.
