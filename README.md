@@ -2,6 +2,8 @@
 
 # FLEET RESOURCE KIT: who we copy, clone, fork or run
 
+Design rules (the Eagle family look: palette, the woven-star mark, type): https://github.com/utopia-models/brand/blob/main/DESIGN.md
+
 **Fork it for your own Eagle Eye and Eagle Live:** [FORK.md](FORK.md).
 
 This repository is the kit (`utopia-models/resource-kit`, Apache-2.0). It was a folder in the fleet repository until 2026-11-30 and is now its own public repository; the fleet reads it from a checkout at `/srv/resource-kit` on both of its servers.
