@@ -13083,12 +13083,13 @@ entries:
   refs:
   - assets/visuals-arena/index.json
   - tools/visuals_arena.py
-  copy: 'Principle: if you want good content, it starts with good visuals; the best visuals make you think. We take what the reel does: pull the curated Are.na channels through the public API (api.are.na/v2/channels/<slug>/contents), tag every image, keep the source credit. Tyler Brand (Tyler as an engineer) = diagram tag (Diagrams of Thought) for explaining systems and architecture, plus quote-card. Utopia = collage (Justesses), portrait-glitch (Pained Expressions), object (False Planets) and quote-card for a premium thought-leader look. Query: python3 tools/visuals_arena.py query --tag diagram --brand tyler-brand -n 3 --json, or from Python: from visuals_arena import query. Credit the channel in the post notes. A reel is not a video: no Universe entry.'
-  decided_where: Tyler card bd1e0d63 (12-18), UTO-23117
-  last_checked: '2026-12-18'
+  - research_notes/reel-DeZ6zgVv9fR.md
+  copy: 'Principle: if you want good content, it starts with good visuals; the best visuals make you think. We take what the reel does: pull the curated Are.na channels through the public API (api.are.na/v2/channels/<slug>/contents), tag every image, keep the source credit. Tyler Brand (Tyler as an engineer) = diagram tag (Diagrams of Thought) for explaining systems and architecture, plus quote-card. Utopia = collage (Justesses), portrait-glitch (Pained Expressions), object (False Planets) and quote-card for a premium thought-leader look. Query: python3 tools/visuals_arena.py query --tag diagram --brand tyler-brand -n 3 --json, or from Python: from visuals_arena import query. Credit the channel in the post notes. A reel is not a video: no Universe entry. Re-read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript (fleet#18945): creator @itsvicchang as a corner cut-out over full-bleed references, labels as white sans on stacked electric-blue boxes. Eagle Eye family: Diagrams of Thought holds celestial line diagrams (a petroglyph star map, equinox and ecliptic orbits, a zodiac wheel), the reference for thin light-gold line diagrams on ivory with an astrolabe and star-pattern feel (Islamic astronomy) in explainers and empty states; the stacked label boxes become ink text on light gold.'
+  decided_where: Tyler card bd1e0d63 (12-18), UTO-23117; re-read from the video for fleet#18945 (12-26)
+  last_checked: '2026-12-26'
   owner: architect
   how: copy
-  tags: [visuals, are.na, diagram, portrait-glitch, object, collage, quote-card, b-roll, marketing]
+  tags: [visuals, are.na, diagram, portrait-glitch, object, collage, quote-card, b-roll, marketing, reel, eagle eye, eagle-eye-family, celestial diagrams]
   aliases: [good visuals, arena visuals, diagrams of thought]
   ring: adopt
   role: copied_design
@@ -13678,7 +13679,8 @@ entries:
   owner: architect
 - id: sdlc-playbook
   domain: ops_practice
-  feeds: [fleet]
+  feeds: [platform]
+  tags: [sdlc, shape up, design sprint, process, playbook]
   target: "SDLC playbook for one fleet feature: Shape Up (Basecamp) shaping/betting/appetite joined with the Google Ventures Design Sprint map/sketch/decide/prototype/test; phases, exits, tools"
   kind: playbook
   status: chosen
@@ -13695,6 +13697,173 @@ entries:
   owner: travis
   local:
   - sources/process/sdlc-playbook.md
+- id: ui-reel-creative-reference-library
+  domain: ui
+  feeds: [platform]
+  target: "Reel by @bywaviboy: 10 things to feed your Claude that aren't prompts (a creative reference library turned into a creative-direction skill)"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs: https://www.instagram.com/reel/Dg3VQ6vgvuB/
+    people: ["@bywaviboy"]
+  local:
+  - research_notes/reel-Dg3VQ6vgvuB.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript. Design idea: generic AI work comes from generic references; feed ten non-prompt source types (fashion archives, typography specimens, film contact sheets, subculture documentaries, vintage advertising, material libraries, architectural monographs, independent magazines, graphic design annuals, an anti-moodboard), extract the principles in a Claude Project and save them as a reusable creative-direction skill. Shown as one card per source: two overlapping references, a bold sans label, a muted ground that changes per card. Eagle Eye family: build the family reference library from these types aimed at Islamic design (Alhambra and Isfahan tilework, mashrabiya, Kufic and Naskh specimens, gold leaf, brass, ivory paper, zellige), extract it into one creative-direction skill loaded by every Eagle Eye, Eagle Live and mobile UI build, and keep an anti-moodboard (shiny gradient gold, glow, clip-art crescents, mosques as decoration) with the reason for each."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, reference library, creative direction, taste, skill, islamic design]
+  ring: trial
+  role: prior_art
+- id: ui-reel-reference-bookmarks-ads-film
+  domain: ui
+  feeds: [platform, universe]
+  target: "Reel by @erikxei: creative bookmarks, Advertologie (print-ad archive) and EyeCandy (visual technique library); third segment is a paid Higgsfield placement"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs:
+    - https://www.instagram.com/reel/DgtZZnNqMvJ/
+    - https://advertologie.com/
+    - https://eyecannndy.com/
+    people: ["@erikxei"]
+  local:
+  - research_notes/reel-DgtZZnNqMvJ.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript. Design idea: bookmark primary libraries. Advertologie is an archive of vintage print ads for photography, typography, art direction and styling; EyeCandy is a dictionary of camera moves, transitions and editing styles where each technique has a name, a one-line definition, tag chips (crash zoom, yo-yo zoom, cross dissolve) and a grid of GIF examples. Eagle Eye family: use Advertologie's luxury print ads (watch, jewellery and perfume houses) as the reference for the light-gold palette: gold as one object on ivory or black, thin serif or spaced-caps wordmarks, generous empty space. Copy EyeCandy's page structure (name, definition, tags, examples) for a family motion and technique library and for how kit entries show in Eagle Eye Playbooks. The Higgsfield segment is an ad, not evidence."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, advertologie, eyecandy, print ads, light gold, motion library, art direction]
+  ring: trial
+  role: prior_art
+- id: ui-reel-visual-fluency
+  domain: ui
+  feeds: [platform]
+  target: "Reel by @jason_swet: The Theory of Taste, episode 3, how do you become visually fluent (immersion, go to the source, know who can execute)"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs:
+    - https://www.instagram.com/reel/DdeRnK6gwzQ/
+    - https://www.cosmos.so/
+    people: ["@jason_swet"]
+  local:
+  - research_notes/reel-DdeRnK6gwzQ.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript. Design idea: taste needs visual literacy (read, comprehend, express); fluency comes from immersion at the source (artist, director and photographer agencies surface work the algorithm never shows); a mood board must be executable, so know who can make it. A hand-drawn pyramid orders the work: inputs, the feeling (like?), then ingredients. Look: soft serif display cards with a bold italic last word in acid yellow-green or electric blue, small white serif captions. Eagle Eye family: name every element of the Islamic symbolism before drawing (khatam eight-pointed star, girih strapwork, arabesque, muqarnas, mihrab arch, Kufic letterforms) and what it means; source from museum collections and living pattern artists and calligraphers, noting who could execute the logo; review each screen in pyramid order: references, the feeling (calm, trusted, precise), then type, colour, pattern and motion."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, taste, visual literacy, mood board, islamic symbolism, art direction]
+  ring: trial
+  role: prior_art
+- id: ui-reel-crew-roster-hud
+  domain: ui
+  feeds: [platform, funnel]
+  target: "Reel by @davecto: 6 cracked AI marketing tools as a Star Wars pixel-art crew (Tesseract, Gojiberry, Playad, Spyglass, Video Database, Stefan Brain); HUD window cards and a numbered roster"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs: https://www.instagram.com/reel/DhHHjUHtEDr/
+    people: ["@davecto"]
+  local:
+  - research_notes/reel-DhHHjUHtEDr.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript. Content: six AI tools that cover a marketing department (creative studio, LinkedIn lead gen, ad manager, competitor research, viral video database, copy critique); the caption adds HyperFrames as a seventh. Design idea: each tool is a crew member with a pixel character, a number (crew member no.N) and a 1-6 step tracker that ticks as the roster fills; overlays are small window cards with a monospace title bar (object name left, live status right) and progress bars; candy pink, charcoal and a grey dot grid, crop marks on full-screen cards; the close is an ALL SIX roster grid. Eagle Eye family: present the products as one crew, one roster card each with a glyph, number and one-line job; draw the glyphs from one eight-pointed star (khatam) grid so the family reads as a set; copy the HUD card for status panels on web, desktop and mobile and the step tracker for onboarding; swap the pink for light gold and keep charcoal and the dot grid as neutrals."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, product family, roster, hud, step tracker, pixel art, marketing tools]
+  ring: trial
+  role: prior_art
+- id: ui-reel-agents-with-taste
+  domain: ui
+  feeds: [platform]
+  target: "Carousel by @theedgarr: Agents with taste (UI taste notes as skills, a best-in-class reference board, three prototypes with a style-tuning panel)"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs: https://www.instagram.com/p/Dg5aVyJlX4l/
+    people: ["@theedgarr"]
+  local:
+  - research_notes/reel-Dg5aVyJlX4l.md
+  copy: "Read 2026-12-26 from the downloaded post (yt-dlp, no login; a 5-image carousel, every slide read at full size by a vision model; no audio). Design idea: give agents taste as files, not prompts: (1) UI skills of short taste notes (typography: few font weights; a good-looking input; alignment: few vertical alignment lines; spacing groups elements; forms: fewest fields), used every time a UI is built; (2) a big list of best-in-class references the agents can see; (3) never the first idea: three prototypes, tuned with an in-code panel of sliders (zoom, duration, easing, blur, opacity, offset, float, stagger) before picking. Closing slide: AI only amplifies your taste. Eagle Eye family: write the family taste notes as one skill per rule and load it in every Eagle Eye, Eagle Live and mobile build; keep one reference board agents read and cite as copied_from; for the new logo and light-gold palette build three prototypes with a live tuning panel (gold hue and lightness, stroke weight, star-pattern density, motion easing) so Tyler picks between real renders."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, carousel, taste notes, ui skills, prototypes, tuning panel, reference board]
+  ring: trial
+  role: prior_art
+- id: ui-reel-one-accent-colour-system
+  domain: ui
+  feeds: [platform, universe]
+  target: "Reel by @abdullahiseditingg: breaking down a viral NYC edit (by @shcreativedept) into 14 named effects, most of them carried by one red accent"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs: https://www.instagram.com/reel/DgH-AfWsoEn/
+    people: ["@abdullahiseditingg", "@shcreativedept"]
+  local:
+  - research_notes/reel-DgH-AfWsoEn.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript. The 14 effects: low shutter, red block transition, kinetic title, detail shots, flash transitions, tracking effect, red frame border, invert effect, red duotone, red letterbox bars, roto silhouette, object pop, red box highlights, match cut. Design idea: one accent colour with fixed jobs (transitions, frame border, duotone, letterbox, highlight boxes, title) turns many effects into one recognisable style; the reel shows it as a numbered list that fills in beside the clip. Eagle Eye family: make light gold the only accent and give it fixed jobs: focus ring and selected state, the one highlight box on the key number, the frame on a featured card, the block wipe between screens, the border or letterbox in product videos; everything else neutral (ivory, ink, grey); never gold as decoration. The fill-in numbered list fits onboarding and changelog screens."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, accent colour, light gold, palette, motion, transitions, video editing]
+  ring: trial
+  role: prior_art
+- id: ui-reel-two-tone-slate-system
+  domain: ui
+  feeds: [platform, universe]
+  target: "Reel by @abdullahiseditingg: A-Z guide to become an elite editor (one teacher per craft), told in a two-colour slate system: deep crimson, paper white, condensed caps"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs: https://www.instagram.com/reel/Dg99Ew1IrPe/
+    people: ["@abdullahiseditingg", "@bricksdept", "@bart_vfx", "@tomlulofs", "@mapalberenson", "@ben_marriott_", "@cullenkellycolor", "@paddygalloway"]
+  local:
+  - research_notes/reel-Dg99Ew1IrPe.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s plus scene cuts) and a faster-whisper transcript. Content: learn each craft from its best teacher (motion design, VFX, editing tricks, Vox-style animation, After Effects, colour grading, retention; teachers tagged in the caption). Design idea: a whole brand in two colours and one typeface: slates alternate deep crimson and warm paper white, one line of condensed uppercase in the middle, whip-blur transitions, a channel card popping in beside each line, one inverted-colour pass. Eagle Eye family: use a two-tone slate system for product videos, title cards and empty states: one deep ground (ink navy or deep emerald, both native to Islamic manuscript and tile colour) alternating with warm ivory, light-gold type on the deep ground and ink type on ivory, one condensed face for headlines; show sources as cards beside the claim (a kit entry card in Playbooks)."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, palette, two-tone, typography, condensed type, title cards, video editing, learning path]
+  ring: trial
+  role: prior_art
+- id: ui-reel-named-aesthetics
+  domain: ui
+  feeds: [platform, universe]
+  target: "Reel by @wxll.hx (TD30 day 24): seven named aesthetics, CRT, receipt paper, depth map, blob tracking, datamosh, 1-bit dither, night vision"
+  kind: reel
+  status: candidate
+  evidence: read
+  pointers:
+    docs:
+    - https://www.instagram.com/reel/DdEjvN9OvjX/
+    - https://derivative.ca/
+    people: ["@wxll.hx"]
+  local:
+  - research_notes/reel-DdEjvN9OvjX.md
+  copy: "Read 2026-12-26 from the downloaded video (yt-dlp, no login) with a vision model (frames every 2 s, scene cuts and two frames a second) and a faster-whisper transcript. Already cited by the fleet as prior art for the Eagle Eye intro B-roll (eagle/video/broll/intro-style.md); this is its first kit entry. Design idea: you may not know the names of the aesthetics you like; naming them lets you ask for them and build them (TouchDesigner). Format: the name in a bold white sans beside a 6-8 image collage, one second each, inside TouchDesigner window chrome. Eagle Eye family: name the family aesthetic before drawing it (for example gold-leaf geometric, manuscript ivory, 1-bit dithered star pattern); a 1-bit dither or receipt-paper texture of the star pattern in light gold on ivory works at small sizes and in one colour for empty states and video backgrounds; use the label-plus-collage card as the style picker in the logo and palette walkthrough with Tyler."
+  decided_where: "fleet#18945 (Tyler 12-26: Eagle Eye product family UI/UX upgrade; reels into the kit, read with a vision model)"
+  last_checked: '2026-12-26'
+  owner: architect
+  how: copy
+  tags: [ui, brand, eagle eye, eagle-eye-family, reel, aesthetics, texture, dither, touchdesigner, style picker, b-roll]
+  ring: trial
+  role: prior_art
 rings:
   adopt: in production use, the default
   trial: being proven on a real task
