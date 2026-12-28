@@ -2,7 +2,7 @@
 
 # Automatic campaigns
 
-For letters and follow-ups a program writes and sends: copy, order, pace, the inbox. 20 plays, 56 more entries. In a terminal: `python3 tools/kit group campaigns`.
+For letters and follow-ups a program writes and sends: copy, order, pace, the inbox. 21 plays, 56 more entries. In a terminal: `python3 tools/kit group campaigns`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -21,6 +21,7 @@ For letters and follow-ups a program writes and sends: copy, order, pace, the in
 - **A slow pace and a hard stop** (opinion): Write to 10 to 15 new people per mailbox a day, pause the mailbox at 2% bounces and the domain at the first complaint.
 - **Your own domain, plain text, one link** (opinion): Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
 - **A fact in place of every adjective** (opinion): Replace every adjective about yourself with one fact the reader can check.
+- **Show that you already do this job, never say you are qualified** (opinion): Open with one sentence about the same work you run or built, then your finding in their product, then one question.
 - **One reader, one point, one decision** (first-hand): Pick the one fact that matters most to this reader and ask them for one decision.
 - **The words you would say aloud** (measured): Write each sentence the way you would say it to a friend, and keep only the technical words this reader uses too.
 - **Cut everything before the point** (opinion): Delete the greeting phrase, the apology and every word whose loss changes nothing.
@@ -259,6 +260,22 @@ For letters and follow-ups a program writes and sends: copy, order, pace, the in
 **Worth:** opinion. Hopkins said it in 1923 from sales results, today's copywriters say it too, and nobody tested it on job mail. A number only helps when this reader knows what is normal, and when you can explain it in an interview.
 
 **Source:** <https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html> · <https://marketingexamples.com/copywriting/tips>
+
+### Show that you already do this job, never say you are qualified
+`copy-show-qualified-by-what-you-run`
+
+**Use it when:** The reader hires for work you already do, and the resume does not show it well enough.
+
+**The rule:** Open with one sentence about the same work you run or built, then your finding in their product, then one question.
+
+**Example** (our own text):
+> For a job on coding agents: I build and run {what} every day: {what it does}, and {how it is checked}.
+> For a job on voice agents: At {company} I built {the part of the product} and cut {the problem} from {N} to {M}.
+> Then: {your finding in their product}. {One question they can answer in a line}
+
+**Worth:** opinion. Nobody tested this order. Take only the half that fits the job and at most one number about yourself; where the finding already proves it, take none. Each person at one company gets other words. A sentence you cannot explain in an interview does not go in.
+
+**Source:** <https://marketingexamples.com/copywriting/tips>
 
 ### One reader, one point, one decision
 `copy-one-reader-one-point`
