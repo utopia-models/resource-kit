@@ -2,7 +2,7 @@
 
 # Recruiters and introductions
 
-For recruiters, referrals, introductions, and the calls they lead to. 13 plays, 19 more entries. In a terminal: `python3 tools/kit group recruiters`.
+For recruiters, referrals, introductions, and the calls they lead to. 14 plays, 19 more entries. In a terminal: `python3 tools/kit group recruiters`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -17,6 +17,7 @@ For recruiters, referrals, introductions, and the calls they lead to. 13 plays, 
 - **The first channel depends on the reader** (opinion): Write to founders and managers by email, to recruiters on LinkedIn, and meet engineers first where their work is public.
 - **After a reply: answer first, then offer times** (opinion): Answer the same day, their question first in two lines, then offer two or three times in their time zone.
 - **After a no or a not now** (first-hand): After a no send one thank-you and stop until something real has changed; after a not now ask for a month and come back then with news.
+- **Show that you already do this job, never say you are qualified** (opinion): Open with one sentence about the same work you run or built, then your finding in their product, then one question.
 - **The monthly post on Hacker News, 15 minutes** (first-hand): Post in each month's Who wants to be hired thread, name your exact tools, use a separate address, and never run a stranger's test on your own computer.
 
 ## The plays
@@ -202,6 +203,22 @@ For recruiters, referrals, introductions, and the calls they lead to. 13 plays, 
 **Worth:** first-hand. One person was hired after a not now and a rejection, and not as an engineer. We found no engineer's published text for this.
 
 **Source:** <https://thepostcards.substack.com/p/one-year-working-in-a-startup>
+
+### Show that you already do this job, never say you are qualified
+`copy-show-qualified-by-what-you-run`
+
+**Use it when:** The reader hires for work you already do, and the resume does not show it well enough.
+
+**The rule:** Open with one sentence about the same work you run or built, then your finding in their product, then one question.
+
+**Example** (our own text):
+> For a job on coding agents: I build and run {what} every day: {what it does}, and {how it is checked}.
+> For a job on voice agents: At {company} I built {the part of the product} and cut {the problem} from {N} to {M}.
+> Then: {your finding in their product}. {One question they can answer in a line}
+
+**Worth:** opinion. Nobody tested this order. Take only the half that fits the job and at most one number about yourself; where the finding already proves it, take none. Each person at one company gets other words. A sentence you cannot explain in an interview does not go in.
+
+**Source:** <https://marketingexamples.com/copywriting/tips>
 
 ### The monthly post on Hacker News, 15 minutes
 `mkt-who-wants-to-be-hired`

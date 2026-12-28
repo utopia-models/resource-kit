@@ -14644,6 +14644,34 @@ entries:
   owner: architect
   ring: trial
   role: copied_design
+- id: copy-show-qualified-by-what-you-run
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns, recruiters]
+  target: "Show that you already do this job, never say you are qualified"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://marketingexamples.com/copywriting/tips"
+  copy: "Open with one sentence about the same work you run or built, then your finding in their product, then one question."
+  play:
+    use_when: "The reader hires for work you already do, and the resume does not show it well enough."
+    example: |
+      For a job on coding agents: I build and run {what} every day: {what it does}, and {how it is checked}.
+      For a job on voice agents: At {company} I built {the part of the product} and cut {the problem} from {N} to {M}.
+      Then: {your finding in their product}. {One question they can answer in a line}
+    example_from: "our own text"
+    worth: opinion
+    letter: true
+    weakness: "Nobody tested this order. Take only the half that fits the job and at most one number about yourself; where the finding already proves it, take none. Each person at one company gets other words. A sentence you cannot explain in an interview does not go in."
+  tags: [copywriting, proof, qualified, ai agents, voice agents, first sentence]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: every outreach shows the agent experience, the resume stays as it is)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
 - id: copy-one-reader-one-point
   domain: outbound
   feeds: [hunts]
