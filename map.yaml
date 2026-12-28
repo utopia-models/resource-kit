@@ -14815,6 +14815,224 @@ entries:
   owner: architect
   ring: trial
   role: copied_design
+- id: mkt-build-on-their-product
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing, hermes]
+  target: "Build one small thing on the product of the company you want"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://x.com/acoyfellow/status/2045265136143765924"
+    - "https://x.com/irvinebroque/status/2125731138757181574"
+    - "https://dev.to/opensauced/how-open-source-landed-me-a-job-in-a-yc-company-50ck"
+  copy: "Build something small and working on the company's product in two to four days, and send it the same day to a named engineer there."
+  play:
+    use_when: "A company you want has a product you can use."
+    example: |
+      Cloudflare shipped a pile of agent primitives during agents week.. time to start exploring with them! I wanted to see if I could wire a bunch together in one small example
+    example_from: "Jordan Coeyman on X, April 2026, first lines; Cloudflare wrote to them and they joined about five weeks after the post"
+    worth: first-hand
+    weakness: "Several people were hired this way, some with fewer than 700 followers. All are winners telling their story, most from one company that is known for it. Nobody counts those who built something and heard nothing."
+  tags: [proof of work, demo, portfolio, get hired, x]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: mkt-number-in-the-title
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing]
+  target: "A launch title: one concrete thing and one number"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://news.ycombinator.com/item?id=47224295"
+    - "https://news.ycombinator.com/item?id=46946705"
+    - "https://demegire.com/blog/show-hn-front-page"
+  copy: "Title a launch with what you made and one number in plain words, and put your findings in the text below."
+  play:
+    use_when: "You post on Hacker News, X or LinkedIn."
+    example: |
+      4 points: Building an AI voice agent from scratch
+      570 points: Show HN: I built a sub-500ms latency voice agent from scratch
+    example_from: "Nick Tikhonov, the same article posted twice three weeks apart, 2026"
+    worth: first-hand
+    weakness: "Luck changed as well as the title. In a count of 11,970 Show HN posts those with 300 or more words of text reached the front page in 9.3% of cases, those without in 2.8%; careful authors may simply write more."
+  tags: [show hn, launch, headline, hacker news]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: mkt-launch-is-a-lottery
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing]
+  target: "A launch is a lottery ticket, a direct mail is not"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://demegire.com/blog/show-hn-front-page"
+    - "https://jakequist.com/articles/show-hn-2026/"
+  copy: "Launch once, expect nothing from it, and send the same work directly to the people you made it for."
+  play:
+    use_when: "You plan to be found through a launch."
+    example: |
+      Of 20 launches about one reaches the front page. The link to your write-up goes into every mail, whatever happens to the launch.
+    example_from: "our own text"
+    worth: measured
+    weakness: "Counted, not tested: 4.88% of 11,970 Show HN posts reached the front page in late 2026, and about 1 in 132 tools for AI agents reached 100 points. Being on the front page is not the same as getting a job."
+  tags: [show hn, launch, odds, hacker news]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: mkt-write-up-one-fault
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing, hermes]
+  target: "One write-up about one narrow fault, with numbers"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://news.ycombinator.com/item?id=35200190"
+    - "https://news.ycombinator.com/item?id=41656015"
+  copy: "Write one article about a single fault you measured and repaired, and use it as the link in your mails."
+  play:
+    use_when: "You have built something and want it to work for you longer."
+    example: |
+      Why our voice agent talked over callers in 9 of 50 test calls, and the 40 lines that stopped it
+    example_from: "our own text, with made-up numbers"
+    worth: first-hand
+    weakness: "Some articles led straight to a job, others after years, and in the same discussion several people say theirs brought nothing. A blog as a habit takes too long for a search of a few weeks."
+  tags: [blog, technical writing, proof of work]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: mkt-one-page-half-a-day
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing]
+  target: "One page, half a day, then stop"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://dev.to/profydev/this-survey-among-60-hiring-managers-reveals-don-t-waste-your-time-on-a-react-portfolio-website-17ge"
+    - "https://news.ycombinator.com/item?id=20331663"
+  copy: "Make one plain page that shows, before anybody scrolls, what you build, one live thing with a number, and the job you want."
+  play:
+    use_when: "You want to polish your portfolio."
+    example: |
+      I build voice agents that let callers interrupt.
+      Call one now: {number}. It stops within {N} ms, measured over {N} calls.
+      I wrote the interruption handling and the tests. Looking for a remote engineering job.
+    example_from: "our own text"
+    worth: opinion
+    weakness: "In a small survey of recruiters and leads a missing site rarely hurt and a broken or ugly one did. The publisher sells courses. We found few people hired because of a page."
+  tags: [portfolio, personal site, landing page]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: mkt-who-wants-to-be-hired
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing, recruiters]
+  target: "The monthly post on Hacker News, 15 minutes"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://news.ycombinator.com/item?id=36160198"
+    - "https://news.ycombinator.com/item?id=50372294"
+  copy: "Post in each month's Who wants to be hired thread, name your exact tools, use a separate address, and never run a stranger's test on your own computer."
+  play:
+    use_when: "The first working day of a month."
+    example: |
+      Location: {place}. Remote: yes. Technologies: Python, FastAPI, LiveKit, Postgres, AWS.
+      I build AI agents that answer phone calls. Last result: {one number}. Demo: {link}. Looking for a full-time remote job.
+    example_from: "our own text"
+    worth: first-hand
+    weakness: "Dozens of people say they were hired there between 2014 and 2025. In December 2026 there were 904 people wanting work and 225 jobs. Most answers now are spam, and one test contained malware."
+  tags: [hacker news, who wants to be hired, job search]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: mkt-post-looking-for-work
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [marketing]
+  target: "A post that gives the reader one thing to do"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://alliofftheladder.substack.com/p/my-layoff-post-got-me-22-client-leads"
+    - "https://news.ycombinator.com/item?id=49299734"
+  copy: "Say what you do, what you want, and one thing the reader can do in 30 seconds."
+  play:
+    use_when: "You tell your network that you are looking."
+    example: |
+      I build AI agents that answer phone calls, and I am looking for a remote engineering job. Do you know somebody whose company takes calls by hand today? Write their name in a comment, I will do the rest.
+    example_from: "our own text"
+    worth: first-hand
+    weakness: "One such post brought an engineer about ten recruiters and two remote jobs to talk about. The writer with the best numbers had 13,000 followers and sells services; small accounts should expect little."
+  tags: [linkedin, post, open to work]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: vid-the-thing-working-first
+  domain: personal_brand
+  feeds: [hunts]
+  groups: [video, marketing, hermes]
+  target: "The first five seconds show the thing working"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://x.com/mattsimpsn/status/2004677855201079502"
+    - "https://github.com/PennyroyalTea/gibberlink"
+  copy: "Open a proof video with the product doing its job, and keep it under 60 seconds."
+  play:
+    use_when: "You record a demo for a mail, a post or a page."
+    example: |
+      0 to 5 seconds: a caller interrupts and the agent stops.
+      5 to 20: the fault before the repair, with its number.
+      20 to 45: the repair, before and after.
+      End: the link, and one sentence on the job you want.
+      No logo, no life story.
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Our own plan. We found no engineer who credits a video with an interview, and no study of the first seconds. The clips that were seen most show a product, not a face."
+  tags: [demo video, short video, proof of work]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
 rings:
   adopt: in production use, the default
   trial: being proven on a real task

@@ -2,7 +2,7 @@
 
 # Hermes by hand
 
-For one person writes to one person: first messages, answers, follow-ups. 31 plays, 83 more entries. In a terminal: `python3 tools/kit group hermes`.
+For one person writes to one person: first messages, answers, follow-ups. 34 plays, 83 more entries. In a terminal: `python3 tools/kit group hermes`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -36,6 +36,9 @@ For one person writes to one person: first messages, answers, follow-ups. 31 pla
 - **Show that you used it instead of praising it** (opinion): Replace the compliment with something you noticed while using their product.
 - **Say what still does not work** (opinion): Give one honest limit next to your result, and no apology.
 - **Eight questions before you send** (opinion): Read the mail aloud and send it only when all eight answers are yes.
+- **Build one small thing on the product of the company you want** (first-hand): Build something small and working on the company's product in two to four days, and send it the same day to a named engineer there.
+- **One write-up about one narrow fault, with numbers** (first-hand): Write one article about a single fault you measured and repaired, and use it as the link in your mails.
+- **The first five seconds show the thing working** (opinion): Open a proof video with the product doing its job, and keep it under 60 seconds.
 
 ## The plays
 
@@ -498,6 +501,52 @@ For one person writes to one person: first messages, answers, follow-ups. 31 pla
 **Worth:** opinion. Put together from the other plays. A matched letter is a weaker signal now: on one job platform its link with callbacks fell by 51% once an AI wrote letters for everybody. The work you show counts more than the wording.
 
 **Source:** <https://marketingexamples.com/copywriting/tips> · <https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html>
+
+### Build one small thing on the product of the company you want
+`mkt-build-on-their-product`
+
+**Use it when:** A company you want has a product you can use.
+
+**The rule:** Build something small and working on the company's product in two to four days, and send it the same day to a named engineer there.
+
+**Example** (Jordan Coeyman on X, April 2026, first lines; Cloudflare wrote to them and they joined about five weeks after the post):
+> Cloudflare shipped a pile of agent primitives during agents week.. time to start exploring with them! I wanted to see if I could wire a bunch together in one small example
+
+**Worth:** first-hand. Several people were hired this way, some with fewer than 700 followers. All are winners telling their story, most from one company that is known for it. Nobody counts those who built something and heard nothing.
+
+**Source:** <https://x.com/acoyfellow/status/2045265136143765924> · <https://x.com/irvinebroque/status/2125731138757181574> · <https://dev.to/opensauced/how-open-source-landed-me-a-job-in-a-yc-company-50ck>
+
+### One write-up about one narrow fault, with numbers
+`mkt-write-up-one-fault`
+
+**Use it when:** You have built something and want it to work for you longer.
+
+**The rule:** Write one article about a single fault you measured and repaired, and use it as the link in your mails.
+
+**Example** (our own text, with made-up numbers):
+> Why our voice agent talked over callers in 9 of 50 test calls, and the 40 lines that stopped it
+
+**Worth:** first-hand. Some articles led straight to a job, others after years, and in the same discussion several people say theirs brought nothing. A blog as a habit takes too long for a search of a few weeks.
+
+**Source:** <https://news.ycombinator.com/item?id=35200190> · <https://news.ycombinator.com/item?id=41656015>
+
+### The first five seconds show the thing working
+`vid-the-thing-working-first`
+
+**Use it when:** You record a demo for a mail, a post or a page.
+
+**The rule:** Open a proof video with the product doing its job, and keep it under 60 seconds.
+
+**Example** (our own text):
+> 0 to 5 seconds: a caller interrupts and the agent stops.
+> 5 to 20: the fault before the repair, with its number.
+> 20 to 45: the repair, before and after.
+> End: the link, and one sentence on the job you want.
+> No logo, no life story.
+
+**Worth:** opinion. Our own plan. We found no engineer who credits a video with an interview, and no study of the first seconds. The clips that were seen most show a product, not a face.
+
+**Source:** <https://x.com/mattsimpsn/status/2004677855201079502> · <https://github.com/PennyroyalTea/gibberlink>
 
 ## Also on this shelf
 - `roosts-fin-guidance` [Intercom Fin Guidance](https://www.intercom.com/help/en/articles/13177409-customize-fin-ai-agent-tone-of-voice-and-answer-length)

@@ -2,7 +2,30 @@
 
 # Video
 
-For scripts, recording and editing. 0 plays, 34 more entries. In a terminal: `python3 tools/kit group video`.
+For scripts, recording and editing. 1 plays, 34 more entries. In a terminal: `python3 tools/kit group video`.
+
+## At a glance
+- **The first five seconds show the thing working** (opinion): Open a proof video with the product doing its job, and keep it under 60 seconds.
+
+## The plays
+
+### The first five seconds show the thing working
+`vid-the-thing-working-first`
+
+**Use it when:** You record a demo for a mail, a post or a page.
+
+**The rule:** Open a proof video with the product doing its job, and keep it under 60 seconds.
+
+**Example** (our own text):
+> 0 to 5 seconds: a caller interrupts and the agent stops.
+> 5 to 20: the fault before the repair, with its number.
+> 20 to 45: the repair, before and after.
+> End: the link, and one sentence on the job you want.
+> No logo, no life story.
+
+**Worth:** opinion. Our own plan. We found no engineer who credits a video with an interview, and no study of the first seconds. The clips that were seen most show a product, not a face.
+
+**Source:** <https://x.com/mattsimpsn/status/2004677855201079502> · <https://github.com/PennyroyalTea/gibberlink>
 
 ## Also on this shelf
 - `loom-video-prospecting-demo` [Loom (Atlassian) "video prospecting" - demo-built-for-their-site example](https://www.atlassian.com/blog/loom/video-prospecting)

@@ -2,7 +2,7 @@
 
 # Recruiters and introductions
 
-For recruiters, referrals, introductions, and the calls they lead to. 12 plays, 19 more entries. In a terminal: `python3 tools/kit group recruiters`.
+For recruiters, referrals, introductions, and the calls they lead to. 13 plays, 19 more entries. In a terminal: `python3 tools/kit group recruiters`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -17,6 +17,7 @@ For recruiters, referrals, introductions, and the calls they lead to. 12 plays, 
 - **The first channel depends on the reader** (opinion): Write to founders and managers by email, to recruiters on LinkedIn, and meet engineers first where their work is public.
 - **After a reply: answer first, then offer times** (opinion): Answer the same day, their question first in two lines, then offer two or three times in their time zone.
 - **After a no or a not now** (first-hand): After a no send one thank-you and stop until something real has changed; after a not now ask for a month and come back then with news.
+- **The monthly post on Hacker News, 15 minutes** (first-hand): Post in each month's Who wants to be hired thread, name your exact tools, use a separate address, and never run a stranger's test on your own computer.
 
 ## The plays
 
@@ -201,6 +202,21 @@ For recruiters, referrals, introductions, and the calls they lead to. 12 plays, 
 **Worth:** first-hand. One person was hired after a not now and a rejection, and not as an engineer. We found no engineer's published text for this.
 
 **Source:** <https://thepostcards.substack.com/p/one-year-working-in-a-startup>
+
+### The monthly post on Hacker News, 15 minutes
+`mkt-who-wants-to-be-hired`
+
+**Use it when:** The first working day of a month.
+
+**The rule:** Post in each month's Who wants to be hired thread, name your exact tools, use a separate address, and never run a stranger's test on your own computer.
+
+**Example** (our own text):
+> Location: {place}. Remote: yes. Technologies: Python, FastAPI, LiveKit, Postgres, AWS.
+> I build AI agents that answer phone calls. Last result: {one number}. Demo: {link}. Looking for a full-time remote job.
+
+**Worth:** first-hand. Dozens of people say they were hired there between 2014 and 2025. In December 2026 there were 904 people wanting work and 225 jobs. Most answers now are spam, and one test contained malware.
+
+**Source:** <https://news.ycombinator.com/item?id=36160198> · <https://news.ycombinator.com/item?id=50372294>
 
 ## Also on this shelf
 - `interview-recruiter-screen` [Recruiter phone screen: how strong candidates answer logistics, fit and process questions (Formation, Tech Interview Handbook, Qureshi)](https://formation.dev/blog/software-engineers-guide-to-common-recruiter-questions)

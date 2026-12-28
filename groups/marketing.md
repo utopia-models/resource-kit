@@ -2,7 +2,7 @@
 
 # Marketing
 
-For being found and believed: proof of work, posts, pages, persuasion. 9 plays, 83 more entries. In a terminal: `python3 tools/kit group marketing`.
+For being found and believed: proof of work, posts, pages, persuasion. 17 plays, 83 more entries. In a terminal: `python3 tools/kit group marketing`.
 
 ## At a glance
 - **Bring a real fault in their product and offer the fix** (first-hand): Say what you tried with their product, what broke, and that you would build the repair.
@@ -14,6 +14,14 @@ For being found and believed: proof of work, posts, pages, persuasion. 9 plays, 
 - **Cut everything before the point** (opinion): Delete the greeting phrase, the apology and every word whose loss changes nothing.
 - **Show that you used it instead of praising it** (opinion): Replace the compliment with something you noticed while using their product.
 - **Say what still does not work** (opinion): Give one honest limit next to your result, and no apology.
+- **Build one small thing on the product of the company you want** (first-hand): Build something small and working on the company's product in two to four days, and send it the same day to a named engineer there.
+- **A launch title: one concrete thing and one number** (first-hand): Title a launch with what you made and one number in plain words, and put your findings in the text below.
+- **A launch is a lottery ticket, a direct mail is not** (measured): Launch once, expect nothing from it, and send the same work directly to the people you made it for.
+- **One write-up about one narrow fault, with numbers** (first-hand): Write one article about a single fault you measured and repaired, and use it as the link in your mails.
+- **One page, half a day, then stop** (opinion): Make one plain page that shows, before anybody scrolls, what you build, one live thing with a number, and the job you want.
+- **The monthly post on Hacker News, 15 minutes** (first-hand): Post in each month's Who wants to be hired thread, name your exact tools, use a separate address, and never run a stranger's test on your own computer.
+- **A post that gives the reader one thing to do** (first-hand): Say what you do, what you want, and one thing the reader can do in 30 seconds.
+- **The first five seconds show the thing working** (opinion): Open a proof video with the product doing its job, and keep it under 60 seconds.
 
 ## The plays
 
@@ -148,6 +156,126 @@ For being found and believed: proof of work, posts, pages, persuasion. 9 plays, 
 **Worth:** opinion. Our own conclusion. Patrick McKenzie says not to apologise and not to play yourself down; that an open limit makes the rest easier to believe is not tested.
 
 **Source:** <https://www.kalzumeus.com/standing-invitation/>
+
+### Build one small thing on the product of the company you want
+`mkt-build-on-their-product`
+
+**Use it when:** A company you want has a product you can use.
+
+**The rule:** Build something small and working on the company's product in two to four days, and send it the same day to a named engineer there.
+
+**Example** (Jordan Coeyman on X, April 2026, first lines; Cloudflare wrote to them and they joined about five weeks after the post):
+> Cloudflare shipped a pile of agent primitives during agents week.. time to start exploring with them! I wanted to see if I could wire a bunch together in one small example
+
+**Worth:** first-hand. Several people were hired this way, some with fewer than 700 followers. All are winners telling their story, most from one company that is known for it. Nobody counts those who built something and heard nothing.
+
+**Source:** <https://x.com/acoyfellow/status/2045265136143765924> · <https://x.com/irvinebroque/status/2125731138757181574> · <https://dev.to/opensauced/how-open-source-landed-me-a-job-in-a-yc-company-50ck>
+
+### A launch title: one concrete thing and one number
+`mkt-number-in-the-title`
+
+**Use it when:** You post on Hacker News, X or LinkedIn.
+
+**The rule:** Title a launch with what you made and one number in plain words, and put your findings in the text below.
+
+**Example** (Nick Tikhonov, the same article posted twice three weeks apart, 2026):
+> 4 points: Building an AI voice agent from scratch
+> 570 points: Show HN: I built a sub-500ms latency voice agent from scratch
+
+**Worth:** first-hand. Luck changed as well as the title. In a count of 11,970 Show HN posts those with 300 or more words of text reached the front page in 9.3% of cases, those without in 2.8%; careful authors may simply write more.
+
+**Source:** <https://news.ycombinator.com/item?id=47224295> · <https://news.ycombinator.com/item?id=46946705> · <https://demegire.com/blog/show-hn-front-page>
+
+### A launch is a lottery ticket, a direct mail is not
+`mkt-launch-is-a-lottery`
+
+**Use it when:** You plan to be found through a launch.
+
+**The rule:** Launch once, expect nothing from it, and send the same work directly to the people you made it for.
+
+**Example** (our own text):
+> Of 20 launches about one reaches the front page. The link to your write-up goes into every mail, whatever happens to the launch.
+
+**Worth:** measured. Counted, not tested: 4.88% of 11,970 Show HN posts reached the front page in late 2026, and about 1 in 132 tools for AI agents reached 100 points. Being on the front page is not the same as getting a job.
+
+**Source:** <https://demegire.com/blog/show-hn-front-page> · <https://jakequist.com/articles/show-hn-2026/>
+
+### One write-up about one narrow fault, with numbers
+`mkt-write-up-one-fault`
+
+**Use it when:** You have built something and want it to work for you longer.
+
+**The rule:** Write one article about a single fault you measured and repaired, and use it as the link in your mails.
+
+**Example** (our own text, with made-up numbers):
+> Why our voice agent talked over callers in 9 of 50 test calls, and the 40 lines that stopped it
+
+**Worth:** first-hand. Some articles led straight to a job, others after years, and in the same discussion several people say theirs brought nothing. A blog as a habit takes too long for a search of a few weeks.
+
+**Source:** <https://news.ycombinator.com/item?id=35200190> · <https://news.ycombinator.com/item?id=41656015>
+
+### One page, half a day, then stop
+`mkt-one-page-half-a-day`
+
+**Use it when:** You want to polish your portfolio.
+
+**The rule:** Make one plain page that shows, before anybody scrolls, what you build, one live thing with a number, and the job you want.
+
+**Example** (our own text):
+> I build voice agents that let callers interrupt.
+> Call one now: {number}. It stops within {N} ms, measured over {N} calls.
+> I wrote the interruption handling and the tests. Looking for a remote engineering job.
+
+**Worth:** opinion. In a small survey of recruiters and leads a missing site rarely hurt and a broken or ugly one did. The publisher sells courses. We found few people hired because of a page.
+
+**Source:** <https://dev.to/profydev/this-survey-among-60-hiring-managers-reveals-don-t-waste-your-time-on-a-react-portfolio-website-17ge> · <https://news.ycombinator.com/item?id=20331663>
+
+### The monthly post on Hacker News, 15 minutes
+`mkt-who-wants-to-be-hired`
+
+**Use it when:** The first working day of a month.
+
+**The rule:** Post in each month's Who wants to be hired thread, name your exact tools, use a separate address, and never run a stranger's test on your own computer.
+
+**Example** (our own text):
+> Location: {place}. Remote: yes. Technologies: Python, FastAPI, LiveKit, Postgres, AWS.
+> I build AI agents that answer phone calls. Last result: {one number}. Demo: {link}. Looking for a full-time remote job.
+
+**Worth:** first-hand. Dozens of people say they were hired there between 2014 and 2025. In December 2026 there were 904 people wanting work and 225 jobs. Most answers now are spam, and one test contained malware.
+
+**Source:** <https://news.ycombinator.com/item?id=36160198> · <https://news.ycombinator.com/item?id=50372294>
+
+### A post that gives the reader one thing to do
+`mkt-post-looking-for-work`
+
+**Use it when:** You tell your network that you are looking.
+
+**The rule:** Say what you do, what you want, and one thing the reader can do in 30 seconds.
+
+**Example** (our own text):
+> I build AI agents that answer phone calls, and I am looking for a remote engineering job. Do you know somebody whose company takes calls by hand today? Write their name in a comment, I will do the rest.
+
+**Worth:** first-hand. One such post brought an engineer about ten recruiters and two remote jobs to talk about. The writer with the best numbers had 13,000 followers and sells services; small accounts should expect little.
+
+**Source:** <https://alliofftheladder.substack.com/p/my-layoff-post-got-me-22-client-leads> · <https://news.ycombinator.com/item?id=49299734>
+
+### The first five seconds show the thing working
+`vid-the-thing-working-first`
+
+**Use it when:** You record a demo for a mail, a post or a page.
+
+**The rule:** Open a proof video with the product doing its job, and keep it under 60 seconds.
+
+**Example** (our own text):
+> 0 to 5 seconds: a caller interrupts and the agent stops.
+> 5 to 20: the fault before the repair, with its number.
+> 20 to 45: the repair, before and after.
+> End: the link, and one sentence on the job you want.
+> No logo, no life story.
+
+**Worth:** opinion. Our own plan. We found no engineer who credits a video with an interview, and no study of the first seconds. The clips that were seen most show a product, not a face.
+
+**Source:** <https://x.com/mattsimpsn/status/2004677855201079502> · <https://github.com/PennyroyalTea/gibberlink>
 
 ## Also on this shelf
 - `skool-free-course-funnel` [Nate Herk - AI Automation Society free Skool group (about 492k) to AI Automation Society Plus ($129/mo); Charlie Morgan - Imperium Academy free Skool group (about 89k)](https://www.youtube.com/@nateherk)

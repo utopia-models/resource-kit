@@ -8,11 +8,11 @@ Design rules (the Eagle family look: palette, the woven-star mark, type): https:
 <!-- groups:start -->
 | Shelf | For | Plays | Entries |
 |---|---|---|---|
-| [Hermes by hand](groups/hermes.md) | one person writes to one person: first messages, answers, follow-ups | 31 | 114 |
+| [Hermes by hand](groups/hermes.md) | one person writes to one person: first messages, answers, follow-ups | 34 | 117 |
 | [Automatic campaigns](groups/campaigns.md) | letters and follow-ups a program writes and sends: copy, order, pace, the inbox | 20 | 76 |
-| [Recruiters and introductions](groups/recruiters.md) | recruiters, referrals, introductions, and the calls they lead to | 12 | 31 |
-| [Marketing](groups/marketing.md) | being found and believed: proof of work, posts, pages, persuasion | 9 | 92 |
-| [Video](groups/video.md) | scripts, recording and editing | 0 | 34 |
+| [Recruiters and introductions](groups/recruiters.md) | recruiters, referrals, introductions, and the calls they lead to | 13 | 32 |
+| [Marketing](groups/marketing.md) | being found and believed: proof of work, posts, pages, persuasion | 17 | 100 |
+| [Video](groups/video.md) | scripts, recording and editing | 1 | 35 |
 | [Building](groups/building.md) | the software, agents and tools we copy, fork or run | 0 | 320 |
 <!-- groups:end -->
 In a terminal: `python3 tools/kit group hermes` prints a shelf, `python3 tools/kit lookup "follow-up"` searches all of them.
