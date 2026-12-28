@@ -2,7 +2,7 @@
 
 # Automatic campaigns
 
-For letters and follow-ups a program writes and sends: copy, order, pace, the inbox. 10 plays, 56 more entries. In a terminal: `python3 tools/kit group campaigns`.
+For letters and follow-ups a program writes and sends: copy, order, pace, the inbox. 15 plays, 56 more entries. In a terminal: `python3 tools/kit group campaigns`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -15,6 +15,11 @@ For letters and follow-ups a program writes and sends: copy, order, pace, the in
 - **Two people at a small company, one after the other** (measured): At a company of about 30 people write to two, from different teams, on different days, with nothing in common but the job.
 - **Write as if they were the right person** (first-hand): Give the reader the job and two or three reasons instead of asking them who else to talk to.
 - **Plain beats polished** (first-hand): Take out every sentence that could stand in anybody's letter, because readers throw out mail that sounds machine-written.
+- **Give an in-house recruiter five facts about one job** (opinion): Write to a company's recruiter about one named job and give the five facts they pass on: job, day you applied, two needs you meet, one proof, work permission.
+- **No address from GitHub** (first-hand): Take an email address from the company's or the person's own site, never from commits or a GitHub profile.
+- **No warm-up network** (first-hand): Never connect a mailbox to a warm-up service, and switch the function off in every sending tool.
+- **A slow pace and a hard stop** (opinion): Write to 10 to 15 new people per mailbox a day, pause the mailbox at 2% bounces and the domain at the first complaint.
+- **Your own domain, plain text, one link** (opinion): Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
 
 ## The plays
 
@@ -157,6 +162,83 @@ For letters and follow-ups a program writes and sends: copy, order, pace, the in
 **Worth:** first-hand. Seven of the founders, managers and recruiters read say they drop mail with a machine tone. They cannot know how many such mails they missed, and one startup operator recommends such tools.
 
 **Source:** <https://news.ycombinator.com/item?id=37761045> · <https://posthog.com/newsletter/how-to-get-job-startup> · <https://nextplayso.substack.com/p/23-recruiters-from-top-startups-on>
+
+### Give an in-house recruiter five facts about one job
+`rec-one-job-five-facts`
+
+**Use it when:** The reader is a recruiter employed by the company.
+
+**The rule:** Write to a company's recruiter about one named job and give the five facts they pass on: job, day you applied, two needs you meet, one proof, work permission.
+
+**Example** (our own text):
+> Hi {name}, I applied for {job} on {date}: {link}.
+>
+> You ask for {need 1} and {need 2}. I did both at {company}: {one result}.
+>
+> I am authorized to work in {country} and need no sponsorship. Is there anything you need from me to move this forward?
+
+**Worth:** opinion. Recruiters say this gets a look. Engineers ranked mailing recruiters as useless or worse at small startups, so write to the founder or manager first there.
+
+**Source:** <https://nextplayso.substack.com/p/23-recruiters-from-top-startups-on> · <https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1>
+
+### No address from GitHub
+`out-addresses-not-from-github`
+
+**Use it when:** You look for an engineer's address.
+
+**The rule:** Take an email address from the company's or the person's own site, never from commits or a GitHub profile.
+
+**Example** (GitHub's Acceptable Use Policies, short quote):
+> You may not use information from the Service (whether scraped, collected through our API, or obtained otherwise) for spamming purposes, including for the purposes of sending unsolicited emails to users
+
+**Worth:** first-hand. This is the platform's own rule, and a GitHub employee says accounts are banned for it. It does not say whether one hand-written mail counts, and some engineers welcome one.
+
+**Source:** <https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies> · <https://news.ycombinator.com/item?id=47165084>
+
+### No warm-up network
+`box-no-warm-up-network`
+
+**Use it when:** You set up a mailbox or a sending tool, or a guide tells you to warm up first.
+
+**The rule:** Never connect a mailbox to a warm-up service, and switch the function off in every sending tool.
+
+**Example** (Spamhaus, Sender Guidelines, short quote):
+> Do not use warm-up services
+
+**Worth:** first-hand. The rule of two blocklists. Since September 2026 Validity lists a domain after one proven warm-up message, and time alone does not remove it. How much such a listing hurts delivery is not measured yet. Vendors who sell warm-up say the opposite.
+
+**Source:** <https://www.spamhaus.org/sender-guidelines/> · <https://lookup.validity.tools/listing-policy>
+
+### A slow pace and a hard stop
+`box-slow-pace-hard-stop`
+
+**Use it when:** A program sends for you.
+
+**The rule:** Write to 10 to 15 new people per mailbox a day, pause the mailbox at 2% bounces and the domain at the first complaint.
+
+**Example** (our own text):
+> Mailbox A, day 12: 12 new people, 9 follow-ups, 0 bounces, 0 complaints. Tomorrow: 12.
+
+**Worth:** opinion. The pace is our reading. Vendors stop at 25 to 30 mails a day with follow-ups, and copy each other. Google wants complaints below 0.10%; Spamhaus wants bounces below 5%. No provider names a safe number of cold mails.
+
+**Source:** <https://www.smartlead.ai/faq/daily-sending-limits> · <https://support.google.com/a/answer/81126?hl=en> · <https://www.spamhaus.org/sender-guidelines/>
+
+### Your own domain, plain text, one link
+`box-own-domain-plain-text`
+
+**Use it when:** You write 3 to 15 personal mails a day.
+
+**The rule:** Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
+
+**Example** (our own text):
+> {two or three short paragraphs}
+>
+> {Name}
+> {job title}, {one link}
+
+**Worth:** opinion. Google asks every sender for SPF or DKIM; set up both and DMARC. That tracking and attachments hurt is what several vendors report, without a clean test.
+
+**Source:** <https://support.google.com/a/answer/81126?hl=en> · <https://www.spamhaus.org/sender-guidelines/>
 
 ## Also on this shelf
 - `copy-doctrine` [COPY, NEVER INVENT doctrine](https://github.com/utopia-models/knowledge/blob/main/wi/registry/organization.yaml)

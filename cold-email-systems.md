@@ -22,8 +22,8 @@ stricter number.
 | Copy | From | Rule |
 |---|---|---|
 | Sender authentication | `cold-google-yahoo-sender-rules` | SPF, DKIM (2048-bit), DMARC at p=none or stricter and aligned, one-click unsubscribe, spam rate under 0.10%. |
-| Domains and inboxes | `cold-instantly-infrastructure`, `copy-fazio` lesson 093 | Never send from the main domain. Use 2-5 alternate domains with 2-3 person-named inboxes each. |
-| Warmup ramp | `cold-instantly-slow-ramp`, `copy-fazio` lessons 091, 283 | Warm for at least 2-3 weeks and raise volume only while seed placement holds. Pre-warmed inboxes skip the wait. |
+| Domains and inboxes | `box-own-domain-plain-text`; for sales campaigns `cold-instantly-infrastructure`, `copy-fazio` lesson 093 | A few personal letters go from your own mailbox on your main domain. A program sends from a subdomain, never from a lookalike domain (Spamhaus). The course's 2-5 alternate domains are out of date. |
+| No warm-up network | `box-no-warm-up-network`, `box-slow-pace-hard-stop` | Corrected 2026-12-28: no warm-up service and no pre-warmed inboxes; Spamhaus and Validity list domains for it. Start with a few real mails a day and add slowly. The course (lessons 091, 283) and `cold-instantly-slow-ramp` still say the opposite. |
 | Per-inbox cap | `copy-fazio` lesson 268, `vol-smartlead-per-mailbox-benchmark`, `vol-lemlist-instantly-mailbox-caps` | At most 20 cold sends per inbox per day (the course's number; vendors say 30). |
 | One bill for the whole stack | `cold-listkit-all-in-one` | One subscription priced by daily volume that provisions domains, inboxes and warmup (the course's agency stack). |
 
@@ -48,7 +48,7 @@ stricter number.
 ## 5. Sending engine
 | Copy | From | Rule |
 |---|---|---|
-| Hosted platforms | `cold-smartlead-platform` (course lesson 274), `cold-instantly-platform`, `cold-lemlist-platform` | What a sender does: inbox rotation, warmup, sequences, one reply inbox. |
+| Hosted platforms | `cold-smartlead-platform` (course lesson 274), `cold-instantly-platform`, `cold-lemlist-platform` | What a sender does: inbox rotation, sequences, one reply inbox. Its warm-up function stays off (`box-no-warm-up-network`). |
 | Self-hosted (no per-send fee) | `cold-listmonk-campaigns` (AGPL, run), `cold-postal-mta` (MIT, run) | listmonk is the campaign queue and Postal is the delivery layer. Suppression and the cold-email rules above are ours to enforce. |
 | Campaign logic to copy into Eagle Eye | `cold-mautic-sequences`, `cold-mailwizz-platform` | Triggers, delays, stop-on-reply and per-server send quotas. Copy the design only. |
 

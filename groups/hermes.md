@@ -2,7 +2,7 @@
 
 # Hermes by hand
 
-For one person writes to one person: first messages, answers, follow-ups. 13 plays, 83 more entries. In a terminal: `python3 tools/kit group hermes`.
+For one person writes to one person: first messages, answers, follow-ups. 24 plays, 83 more entries. In a terminal: `python3 tools/kit group hermes`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -18,6 +18,17 @@ For one person writes to one person: first messages, answers, follow-ups. 13 pla
 - **Write as if they were the right person** (first-hand): Give the reader the job and two or three reasons instead of asking them who else to talk to.
 - **Plain beats polished** (first-hand): Take out every sentence that could stand in anybody's letter, because readers throw out mail that sounds machine-written.
 - **Be known by your work before you write** (first-hand): Land one small useful change in their open code first, then mention it in the message as a plain fact.
+- **People who know your work come first** (measured): List twenty former colleagues, clients and open-source contacts, look up where they work now, and write to them before you write to strangers.
+- **An introduction request that can be forwarded untouched** (first-hand): Write one new mail your friend can forward without changing a word: who you are, one proof with a link, why this person, one ask.
+- **A stranger gets a question before a request for a referral** (first-hand): Ask somebody you do not know one real question about their work, and ask for a referral only after they have answered.
+- **Give an in-house recruiter five facts about one job** (opinion): Write to a company's recruiter about one named job and give the five facts they pass on: job, day you applied, two needs you meet, one proof, work permission.
+- **The first channel depends on the reader** (opinion): Write to founders and managers by email, to recruiters on LinkedIn, and meet engineers first where their work is public.
+- **A second channel once, after two weeks** (opinion): If a mail and one follow-up stay silent for two weeks, use one other channel once with a different, shorter text, and then stop.
+- **No address from GitHub** (first-hand): Take an email address from the company's or the person's own site, never from commits or a GitHub profile.
+- **Ask in public while the founder is there** (first-hand): When a founder answers comments under their own launch or news, say one useful thing and ask there whether they are hiring.
+- **After a reply: answer first, then offer times** (opinion): Answer the same day, their question first in two lines, then offer two or three times in their time zone.
+- **After a no or a not now** (first-hand): After a no send one thank-you and stop until something real has changed; after a not now ask for a month and come back then with news.
+- **Your own domain, plain text, one link** (opinion): Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
 
 ## The plays
 
@@ -202,6 +213,173 @@ For one person writes to one person: first messages, answers, follow-ups. 13 pla
 **Worth:** first-hand. Five open-source companies say they hired contributors, but most of those accounts date from 2022, before the flood of machine-written changes. A founder ranks a change made only to stand out below one from a real user.
 
 **Source:** <https://x.com/tejasmanohar/status/1316582016633106434> · <https://news.ycombinator.com/item?id=32862672>
+
+### People who know your work come first
+`rec-people-who-know-your-work`
+
+**Use it when:** You start a search, or a company you want has nobody you know.
+
+**The rule:** List twenty former colleagues, clients and open-source contacts, look up where they work now, and write to them before you write to strangers.
+
+**Example** (our own text):
+> Hi {name}, we worked together on {project} in {year}. I am looking for a remote engineering job and saw that you are at {company} now. Is your team one you would join again?
+
+**Worth:** measured. About 500 engineers ranked the ways in: a referral from somebody they know was best overall, one from a stranger harmed more than it helped at small startups. They chose to answer, and the site sells interview practice. Loose acquaintances with about 10 shared contacts led to more new jobs than close friends in a very large LinkedIn experiment.
+
+**Source:** <https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1> · <https://news.mit.edu/2022/weak-ties-linkedin-employment-0915>
+
+### An introduction request that can be forwarded untouched
+`rec-forwardable-introduction`
+
+**Use it when:** Somebody you know knows a founder, a manager or an investor you want to reach.
+
+**The rule:** Write one new mail your friend can forward without changing a word: who you are, one proof with a link, why this person, one ask.
+
+**Example** (our own text):
+> Subject: Intro to {founder} at {company}?
+>
+> Hi {friend}, would you be comfortable asking {founder} if they are open to a short chat? You can just forward this.
+>
+> I build AI agents and voice systems. Most recently I {one result}, which you can try here: {link}. {Company} is working on {specific thing}, and I have solved {closest problem}. I would like to ask whether they need help with it now.
+>
+> If you do not know them well enough, no problem at all.
+
+**Worth:** first-hand. Two founders describe what they forward themselves. Nobody measured it. They disagree on whether to address the friend or the final reader.
+
+**Source:** <https://waseem.substack.com/p/forwardable-email> · <https://www.alexiskold.net/2015/06/24/how-to-write-a-forwardable-introduction-email/>
+
+### A stranger gets a question before a request for a referral
+`rec-question-before-referral`
+
+**Use it when:** An engineer at the company does not know you.
+
+**The rule:** Ask somebody you do not know one real question about their work, and ask for a referral only after they have answered.
+
+**Example** (our own text):
+> Hi {name}, I build voice agents too. When a caller talks over your agent, do you stop the sentence or finish it? We ended up stopping at the next word: {link}.
+
+**Worth:** first-hand. Insiders say so, and engineers ranked a stranger's referral as harmful at small startups. One engineer reports 20 referrals from direct requests, mostly at very large companies, so it can work there.
+
+**Source:** <https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1>
+
+### Give an in-house recruiter five facts about one job
+`rec-one-job-five-facts`
+
+**Use it when:** The reader is a recruiter employed by the company.
+
+**The rule:** Write to a company's recruiter about one named job and give the five facts they pass on: job, day you applied, two needs you meet, one proof, work permission.
+
+**Example** (our own text):
+> Hi {name}, I applied for {job} on {date}: {link}.
+>
+> You ask for {need 1} and {need 2}. I did both at {company}: {one result}.
+>
+> I am authorized to work in {country} and need no sponsorship. Is there anything you need from me to move this forward?
+
+**Worth:** opinion. Recruiters say this gets a look. Engineers ranked mailing recruiters as useless or worse at small startups, so write to the founder or manager first there.
+
+**Source:** <https://nextplayso.substack.com/p/23-recruiters-from-top-startups-on> · <https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1>
+
+### The first channel depends on the reader
+`out-first-channel-by-reader`
+
+**Use it when:** You know who you want to reach and choose where.
+
+**The rule:** Write to founders and managers by email, to recruiters on LinkedIn, and meet engineers first where their work is public.
+
+**Example** (our own text, under LinkedIn's 200 characters):
+> Hi {name}, I applied for {job}. I built {one thing} and it {one result}. Is there anything you need from me?
+
+**Worth:** opinion. No study compares channels for people looking for a job. In sales data HR people answered most on LinkedIn (10.9%) and founders less (6.4%). A free LinkedIn account has three notes a month, and LinkedIn forbids software that acts on its site.
+
+**Source:** <https://belkins.io/blog/linkedin-outreach-study> · <https://wellfound.com/blog/how-to-cold-email-a-startup-founder-for-a-job>
+
+### A second channel once, after two weeks
+`out-second-channel-once`
+
+**Use it when:** Somebody has not answered two mails.
+
+**The rule:** If a mail and one follow-up stay silent for two weeks, use one other channel once with a different, shorter text, and then stop.
+
+**Example** (our own text):
+> Hi {name}, I build voice agents. I measured how your demo handles interruptions and wrote it up. Glad to share it if useful.
+
+**Worth:** opinion. The days are our own pick. A hiring columnist called three contacts within two weeks two too many. Vendors report more replies with two channels, but they put the extra step where they hope most.
+
+**Source:** <https://web.archive.org/web/2023/https://www.askamanager.org/2015/05/reaching-out-to-an-employer-multiple-times-after-applying-i-ended-my-last-job-on-bad-terms-and-more.html> · <https://smirnovartem.com/blog/multichannel-outreach-data>
+
+### No address from GitHub
+`out-addresses-not-from-github`
+
+**Use it when:** You look for an engineer's address.
+
+**The rule:** Take an email address from the company's or the person's own site, never from commits or a GitHub profile.
+
+**Example** (GitHub's Acceptable Use Policies, short quote):
+> You may not use information from the Service (whether scraped, collected through our API, or obtained otherwise) for spamming purposes, including for the purposes of sending unsolicited emails to users
+
+**Worth:** first-hand. This is the platform's own rule, and a GitHub employee says accounts are banned for it. It does not say whether one hand-written mail counts, and some engineers welcome one.
+
+**Source:** <https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies> · <https://news.ycombinator.com/item?id=47165084>
+
+### Ask in public while the founder is there
+`out-public-answer-to-a-founder`
+
+**Use it when:** A company you want is on the front page of Hacker News or has just launched.
+
+**The rule:** When a founder answers comments under their own launch or news, say one useful thing and ask there whether they are hiring.
+
+**Example** (RangerScience on Hacker News, 2017, the whole message; they were hired about two months later):
+> Are you hiring?
+
+**Worth:** first-hand. One case, told by the person hired. Nobody counts the questions that got no answer. The timing carried it.
+
+**Source:** <https://news.ycombinator.com/item?id=15650313> · <https://news.ycombinator.com/item?id=36161065>
+
+### After a reply: answer first, then offer times
+`out-answer-the-same-day`
+
+**Use it when:** Somebody has answered your mail.
+
+**The rule:** Answer the same day, their question first in two lines, then offer two or three times in their time zone.
+
+**Example** (our own text):
+> Short answer: {one or two lines}. It is easier to show than to write. I am free Wednesday 10:00 to 12:00 or Thursday 15:00 to 17:00 your time. If one suits, I will send the invite.
+
+**Worth:** opinion. Nobody measured how a candidate's speed changes the result. In the published exchanges founders answered within minutes or a day and named one time in a few words.
+
+**Source:** <https://www.coldemails.world/hall-of-fame> · <https://sriramk.com/coldemail>
+
+### After a no or a not now
+`out-after-a-no`
+
+**Use it when:** They said no, or not at the moment.
+
+**The rule:** After a no send one thank-you and stop until something real has changed; after a not now ask for a month and come back then with news.
+
+**Example** (our own text):
+> Understood, thank you for telling me. Would it be all right if I write again in {month}?
+
+**Worth:** first-hand. One person was hired after a not now and a rejection, and not as an engineer. We found no engineer's published text for this.
+
+**Source:** <https://thepostcards.substack.com/p/one-year-working-in-a-startup>
+
+### Your own domain, plain text, one link
+`box-own-domain-plain-text`
+
+**Use it when:** You write 3 to 15 personal mails a day.
+
+**The rule:** Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
+
+**Example** (our own text):
+> {two or three short paragraphs}
+>
+> {Name}
+> {job title}, {one link}
+
+**Worth:** opinion. Google asks every sender for SPF or DKIM; set up both and DMARC. That tracking and attachments hurt is what several vendors report, without a clean test.
+
+**Source:** <https://support.google.com/a/answer/81126?hl=en> · <https://www.spamhaus.org/sender-guidelines/>
 
 ## Also on this shelf
 - `roosts-fin-guidance` [Intercom Fin Guidance](https://www.intercom.com/help/en/articles/13177409-customize-fin-ai-agent-tone-of-voice-and-answer-length)

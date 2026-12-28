@@ -2,11 +2,12 @@
 
 # Marketing
 
-For being found and believed: proof of work, posts, pages, persuasion. 2 plays, 83 more entries. In a terminal: `python3 tools/kit group marketing`.
+For being found and believed: proof of work, posts, pages, persuasion. 3 plays, 83 more entries. In a terminal: `python3 tools/kit group marketing`.
 
 ## At a glance
 - **Bring a real fault in their product and offer the fix** (first-hand): Say what you tried with their product, what broke, and that you would build the repair.
 - **Be known by your work before you write** (first-hand): Land one small useful change in their open code first, then mention it in the message as a plain fact.
+- **Ask in public while the founder is there** (first-hand): When a founder answers comments under their own launch or news, say one useful thing and ask there whether they are hiring.
 
 ## The plays
 
@@ -37,6 +38,20 @@ For being found and believed: proof of work, posts, pages, persuasion. 2 plays, 
 **Worth:** first-hand. Five open-source companies say they hired contributors, but most of those accounts date from 2022, before the flood of machine-written changes. A founder ranks a change made only to stand out below one from a real user.
 
 **Source:** <https://x.com/tejasmanohar/status/1316582016633106434> · <https://news.ycombinator.com/item?id=32862672>
+
+### Ask in public while the founder is there
+`out-public-answer-to-a-founder`
+
+**Use it when:** A company you want is on the front page of Hacker News or has just launched.
+
+**The rule:** When a founder answers comments under their own launch or news, say one useful thing and ask there whether they are hiring.
+
+**Example** (RangerScience on Hacker News, 2017, the whole message; they were hired about two months later):
+> Are you hiring?
+
+**Worth:** first-hand. One case, told by the person hired. Nobody counts the questions that got no answer. The timing carried it.
+
+**Source:** <https://news.ycombinator.com/item?id=15650313> · <https://news.ycombinator.com/item?id=36161065>
 
 ## Also on this shelf
 - `skool-free-course-funnel` [Nate Herk - AI Automation Society free Skool group (about 492k) to AI Automation Society Plus ($129/mo); Charlie Morgan - Imperium Academy free Skool group (about 89k)](https://www.youtube.com/@nateherk)

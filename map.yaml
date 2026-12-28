@@ -4272,13 +4272,13 @@ entries:
   evidence: read
   how: copy
   tags: [outbound, doc, hunts]
-  ring: adopt
+  ring: hold
   role: copied_design
   pointers:
     docs: https://instantly.ai/blog/slow-ramp-plan-for-new-cold-email-domains-deliverability/
   what_we_copy: 'Per inbox per day: days 1-3 warmup only; days 4-7 10-18; days 8-14 20-28; day 15-28 cap 30. Advance only while seed placement is 80% or better; add inboxes across domains rather than exceed
     30. DMARC starts p=none with reporting. New domains need 14 days minimum, 21-28 safer.'
-  caveat: vendor numbers, not independent research; the page's own checklist and FAQ differ slightly. The job-search tenant needs under 10 sends a day, so one warmed inbox is enough
+  caveat: Corrected 2026-12-28 (box-no-warm-up-network), leave out every warm-up step, two blocklists list domains for it. The schedule is withdrawn. vendor numbers, not independent research; the page's own checklist and FAQ differ slightly. The job-search tenant needs under 10 sends a day, so one warmed inbox is enough
   decided_where: fleet#6125
   last_checked: 2026-11-29
   owner: architect
@@ -4299,7 +4299,7 @@ entries:
     - https://postmaster.google.com
   what_we_copy: 'Primary source for deliverability: SPF and DKIM (1024-bit or longer, 2048 recommended), DMARC at least p=none and aligned, spam rate under 0.30% (Google advises under 0.10%), one-click
     unsubscribe, honor unsubscribes within 2 days (Yahoo). Check Postmaster Tools for each sending domain.'
-  caveat: formally binds senders over 5,000 a day to Gmail; below that it is still the standard to meet. Microsoft's Outlook rules not read this pass
+  caveat: Corrected 2026-12-28, below 5,000 mails a day Google and Yahoo ask for SPF or DKIM, not all of it; Google refuses more mail of large senders that fail since November 2025. For Microsoft see vol-bulk-sender-thresholds-google-microsoft-yahoo. formally binds senders over 5,000 a day to Gmail; below that it is still the standard to meet. Microsoft's Outlook rules not read this pass
   decided_where: fleet#6125
   last_checked: 2026-11-29
   owner: architect
@@ -5183,12 +5183,12 @@ entries:
   evidence: read
   how: copy
   tags: [outbound, cold email, cold email infrastructure, deliverability, domains, inboxes, warmup, inbox rotation, reply handling, doc, hunts]
-  ring: trial
+  ring: hold
   role: copied_design
   pointers:
     docs: https://instantly.ai/blog/cold-email-infrastructure/
   what_we_copy: 'Infrastructure checklist: SPF/DKIM/DMARC on 2-5 alternate domains (never the main domain), 2-3 person-named inboxes per domain (john@, not sales@), a custom tracking CNAME, 4-6 weeks warmup, rotate sends across inboxes, about 30 cold a day per fully warmed inbox with warmup counted in the cap, inbox-placement test before each campaign, bounce under 2-3%, and a reply router (interested to CRM/booking, later to nurture, unsubscribe and not-interested suppressed).'
-  caveat: vendor guide that sells its own DFY setup; the per-inbox cap differs from cold-instantly-slow-ramp and Fazio lesson 268 (20/day), so use the lower number
+  caveat: Corrected 2026-12-28 (box-no-warm-up-network), leave out every warm-up step, two blocklists list domains for it. Personal letters go from the main domain; Spamhaus also warns against lookalike domains, use a subdomain. vendor guide that sells its own DFY setup; the per-inbox cap differs from cold-instantly-slow-ramp and Fazio lesson 268 (20/day), so use the lower number
   decided_where: ask 5506 (UTO-14287)
   last_checked: 2026-12-11
   owner: architect
@@ -12467,7 +12467,7 @@ entries:
     volume "because Gmail allows 2,000".
 
     '
-- caveat: Thresholds are written for bulk senders; for small senders they are guidance on what mailbox
+- caveat: Corrected 2026-12-28, Microsoft now also rejects such mail (error 5.7.515), not only Junk; Google's rules cover personal Gmail accounts, not Workspace, and a sender once counted as bulk stays one. Thresholds are written for bulk senders; for small senders they are guidance on what mailbox
     providers watch. Complaint rate is only visible in Postmaster Tools at volume. Extends cold-google-yahoo-sender-rules
     with the 5,000 definitions, 7-day recovery and Microsoft rules.
   decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
@@ -12523,7 +12523,7 @@ entries:
     a hunt card.
 
     '
-- caveat: Vendor guidance and vendor data, with an incentive to sell more mailboxes. Platform median describes
+- caveat: Corrected 2026-12-28 (box-no-warm-up-network), leave out every warm-up step, two blocklists list domains for it. The numbers stand. Vendor guidance and vendor data, with an incentive to sell more mailboxes. Platform median describes
     real usage, not what is safe. Page shows no separate publication date.
   decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
   domain: outbound
@@ -12573,7 +12573,7 @@ entries:
     24 upper quartile) with no mailbox past 30. Stop at bounce above 2%.
 
     '
-- caveat: Vendor help pages, written to keep customers deliverable, not independent studies. lemlist numbers
+- caveat: Corrected 2026-12-28 (box-no-warm-up-network), leave out every warm-up step, two blocklists list domains for it. The caps stand, the warm-up score does not. Vendor help pages, written to keep customers deliverable, not independent studies. lemlist numbers
     are for Gmail/Google Workspace; Instantly 20 applies to its own AirMail mailboxes only.
   decided_where: Tyler 2026-12-11 ~12:50 Cairo card critique (weak cards, no kit); kit upgrade task
   domain: outbound
@@ -14204,6 +14204,412 @@ entries:
     worth: first-hand
     weakness: "Five open-source companies say they hired contributors, but most of those accounts date from 2022, before the flood of machine-written changes. A founder ranks a change made only to stand out below one from a real user."
   tags: [open source, pull request, proof of work, contributor]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: rec-people-who-know-your-work
+  domain: outbound
+  feeds: [hunts]
+  groups: [recruiters, hermes]
+  target: "People who know your work come first"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1"
+    - "https://news.mit.edu/2022/weak-ties-linkedin-employment-0915"
+  copy: "List twenty former colleagues, clients and open-source contacts, look up where they work now, and write to them before you write to strangers."
+  play:
+    use_when: "You start a search, or a company you want has nobody you know."
+    example: |
+      Hi {name}, we worked together on {project} in {year}. I am looking for a remote engineering job and saw that you are at {company} now. Is your team one you would join again?
+    example_from: "our own text"
+    worth: measured
+    weakness: "About 500 engineers ranked the ways in: a referral from somebody they know was best overall, one from a stranger harmed more than it helped at small startups. They chose to answer, and the site sells interview practice. Loose acquaintances with about 10 shared contacts led to more new jobs than close friends in a very large LinkedIn experiment."
+  tags: [referral, network, acquaintances, job search]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: rec-forwardable-introduction
+  domain: outbound
+  feeds: [hunts]
+  groups: [recruiters, hermes]
+  target: "An introduction request that can be forwarded untouched"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://waseem.substack.com/p/forwardable-email"
+    - "https://www.alexiskold.net/2015/06/24/how-to-write-a-forwardable-introduction-email/"
+  copy: "Write one new mail your friend can forward without changing a word: who you are, one proof with a link, why this person, one ask."
+  play:
+    use_when: "Somebody you know knows a founder, a manager or an investor you want to reach."
+    example: |
+      Subject: Intro to {founder} at {company}?
+
+      Hi {friend}, would you be comfortable asking {founder} if they are open to a short chat? You can just forward this.
+
+      I build AI agents and voice systems. Most recently I {one result}, which you can try here: {link}. {Company} is working on {specific thing}, and I have solved {closest problem}. I would like to ask whether they need help with it now.
+
+      If you do not know them well enough, no problem at all.
+    example_from: "our own text"
+    worth: first-hand
+    weakness: "Two founders describe what they forward themselves. Nobody measured it. They disagree on whether to address the friend or the final reader."
+  tags: [introduction, forwardable email, warm intro, referral]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: rec-question-before-referral
+  domain: outbound
+  feeds: [hunts]
+  groups: [recruiters, hermes]
+  target: "A stranger gets a question before a request for a referral"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1"
+  copy: "Ask somebody you do not know one real question about their work, and ask for a referral only after they have answered."
+  play:
+    use_when: "An engineer at the company does not know you."
+    example: |
+      Hi {name}, I build voice agents too. When a caller talks over your agent, do you stop the sentence or finish it? We ended up stopping at the next word: {link}.
+    example_from: "our own text"
+    worth: first-hand
+    weakness: "Insiders say so, and engineers ranked a stranger's referral as harmful at small startups. One engineer reports 20 referrals from direct requests, mostly at very large companies, so it can work there."
+  tags: [referral, engineer, cold message, linkedin]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: rec-one-job-five-facts
+  domain: outbound
+  feeds: [hunts]
+  groups: [recruiters, hermes, campaigns]
+  target: "Give an in-house recruiter five facts about one job"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://nextplayso.substack.com/p/23-recruiters-from-top-startups-on"
+    - "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-part-1"
+  copy: "Write to a company's recruiter about one named job and give the five facts they pass on: job, day you applied, two needs you meet, one proof, work permission."
+  play:
+    use_when: "The reader is a recruiter employed by the company."
+    example: |
+      Hi {name}, I applied for {job} on {date}: {link}.
+
+      You ask for {need 1} and {need 2}. I did both at {company}: {one result}.
+
+      I am authorized to work in {country} and need no sponsorship. Is there anything you need from me to move this forward?
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Recruiters say this gets a look. Engineers ranked mailing recruiters as useless or worse at small startups, so write to the founder or manager first there."
+  tags: [recruiter, in-house recruiter, application]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: rec-agency-easy-to-place
+  domain: outbound
+  feeds: [hunts]
+  groups: [recruiters]
+  target: "Be easy to place for an agency recruiter"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.ere.net/articles/marketing-the-most-placeable-candidate"
+    - "https://www.javacodegeeks.com/2014/02/dont-make-me-read-your-resume-how-to-apply-to-jobs.html"
+  copy: "Give an agency recruiter five lines they can read out to a client: what you do, one result, pay, places and hours, and the day you can start."
+  play:
+    use_when: "You write to a recruiter who works for several companies."
+    example: |
+      Hi {name}, I build AI agents that run in production, in Python. Last result: {one number, one sentence}.
+
+      I am looking for a full-time remote job at a startup, from {pay}, and I can start on {date}. My hours are flexible.
+
+      Which of your clients needs this now?
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Trade practice, some of it 17 years old. Engineers ranked agency recruiters as the worst way in overall. The company pays them 15 to 30% of the first salary, so a small startup you can reach yourself is better written to directly."
+  tags: [agency recruiter, headhunter, staffing]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: rec-company-named-first
+  domain: outbound
+  feeds: [hunts]
+  groups: [recruiters]
+  target: "The recruiter names the company before you send a resume"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.javacodegeeks.com/2014/06/so-you-want-to-use-a-recruiter-part-iii-warnings.html"
+    - "https://news.ycombinator.com/item?id=26157106"
+  copy: "Ask for the company and the pay range first, say at once whether you already applied there, and agree to one named job at a time."
+  play:
+    use_when: "An agency recruiter writes to you, or asks where else you are talking."
+    example: |
+      Hi {name}, thank you, this is close to what I do. Which company is it, and what is the pay range? I will tell you at once if I have already applied there, and send my resume as soon as I know where it goes.
+    example_from: "our own text"
+    worth: first-hand
+    weakness: "A recruiter and several engineers tell of resumes that came in twice and were dropped. A career service advises the opposite, naming your companies openly. One engineer says 80 to 90% of recruiters go silent after such questions."
+  tags: [agency recruiter, double submission, reply to recruiter]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: out-first-channel-by-reader
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, recruiters]
+  target: "The first channel depends on the reader"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://belkins.io/blog/linkedin-outreach-study"
+    - "https://wellfound.com/blog/how-to-cold-email-a-startup-founder-for-a-job"
+  copy: "Write to founders and managers by email, to recruiters on LinkedIn, and meet engineers first where their work is public."
+  play:
+    use_when: "You know who you want to reach and choose where."
+    example: |
+      Hi {name}, I applied for {job}. I built {one thing} and it {one result}. Is there anything you need from me?
+    example_from: "our own text, under LinkedIn's 200 characters"
+    worth: opinion
+    weakness: "No study compares channels for people looking for a job. In sales data HR people answered most on LinkedIn (10.9%) and founders less (6.4%). A free LinkedIn account has three notes a month, and LinkedIn forbids software that acts on its site."
+  tags: [channel, linkedin, connection note, email]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: out-second-channel-once
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes]
+  target: "A second channel once, after two weeks"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://web.archive.org/web/2023/https://www.askamanager.org/2015/05/reaching-out-to-an-employer-multiple-times-after-applying-i-ended-my-last-job-on-bad-terms-and-more.html"
+    - "https://smirnovartem.com/blog/multichannel-outreach-data"
+  copy: "If a mail and one follow-up stay silent for two weeks, use one other channel once with a different, shorter text, and then stop."
+  play:
+    use_when: "Somebody has not answered two mails."
+    example: |
+      Hi {name}, I build voice agents. I measured how your demo handles interruptions and wrote it up. Glad to share it if useful.
+    example_from: "our own text"
+    worth: opinion
+    weakness: "The days are our own pick. A hiring columnist called three contacts within two weeks two too many. Vendors report more replies with two channels, but they put the extra step where they hope most."
+  tags: [follow-up, linkedin, multichannel, silence]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: out-addresses-not-from-github
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns]
+  target: "No address from GitHub"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies"
+    - "https://news.ycombinator.com/item?id=47165084"
+  copy: "Take an email address from the company's or the person's own site, never from commits or a GitHub profile."
+  play:
+    use_when: "You look for an engineer's address."
+    example: |
+      You may not use information from the Service (whether scraped, collected through our API, or obtained otherwise) for spamming purposes, including for the purposes of sending unsolicited emails to users
+    example_from: "GitHub's Acceptable Use Policies, short quote"
+    worth: first-hand
+    weakness: "This is the platform's own rule, and a GitHub employee says accounts are banned for it. It does not say whether one hand-written mail counts, and some engineers welcome one."
+  tags: [github, email address, rules]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: out-public-answer-to-a-founder
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, marketing]
+  target: "Ask in public while the founder is there"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://news.ycombinator.com/item?id=15650313"
+    - "https://news.ycombinator.com/item?id=36161065"
+  copy: "When a founder answers comments under their own launch or news, say one useful thing and ask there whether they are hiring."
+  play:
+    use_when: "A company you want is on the front page of Hacker News or has just launched."
+    example: |
+      Are you hiring?
+    example_from: "RangerScience on Hacker News, 2017, the whole message; they were hired about two months later"
+    worth: first-hand
+    weakness: "One case, told by the person hired. Nobody counts the questions that got no answer. The timing carried it."
+  tags: [hacker news, launch, founder, public reply]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: out-answer-the-same-day
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, recruiters]
+  target: "After a reply: answer first, then offer times"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.coldemails.world/hall-of-fame"
+    - "https://sriramk.com/coldemail"
+  copy: "Answer the same day, their question first in two lines, then offer two or three times in their time zone."
+  play:
+    use_when: "Somebody has answered your mail."
+    example: |
+      Short answer: {one or two lines}. It is easier to show than to write. I am free Wednesday 10:00 to 12:00 or Thursday 15:00 to 17:00 your time. If one suits, I will send the invite.
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Nobody measured how a candidate's speed changes the result. In the published exchanges founders answered within minutes or a day and named one time in a few words."
+  tags: [reply, scheduling, interview, call]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: out-after-a-no
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, recruiters]
+  target: "After a no or a not now"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://thepostcards.substack.com/p/one-year-working-in-a-startup"
+  copy: "After a no send one thank-you and stop until something real has changed; after a not now ask for a month and come back then with news."
+  play:
+    use_when: "They said no, or not at the moment."
+    example: |
+      Understood, thank you for telling me. Would it be all right if I write again in {month}?
+    example_from: "our own text"
+    worth: first-hand
+    weakness: "One person was hired after a not now and a rejection, and not as an engineer. We found no engineer's published text for this."
+  tags: [rejection, not hiring, follow-up]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: box-no-warm-up-network
+  domain: outbound
+  feeds: [hunts]
+  groups: [campaigns]
+  target: "No warm-up network"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.spamhaus.org/sender-guidelines/"
+    - "https://lookup.validity.tools/listing-policy"
+  copy: "Never connect a mailbox to a warm-up service, and switch the function off in every sending tool."
+  play:
+    use_when: "You set up a mailbox or a sending tool, or a guide tells you to warm up first."
+    example: |
+      Do not use warm-up services
+    example_from: "Spamhaus, Sender Guidelines, short quote"
+    worth: first-hand
+    weakness: "The rule of two blocklists. Since September 2026 Validity lists a domain after one proven warm-up message, and time alone does not remove it. How much such a listing hurts delivery is not measured yet. Vendors who sell warm-up say the opposite."
+  tags: [warmup, deliverability, blocklist, spamhaus, heatwave]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: box-slow-pace-hard-stop
+  domain: outbound
+  feeds: [hunts]
+  groups: [campaigns]
+  target: "A slow pace and a hard stop"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.smartlead.ai/faq/daily-sending-limits"
+    - "https://support.google.com/a/answer/81126?hl=en"
+    - "https://www.spamhaus.org/sender-guidelines/"
+  copy: "Write to 10 to 15 new people per mailbox a day, pause the mailbox at 2% bounces and the domain at the first complaint."
+  play:
+    use_when: "A program sends for you."
+    example: |
+      Mailbox A, day 12: 12 new people, 9 follow-ups, 0 bounces, 0 complaints. Tomorrow: 12.
+    example_from: "our own text"
+    worth: opinion
+    weakness: "The pace is our reading. Vendors stop at 25 to 30 mails a day with follow-ups, and copy each other. Google wants complaints below 0.10%; Spamhaus wants bounces below 5%. No provider names a safe number of cold mails."
+  tags: [deliverability, sending limits, bounce, complaints]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: box-own-domain-plain-text
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns]
+  target: "Your own domain, plain text, one link"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://support.google.com/a/answer/81126?hl=en"
+    - "https://www.spamhaus.org/sender-guidelines/"
+  copy: "Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment."
+  play:
+    use_when: "You write 3 to 15 personal mails a day."
+    example: |
+      {two or three short paragraphs}
+
+      {Name}
+      {job title}, {one link}
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Google asks every sender for SPF or DKIM; set up both and DMARC. That tracking and attachments hurt is what several vendors report, without a clean test."
+  tags: [deliverability, plain text, tracking, attachment, spf, dkim, dmarc]
   how: copy
   decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
   last_checked: '2026-12-28'
