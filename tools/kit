@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """kit lookup "<text>" [--json] [-n N]: the Fleet resource kit entries that match the text, with where to read them.
+kit group [NAME] [--json]: one shelf of the kit (hermes, campaigns, recruiters, marketing, video, building): its plays in full,
+the other entries as one line each. Without a name: the six shelves.
 
 Standalone copy of the fleet's lookup: reads ../map.yaml of this checkout (or $FLEET_RESOURCE_KIT). Needs python3 and PyYAML.
 Prior art is Rust-RFC style: cite 'Prior art: <id>' (a map.yaml id in utopia-models/resource-kit) or 'Prior art: none found (searched: ...)'.
@@ -10,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import copymap  # noqa: E402
+import groups  # noqa: E402
 
 
 def lookup(text: str, n: int = 3) -> dict:
@@ -25,8 +28,31 @@ def lookup(text: str, n: int = 3) -> dict:
     return {"entries": rows, "owned": copymap.owned_sources(text), "kit": str(copymap.kit_path())}
 
 
+def group(argv: list[str], as_json: bool) -> int:
+    doc = groups.load(copymap.kit_path())
+    if not argv:
+        for n, g in doc["groups"].items():
+            print(f"{n}: {g['title']}. For {g['for']}. {len(groups.members(doc, n)[0])} plays")
+        return 0
+    if len(argv) > 1 or argv[0] not in doc["groups"]:
+        print(f"kit: no shelf {' '.join(argv)!r}; there are: {', '.join(doc['groups'])}", file=sys.stderr)
+        return 2
+    plays, rest = groups.members(doc, argv[0])
+    if as_json:
+        print(json.dumps({"group": argv[0], "plays": [{"id": e["id"], "title": e["target"], "rule": groups.rule(e), **e["play"], "where": groups.links(e)} for e in plays], "entries": [e["id"] for e in rest]}))
+    else:
+        print(groups.page(doc, argv[0]).split("\n", 2)[2], end="")
+    return 0
+
+
 def main(argv: list[str]) -> int:
     as_json = "--json" in argv
+    if argv[:1] == ["group"]:
+        try:
+            return group([a for a in argv[1:] if a != "--json"], as_json)
+        except (OSError, KeyError, ValueError) as e:
+            print(f"kit: resource kit unreadable: {e}", file=sys.stderr)
+            return 1
     n = 3
     if "-n" in argv:
         i = argv.index("-n")
