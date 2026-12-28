@@ -9,6 +9,9 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import groups  # noqa: E402
+
 ADR_0049 = ["hunts", "universe", "funnel", "roosts", "finance", "life", "platform"]
 doc = yaml.safe_load((Path(__file__).resolve().parents[1] / "map.yaml").read_text())
 bad = []
@@ -55,5 +58,8 @@ for d in domains:
 for kind, eid in (doc.get("copy_kinds") or {}).items():
     if eid not in ids:
         bad.append(f"copy_kinds {kind} -> {eid}: no such entry")
+for e in entries + (doc.get("owned") or []):      # an unquoted "word: word" in a list line is a mapping to YAML, and `kit lookup` breaks on it
+    bad += [f"{e.get('id')}: {f} holds a line that is no text (quote it): {str(x)[:80]}" for f in ("local", "refs", "tags", "aliases") for x in (e.get(f) if isinstance(e.get(f), list) else []) if isinstance(x, (dict, list))]
+bad += groups.problems(doc)
 print("\n".join(bad) if bad else f"✓ map.yaml: {len(entries)} entries, {len(domains)} kit domains, all mapped to ADR-0049")
 sys.exit(1 if bad else 0)

@@ -48,4 +48,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: map.yaml parses and every domain maps to an ADR-0049 domain
-        run: python3 -m pip install --quiet pyyaml && python3 scripts/check-map.py
+        run: python3 -m pip install --quiet pyyaml && python3 scripts/check-map.py && python3 tools/groups.py check && python3 -m unittest tools/test_groups.py
