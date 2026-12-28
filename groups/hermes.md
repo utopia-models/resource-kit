@@ -2,7 +2,7 @@
 
 # Hermes by hand
 
-For one person writes to one person: first messages, answers, follow-ups. 24 plays, 83 more entries. In a terminal: `python3 tools/kit group hermes`.
+For one person writes to one person: first messages, answers, follow-ups. 31 plays, 83 more entries. In a terminal: `python3 tools/kit group hermes`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -29,6 +29,13 @@ For one person writes to one person: first messages, answers, follow-ups. 24 pla
 - **After a reply: answer first, then offer times** (opinion): Answer the same day, their question first in two lines, then offer two or three times in their time zone.
 - **After a no or a not now** (first-hand): After a no send one thank-you and stop until something real has changed; after a not now ask for a month and come back then with news.
 - **Your own domain, plain text, one link** (opinion): Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
+- **A fact in place of every adjective** (opinion): Replace every adjective about yourself with one fact the reader can check.
+- **One reader, one point, one decision** (first-hand): Pick the one fact that matters most to this reader and ask them for one decision.
+- **The words you would say aloud** (measured): Write each sentence the way you would say it to a friend, and keep only the technical words this reader uses too.
+- **Cut everything before the point** (opinion): Delete the greeting phrase, the apology and every word whose loss changes nothing.
+- **Show that you used it instead of praising it** (opinion): Replace the compliment with something you noticed while using their product.
+- **Say what still does not work** (opinion): Give one honest limit next to your result, and no apology.
+- **Eight questions before you send** (opinion): Read the mail aloud and send it only when all eight answers are yes.
 
 ## The plays
 
@@ -380,6 +387,117 @@ For one person writes to one person: first messages, answers, follow-ups. 24 pla
 **Worth:** opinion. Google asks every sender for SPF or DKIM; set up both and DMARC. That tracking and attachments hurt is what several vendors report, without a clean test.
 
 **Source:** <https://support.google.com/a/answer/81126?hl=en> · <https://www.spamhaus.org/sender-guidelines/>
+
+### A fact in place of every adjective
+`copy-fact-not-adjective`
+
+**Use it when:** A draft says strong, extensive, passionate, robust or proven.
+
+**The rule:** Replace every adjective about yourself with one fact the reader can check.
+
+**Example** (our own text):
+> Before: I have strong experience with low-latency voice agents.
+> After: My voice agent answers in {N} ms at the median, measured over {N} calls. The log is public: {link}
+
+**Worth:** opinion. Hopkins said it in 1923 from sales results, today's copywriters say it too, and nobody tested it on job mail. A number only helps when this reader knows what is normal, and when you can explain it in an interview.
+
+**Source:** <https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html> · <https://marketingexamples.com/copywriting/tips>
+
+### One reader, one point, one decision
+`copy-one-reader-one-point`
+
+**Use it when:** Your draft holds three achievements and two requests.
+
+**The rule:** Pick the one fact that matters most to this reader and ask them for one decision.
+
+**Example** (our own text):
+> Before: I'd love to chat, get your advice, and hear about any openings.
+> After: Is the agents role still open to somebody working from another time zone?
+
+**Worth:** first-hand. Patrick McKenzie, who gets a great many such mails, wants one paragraph and one decision. He had invited strangers to write; most readers have not.
+
+**Source:** <https://www.kalzumeus.com/standing-invitation/> · <https://churnkey.co/subscription-heroes/joanna-wiebe/>
+
+### The words you would say aloud
+`copy-plain-words`
+
+**Use it when:** A sentence sounds like a brochure, or you stumble when you read it aloud.
+
+**The rule:** Write each sentence the way you would say it to a friend, and keep only the technical words this reader uses too.
+
+**Example** (our own text):
+> Before: I architected a robust, scalable orchestration layer leveraging LLMs.
+> After: I wrote the part that decides which agent runs next. It has run daily since {month}.
+
+**Worth:** measured. In experiments readers thought writers less intelligent when the words were needlessly complicated. Those were essays, not job mails, and we read the summary only.
+
+**Source:** <https://doi.org/10.1002/acp.1178> · <http://www.paulgraham.com/talk.html> · <https://theamericanscholar.org/writing-english-as-a-second-language/>
+
+### Cut everything before the point
+`copy-cut-the-warm-up`
+
+**Use it when:** The draft is finished and you are about to send it.
+
+**The rule:** Delete the greeting phrase, the apology and every word whose loss changes nothing.
+
+**Example** (our own text):
+> Before: I just wanted to reach out to see whether you might possibly be open to taking a look at a demo that I have built.
+> After: Here is the demo: {link}
+
+**Worth:** opinion. Old advice from Orwell and Zinsser. In one test of a request 49 words beat 127, but not for a job. Do not cut the reason why you write.
+
+**Source:** <https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/> · <http://sites.gatech.edu/higinbotham/wp-content/uploads/sites/359/2016/06/Zinsser.pdf>
+
+### Show that you used it instead of praising it
+`copy-use-it-instead-of-praise`
+
+**Use it when:** Your first line says you love, admire or follow them.
+
+**The rule:** Replace the compliment with something you noticed while using their product.
+
+**Example** (our own text):
+> Before: I'm truly inspired by your mission.
+> After: I called your demo line and cut in twice; it talked over me both times. Mine now stops within {N} ms.
+
+**Worth:** opinion. Copywriters disagree: one says flattery works. No founder or recruiter we read praised a bare compliment. Name a fault only if you met it yourself, and say it kindly.
+
+**Source:** <https://x.com/21prnv/status/2108185698079740212> · <https://marketingexamples.com/sales/step-by-step>
+
+### Say what still does not work
+`copy-name-what-is-not-solved`
+
+**Use it when:** You show a number or a demo to an engineer or a founder.
+
+**The rule:** Give one honest limit next to your result, and no apology.
+
+**Example** (our own text, with made-up numbers):
+> Before: Sorry to bother you, I'm probably not what you're looking for, but...
+> After: It stops in time in 47 of 50 test calls. The other three are background noise I have not solved.
+
+**Worth:** opinion. Our own conclusion. Patrick McKenzie says not to apologise and not to play yourself down; that an open limit makes the rest easier to believe is not tested.
+
+**Source:** <https://www.kalzumeus.com/standing-invitation/>
+
+### Eight questions before you send
+`copy-check-before-sending`
+
+**Use it when:** Every first message, before it leaves.
+
+**The rule:** Read the mail aloud and send it only when all eight answers are yes.
+
+**Example** (our own text):
+> 1. Could no other applicant have sent this?
+> 2. Is every number true, and can you explain it?
+> 3. Does the first line work alone?
+> 4. Does the subject say what is inside?
+> 5. Is there one question, answered in a line?
+> 6. Is there one link, with its result already in the text?
+> 7. Are these gone: hope, passionate, excited, robust, leverage, quick call, sorry?
+> 8. Is it under about 90 words?
+
+**Worth:** opinion. Put together from the other plays. A matched letter is a weaker signal now: on one job platform its link with callbacks fell by 51% once an AI wrote letters for everybody. The work you show counts more than the wording.
+
+**Source:** <https://marketingexamples.com/copywriting/tips> · <https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html>
 
 ## Also on this shelf
 - `roosts-fin-guidance` [Intercom Fin Guidance](https://www.intercom.com/help/en/articles/13177409-customize-fin-ai-agent-tone-of-voice-and-answer-length)

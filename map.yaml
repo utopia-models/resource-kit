@@ -14616,6 +14616,205 @@ entries:
   owner: architect
   ring: trial
   role: copied_design
+- id: copy-fact-not-adjective
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns, marketing]
+  target: "A fact in place of every adjective"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html"
+    - "https://marketingexamples.com/copywriting/tips"
+  copy: "Replace every adjective about yourself with one fact the reader can check."
+  play:
+    use_when: "A draft says strong, extensive, passionate, robust or proven."
+    example: |
+      Before: I have strong experience with low-latency voice agents.
+      After: My voice agent answers in {N} ms at the median, measured over {N} calls. The log is public: {link}
+    example_from: "our own text"
+    worth: opinion
+    letter: true
+    weakness: "Hopkins said it in 1923 from sales results, today's copywriters say it too, and nobody tested it on job mail. A number only helps when this reader knows what is normal, and when you can explain it in an interview."
+  tags: [copywriting, proof, specific, before and after]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: copy-one-reader-one-point
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns, marketing]
+  target: "One reader, one point, one decision"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.kalzumeus.com/standing-invitation/"
+    - "https://churnkey.co/subscription-heroes/joanna-wiebe/"
+  copy: "Pick the one fact that matters most to this reader and ask them for one decision."
+  play:
+    use_when: "Your draft holds three achievements and two requests."
+    example: |
+      Before: I'd love to chat, get your advice, and hear about any openings.
+      After: Is the agents role still open to somebody working from another time zone?
+    example_from: "our own text"
+    worth: first-hand
+    letter: true
+    weakness: "Patrick McKenzie, who gets a great many such mails, wants one paragraph and one decision. He had invited strangers to write; most readers have not."
+  tags: [copywriting, focus, call to action, before and after]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: copy-plain-words
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns, marketing]
+  target: "The words you would say aloud"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://doi.org/10.1002/acp.1178"
+    - "http://www.paulgraham.com/talk.html"
+    - "https://theamericanscholar.org/writing-english-as-a-second-language/"
+  copy: "Write each sentence the way you would say it to a friend, and keep only the technical words this reader uses too."
+  play:
+    use_when: "A sentence sounds like a brochure, or you stumble when you read it aloud."
+    example: |
+      Before: I architected a robust, scalable orchestration layer leveraging LLMs.
+      After: I wrote the part that decides which agent runs next. It has run daily since {month}.
+    example_from: "our own text"
+    worth: measured
+    letter: true
+    weakness: "In experiments readers thought writers less intelligent when the words were needlessly complicated. Those were essays, not job mails, and we read the summary only."
+  tags: [copywriting, plain english, read aloud, before and after]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: copy-cut-the-warm-up
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns, marketing]
+  target: "Cut everything before the point"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/"
+    - "http://sites.gatech.edu/higinbotham/wp-content/uploads/sites/359/2016/06/Zinsser.pdf"
+  copy: "Delete the greeting phrase, the apology and every word whose loss changes nothing."
+  play:
+    use_when: "The draft is finished and you are about to send it."
+    example: |
+      Before: I just wanted to reach out to see whether you might possibly be open to taking a look at a demo that I have built.
+      After: Here is the demo: {link}
+    example_from: "our own text"
+    worth: opinion
+    letter: true
+    weakness: "Old advice from Orwell and Zinsser. In one test of a request 49 words beat 127, but not for a job. Do not cut the reason why you write."
+  tags: [copywriting, editing, short, before and after]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: copy-use-it-instead-of-praise
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, marketing]
+  target: "Show that you used it instead of praising it"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://x.com/21prnv/status/2108185698079740212"
+    - "https://marketingexamples.com/sales/step-by-step"
+  copy: "Replace the compliment with something you noticed while using their product."
+  play:
+    use_when: "Your first line says you love, admire or follow them."
+    example: |
+      Before: I'm truly inspired by your mission.
+      After: I called your demo line and cut in twice; it talked over me both times. Mine now stops within {N} ms.
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Copywriters disagree: one says flattery works. No founder or recruiter we read praised a bare compliment. Name a fault only if you met it yourself, and say it kindly."
+  tags: [copywriting, first line, praise, before and after]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: copy-name-what-is-not-solved
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, marketing]
+  target: "Say what still does not work"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://www.kalzumeus.com/standing-invitation/"
+  copy: "Give one honest limit next to your result, and no apology."
+  play:
+    use_when: "You show a number or a demo to an engineer or a founder."
+    example: |
+      Before: Sorry to bother you, I'm probably not what you're looking for, but...
+      After: It stops in time in 47 of 50 test calls. The other three are background noise I have not solved.
+    example_from: "our own text, with made-up numbers"
+    worth: opinion
+    weakness: "Our own conclusion. Patrick McKenzie says not to apologise and not to play yourself down; that an open limit makes the rest easier to believe is not tested."
+  tags: [copywriting, honesty, confidence, before and after]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
+- id: copy-check-before-sending
+  domain: outbound
+  feeds: [hunts]
+  groups: [hermes, campaigns]
+  target: "Eight questions before you send"
+  kind: doc
+  evidence: read
+  pointers:
+    docs:
+    - "https://marketingexamples.com/copywriting/tips"
+    - "https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html"
+  copy: "Read the mail aloud and send it only when all eight answers are yes."
+  play:
+    use_when: "Every first message, before it leaves."
+    example: |
+      1. Could no other applicant have sent this?
+      2. Is every number true, and can you explain it?
+      3. Does the first line work alone?
+      4. Does the subject say what is inside?
+      5. Is there one question, answered in a line?
+      6. Is there one link, with its result already in the text?
+      7. Are these gone: hope, passionate, excited, robust, leverage, quick call, sorry?
+      8. Is it under about 90 words?
+    example_from: "our own text"
+    worth: opinion
+    weakness: "Put together from the other plays. A matched letter is a weaker signal now: on one job platform its link with callbacks fell by 51% once an AI wrote letters for everybody. The work you show counts more than the wording."
+  tags: [copywriting, checklist, review]
+  how: copy
+  decided_where: "fleet#19418 (Tyler 12-28: better research on cold email, copy and marketing, grouped in the kit)"
+  last_checked: '2026-12-28'
+  owner: architect
+  ring: trial
+  role: copied_design
 rings:
   adopt: in production use, the default
   trial: being proven on a real task

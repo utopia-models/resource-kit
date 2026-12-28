@@ -2,7 +2,7 @@
 
 # Automatic campaigns
 
-For letters and follow-ups a program writes and sends: copy, order, pace, the inbox. 15 plays, 56 more entries. In a terminal: `python3 tools/kit group campaigns`.
+For letters and follow-ups a program writes and sends: copy, order, pace, the inbox. 20 plays, 56 more entries. In a terminal: `python3 tools/kit group campaigns`.
 
 ## At a glance
 - **Name the job and that you want it, first** (measured): Say in the first two sentences which job at their company you want, by its exact name.
@@ -20,6 +20,11 @@ For letters and follow-ups a program writes and sends: copy, order, pace, the in
 - **No warm-up network** (first-hand): Never connect a mailbox to a warm-up service, and switch the function off in every sending tool.
 - **A slow pace and a hard stop** (opinion): Write to 10 to 15 new people per mailbox a day, pause the mailbox at 2% bounces and the domain at the first complaint.
 - **Your own domain, plain text, one link** (opinion): Send the few letters that matter from your own mailbox on your own domain, as plain text with at most one link, no tracking and no attachment.
+- **A fact in place of every adjective** (opinion): Replace every adjective about yourself with one fact the reader can check.
+- **One reader, one point, one decision** (first-hand): Pick the one fact that matters most to this reader and ask them for one decision.
+- **The words you would say aloud** (measured): Write each sentence the way you would say it to a friend, and keep only the technical words this reader uses too.
+- **Cut everything before the point** (opinion): Delete the greeting phrase, the apology and every word whose loss changes nothing.
+- **Eight questions before you send** (opinion): Read the mail aloud and send it only when all eight answers are yes.
 
 ## The plays
 
@@ -239,6 +244,87 @@ For letters and follow-ups a program writes and sends: copy, order, pace, the in
 **Worth:** opinion. Google asks every sender for SPF or DKIM; set up both and DMARC. That tracking and attachments hurt is what several vendors report, without a clean test.
 
 **Source:** <https://support.google.com/a/answer/81126?hl=en> · <https://www.spamhaus.org/sender-guidelines/>
+
+### A fact in place of every adjective
+`copy-fact-not-adjective`
+
+**Use it when:** A draft says strong, extensive, passionate, robust or proven.
+
+**The rule:** Replace every adjective about yourself with one fact the reader can check.
+
+**Example** (our own text):
+> Before: I have strong experience with low-latency voice agents.
+> After: My voice agent answers in {N} ms at the median, measured over {N} calls. The log is public: {link}
+
+**Worth:** opinion. Hopkins said it in 1923 from sales results, today's copywriters say it too, and nobody tested it on job mail. A number only helps when this reader knows what is normal, and when you can explain it in an interview.
+
+**Source:** <https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html> · <https://marketingexamples.com/copywriting/tips>
+
+### One reader, one point, one decision
+`copy-one-reader-one-point`
+
+**Use it when:** Your draft holds three achievements and two requests.
+
+**The rule:** Pick the one fact that matters most to this reader and ask them for one decision.
+
+**Example** (our own text):
+> Before: I'd love to chat, get your advice, and hear about any openings.
+> After: Is the agents role still open to somebody working from another time zone?
+
+**Worth:** first-hand. Patrick McKenzie, who gets a great many such mails, wants one paragraph and one decision. He had invited strangers to write; most readers have not.
+
+**Source:** <https://www.kalzumeus.com/standing-invitation/> · <https://churnkey.co/subscription-heroes/joanna-wiebe/>
+
+### The words you would say aloud
+`copy-plain-words`
+
+**Use it when:** A sentence sounds like a brochure, or you stumble when you read it aloud.
+
+**The rule:** Write each sentence the way you would say it to a friend, and keep only the technical words this reader uses too.
+
+**Example** (our own text):
+> Before: I architected a robust, scalable orchestration layer leveraging LLMs.
+> After: I wrote the part that decides which agent runs next. It has run daily since {month}.
+
+**Worth:** measured. In experiments readers thought writers less intelligent when the words were needlessly complicated. Those were essays, not job mails, and we read the summary only.
+
+**Source:** <https://doi.org/10.1002/acp.1178> · <http://www.paulgraham.com/talk.html> · <https://theamericanscholar.org/writing-english-as-a-second-language/>
+
+### Cut everything before the point
+`copy-cut-the-warm-up`
+
+**Use it when:** The draft is finished and you are about to send it.
+
+**The rule:** Delete the greeting phrase, the apology and every word whose loss changes nothing.
+
+**Example** (our own text):
+> Before: I just wanted to reach out to see whether you might possibly be open to taking a look at a demo that I have built.
+> After: Here is the demo: {link}
+
+**Worth:** opinion. Old advice from Orwell and Zinsser. In one test of a request 49 words beat 127, but not for a job. Do not cut the reason why you write.
+
+**Source:** <https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/> · <http://sites.gatech.edu/higinbotham/wp-content/uploads/sites/359/2016/06/Zinsser.pdf>
+
+### Eight questions before you send
+`copy-check-before-sending`
+
+**Use it when:** Every first message, before it leaves.
+
+**The rule:** Read the mail aloud and send it only when all eight answers are yes.
+
+**Example** (our own text):
+> 1. Could no other applicant have sent this?
+> 2. Is every number true, and can you explain it?
+> 3. Does the first line work alone?
+> 4. Does the subject say what is inside?
+> 5. Is there one question, answered in a line?
+> 6. Is there one link, with its result already in the text?
+> 7. Are these gone: hope, passionate, excited, robust, leverage, quick call, sorry?
+> 8. Is it under about 90 words?
+
+**Worth:** opinion. Put together from the other plays. A matched letter is a weaker signal now: on one job platform its link with callbacks fell by 51% once an AI wrote letters for everybody. The work you show counts more than the wording.
+
+**Source:** <https://marketingexamples.com/copywriting/tips> · <https://www.thegaryhalbertletter.com/Products_&_Affiliates/ScientificAdvertisingUnMarked.html>
 
 ## Also on this shelf
 - `copy-doctrine` [COPY, NEVER INVENT doctrine](https://github.com/utopia-models/knowledge/blob/main/wi/registry/organization.yaml)
