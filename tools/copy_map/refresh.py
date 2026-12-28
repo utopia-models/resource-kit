@@ -141,7 +141,8 @@ def main(argv=None):
         return 0
     branch = "refresh-" + datetime.date.today().isoformat()
     def g(*x):
-        return subprocess.run(["git", "-c", "credential.helper=!gh auth git-credential", "-C", work, *x],
+        return subprocess.run(["git", "-c", "credential.helper=!gh auth git-credential",
+                               "-c", "user.name=fleet-copy-map-refresh", "-c", "user.email=noreply@utopiamodels.ai", "-C", work, *x],
                               capture_output=True, text=True, check=True)
     g("checkout", "-B", branch)
     with open(path, "w") as f:
