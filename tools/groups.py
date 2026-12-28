@@ -6,7 +6,8 @@
 
 An entry stands on the shelf of its domain, or on those its own `groups:` names. A play is an entry with a `play:` block:
 when to use it, the rule (`copy`), an example word for word, where the example is from, and what it is worth
-(measured | first-hand | opinion) with its weakness. Plays come first on a page, the other entries as one line each.
+(measured | first-hand | opinion) with its weakness. `letter: true` marks a rule a program may follow by itself when it writes a job letter.
+Plays come first on a page, the other entries as one line each.
 """
 import re
 import sys
@@ -60,6 +61,8 @@ def problems(doc):
             bad.append(f"{e.get('id')}: worth {p.get('worth')!r} is not {' | '.join(WORTH)}")
         if len(re.findall(r"[.!?](?:\s|$)", rule(e))) != 1:
             bad.append(f"{e.get('id')}: the rule of a play (copy) is one sentence")
+        if isinstance(p, dict) and p.get("letter", True) is not True:
+            bad.append(f"{e.get('id')}: letter is true or left out")
     return bad
 
 

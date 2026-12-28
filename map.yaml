@@ -13887,6 +13887,7 @@ entries:
       I'm thinking of applying as an {POSITION} at {COMPANY NAME} and would really appreciate your advice. For instance, are there any qualities your company is particularly looking for in applicants?
     example_from: a message really sent in the experiment, shortened; the paper states no reuse licence
     worth: measured
+    letter: true
     weakness: "Random groups, 3,319 LinkedIn messages in 2022: about 28% answered this kind of message, about 13% a request for general career advice. The readers had already accepted a contact, and firms under 50 people were left out."
   tags: [cold email, first line, job search, reply rate, experiment]
   how: copy
@@ -14016,6 +14017,7 @@ entries:
       Before: a finding in their code, then a second story from an earlier job, then a question. After: the finding, then the question.
     example_from: our own text
     worth: measured
+    letter: true
     weakness: "Tested once with 7,002 people: the same request got 4.8% at 49 words and 2.7% at 127, but it was a survey. Vendors name best lengths from 20 to 200 words, and published mails that got a job run to about 145, so the direction is known and the exact number is not."
   tags: [cold email, length, words, experiment]
   how: copy
@@ -14145,6 +14147,7 @@ entries:
       Before: "Would it be possible to point me to whoever is responsible for this role?" After: "I applied for AI Engineer. Why I fit: [two must-haves with proof]. Is there anything you need from me to move this forward?"
     example_from: our own text
     worth: first-hand
+    letter: true
     weakness: "Among more than 35 founders, managers and recruiters read, none said they like the question who to talk to, one recruiter ignores a bare request to forward a resume, and another passes people on once they send the job link and 3 to 5 reasons. It is what they say, not what they were seen to do."
   tags: [cold email, recruiter, routing, forward]
   how: copy
@@ -14172,6 +14175,7 @@ entries:
       Out: "I hope this email finds you well! I've been following your impressive work, and I'm genuinely inspired by how you're revolutionizing billing." In: "I applied for Software Engineer on Monday. Your importer drops the last row of a file without a final line break. I have a fix."
     example_from: the first text is shortened from a published applicant mail that led nowhere; the second is our own
     worth: first-hand
+    letter: true
     weakness: "Seven of the founders, managers and recruiters read say they drop mail with a machine tone. They cannot know how many such mails they missed, and one startup operator recommends such tools."
   tags: [cold email, ai-written, tone, slop, before and after]
   how: copy

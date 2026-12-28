@@ -39,6 +39,8 @@ class Shelves(unittest.TestCase):
         for k in groups.PLAY:
             self.assertTrue(groups.problems(doc(play={**PLAY, k: ""})), k)
         self.assertTrue(groups.problems(doc(play={**PLAY, "worth": "great"})))
+        self.assertEqual(groups.problems(doc(play={**PLAY, "letter": True})), [])
+        self.assertTrue(groups.problems(doc(play={**PLAY, "letter": "maybe"})))
         self.assertTrue(groups.problems(doc(play=PLAY, copy="Do this. And that.")))
         self.assertTrue(groups.problems(doc(groups=["nowhere"])))
         self.assertTrue(groups.problems({**doc(), "domains": ["x", "y", "z"]}))
@@ -54,6 +56,7 @@ class Shelves(unittest.TestCase):
         self.assertEqual((r.returncode, got["group"]), (0, "hermes"))
         for p in got["plays"]:
             self.assertTrue(p["rule"] and p["example"] and p["use_when"] and p["worth"] and p["where"], p["id"])
+        self.assertGreaterEqual(len([p for p in json.loads(kit("group", "campaigns", "--json").stdout)["plays"] if p.get("letter")]), 4)
         self.assertEqual(len(kit("group").stdout.splitlines()), 6)
         bad = kit("group", "nowhere")
         self.assertEqual((bad.returncode, "hermes" in bad.stderr), (2, True))
